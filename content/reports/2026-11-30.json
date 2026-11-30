@@ -1,0 +1,449 @@
+{
+  "date": "2026-11-30",
+  "issue": "097",
+  "headline": "7篇，3个板块；正式期刊2篇，独立arXiv5篇；入选可访问全文5、实际正文精读5、仅摘要2。未验证机构会话。 5篇arXiv为API/单篇核实，公告批次待核；不代表当日官方公告数。",
+  "hotspot": "相干扭转氧化物膜极性拓扑、CrSbTe烧结体磁致收缩、外延薄膜与量子点的相干及磁光响应；两篇正式期刊涉及制备和物性调控。",
+  "searchWindow": "北京时间2026-11-30 00:00–15:07；正式期刊按公开在线日期。arXiv 公开单篇和API发现初投UTC 27日文献；总目录公告日期仍待核实，明确列为本日检索发现。",
+  "accessSummary": "7篇，3个板块；正式期刊2篇，独立arXiv5篇；入选可访问全文5、实际正文精读5、仅摘要2。未验证机构会话。 5篇arXiv为API/单篇核实，公告批次待核；不代表当日官方公告数。",
+  "papers": [
+    {
+      "id": "2611.36781",
+      "title": "Topologically compensated polar skyrmions in twisted oxide membranes",
+      "titleZh": "扭转氧化物膜中的拓扑补偿极性斯格明子",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.36781v1",
+      "fullText": "https://arxiv.org/pdf/2611.36781v1",
+      "category": "磁性、拓扑与自旋",
+      "material": "扭转 NaNbO₃ 双膜",
+      "authors": "Kim, Young-Hoon; Walker, Harrison A.; Sha, Haozhi; Ghanbari, Reza; Ni, Haoyang; Rodrigues, Eli; Miao, Jianwei; Ramesh, Ramamoorthy; Xu, Ruijuan; Pantelides, Sokrates T.; Chi, Miaofang",
+      "institutions": "橡树岭国家实验室；范德堡大学；UCLA；北卡州立大学；UC Berkeley；杜克大学",
+      "date": "2026-11-27 UTC 初投（30 日检索）",
+      "versionNote": "v1；API 与官方单篇页核实初投 2026-11-27 UTC，30日公开PDF已取得；cond-mat/new仍旧批次，公告日未核实。",
+      "readingStatus": "full",
+      "selectionStatus": "api-confirmed-list-pending",
+      "access": "全文精读：v1 17页正文、图1–4和图注；独立SI/影片未取得。",
+      "method": "v1 17页正文、图1–4和图注；独立SI/影片未取得。",
+      "conclusion": "NaNbO₃双膜相干扭合后剪切场在界面两侧反号，原子位移重建显示相反旋绕；三维模型得到相邻两层每莫尔胞Q=+2、−2，净拓扑电荷补偿为计算归属。",
+      "sections": [
+        {
+          "title": "生长与结构设计",
+          "text": "PLD在La₀.₇Sr₀.₃MnO₃缓冲SrTiO₃(001)上生长NaNbO₃薄膜；选择性刻蚀牺牲层得到自由薄膜，按0.3°至30°叠合并在O₂中660℃退火。主文报告上述工艺但独立Methods/SI缺失，激光能量、膜厚、脉冲、氧压、刻蚀时间、原料纯度和批次待补，不能复制完整PLD。NaNbO₃层的精确多型与体相空间群并非局域重建的直接替代。与弱范德瓦耳斯接触不同，作者追求化学连续的强结合界面，令扭转几何耦合到整层应变和极化。"
+        },
+        {
+          "title": "几何与样品质量",
+          "text": "图1的HAADF测得6.7°/15.2°/30°对应莫尔周期约3.4/1.5/0.76 nm，0.3°约75 nm是几何计算，超出窗口。15.2°剪切局部可达约7%，梯度约2×10⁸ m⁻¹（由位移场求导），不是外加均匀应变。图2 SAED测得额外衍射反射，刚性叠加无法复现；截面ADF在超过100 nm的范围看到平直连续界面，该视野未见明显位错或非晶夹层；EDX Na/Nb/O均匀、EELS支持化学连续，所引独立S3未取得。这样的证据比仅几何莫尔图可靠。图3深度分辨HAADF和multislice电子叠层重建提示剪切符号过界面反转、晶格沿厚度连续旋转。"
+        },
+        {
+          "title": "拓扑的证据层级",
+          "text": "图4通过结构位移场重建面内极化旋绕，旋向在双膜对应的莫尔位置反转。极化数值依赖位移到局域P的转换及深度重建，不能等同宏观P–E回线。作者结合300 K平均原子模型计算出三维电荷：上层两个盆地Q≈+1.08、+0.92，下层−1.05、−0.95，每胞和分别+2与−2。Q积分取归一化极化方向，非样品输运实测量；分盆地非恰整数源自空间分割。拓扑补偿不自动证明可电控或可移动。强证据为实测剪切场与旋向的空间关联、相干接口；弱点为面外分量和完整拓扑指数依赖模型与重建条件，以及SI原数值、膜间厚度和重复数未独立读到。"
+        },
+        {
+          "title": "复验",
+          "text": "建议同一PLD批膜固定厚度，0°、6.7°、15.2°与30°，测真实旋角而非手工角标，验证SAED、横截面和Na流失；用独立样重复深度重建。在不同扭角比较|∇ε|、局部极化与旋向，报告几何周期及像差误差；若只得到面内涡旋且不能得到符号明确的面外极化，不宣称拓扑补偿。用电场写入后同时复测结构，区分电致重排与单纯场驱动。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "公告待核",
+        "30日检索"
+      ],
+      "rating": "★★★★★",
+      "readingGuide": {
+        "priority": "极高，氧化物相干膜与极性结构",
+        "first": "图1–4；补取Methods/SI",
+        "focus": "实测周期、剪切和模型Q分别核对",
+        "next": "同批不同角度及组分设计"
+      },
+      "arxivId": "2611.36781"
+    },
+    {
+      "id": "2611.37011",
+      "title": "Magnetic-Field-Induced Contraction in Sintered CrSb0.5Te0.5",
+      "titleZh": "烧结 CrSb₀.₅Te₀.₅ 中的磁场诱导收缩",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.37011v1",
+      "fullText": "https://arxiv.org/pdf/2611.37011v1",
+      "category": "磁性、拓扑与自旋",
+      "material": "CrSb / CrSb₀.₅Te₀.₅",
+      "authors": "Okamoto, Yoshihiko; Kubota, Yuki; Katayama, Naoyuki; Takahashi, Kohki; Hirai, Daigorou; Takenaka, Koshi",
+      "institutions": "东京大学物性研究所；名古屋大学；冈山大学；东北大学",
+      "date": "2026-11-27 UTC 初投（30 日检索）",
+      "versionNote": "v1；API 与官方单篇页核实初投 2026-11-27 UTC，30日公开PDF已取得；cond-mat/new仍旧批次，公告日未核实。",
+      "readingStatus": "full",
+      "selectionStatus": "api-confirmed-list-pending",
+      "access": "全文精读：v1 6页，制备与磁测/衍射，图1–5及正文。",
+      "method": "v1 6页，制备与磁测/衍射，图1–5及正文。",
+      "conclusion": "SPS烧结CrSb₀.₅Te₀.₅在180 K、9 T体积相对收缩约−920 ppm，CrSb对照近零；晶粒各向异性及微结构可能放大宏观磁致收缩。",
+      "sections": [
+        {
+          "title": "材料选择、制备与质量",
+          "text": "CrSb是NiAs相关六方反铁磁体，Te替代改变电子计数、各向异性和磁态。固相反应Cr/Sb或Cr/Sb/Te，CrSb配Cr过量5%，CrSb₀.₅Te₀.₅名义计量；压片抽空石英管，先873–923 K预处理，后CrSb 1173 K 24 h、Te样1273 K 48 h，炉冷。粉碎后SPS分别973 K 1 min、1073 K 5 min。原料纯度、预处理时长、压制压力、SPS实际压力、密度孔隙统计、晶粒尺寸、体积与批次、EDS/WDS/ICP正文未报告。Cu Kα室温粉末XRD可用六方晶胞索引，CrSb a=4.1288(8) Å、c=5.470(1) Å，Te样a=4.031(2) Å、c=5.913(3) Å；Te样还有一小未识别杂相峰，不能称严格单相。"
+        },
+        {
+          "title": "宏观应变与磁场关联",
+          "text": "MPMS磁化、PPMS磁场与控温；120 Ω电阻应变片，Cu参考。对于近各向同性烧结多晶以2ε⊥+ε∥估体积应变，热膨胀取3ε。图3的宏观热膨胀在160–350 K出现约−2900 ppm变化；图4在150–300 K范围磁致收缩，180 K、9 T为−920 ppm。CrSb磁场应变微弱。符号和量级是烧结整体的组合结果，不能直接当单晶本征ΔV/V，特别是烧结织构、孔隙与晶界力学约束可能破坏各向同性假定。温变的归一化基准400 K，应该分清升降温及场扫方向。"
+        },
+        {
+          "title": "本征与微结构拆分",
+          "text": "同步辐射粉末XRD λ=0.77546 Å做温变，0和5 T的Cu Kα场下XRD在180 K比较并用Si校正2θ。宏观膨胀与晶胞变化符号/大小不同的线索支持晶粒间各向异性应变、孔隙和微裂隙共同贡献；作者认为可能涉及倾斜磁结构的作用，示意图不是本次中子精修自旋结构。磁性机制中的倾角、交换与磁畴尚未直接测量。最强证据是同系列磁场、热膨胀、粉末晶格配合；最弱是未识别杂相和微结构定量不足，以及实际Te占位未知。"
+        },
+        {
+          "title": "下一步",
+          "text": "建议统一固相批次制不同SPS密度试片，测Archimedes及显微孔隙、衍射纹理；至少复测互相正交的线应变、磁滞与无场热漂移。用同一合成粉体制致密与疏松样来区分微结构放大。若能得单晶，测a/c磁致伸缩和场下衍射，区分本征变形。若收缩随密度/夹持发生反号，需将烧结体磁场收缩限定为微结构效应，不归因于唯一电子或自旋机制。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "公告待核",
+        "30日检索"
+      ],
+      "rating": "★★★★★",
+      "readingGuide": {
+        "priority": "极高，简单固相加SPS、磁弹直测",
+        "first": "制备段、图2–5",
+        "focus": "相纯、应变组合、场下衍射",
+        "next": "同批烧结密度梯度及磁弹性"
+      },
+      "arxivId": "2611.37011"
+    },
+    {
+      "id": "2611.37817",
+      "title": "Gate-tunable weak localization and magnetoconductance in La-doped SrSnO3 thin-film devices",
+      "titleZh": "La 掺杂 SrSnO₃ 薄膜器件中栅压可调的弱局域化和磁电导",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.37817v1",
+      "fullText": "https://arxiv.org/pdf/2611.37817v1",
+      "category": "二维材料与量子器件",
+      "material": "La:SrSnO₃/Al₂O₃",
+      "authors": "Cheng, Long; Koo, Junghyun; Won, Dongho; Kim, Donghwan; Zhu, Chengyu; Jalan, Bharat; Lee, Kiyoung; Sun, Weideng; Qiu, Gang",
+      "institutions": "明尼苏达大学；Carleton College；弘益大学",
+      "date": "2026-11-27 UTC 初投（30 日检索）",
+      "versionNote": "v1；API 与官方单篇页核实初投 2026-11-27 UTC，30日公开PDF已取得；cond-mat/new仍旧批次，公告日未核实。",
+      "readingStatus": "full",
+      "selectionStatus": "api-confirmed-list-pending",
+      "access": "全文精读：v1 18页，Methods、图1–5与文内Supplementary Note 1及补图。",
+      "method": "v1 18页，Methods、图1–5与文内Supplementary Note 1及补图。",
+      "conclusion": "15.4 nm外延氧化物在Al₂O₃覆盖后电导与有效Hall量变化；低温正磁电导与垂直场缩放支持弱局域化，ILP模型得到可调相干长度。",
+      "sections": [
+        {
+          "title": "制备样品",
+          "text": "La:SrSnO₃用自由基辅助hMBE在GdScO₃上生长15.4 nm；Sr/La晶胞410/1100℃，Sr BEP 1.86×10⁻⁸ mbar，有机Sn源从气路引入，激活氧RF 250 W、背景5×10⁻⁶ Torr。文中未明确真实La掺杂含量与沿深度分布、晶片批次、原料纯度及独立TEM/EDS；图1高分辨2θ–ω及(002)pc rocking curve提供外延质量。六端125×25 μm²，Cr/Au接触各50 nm，200℃ ALD 20 nm Al₂O₃后顶栅。同一个channel覆盖前后是对照，但热史与介电化学改变同时发生。"
+        },
+        {
+          "title": "测量和物理归属",
+          "text": "DynaCool 9 T、旋转探针，100 nA、5.777 Hz锁相；纵横电阻按磁场对称/反对称，单带近似由Hall斜率得到n₂D/μH。覆盖样随T下降电阻上升但低于未覆盖样，Hall有效载流子浓度和迁移率均升高。低温正磁电导低场尖峰随T降低增强，ILP含SOC拟合20、10、5、1.7 K及≤4 T，相干长度约23.3至112.1 nm，拟合非直接成像。1.7 K、不同角度低垂直场曲线塌缩支持面内相干；高场非塌缩说明普通轨道效应等。图5栅0至4 V的Lφ从48.05±1.05至67.54±1.34 nm，Lso从38.54±0.34至44.46±0.37 nm，τφ平均约12.6 ps，模型推断增加主要来自扩散。不同测量条件的Lφ不可互换。"
+        },
+        {
+          "title": "复验建议",
+          "text": "最强的是同一器件覆盖前后及角度缩放，最弱是ALD引起掺杂、氧缺陷或固定电荷的归属和模型非唯一性。做相同热史无Al₂O₃、不同覆盖厚、比较Hall、界面化学及场扫范围拟合残差。保持接触及栅漏记录，独立不同厚度样确认Lφ与膜厚比例；避免直接由Lso增加推断SOC绝对强度，应综合扩散常数与松弛时间。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "公告待核",
+        "30日检索"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "高，薄膜质量与相干输运",
+        "first": "图1–5、方法及补注",
+        "focus": "真La占位、覆盖前后Hall和拟合范围",
+        "next": "空白ALD热史与低场角度重测"
+      },
+      "arxivId": "2611.37817"
+    },
+    {
+      "id": "2611.37677",
+      "title": "Magneto-optical spectroscopy of (In)GaSb/AlGaSb quantum dots",
+      "titleZh": "（In）GaSb/AlGaSb 量子点的磁光谱",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.37677v1",
+      "fullText": "https://arxiv.org/pdf/2611.37677v1",
+      "category": "二维材料与量子器件",
+      "material": "(In)GaSb/AlGaSb",
+      "authors": "Barbieri, Giulio; Llorens, José Manuel; Chellu, Abhiroop; Hilska, Joonas; Leguay, Lucie; Schliwa, Andrei; Hakkarainen, Teemu; Alén, Benito",
+      "institutions": "西班牙CSIC；马德里康普顿斯大学；坦佩雷大学；柏林工业大学",
+      "date": "2026-11-27 UTC 初投（30 日检索）",
+      "versionNote": "v1；API 与官方单篇页核实初投 2026-11-27 UTC，30日公开PDF已取得；cond-mat/new仍旧批次，公告日未核实。",
+      "readingStatus": "full",
+      "selectionStatus": "api-confirmed-list-pending",
+      "access": "全文精读：v1 10页，样品生长/磁PL及8带k·p、图1–6、结论。",
+      "method": "v1 10页，样品生长/磁PL及8带k·p、图1–6、结论。",
+      "conclusion": "量子点磁PL的多条激发态色散由8带k·p关联到不同电子轨道；In可能改变空穴局限，34×31 nm几何为光谱约束的有效模型。",
+      "sections": [
+        {
+          "title": "制备与尺度",
+          "text": "固源MBE在n-GaSb(100)上，100 nm GaSb缓冲、50 nm晶格匹配AlAsSb、100 nm AlGaSb基体。Al滴刻蚀造纳米孔，填GaSb或InGaSb同时形成平面量子阱，随后100 nm AlGaSb、50 nm AlAsSb及15 nm GaSb帽。未覆盖孔的AFM据前文估计面密度2.6×10⁷ cm⁻²，孔深约12 nm、宽约50 nm，非实际填后量子点几何。当前正文未完整报告源纯度、通量、温区、实际In分布、最终点TEM、批次统计。"
+        },
+        {
+          "title": "磁光证据",
+          "text": "4 K零场PL分辨点基态、激发态及阱发光；图2在至9 T场下的圆偏振谱拆成共同线宽Gaussian峰，包含基态及三个激发态，峰位置是拟合量。8带k·p结合弹性与多带耦合，模型中点宽34 nm、高31 nm、QW 6 nm用于重现主要实验色散，不能当AFM实测几何。0%到12% In模型中静水应变均值从<0.1%张到约−1.0%压；重/轻空穴分离增强，但空间局限可能移向周围阱；均为计算推断。"
+        },
+        {
+          "title": "下一次测量",
+          "text": "优先图1实际结构和图2峰分解，再核模型几何的可辨识性。独立截面TEM和组分定量、点与阱对照、同等激发功率的单点低温偏振磁PL，分辨集合线宽与谱峰重叠。若同尺寸点的电子轨道模型能拟而空穴态位置对不同假定强敏感，先报告范围，避免声称唯一波函数。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "公告待核",
+        "30日检索"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "高，外延与磁场光谱证明",
+        "first": "图1–4、样品与结论",
+        "focus": "点孔不同及有效几何",
+        "next": "实际截面成分和单点磁PL"
+      },
+      "arxivId": "2611.37677"
+    },
+    {
+      "id": "10.1021/acsami.6c19303",
+      "title": "Thickness and Annealing Temperature Dependence of Imprint in HZO Ferroelectric Thin Films",
+      "titleZh": "HZO 铁电薄膜印记效应对厚度和退火温度的依赖",
+      "journal": "ACS Applied Materials & Interfaces",
+      "doi": "https://doi.org/10.1021/acsami.6c19303",
+      "fullText": "https://pubs.acs.org/aamick/article/doi/10.1021/acsami.6c19303/5478352/Thickness-and-Annealing-Temperature-Dependence-of",
+      "category": "晶体生长和物性调控",
+      "material": "W/Hf₀.₅Zr₀.₅O₂/W",
+      "authors": "Qu You; Qiqi Zeng; Binjian Zeng; Shuaizhi Zheng; Qiong Yang; Qiangxiang Peng; Yichun Zhou; Min Liao",
+      "institutions": "湘潭大学；西安电子科技大学",
+      "date": "2026-11-30",
+      "versionNote": "Crossref正式在线日期2026-11-30，出版社HTML、PDF受限；机构访问未验证。",
+      "readingStatus": "abstract",
+      "selectionStatus": "today-journal",
+      "access": "仅摘要：Crossref公开摘要，HTML/PDF返回403，SI未取得；机构会话未建立。",
+      "method": "Crossref公开摘要，HTML/PDF返回403，SI未取得；机构会话未建立。",
+      "conclusion": "厚度减小、退火温度升高与印记诱发矫顽电压偏移减弱相关，作者认为界面电荷注入和声子辅助隧穿是主机制。",
+      "sections": [
+        {
+          "title": "证据边界",
+          "text": "摘要明确有W/HZO/W电容薄膜的厚度和退火对照，并结合电学及微结构。薄膜实际厚度值、退火温度时间/气氛、制备方法、前驱体、空间群和相比例、界面层组成厚度、表征设备、取向、批次、测量频率与温场、电压回线误差均未知。仅摘要不能直接读出相纯或正交铁电相比例。"
+        },
+        {
+          "title": "物理与复验",
+          "text": "直接报告是印记导致的矫顽电压偏移趋势；作者利用瞬态/漏电模型将原因归于界面注入，提出较薄或更高退火促进界面层长大并增加势垒。需核漏电及电荷注入拟合、排除畴钉扎及去极化场的原始数据；建议同厚度不同热史、对称W电极、按真实界面厚及化学状态比较；同时测正反极性老化和内建场。无原图不能声称已证实隧穿机制。"
+        }
+      ],
+      "tags": [
+        "正式期刊",
+        "仅摘要"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "高，铁电薄膜制备参数",
+        "first": "待补Methods、界面显微图和漏电拟合",
+        "focus": "厚度/退火、实际界面层化学",
+        "next": "相纯与电荷注入对照"
+      }
+    },
+    {
+      "id": "10.1021/acsami.6c18373",
+      "title": "High Thermoelectric Performance of Triple Half-Heusler Composition ZnV2Co3Sb3",
+      "titleZh": "三重半赫斯勒组成 ZnV₂Co₃Sb₃ 的高热电性能",
+      "journal": "ACS Applied Materials & Interfaces",
+      "doi": "https://doi.org/10.1021/acsami.6c18373",
+      "fullText": "https://pubs.acs.org/aamick/article/doi/10.1021/acsami.6c18373/5478320/High-Thermoelectric-Performance-of-Triple-Half",
+      "category": "晶体生长和物性调控",
+      "material": "Zn₁₋ₓV₂₊ₓCo₃Sb₃",
+      "authors": "Kazuki Imasato; Masanobu Miyata; Piyawat Piyasin; Hiroki Sakai; Takahiro Inoue; Matthias T. Agne; Atsushi Yamamoto; Michihiro Ohta",
+      "institutions": "日本产业技术综合研究所；俄勒冈大学",
+      "date": "2026-11-30",
+      "versionNote": "Crossref正式在线日期2026-11-30，出版社HTML、PDF受限；机构访问未验证。",
+      "readingStatus": "abstract",
+      "selectionStatus": "today-journal",
+      "access": "仅摘要：Crossref公开摘要，ACS HTML/PDF 403，SI及公开稿待取得。",
+      "method": "Crossref公开摘要，ACS HTML/PDF 403，SI及公开稿待取得。",
+      "conclusion": "实际合成x=0–0.3的三重半赫斯勒，富V组成的热电性能体现电子调节和晶格散射的折衷。",
+      "sections": [
+        {
+          "title": "证据边界",
+          "text": "摘要报告x=0母体具有均匀半赫斯勒结构且未检出第二相；x=0.3的Zn₀.₇V₂.₃Co₃Sb₃在约900 K功率因子>2.4 mW m⁻¹ K⁻²。在1050 K晶格热导率约1.6 W m⁻¹ K⁻¹，1000 K峰值zT≈0.8。温度各不相同，不能相除硬算同条件性能。实际成分、占位精修、空间群、尺寸取向、配料、热史、退火/烧结、密度、产率、XRD/EDS/TEM等具体证据、误差及测量几何未知。"
+        },
+        {
+          "title": "判断与补读",
+          "text": "作者把随机Zn/V占位及非化学计量缺陷与低晶格热导关联，需区分晶格热导是扣除电子项后的模型量、功率因子来自Seebeck与电导的组合。优先取得生长/相分析和热导分离模型、载流子浓度、稳定性及重复样；同一x做WDS/ICP实际计量与高温前后衍射、密度与热循环测量，区分点缺陷散射同析出/孔隙作用。该项目的主要纳入理由是明确多元相形成及成分依赖物性。"
+        }
+      ],
+      "tags": [
+        "正式期刊",
+        "仅摘要"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "中高，多元固溶与物性调控",
+        "first": "待补相/微结构和输运图",
+        "focus": "实际占位、杂相下限、热导分离",
+        "next": "不同x同热史与成分精修"
+      }
+    },
+    {
+      "id": "2611.36901",
+      "title": "KTaO3-based Double Quantum Dots in the single-electron limit",
+      "titleZh": "单电子极限下的 KTaO₃ 基双量子点",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.36901v1",
+      "fullText": "https://arxiv.org/pdf/2611.36901v1",
+      "category": "二维材料与量子器件",
+      "material": "CaZrO₃/KTaO₃(100)",
+      "authors": "Biswas, Sayanwita; Yang, Jiangfeng; Mandal, Prithwijit; Klingman, Miles; Takale, Sakshi; Ramachandran, Ranjani; Hajikhani, Aria; Irvin, Patrick; Eom, Chang-Beom; Levy, Jeremy",
+      "institutions": "匹兹堡大学；威斯康星大学麦迪逊分校",
+      "date": "2026-11-27 UTC 初投（30 日检索）",
+      "versionNote": "v1；API 与官方单篇页核实初投 2026-11-27 UTC，30日公开PDF已取得；cond-mat/new仍旧批次，公告日未核实。",
+      "readingStatus": "full",
+      "selectionStatus": "api-confirmed-list-pending",
+      "access": "全文精读：v1 17页，Device platform、Methods、图1–4，文末补图S1–S3与表S1。",
+      "method": "v1 17页，Device platform、Methods、图1–4，文末补图S1–S3与表S1。",
+      "conclusion": "CaZrO₃/KTaO₃外延界面中，通过导电AFM写入、侧栅和背栅实现从单点至双点及低电子占据的可调输运；单电子占据依赖电荷稳定图判定，尚非自旋读出。",
+      "sections": [
+        {
+          "title": "界面与制备",
+          "text": "在KTaO₃(100)基底PLD制6 nm CaZrO₃；保护一片界面区域后经反应离子刻蚀移除其余覆盖层，随后用c-AFM写入通道及隧穿势垒。Methods给60–80 nm导电岛、25℃约40%湿度，Al丝键合。文中未给本批完整PLD温度/氧压/靶成分纯度、独立界面结构精修或TEM/EDS及实际导电深度；参考前文制备，不能把名义尺寸直接认成电子波函数尺寸。两单点S1/S2和两双点D1/D2是样品控制。"
+        },
+        {
+          "title": "电荷输运证据",
+          "text": "图1 S1混合室20 mK、零场的微分电导钻石，低背栅时电荷简并点附近仍有零偏压抑制；较高背栅钻石趋于闭合。激发线和零偏压异常需区分多点或无序，作者讨论附加小点的可能性。D1在50 mK通过侧栅改变两点间势垒，图3由单点跨至双点；D2 50 mK、12 T面外场、侧/背栅的稳定图有近水平与陡斜两组过渡（约−0.036和−0.50至−0.65 V/mV），拟合斜率对应不同门耦合。最外侧无更低占据过渡支持(0,0)的归属，并据此标出(1,1)、(2,0)、(0,2)。近似平行四边形而未分辨蜂窝短边，说明两点电容耦合仍弱。"
+        },
+        {
+          "title": "复验和局限",
+          "text": "强在同平台不同栅的独立操控与实测钻石，弱在电荷绝对计数需独立传感和不同冷却复现。先确认同一母片CZO/KTO界面均匀性及多器件电荷图；对照不写入、单点和不同写入岛间距；用独立电荷传感标定空点、谱学及磁场依赖，检验是否仍有隐藏态。未测到交换脉冲、自旋阻塞或保真度，不能把可调占据直接宣称量子比特。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "公告待核",
+        "30日检索"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "高，复杂氧化物界面实际低温输运",
+        "first": "图1–4及Methods、S1",
+        "focus": "低占据归属、弱耦合和零偏抑制",
+        "next": "重复冷却与电荷传感"
+      },
+      "arxivId": "2611.36901"
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-11-30/evidence-30.svg",
+      "title": "扭转角度与氧化物膜实测莫尔周期",
+      "source": "https://arxiv.org/abs/2611.36781v1",
+      "caption": "据arXiv:2611.36781v1 图1B–D及正文实测值重绘。0.3°约75 nm为计算未入图。只支持几何周期缩小，不独立证明拓扑Q。公开v1，独立绘制。"
+    }
+  ],
+  "sourceAudit": [],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 5,
+    "selectedAccessibleFullTexts": 5,
+    "fullReads": 5,
+    "publisherFullReads": 0,
+    "earlyManuscriptReads": 0,
+    "siOnly": 0,
+    "abstractOnly": 2,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "Thickness and Annealing Temperature Dependence of Imprint in HZO Ferroelectric Thin Films",
+        "reason": "仅摘要：Crossref公开摘要，HTML/PDF返回403，SI未取得；机构会话未建立。"
+      },
+      {
+        "title": "High Thermoelectric Performance of Triple Half-Heusler Composition ZnV2Co3Sb3",
+        "reason": "仅摘要：Crossref公开摘要，ACS HTML/PDF 403，SI及公开稿待取得。"
+      }
+    ]
+  },
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-11-30",
+    "scope": "2026-11-30 回补30日期简报；已搜索母材料、候选式和目标物性、专利及学位线索。",
+    "limitations": [
+      "待查新的物理假设：候选未合成、未计算、未测量；尚不能确认新颖性、相稳定或固溶度。"
+    ],
+    "ideas": [
+      {
+        "id": "twisted-nano3-nb-ta-asymmetric-polar",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "扭转NaNbO₃/Na(Nb₁₋xTa_x)O₃双膜：打破极性拓扑补偿的层间对称性",
+        "material": "上膜NaNbO₃；下膜Na(Nb₁₋xTa_x)O₃，低x、Ta⁵⁺名义取Nb⁵⁺B位；保持近匹配相干接口和同厚度，比较对称双膜。",
+        "evidenceLevel": "30日发现 arXiv:2611.36781v1正文图1–4。15.2°约1.5 nm莫尔，局域剪切~7%，原子模型两侧拓扑电荷+2与−2，非实测整数。",
+        "question": "等角、等厚、相干时，单侧等价B位取代是否改变全厚度极化镜像和拓扑补偿，或整数Q在弱扰动下保持而局部纹理先变？",
+        "prediction": "低Ta先改变Nb-O/Ta-O极化位移及剪切-极化响应，预计两侧|P|或旋绕半径不再匹配，而只要P连续且非零、拓扑分区不改变，Q仍可保持±2。随取代/应变达到相变或极化消失才可能改变整数补偿；若两侧极化分布与镜像一致则否定低Ta影响方向。",
+        "basis": "Nb⁵⁺/Ta⁵⁺均d⁰且同六配位半径接近，有利于较小失配而调整4d/5d–O共价与软模。不同电负性、键刚度、层间界面配位、AFD八面体倾角影响极化。不能由同族直接推出相同相；Ta端元NaTaO₃、竞争反铁电/铁电相与氧空位、Na挥发均须验证。磁矩稀释并非主要变量。",
+        "difference": "已知Na(Nb,Ta)O₃陶瓷及NaNbO₃自由膜。设计差别为单侧Ta稀取代、固定莫尔角、同层厚的化学不对称相干叠层，分离极化局部镜像破缺与整数拓扑变化。",
+        "plan": [
+          "先做x=0和两低量靶材/薄膜，PLD制同厚度膜，XRD/衍射、实际Ta/Nb和Na/O成分，核不同单层相；再按母文思路释放并15.2°近似扭转，成分兼容性合格才退火。",
+          "HAADF/EDX/EELS确认相干和层间扩散；深度分辨原子位移求剪切和极化，和对称母双膜的同条件模型对照，计算Q及局域P最小值；不以图像旋向直接宣称改变整数。"
+        ],
+        "controls": [
+          "对称NNO/NNO、对称双Ta膜、单侧Ta膜的上下翻转、0°无扭角、独立重复；控制厚度、真实角、退火及相。"
+        ],
+        "falsifiers": [
+          "若Ta发生跨层互扩散、晶界/非晶层、不同多型或明显Na亏损，停止将其解释为均匀B位效应。",
+          "局部极化若不改变且测量灵敏度足够，否定低Ta局部效应；Q若改变但P方向在核心附近未可靠解析，暂不认定拓扑转变。"
+        ],
+        "feasibility": "氧化物PLD和膜转移可筛，原子叠层成像、深度重建及模型需合作。",
+        "risks": "Ta引发相转换而非微扰，Na迁移，层间扩散或刻蚀/退火失败，模型位移到P的转换依赖材料。",
+        "nextStep": "补取主文SI及母文详细膜厚，查相图和膜Ta分布后再测试；先做单膜相稳定性。",
+        "queries": [
+          "twisted NaNbO3 NaTaO3 NaNb1-xTaxO3 polar skyrmions membranes Ta substitution moire",
+          "NaNb1-xTaxO3 Ta substituted sodium niobate antiferroelectric solid solution strain polarization",
+          "NaNbO3 NaTaO3 tantalum sodium niobate antiferroelectric patent thesis epitaxial membrane",
+          "NaNbO3 twisted membrane polar skyrmion Ta Nb antiferroelectric 2026"
+        ],
+        "remainingChecks": [
+          "已找到陶瓷固溶、单膜相工程及膜学位研究；专利检索未获可确认直接对等权利项，需再查完整权利要求和学位全文；未确认三元薄膜及相干双膜。"
+        ],
+        "priorArt": [
+          {
+            "title": "30日扭转NaNbO₃母文",
+            "url": "https://arxiv.org/abs/2611.36781",
+            "overlap": "图1–4实测位移及剪切与模型拓扑。",
+            "access": "v1正文"
+          },
+          {
+            "title": "Structural evolution, dielectric and energy storage properties of Na(Nb1−xTax)O3 ceramics",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0955221919300901",
+            "overlap": "已有x=.2–.8陶瓷与相变化。",
+            "access": "公开摘要或题录"
+          },
+          {
+            "title": "Structural selection and phase engineering in NaNbO3 thin films and free-standing membranes",
+            "url": "https://iris.uniroma1.it/handle/11573/1769378",
+            "overlap": "相、应变、薄膜架构学位线索。",
+            "access": "大学仓储摘要"
+          },
+          {
+            "title": "Size-Induced Ferroelectricity in Antiferroelectric Oxide Membranes",
+            "url": "https://doi.org/10.1002/adma.202210562",
+            "overlap": "已有NaNbO₃自由膜及尺寸驱动极性。",
+            "access": "公开摘要或题录"
+          },
+          {
+            "title": "Room-temperature ferroelectricity in NaNbO3 membrane",
+            "url": "https://doi.org/10.1038/s41467-026-74642-4",
+            "overlap": "已知膜相工程、极性与八面体转动。",
+            "access": "公开摘要或题录"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "将Na(Nb,Ta)O₃陶瓷或自由NaNbO₃膜称为新相",
+        "reason": "已有固溶体及膜相工程，限定扭转单侧组成差别。",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0955221919300901"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-11-30/audit.json",
+  "searchTerms": [
+    "本轮逐轨扫描41个期刊ISSN的Crossref在线日期25–30日，并逐查APS全系列最近期/接受稿、Nature Portfolio、AAAS、Wiley、ACS、JCG等公开入口；ACS/AAAS/Wiley及部分Crossref请求403/429或网络异常均保留。搜索结果在审计按实际日期筛分；覆盖未完全核实，不能把空结果当作无文。",
+    "arXiv官方cond-mat/new三路直接均显示26日86新投、40交叉、81替换共207条，逐题逐摘要比对历史；30日加nocache、www及子分区仍旧，export镜像甚至25日。感恩节及周末公告安排见官方日历；28/29日报为30日回补，并非当日实时抓取。",
+    "arXiv日期API查27日UTC返回81条（与26日官网批次ID无交集），28–30日UTC初投查询200空且复试为空；7个本轮选入ID的Atom复读200，独立abs/PDF可取，直接Crossref arXiv DOI结果404或429。30日公告总目录未更新，不能宣称已完全核查新投与交叉数。API候选逐题摘要审计见JSON。",
+    "未确认浙大有效机构访问；28日Nature在刊PDF与SI已读；29日两篇公开预印本回补；30日五篇公开PDF已读，两篇ACS在线摘要可取但HTML/PDF/SI受限，公开稿搜索未获。机构PDF无上传。"
+  ]
+}

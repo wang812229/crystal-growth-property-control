@@ -1,6 +1,263 @@
 // 从已审阅报告生成，研究设想不计入论文目录。
 export default [
   {
+    "date": "2026-11-30",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-11-30",
+    "scope": "2026-11-30 回补30日期简报；已搜索母材料、候选式和目标物性、专利及学位线索。",
+    "limitations": [
+      "待查新的物理假设：候选未合成、未计算、未测量；尚不能确认新颖性、相稳定或固溶度。"
+    ],
+    "ideas": [
+      {
+        "id": "twisted-nano3-nb-ta-asymmetric-polar",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "扭转NaNbO₃/Na(Nb₁₋xTa_x)O₃双膜：打破极性拓扑补偿的层间对称性",
+        "material": "上膜NaNbO₃；下膜Na(Nb₁₋xTa_x)O₃，低x、Ta⁵⁺名义取Nb⁵⁺B位；保持近匹配相干接口和同厚度，比较对称双膜。",
+        "evidenceLevel": "30日发现 arXiv:2611.36781v1正文图1–4。15.2°约1.5 nm莫尔，局域剪切~7%，原子模型两侧拓扑电荷+2与−2，非实测整数。",
+        "question": "等角、等厚、相干时，单侧等价B位取代是否改变全厚度极化镜像和拓扑补偿，或整数Q在弱扰动下保持而局部纹理先变？",
+        "prediction": "低Ta先改变Nb-O/Ta-O极化位移及剪切-极化响应，预计两侧|P|或旋绕半径不再匹配，而只要P连续且非零、拓扑分区不改变，Q仍可保持±2。随取代/应变达到相变或极化消失才可能改变整数补偿；若两侧极化分布与镜像一致则否定低Ta影响方向。",
+        "basis": "Nb⁵⁺/Ta⁵⁺均d⁰且同六配位半径接近，有利于较小失配而调整4d/5d–O共价与软模。不同电负性、键刚度、层间界面配位、AFD八面体倾角影响极化。不能由同族直接推出相同相；Ta端元NaTaO₃、竞争反铁电/铁电相与氧空位、Na挥发均须验证。磁矩稀释并非主要变量。",
+        "difference": "已知Na(Nb,Ta)O₃陶瓷及NaNbO₃自由膜。设计差别为单侧Ta稀取代、固定莫尔角、同层厚的化学不对称相干叠层，分离极化局部镜像破缺与整数拓扑变化。",
+        "plan": [
+          "先做x=0和两低量靶材/薄膜，PLD制同厚度膜，XRD/衍射、实际Ta/Nb和Na/O成分，核不同单层相；再按母文思路释放并15.2°近似扭转，成分兼容性合格才退火。",
+          "HAADF/EDX/EELS确认相干和层间扩散；深度分辨原子位移求剪切和极化，和对称母双膜的同条件模型对照，计算Q及局域P最小值；不以图像旋向直接宣称改变整数。"
+        ],
+        "controls": [
+          "对称NNO/NNO、对称双Ta膜、单侧Ta膜的上下翻转、0°无扭角、独立重复；控制厚度、真实角、退火及相。"
+        ],
+        "falsifiers": [
+          "若Ta发生跨层互扩散、晶界/非晶层、不同多型或明显Na亏损，停止将其解释为均匀B位效应。",
+          "局部极化若不改变且测量灵敏度足够，否定低Ta局部效应；Q若改变但P方向在核心附近未可靠解析，暂不认定拓扑转变。"
+        ],
+        "feasibility": "氧化物PLD和膜转移可筛，原子叠层成像、深度重建及模型需合作。",
+        "risks": "Ta引发相转换而非微扰，Na迁移，层间扩散或刻蚀/退火失败，模型位移到P的转换依赖材料。",
+        "nextStep": "补取主文SI及母文详细膜厚，查相图和膜Ta分布后再测试；先做单膜相稳定性。",
+        "queries": [
+          "twisted NaNbO3 NaTaO3 NaNb1-xTaxO3 polar skyrmions membranes Ta substitution moire",
+          "NaNb1-xTaxO3 Ta substituted sodium niobate antiferroelectric solid solution strain polarization",
+          "NaNbO3 NaTaO3 tantalum sodium niobate antiferroelectric patent thesis epitaxial membrane",
+          "NaNbO3 twisted membrane polar skyrmion Ta Nb antiferroelectric 2026"
+        ],
+        "remainingChecks": [
+          "已找到陶瓷固溶、单膜相工程及膜学位研究；专利检索未获可确认直接对等权利项，需再查完整权利要求和学位全文；未确认三元薄膜及相干双膜。"
+        ],
+        "priorArt": [
+          {
+            "title": "30日扭转NaNbO₃母文",
+            "url": "https://arxiv.org/abs/2611.36781",
+            "overlap": "图1–4实测位移及剪切与模型拓扑。",
+            "access": "v1正文"
+          },
+          {
+            "title": "Structural evolution, dielectric and energy storage properties of Na(Nb1−xTax)O3 ceramics",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0955221919300901",
+            "overlap": "已有x=.2–.8陶瓷与相变化。",
+            "access": "公开摘要或题录"
+          },
+          {
+            "title": "Structural selection and phase engineering in NaNbO3 thin films and free-standing membranes",
+            "url": "https://iris.uniroma1.it/handle/11573/1769378",
+            "overlap": "相、应变、薄膜架构学位线索。",
+            "access": "大学仓储摘要"
+          },
+          {
+            "title": "Size-Induced Ferroelectricity in Antiferroelectric Oxide Membranes",
+            "url": "https://doi.org/10.1002/adma.202210562",
+            "overlap": "已有NaNbO₃自由膜及尺寸驱动极性。",
+            "access": "公开摘要或题录"
+          },
+          {
+            "title": "Room-temperature ferroelectricity in NaNbO3 membrane",
+            "url": "https://doi.org/10.1038/s41467-026-74642-4",
+            "overlap": "已知膜相工程、极性与八面体转动。",
+            "access": "公开摘要或题录"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "将Na(Nb,Ta)O₃陶瓷或自由NaNbO₃膜称为新相",
+        "reason": "已有固溶体及膜相工程，限定扭转单侧组成差别。",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0955221919300901"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-11-30",
+    "scope": "2026-11-30 回补29日期简报；已搜索母材料、候选式和目标物性、专利及学位线索。",
+    "limitations": [
+      "待查新的物理假设：候选未合成、未计算、未测量；尚不能确认新颖性、相稳定或固溶度。"
+    ],
+    "ideas": [
+      {
+        "id": "co-pt-pd-111-nb-magnetic-mirror",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "A1-Co₃₀Pt₇₀₋zPd_z/Nb中保持(111)对称性的等价金属置换",
+        "material": "MgO(111)/A1-Co₃₀Pt₇₀₋zPd_z(6 nm)/Nb(30 nm)，z低量原子百分比；Pt/Pd同族，名义替代Pt的无序fcc子晶格，实际有序及分凝未知。",
+        "evidenceLevel": "历史材料延伸：26日公告 arXiv:2611.33717v1，29日补读正文图1–5和Methods；0/60/120/180°非互易，30/90/150°近零、磁化反转换符号。",
+        "question": "保持A1(111)及垂直剩磁时，用较弱SOC的Pd稀替Pt能否削弱归一化二极管幅值，同时保留晶体磁镜轴零点？",
+        "prediction": "若三重磁镜对称保持，零点和60°反号应保持；在相同磁化和Nb参数下预期三重谐波幅值降低。若幅值不降或增强且边缘、磁矩相近，则更支持涡旋边缘势与散射而非简单SOC控制。",
+        "basis": "Pt 5d与Pd 4d同族名义价电子接近，金属半径相近，SOC降低是定性类比；Pd也可受Co诱导极化，交换、界面势与PMA可能改变，不能断言磁矩保持。A1无序固溶允许局部键长变动；若出现有序L1₁或相分离，磁镜对称也会改变。",
+        "difference": "CoPt/CoPd外延及Co/Pd/Pt非对称多层已有研究；这里是保持名义Co含量的A1三元层与Nb，分离等价置换对SDE角相位和幅度的作用。",
+        "plan": [
+          "先用共溅射制z=0、两低Pd量的试片，HR-XRD面内方位及相、XRR厚度、EDS或独立成分、AHE/MOKE磁性。仅当保持A1和垂直磁化时做Nb叠层。",
+          "同片布置7方向桥，测同T/Tc及正负剩磁、零场与场扫，拟合三重角谐波；同宽度和边缘粗糙度，二次谐波/低温磁通成像辅助判机制。"
+        ],
+        "controls": [
+          "z=0母体、两档低Pd、富Pd端元仅作相/磁性参考、Nb对照；保持实际Co比例及Nb厚度，匹配磁化、Tc、桥形。"
+        ],
+        "falsifiers": [
+          "无(111)A1或磁化倾斜，停止据SOC直接比较。",
+          "实际名义对称轴零点消失或角相位随器件变化则否定对称性保持；定标后幅值不降低则否定SOC单调方向。"
+        ],
+        "feasibility": "常规多靶溅射及XRD可筛，需5 μm微加工、低温输运和磁场标定。",
+        "risks": "Pd/Pt偏析、不同有序度与PMA、界面散射和涡旋钉扎改变。",
+        "nextStep": "先核三元外延合金的相图和专利覆盖；不把稀置换当成已验证设计。",
+        "queries": [
+          "CoPt Pd CoPtPd CoPd Nb superconducting diode symmetry vortex interface alloy",
+          "CoPtPd (111) CoPt Pd thin film magnetron SOT anisotropy",
+          "CoPtPd superconducting Nb diode patent thesis",
+          "CoPtPd magnetic alloy patent CoPt Pd sputtered perpendicular magnetic anisotropy thesis"
+        ],
+        "remainingChecks": [
+          "查到公开论文、专利与学位搜索线索，未穷尽三元无序外延和专利权利要求；未完成定量SOC或磁性计算。"
+        ],
+        "priorArt": [
+          {
+            "title": "26日CoPt/Nb母文",
+            "url": "https://arxiv.org/abs/2611.33717",
+            "overlap": "三重角选择及磁化控制。",
+            "access": "v1正文"
+          },
+          {
+            "title": "Structure Analysis of CoPt and CoPd Alloy Thin Films Formed on MgO(111)",
+            "url": "https://www.jstage.jst.go.jp/article/msjmag/36/6/36_1210R003/_pdf",
+            "overlap": "已知二元(111)合金，PMA和有序结构依赖沉积条件。",
+            "access": "公开论文"
+          },
+          {
+            "title": "Artificial magnetic material with bulk spin-momentum coupling",
+            "url": "https://pure.korea.ac.kr/en/publications/enhanced-perpendicular-magnetocrystalline-anisotropy-energy-in-an/",
+            "overlap": "Co/Pd/Pt多层已有PMA讨论。",
+            "access": "公开摘要或题录"
+          },
+          {
+            "title": "Enhanced controllable triplet proximity effect in superconducting spin valves",
+            "url": "https://arxiv.org/abs/2404.12950",
+            "overlap": "Nb/Pt/Co/Pt邻近效应已有研究。",
+            "access": "公开摘要或题录"
+          },
+          {
+            "title": "磁性合金PMA学位研究",
+            "url": "https://docnum.univ-lorraine.fr/public/DDOC_T_2015_0091_LAMBERT.pdf",
+            "overlap": "CoPt与Co/Pd多层的近邻磁性背景。",
+            "access": "学位PDF搜索片段"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "用Co/Pd/Pt层状结构增强PMA",
+        "reason": "已存在公开实验；排除此泛设计。",
+        "url": "https://pure.korea.ac.kr/en/publications/enhanced-perpendicular-magnetocrystalline-anisotropy-energy-in-an/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-11-30",
+    "scope": "2026-11-30 回补28日期简报；已搜索母材料、候选式和目标物性、专利及学位线索。",
+    "limitations": [
+      "待查新的物理假设：候选未合成、未计算、未测量；尚不能确认新颖性、相稳定或固溶度。"
+    ],
+    "ideas": [
+      {
+        "id": "ca-ybco-lu-spacing-fixed-p",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "固定空穴浓度的 Ca-YBCO：少量 Lu 置换 Y，测试层间距对近赝能隙 CDW 的作用",
+        "material": "(Y₀.₈₈₋zLu_zCa₀.₁₂)Ba₂Cu₃Oᵧ，低z；名义Lu³⁺占Y³⁺位，Ca²⁺保持0.12，调氧实现p匹配。实际位点与互溶未知。",
+        "evidenceLevel": "母文2026-11-28 Communications Physics，图1–4、Methods及SI S1–S6已读。p≈0.20相关长度12.6 Å、p≥0.205未见温变峰；p系统误差可能达0.005–0.01。",
+        "question": "固定空穴浓度、Ca占位与链氧有序后，Lu导致的结构化学压力能否使短程平面CDW的相关长度及赝能隙附近减弱边界改变？",
+        "prediction": "如果Lu³⁺进入Y位且使双层附近晶格收缩，预期CDW相关峰在相同p、同T/Tc下进一步变宽、相关长度缩短（局域化学压和混合位点应变可能降低平面相干）。若变窄则支持压缩增强关联的反向机制；如只有p显著变化则不能判定化学压力。",
+        "basis": "Lu³⁺和Y³⁺等价、同八配位Lu较小，4f满壳基本无局域矩；比Ho等强磁矩稀土更适合分离几何因素。CuO₂面与Cu–O链电荷平衡由氧和Ca共同控制；Lu会改变双层间距、链氧有序、键长/角，晶格收缩不是必然单一轴，也可能发生Lu/Ba错占、Ca偏析。保持名义d电子计数不代表真实p不变。未做计算。",
+        "difference": "已知RBCO稀土端元、Ca–Lu共掺及123专利；候选创新问题限定在近p*、同Ca、独立p与氧链标定后的双层间距–CDW关联，不把混合稀土化学式称作新。",
+        "plan": [
+          "用原始顶籽溶液法的母体及两档低Lu样；先核实际Y/Lu/Ca与氧、Laue及粉末/单晶衍射，若不能形成匹配123相先停止。",
+          "校准氧、Hall或热电势等p代理及Tc；选择p约0.198–0.205范围同条件，Cu L₃ RSXS统一h、l、能量、温度、背景，报告相同拟合与探测上限。"
+        ],
+        "controls": [
+          "z=0母体、两档z、可取得的Lu/Ca端元结构参照；同氧有序与p、同取向、T/Tc和退火，独立重复晶体。"
+        ],
+        "falsifiers": [
+          "若Lu未占Y位、杂相/链氧有序不可匹配或p误差超过拟比较变化，暂缓归因。",
+          "相同p、几何与质量下相关长度不缩短或增长，否定预期方向；若仅Tc改变不能作为CDW证据。"
+        ],
+        "feasibility": "顶籽生长、氧退火、Laue/WDS/氧计量可先筛；微弱CDW需要共振散射机时。",
+        "risks": "Lu/Ca分凝、共晶窗口变化、氧链无序和Tc经验标定误差可能掩盖结果。",
+        "nextStep": "先核已有Ca:LuBCO精确组成和相图、稀土取代CDW研究再做少量试晶。",
+        "queries": [
+          "(Y,Lu)Ba2Cu3O7 Ca doping charge density wave cuprate",
+          "Ca doped LuBa2Cu3O7 rare earth Y-Lu CDW pseudogap patent thesis",
+          "Lu1-xCaxBa2Cu3O7 overdoping resonant X-ray scattering"
+        ],
+        "remainingChecks": [
+          "已检索公开论文摘要、学位仓储、专利；待完整核Ca-Lu-Y混合相、CDW与专利权利要求。"
+        ],
+        "priorArt": [
+          {
+            "title": "当日Ca-YBCO母文",
+            "url": "https://doi.org/10.1038/s42005-026-02942-8",
+            "overlap": "提供p~0.20附近实证",
+            "access": "正文、SI"
+          },
+          {
+            "title": "Charge compensation and optimal stoichiometry in CLBLCO",
+            "url": "https://arxiv.org/abs/1211.1298",
+            "overlap": "已知电荷补偿及结构和超导耦合。",
+            "access": "公开摘要或题录"
+          },
+          {
+            "title": "Resonant X-ray scattering studies of collective electronic states in cuprates and nickelates",
+            "url": "https://depositonce.tu-berlin.de/items/88c2e975-0bef-446f-a836-9d4949361be7",
+            "overlap": "CLBLCO等价化学替换与charge order研究。",
+            "access": "学位仓储摘要"
+          },
+          {
+            "title": "Ca-substituted rare earth-based 123 superconducting single crystal",
+            "url": "https://patents.google.com/patent/JP4794095B2/en",
+            "overlap": "Ca替换稀土的单晶路线已经存在。",
+            "access": "专利文本"
+          },
+          {
+            "title": "Critical doping in high-Tc superconductors",
+            "url": "https://patents.google.com/patent/US6784138B2/en",
+            "overlap": "R-123及Ca、氧联合调控已有权利线索。",
+            "access": "公开专利"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "将Ca掺杂稀土RBCO本身称为新材料",
+        "reason": "既有文献和专利。",
+        "url": "https://patents.google.com/patent/US6784138B2/en"
+      }
+    ]
+  },
+  {
     "date": "2026-11-27",
     "schemaVersion": 1,
     "reviewedAt": "2026-11-27",

@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-29",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-30",
+  "scope": "2026-11-30 回补29日期简报；已搜索母材料、候选式和目标物性、专利及学位线索。",
+  "limitations": [
+    "待查新的物理假设：候选未合成、未计算、未测量；尚不能确认新颖性、相稳定或固溶度。"
+  ],
+  "ideas": [
+    {
+      "id": "co-pt-pd-111-nb-magnetic-mirror",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "title": "A1-Co₃₀Pt₇₀₋zPd_z/Nb中保持(111)对称性的等价金属置换",
+      "material": "MgO(111)/A1-Co₃₀Pt₇₀₋zPd_z(6 nm)/Nb(30 nm)，z低量原子百分比；Pt/Pd同族，名义替代Pt的无序fcc子晶格，实际有序及分凝未知。",
+      "evidenceLevel": "历史材料延伸：26日公告 arXiv:2611.33717v1，29日补读正文图1–5和Methods；0/60/120/180°非互易，30/90/150°近零、磁化反转换符号。",
+      "question": "保持A1(111)及垂直剩磁时，用较弱SOC的Pd稀替Pt能否削弱归一化二极管幅值，同时保留晶体磁镜轴零点？",
+      "prediction": "若三重磁镜对称保持，零点和60°反号应保持；在相同磁化和Nb参数下预期三重谐波幅值降低。若幅值不降或增强且边缘、磁矩相近，则更支持涡旋边缘势与散射而非简单SOC控制。",
+      "basis": "Pt 5d与Pd 4d同族名义价电子接近，金属半径相近，SOC降低是定性类比；Pd也可受Co诱导极化，交换、界面势与PMA可能改变，不能断言磁矩保持。A1无序固溶允许局部键长变动；若出现有序L1₁或相分离，磁镜对称也会改变。",
+      "difference": "CoPt/CoPd外延及Co/Pd/Pt非对称多层已有研究；这里是保持名义Co含量的A1三元层与Nb，分离等价置换对SDE角相位和幅度的作用。",
+      "plan": [
+        "先用共溅射制z=0、两低Pd量的试片，HR-XRD面内方位及相、XRR厚度、EDS或独立成分、AHE/MOKE磁性。仅当保持A1和垂直磁化时做Nb叠层。",
+        "同片布置7方向桥，测同T/Tc及正负剩磁、零场与场扫，拟合三重角谐波；同宽度和边缘粗糙度，二次谐波/低温磁通成像辅助判机制。"
+      ],
+      "controls": [
+        "z=0母体、两档低Pd、富Pd端元仅作相/磁性参考、Nb对照；保持实际Co比例及Nb厚度，匹配磁化、Tc、桥形。"
+      ],
+      "falsifiers": [
+        "无(111)A1或磁化倾斜，停止据SOC直接比较。",
+        "实际名义对称轴零点消失或角相位随器件变化则否定对称性保持；定标后幅值不降低则否定SOC单调方向。"
+      ],
+      "feasibility": "常规多靶溅射及XRD可筛，需5 μm微加工、低温输运和磁场标定。",
+      "risks": "Pd/Pt偏析、不同有序度与PMA、界面散射和涡旋钉扎改变。",
+      "nextStep": "先核三元外延合金的相图和专利覆盖；不把稀置换当成已验证设计。",
+      "queries": [
+        "CoPt Pd CoPtPd CoPd Nb superconducting diode symmetry vortex interface alloy",
+        "CoPtPd (111) CoPt Pd thin film magnetron SOT anisotropy",
+        "CoPtPd superconducting Nb diode patent thesis",
+        "CoPtPd magnetic alloy patent CoPt Pd sputtered perpendicular magnetic anisotropy thesis"
+      ],
+      "remainingChecks": [
+        "查到公开论文、专利与学位搜索线索，未穷尽三元无序外延和专利权利要求；未完成定量SOC或磁性计算。"
+      ],
+      "priorArt": [
+        {
+          "title": "26日CoPt/Nb母文",
+          "url": "https://arxiv.org/abs/2611.33717",
+          "overlap": "三重角选择及磁化控制。",
+          "access": "v1正文"
+        },
+        {
+          "title": "Structure Analysis of CoPt and CoPd Alloy Thin Films Formed on MgO(111)",
+          "url": "https://www.jstage.jst.go.jp/article/msjmag/36/6/36_1210R003/_pdf",
+          "overlap": "已知二元(111)合金，PMA和有序结构依赖沉积条件。",
+          "access": "公开论文"
+        },
+        {
+          "title": "Artificial magnetic material with bulk spin-momentum coupling",
+          "url": "https://pure.korea.ac.kr/en/publications/enhanced-perpendicular-magnetocrystalline-anisotropy-energy-in-an/",
+          "overlap": "Co/Pd/Pt多层已有PMA讨论。",
+          "access": "公开摘要或题录"
+        },
+        {
+          "title": "Enhanced controllable triplet proximity effect in superconducting spin valves",
+          "url": "https://arxiv.org/abs/2404.12950",
+          "overlap": "Nb/Pt/Co/Pt邻近效应已有研究。",
+          "access": "公开摘要或题录"
+        },
+        {
+          "title": "磁性合金PMA学位研究",
+          "url": "https://docnum.univ-lorraine.fr/public/DDOC_T_2015_0091_LAMBERT.pdf",
+          "overlap": "CoPt与Co/Pd多层的近邻磁性背景。",
+          "access": "学位PDF搜索片段"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "用Co/Pd/Pt层状结构增强PMA",
+      "reason": "已存在公开实验；排除此泛设计。",
+      "url": "https://pure.korea.ac.kr/en/publications/enhanced-perpendicular-magnetocrystalline-anisotropy-energy-in-an/"
+    }
+  ]
+}

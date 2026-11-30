@@ -1,0 +1,173 @@
+{
+  "date": "2026-11-28",
+  "issue": "095",
+  "headline": "1篇，1个板块；正式期刊1篇，独立arXiv0篇；入选可访问全文1、实际正文精读1、仅摘要0。未验证机构会话。",
+  "hotspot": "Ca掺杂与氧退火把YBCO单晶推进过掺杂区，共振X射线散射追踪赝能隙附近短程电荷序。",
+  "searchWindow": "北京时间2026-11-28自然日范围；2026-11-30 15:07进行回补核验。",
+  "accessSummary": "1篇，1个板块；正式期刊1篇，独立arXiv0篇；入选可访问全文1、实际正文精读1、仅摘要0。未验证机构会话。",
+  "papers": [
+    {
+      "id": "10.1038/s42005-026-02942-8",
+      "title": "Unveiling persistent charge density wave order near the pseudogap boundary in superconducting calcium doped YBa2Cu3Oy",
+      "titleZh": "揭示钙掺杂 YBa₂Cu₃Oᵧ 超导体中赝能隙边界附近持续存在的电荷密度波序",
+      "journal": "Communications Physics",
+      "doi": "https://doi.org/10.1038/s42005-026-02942-8",
+      "fullText": "https://www.nature.com/articles/s42005-026-02942-8_reference.pdf",
+      "category": "高温与非常规超导",
+      "material": "Y₀.₈₈Ca₀.₁₂Ba₂Cu₃Oᵧ",
+      "authors": "Hai Huang; Zhipeng Zhong; Yezhao Zhuang; Jianlin Shi; Wei He; Ronny Sutarto; Simin Huang; Yanhan Zhu; Xin Yao; Cheng-Tai Kuo; Haichao Xu; Rui Peng; Jianlu Wang; Junhao Chu; Jun-Sik Lee",
+      "institutions": "复旦大学；上海交通大学；SLAC；加拿大光源；印度尼西亚教育大学",
+      "date": "2026-11-28",
+      "versionNote": "Article in Press，2026-10-08接受，11-28首次在线，尚非最终排版；CC BY 4.0。",
+      "readingStatus": "full",
+      "selectionStatus": "today-journal",
+      "access": "全文精读：出版社7页在刊稿，Results、Discussion、Methods、图1–4；10页SI（注1、表S1、图S1–S6及背景说明）。",
+      "method": "出版社7页在刊稿，Results、Discussion、Methods、图1–4；10页SI（注1、表S1、图S1–S6及背景说明）。",
+      "conclusion": "利用 Ca 代 Y 与氧退火独立扩展过掺杂区，RSXS 直接看到 p≈0.198、0.20 的短程CDW，p≈0.205、0.214 未见可判的温变峰；接近赝能隙边界但 p 的系统不确定性和探测下限需保留。",
+      "sections": [
+        {
+          "title": "问题与关键物理",
+          "text": "在常压零外场下，YBCO 的CDW与超导之间有竞争，然而原先仅通过氧含量调载流子时，接近过掺杂赝能隙边界的样品难得到。Ca²⁺替代Y³⁺提供额外空穴，与Cu–O链层的氧调控叠加。这使同一123骨架下跨越最佳掺杂成为可行。作者的问题是短程CDW是否在过掺杂仍延续欠掺杂的波矢与相关长度趋势。图1的欠掺杂样是同Ca含量的内部控制，比只拿另一材料横向拼相图可靠。真正重要的结果是过掺杂仍存在一段可探测的相关区域，而不是发现新的长程电荷有序晶相。"
+        },
+        {
+          "title": "样品、生长与退火",
+          "text": "母体为Y₁₋ₓCaₓBa₂Cu₃Oᵧ（x≈0.12），顶籽晶溶液生长，Ca稳定氧化锆（CaSZ）坩埚的低润湿性减少熔液损失。Laue定向后切成a×b×c=2×1×1 mm³，管炉流量均100 sccm。S1：N₂、520℃、90 h；S2：O₂、400℃、166 h；S3、S4、S5：O₂、500、540、580℃各110 h。各点采用相同Ca含量但不同氧热史。生长原料纯度、实际配料、溶剂温区、籽晶来源、冷却速率、产率和批次正文未报告，作者引用前一生长研究；不能把这里的退火参数当成生长完整炉程。空间群未在本稿逐项精修列出；结构图显示CuO₂双层与链层。EDS多点估计Ca浓度不确定度小于0.005，Laue仅说明取向，未见独立WDS/ICP、氧绝对含量测定及完整摇摆曲线。"
+        },
+        {
+          "title": "p 的选择与系统误差",
+          "text": "100 Oe磁化率测定Tc，用转变中点定义，样品Tc从63.2到82.9 K。p采用经验穹顶 1−Tc/Tc,max=82.6(p−0.16)²，Tc,max取93.8 K，存在同一Tc的欠掺杂/过掺杂两支。S1 p≈0.115；SI表S1对应S2–5分别约0.214、0.205、0.200、0.198。SI通过退火趋势、c轴晶格常数与O K边吸收峰佐证过掺杂归属，Ca L边偏振响应支持Ca进入Y位置；这些是定性相互支持，不能精确确定氧含量或p。转变宽度对应典型±0.003，Tc,max选择又可能移动p约0.005–0.01。所以p=0.20到0.205之间的界线不可当作精确临界值。下一炉应分出平行样做碘量或可验证的氧计量、WDS/ICP和热电势/输运辅助定标，而不能仅用Tc反推p后又以Tc作为CDW关联的独立证据。"
+        },
+        {
+          "title": "测量几何、背景及证据链",
+          "text": "RSXS在CLS REIXS 10ID-2和SSRL 13-3进行，真空四圆衍射仪、氦制冷、通过(0,0,2)、(−1,0,1)或(1,0,3)布拉格峰对齐。Cu L₃边由XAS定标，930 eV处能量分辨优于0.1 eV。过掺杂h扫描在l≈1.5、20–160 K；p≈0.20用180 K扫描扣背景，p≈0.198用离峰荧光估计；SI S6给出原始曲线，较高p没有明确温变信号。不同背景处理对微弱宽峰尤其敏感，应核对未扣背景及归一化。S1 CDW峰h≈0.30，温度超过160 K已有信号，在Tc附近加强，进入SC后峰高下降、FWHM增加；过掺杂两点同样见宽峰和类似竞争趋势。图3显示p≈0.198在不同l有散射，Cu L₃共振能量支持铜氧相关电荷调制。作者用Lorentzian拟合峰高、宽与位置，不确定度为单扫描拟合标准差，不能当作跨晶体重复的统计显著性。"
+        },
+        {
+          "title": "结论强度与实验下一步",
+          "text": "图4把相关长度及波矢与历史数据串联：相关长度在1/8附近较大、p≈0.20约12.6 Å，与约13.4 Å的CDW波长相当甚至略短；h从欠掺杂最初约0.34降低至过掺杂约0.285。此时相关体积很小，波峰应理解为短程相关而非无限长程周期。作者以相关长度13 Å的交叉界线表征温度尺度，阈值属于分析定义。p≈0.205、0.214未见可辨温变峰，并不能排除更短程或动态涨落。CDW与赝能隙边界相近是相图提示，非因果证明。强证据来自同一Ca成分的五点温变、能量及l依赖；薄弱环节是p的独立绝对标定、宽峰背景及不同样品的检测下限。最小复现实验可在p估计0.20周围增加细间距、同一氧标定的多块同炉切片、统一能量和几何，保存原始曝光及背景、用相同模型报告上限及重复误差；对RIXS弹/非弹过程分离和对照Y无Ca样优先于额外复杂拟合。"
+        }
+      ],
+      "tags": [
+        "正式期刊",
+        "Online First"
+      ],
+      "rating": "★★★★★",
+      "readingGuide": {
+        "priority": "极高，直接关系铜氧化物晶体制备和赝能隙",
+        "first": "Methods、表S1、图1–4、S6原始谱",
+        "focus": "p双支判定、背景、波矢和相关长度",
+        "next": "重复近p*切片并独立标定氧/空穴"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-11-28/evidence-28.svg",
+      "title": "Ca-YBCO 的可辨CDW温变峰与掺杂",
+      "source": "https://doi.org/10.1038/s42005-026-02942-8",
+      "caption": "据28日 Communications Physics 在刊稿图1–3及SI表S1重绘。横轴为经验p，p系统不确定性；1代表可辨峰，0代表未辨出，不能排除短程/动态涨落。零外场、Cu L₃边，图2/3温变数据。CC BY 4.0。"
+    }
+  ],
+  "sourceAudit": [],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 1,
+    "selectedAccessibleFullTexts": 1,
+    "fullReads": 1,
+    "publisherFullReads": 1,
+    "earlyManuscriptReads": 1,
+    "siOnly": 0,
+    "abstractOnly": 0,
+    "institutionalSuccess": false,
+    "pending": []
+  },
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-11-30",
+    "scope": "2026-11-30 回补28日期简报；已搜索母材料、候选式和目标物性、专利及学位线索。",
+    "limitations": [
+      "待查新的物理假设：候选未合成、未计算、未测量；尚不能确认新颖性、相稳定或固溶度。"
+    ],
+    "ideas": [
+      {
+        "id": "ca-ybco-lu-spacing-fixed-p",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "固定空穴浓度的 Ca-YBCO：少量 Lu 置换 Y，测试层间距对近赝能隙 CDW 的作用",
+        "material": "(Y₀.₈₈₋zLu_zCa₀.₁₂)Ba₂Cu₃Oᵧ，低z；名义Lu³⁺占Y³⁺位，Ca²⁺保持0.12，调氧实现p匹配。实际位点与互溶未知。",
+        "evidenceLevel": "母文2026-11-28 Communications Physics，图1–4、Methods及SI S1–S6已读。p≈0.20相关长度12.6 Å、p≥0.205未见温变峰；p系统误差可能达0.005–0.01。",
+        "question": "固定空穴浓度、Ca占位与链氧有序后，Lu导致的结构化学压力能否使短程平面CDW的相关长度及赝能隙附近减弱边界改变？",
+        "prediction": "如果Lu³⁺进入Y位且使双层附近晶格收缩，预期CDW相关峰在相同p、同T/Tc下进一步变宽、相关长度缩短（局域化学压和混合位点应变可能降低平面相干）。若变窄则支持压缩增强关联的反向机制；如只有p显著变化则不能判定化学压力。",
+        "basis": "Lu³⁺和Y³⁺等价、同八配位Lu较小，4f满壳基本无局域矩；比Ho等强磁矩稀土更适合分离几何因素。CuO₂面与Cu–O链电荷平衡由氧和Ca共同控制；Lu会改变双层间距、链氧有序、键长/角，晶格收缩不是必然单一轴，也可能发生Lu/Ba错占、Ca偏析。保持名义d电子计数不代表真实p不变。未做计算。",
+        "difference": "已知RBCO稀土端元、Ca–Lu共掺及123专利；候选创新问题限定在近p*、同Ca、独立p与氧链标定后的双层间距–CDW关联，不把混合稀土化学式称作新。",
+        "plan": [
+          "用原始顶籽溶液法的母体及两档低Lu样；先核实际Y/Lu/Ca与氧、Laue及粉末/单晶衍射，若不能形成匹配123相先停止。",
+          "校准氧、Hall或热电势等p代理及Tc；选择p约0.198–0.205范围同条件，Cu L₃ RSXS统一h、l、能量、温度、背景，报告相同拟合与探测上限。"
+        ],
+        "controls": [
+          "z=0母体、两档z、可取得的Lu/Ca端元结构参照；同氧有序与p、同取向、T/Tc和退火，独立重复晶体。"
+        ],
+        "falsifiers": [
+          "若Lu未占Y位、杂相/链氧有序不可匹配或p误差超过拟比较变化，暂缓归因。",
+          "相同p、几何与质量下相关长度不缩短或增长，否定预期方向；若仅Tc改变不能作为CDW证据。"
+        ],
+        "feasibility": "顶籽生长、氧退火、Laue/WDS/氧计量可先筛；微弱CDW需要共振散射机时。",
+        "risks": "Lu/Ca分凝、共晶窗口变化、氧链无序和Tc经验标定误差可能掩盖结果。",
+        "nextStep": "先核已有Ca:LuBCO精确组成和相图、稀土取代CDW研究再做少量试晶。",
+        "queries": [
+          "(Y,Lu)Ba2Cu3O7 Ca doping charge density wave cuprate",
+          "Ca doped LuBa2Cu3O7 rare earth Y-Lu CDW pseudogap patent thesis",
+          "Lu1-xCaxBa2Cu3O7 overdoping resonant X-ray scattering"
+        ],
+        "remainingChecks": [
+          "已检索公开论文摘要、学位仓储、专利；待完整核Ca-Lu-Y混合相、CDW与专利权利要求。"
+        ],
+        "priorArt": [
+          {
+            "title": "当日Ca-YBCO母文",
+            "url": "https://doi.org/10.1038/s42005-026-02942-8",
+            "overlap": "提供p~0.20附近实证",
+            "access": "正文、SI"
+          },
+          {
+            "title": "Charge compensation and optimal stoichiometry in CLBLCO",
+            "url": "https://arxiv.org/abs/1211.1298",
+            "overlap": "已知电荷补偿及结构和超导耦合。",
+            "access": "公开摘要或题录"
+          },
+          {
+            "title": "Resonant X-ray scattering studies of collective electronic states in cuprates and nickelates",
+            "url": "https://depositonce.tu-berlin.de/items/88c2e975-0bef-446f-a836-9d4949361be7",
+            "overlap": "CLBLCO等价化学替换与charge order研究。",
+            "access": "学位仓储摘要"
+          },
+          {
+            "title": "Ca-substituted rare earth-based 123 superconducting single crystal",
+            "url": "https://patents.google.com/patent/JP4794095B2/en",
+            "overlap": "Ca替换稀土的单晶路线已经存在。",
+            "access": "专利文本"
+          },
+          {
+            "title": "Critical doping in high-Tc superconductors",
+            "url": "https://patents.google.com/patent/US6784138B2/en",
+            "overlap": "R-123及Ca、氧联合调控已有权利线索。",
+            "access": "公开专利"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "将Ca掺杂稀土RBCO本身称为新材料",
+        "reason": "既有文献和专利。",
+        "url": "https://patents.google.com/patent/US6784138B2/en"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-11-28/audit.json",
+  "searchTerms": [
+    "本轮逐轨扫描41个期刊ISSN的Crossref在线日期25–30日，并逐查APS全系列最近期/接受稿、Nature Portfolio、AAAS、Wiley、ACS、JCG等公开入口；ACS/AAAS/Wiley及部分Crossref请求403/429或网络异常均保留。搜索结果在审计按实际日期筛分；覆盖未完全核实，不能把空结果当作无文。",
+    "arXiv官方cond-mat/new三路直接均显示26日86新投、40交叉、81替换共207条，逐题逐摘要比对历史；30日加nocache、www及子分区仍旧，export镜像甚至25日。感恩节及周末公告安排见官方日历；28/29日报为30日回补，并非当日实时抓取。",
+    "arXiv日期API查27日UTC返回81条（与26日官网批次ID无交集），28–30日UTC初投查询200空且复试为空；7个本轮选入ID的Atom复读200，独立abs/PDF可取，直接Crossref arXiv DOI结果404或429。30日公告总目录未更新，不能宣称已完全核查新投与交叉数。API候选逐题摘要审计见JSON。",
+    "未确认浙大有效机构访问；28日Nature在刊PDF与SI已读；29日两篇公开预印本回补；30日五篇公开PDF已读，两篇ACS在线摘要可取但HTML/PDF/SI受限，公开稿搜索未获。机构PDF无上传。"
+  ]
+}

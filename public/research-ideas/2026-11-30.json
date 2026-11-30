@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-30",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-30",
+  "scope": "2026-11-30 回补30日期简报；已搜索母材料、候选式和目标物性、专利及学位线索。",
+  "limitations": [
+    "待查新的物理假设：候选未合成、未计算、未测量；尚不能确认新颖性、相稳定或固溶度。"
+  ],
+  "ideas": [
+    {
+      "id": "twisted-nano3-nb-ta-asymmetric-polar",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "title": "扭转NaNbO₃/Na(Nb₁₋xTa_x)O₃双膜：打破极性拓扑补偿的层间对称性",
+      "material": "上膜NaNbO₃；下膜Na(Nb₁₋xTa_x)O₃，低x、Ta⁵⁺名义取Nb⁵⁺B位；保持近匹配相干接口和同厚度，比较对称双膜。",
+      "evidenceLevel": "30日发现 arXiv:2611.36781v1正文图1–4。15.2°约1.5 nm莫尔，局域剪切~7%，原子模型两侧拓扑电荷+2与−2，非实测整数。",
+      "question": "等角、等厚、相干时，单侧等价B位取代是否改变全厚度极化镜像和拓扑补偿，或整数Q在弱扰动下保持而局部纹理先变？",
+      "prediction": "低Ta先改变Nb-O/Ta-O极化位移及剪切-极化响应，预计两侧|P|或旋绕半径不再匹配，而只要P连续且非零、拓扑分区不改变，Q仍可保持±2。随取代/应变达到相变或极化消失才可能改变整数补偿；若两侧极化分布与镜像一致则否定低Ta影响方向。",
+      "basis": "Nb⁵⁺/Ta⁵⁺均d⁰且同六配位半径接近，有利于较小失配而调整4d/5d–O共价与软模。不同电负性、键刚度、层间界面配位、AFD八面体倾角影响极化。不能由同族直接推出相同相；Ta端元NaTaO₃、竞争反铁电/铁电相与氧空位、Na挥发均须验证。磁矩稀释并非主要变量。",
+      "difference": "已知Na(Nb,Ta)O₃陶瓷及NaNbO₃自由膜。设计差别为单侧Ta稀取代、固定莫尔角、同层厚的化学不对称相干叠层，分离极化局部镜像破缺与整数拓扑变化。",
+      "plan": [
+        "先做x=0和两低量靶材/薄膜，PLD制同厚度膜，XRD/衍射、实际Ta/Nb和Na/O成分，核不同单层相；再按母文思路释放并15.2°近似扭转，成分兼容性合格才退火。",
+        "HAADF/EDX/EELS确认相干和层间扩散；深度分辨原子位移求剪切和极化，和对称母双膜的同条件模型对照，计算Q及局域P最小值；不以图像旋向直接宣称改变整数。"
+      ],
+      "controls": [
+        "对称NNO/NNO、对称双Ta膜、单侧Ta膜的上下翻转、0°无扭角、独立重复；控制厚度、真实角、退火及相。"
+      ],
+      "falsifiers": [
+        "若Ta发生跨层互扩散、晶界/非晶层、不同多型或明显Na亏损，停止将其解释为均匀B位效应。",
+        "局部极化若不改变且测量灵敏度足够，否定低Ta局部效应；Q若改变但P方向在核心附近未可靠解析，暂不认定拓扑转变。"
+      ],
+      "feasibility": "氧化物PLD和膜转移可筛，原子叠层成像、深度重建及模型需合作。",
+      "risks": "Ta引发相转换而非微扰，Na迁移，层间扩散或刻蚀/退火失败，模型位移到P的转换依赖材料。",
+      "nextStep": "补取主文SI及母文详细膜厚，查相图和膜Ta分布后再测试；先做单膜相稳定性。",
+      "queries": [
+        "twisted NaNbO3 NaTaO3 NaNb1-xTaxO3 polar skyrmions membranes Ta substitution moire",
+        "NaNb1-xTaxO3 Ta substituted sodium niobate antiferroelectric solid solution strain polarization",
+        "NaNbO3 NaTaO3 tantalum sodium niobate antiferroelectric patent thesis epitaxial membrane",
+        "NaNbO3 twisted membrane polar skyrmion Ta Nb antiferroelectric 2026"
+      ],
+      "remainingChecks": [
+        "已找到陶瓷固溶、单膜相工程及膜学位研究；专利检索未获可确认直接对等权利项，需再查完整权利要求和学位全文；未确认三元薄膜及相干双膜。"
+      ],
+      "priorArt": [
+        {
+          "title": "30日扭转NaNbO₃母文",
+          "url": "https://arxiv.org/abs/2611.36781",
+          "overlap": "图1–4实测位移及剪切与模型拓扑。",
+          "access": "v1正文"
+        },
+        {
+          "title": "Structural evolution, dielectric and energy storage properties of Na(Nb1−xTax)O3 ceramics",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0955221919300901",
+          "overlap": "已有x=.2–.8陶瓷与相变化。",
+          "access": "公开摘要或题录"
+        },
+        {
+          "title": "Structural selection and phase engineering in NaNbO3 thin films and free-standing membranes",
+          "url": "https://iris.uniroma1.it/handle/11573/1769378",
+          "overlap": "相、应变、薄膜架构学位线索。",
+          "access": "大学仓储摘要"
+        },
+        {
+          "title": "Size-Induced Ferroelectricity in Antiferroelectric Oxide Membranes",
+          "url": "https://doi.org/10.1002/adma.202210562",
+          "overlap": "已有NaNbO₃自由膜及尺寸驱动极性。",
+          "access": "公开摘要或题录"
+        },
+        {
+          "title": "Room-temperature ferroelectricity in NaNbO3 membrane",
+          "url": "https://doi.org/10.1038/s41467-026-74642-4",
+          "overlap": "已知膜相工程、极性与八面体转动。",
+          "access": "公开摘要或题录"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "将Na(Nb,Ta)O₃陶瓷或自由NaNbO₃膜称为新相",
+      "reason": "已有固溶体及膜相工程，限定扭转单侧组成差别。",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0955221919300901"
+    }
+  ]
+}

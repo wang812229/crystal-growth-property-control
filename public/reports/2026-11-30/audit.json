@@ -1,0 +1,4088 @@
+{
+  "date": "2026-11-30",
+  "window": "北京时间2026-11-30 00:00–15:07；正式期刊按公开在线日期。arXiv 公开单篇和API发现初投UTC 27日文献；总目录公告日期仍待核实，明确列为本日检索发现。",
+  "coverageComplete": false,
+  "counts": {
+    "total": 7,
+    "formal": 2,
+    "accepted": 0,
+    "arxiv": 5,
+    "full": 5,
+    "abstract": 2,
+    "categories": 3,
+    "ideas": 1,
+    "arxivDailyConfirmed": false
+  },
+  "journalAudit": [
+    {
+      "source": "prl",
+      "url": "https://api.crossref.org/journals/1079-7114/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "prb",
+      "url": "https://api.crossref.org/journals/2469-9969/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "prmaterials",
+      "url": "https://api.crossref.org/journals/2475-9953/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "prx",
+      "url": "https://api.crossref.org/journals/2160-3308/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 7,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "prresearch",
+      "url": "https://api.crossref.org/journals/2643-1564/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "prapplied",
+      "url": "https://api.crossref.org/journals/2331-7019/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 8,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "pra",
+      "url": "https://api.crossref.org/journals/2469-9934/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 30,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "pre",
+      "url": "https://api.crossref.org/journals/2470-0053/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 23,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "prc",
+      "url": "https://api.crossref.org/journals/2469-9993/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "prd",
+      "url": "https://api.crossref.org/journals/2470-0029/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 36,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "rmp",
+      "url": "https://api.crossref.org/journals/1539-0756/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 0,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "prxquantum",
+      "url": "https://api.crossref.org/journals/2691-3399/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "prxenergy",
+      "url": "https://api.crossref.org/journals/2768-5608/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "prfluids",
+      "url": "https://api.crossref.org/journals/2469-990X/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 4,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "prab",
+      "url": "https://api.crossref.org/journals/2469-9885/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "prper",
+      "url": "https://api.crossref.org/journals/2469-9893/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "ACS Applied Materials & Interfaces",
+      "url": "https://api.crossref.org/journals/1944-8252/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 77,
+      "hits": 20,
+      "included": 2,
+      "rows": [
+        {
+          "doi": "10.1021/acsami.6c15589",
+          "title": "Resonant Photon Confinement and Interfacial Photothermal Activation-Assisted Fast Optical Hydrogen Sensing",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+        },
+        {
+          "doi": "10.1021/acsami.6c18436",
+          "title": "A Sandcastle Worm-Inspired Nanocellulose/Hyperbranched Polyimidazolium System for Super-Robust and Flame-Retardant Epoxy Resins at Ultralow Loading",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "生物、医学或非本简报量子材料。"
+        },
+        {
+          "doi": "10.1021/acsami.6c16079",
+          "title": "An Engineered NIR-II-Activated Nanozyme with pH-Responsive Catalysis Enhances Carbapenem Efficacy Against Pseudomonas aeruginosa Biofilm Infections in Diabetic Wounds",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "生物、医学或非本简报量子材料。"
+        },
+        {
+          "doi": "10.1021/acsami.6c19017",
+          "title": "Self-Sensing Liquid Crystal Elastomer Fibers with Dual-Stimuli Actuation for Feedback-Enabled Smart Fabrics",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+        },
+        {
+          "doi": "10.1021/acsami.6c20398",
+          "title": "Ionic Actuators with Biological Microstructures: Enhanced Electromechanical Performance toward Haptic Feedback",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "生物、医学或非本简报量子材料。"
+        },
+        {
+          "doi": "10.1021/acsami.6c18373",
+          "title": "High Thermoelectric Performance of Triple Half-Heusler Composition ZnV2Co3Sb3",
+          "date": "2026-11-30",
+          "decision": "include",
+          "reason": "本期收录。"
+        },
+        {
+          "doi": "10.1021/acsami.6c15265",
+          "title": "Room-Temperature Single-Chemistry SnSe/SnSe2 Thin-Film p−n Junction Thermoelectric Generator",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "SnSe/SnSe2热电结器件，有材料物性关联，暂列候补，待核是否有独立可复现实验制备与体相/薄膜证据。"
+        },
+        {
+          "doi": "10.1021/acsami.6c20013",
+          "title": "Engineering Porphyrin to Type-I Covalent Organic Framework Enables Enhanced Hypoxic Tumor Photodynamic Therapy",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "生物、医学或非本简报量子材料。"
+        },
+        {
+          "doi": "10.1021/acsami.6c21258",
+          "title": "Attention-Guided Neuromorphic Vision via 2D Synaptic Transistors with Quantum Dot Floating Gate",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "主要为能源工程、应用器件或化学；未核到优先的独立量子物性证据。"
+        },
+        {
+          "doi": "10.1021/acsami.6c18210",
+          "title": "Exchange Coupling and Domain Refinement Boost Broadband Microwave Absorption in FeCoAl Alloys",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "主要为能源工程、应用器件或化学；未核到优先的独立量子物性证据。"
+        },
+        {
+          "doi": "10.1021/acsami.6c18020",
+          "title": "High-Entropy P2-Type Layered Oxide Cathodes for Fast and Durable Sodium-Ion Batteries",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+        },
+        {
+          "doi": "10.1021/acsami.6c20143",
+          "title": "Cellulose Nanofiber-Directed Honeycomb-Like Porous Hydrogels Containing Copper Nanoclusters for Rapid Nitrofurazone Sensing and Rewritable Fluorescence Encryption",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "生物、医学或非本简报量子材料。"
+        },
+        {
+          "doi": "10.1021/acsami.6c17923",
+          "title": "Mechanistic Insights into Atomic Diffusion-Driven Glass−Titanium Interfacial Strengthening and Enhanced In Vitro Bioactivity via Graded Bioactive Coatings",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+        },
+        {
+          "doi": "10.1021/acsami.6c17774",
+          "title": "Si-Impurity-Induced SOEC Fuel Electrode Degradation Studied Using Patterned Electrodes",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "主要为能源工程、应用器件或化学；未核到优先的独立量子物性证据。"
+        },
+        {
+          "doi": "10.1021/acsami.6c17671",
+          "title": "Buried-Interface Mg Deposition through Mg3Bi2-Based Artificial Interphases",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+        },
+        {
+          "doi": "10.1021/acsami.6c14216",
+          "title": "Electrically Gated Liquid-Secreting Interfaces for Programmable Chemical Output",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+        },
+        {
+          "doi": "10.1021/acsami.6c19289",
+          "title": "Fenton Reaction Manipulation for Enhanced Cancer Therapy Based on DNAzyme-Loaded Metal−Organic Frameworks",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "生物、医学或非本简报量子材料。"
+        },
+        {
+          "doi": "10.1021/acsami.6c17641",
+          "title": "Synergistic Dipole and Steric Engineering of A-Site Cations in 2D Dion−Jacobson Perovskites for Efficient X-ray Detection",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+        },
+        {
+          "doi": "10.1021/acsami.6c18893",
+          "title": "Aggregated Microgel Detectors for Remote, Real-time, and Selective Bacteria Sensing in Preliminary Screening of Urinary Tract Infections",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "生物、医学或非本简报量子材料。"
+        },
+        {
+          "doi": "10.1021/acsami.6c19303",
+          "title": "Thickness and Annealing Temperature Dependence of Imprint in HZO Ferroelectric Thin Films",
+          "date": "2026-11-30",
+          "decision": "include",
+          "reason": "本期收录。"
+        }
+      ],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Chinese Physics Letters",
+      "url": "https://api.crossref.org/journals/1741-3540/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 6,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Journal of Alloys and Compounds",
+      "url": "https://api.crossref.org/journals/0925-8388/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Journal of Solid State Chemistry",
+      "url": "https://api.crossref.org/journals/0022-4596/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 0,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Nature",
+      "url": "https://api.crossref.org/journals/1476-4687/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Nature Physics",
+      "url": "https://api.crossref.org/journals/1745-2481/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 4,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Nature Communications",
+      "url": "https://api.crossref.org/journals/2041-1723/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "npj Quantum Materials",
+      "url": "https://api.crossref.org/journals/2397-4648/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 2,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "npj 2D Materials and Applications",
+      "url": "https://api.crossref.org/journals/2397-7132/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 1,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Communications Materials",
+      "url": "https://api.crossref.org/journals/2662-4443/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 3,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Communications Physics",
+      "url": "https://api.crossref.org/journals/2399-3650/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 2,
+      "hits": 1,
+      "included": 0,
+      "rows": [
+        {
+          "doi": "10.1038/s42005-026-02948-2",
+          "title": "An algebraic approach to bifurcations in Kerr ring and Fabry-Pérot resonators",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+        }
+      ],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Nature Materials",
+      "url": "https://api.crossref.org/journals/1476-4660/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 1,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Science",
+      "url": "https://api.crossref.org/journals/1095-9203/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Science Advances",
+      "url": "https://api.crossref.org/journals/2375-2548/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Advanced Materials",
+      "url": "https://api.crossref.org/journals/1521-4095/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Advanced Functional Materials",
+      "url": "https://api.crossref.org/journals/1616-3028/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Nano Letters",
+      "url": "https://api.crossref.org/journals/1530-6992/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "ACS Nano",
+      "url": "https://api.crossref.org/journals/1936-086X/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 16,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "JACS",
+      "url": "https://api.crossref.org/journals/1520-5126/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 48,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Chemistry of Materials",
+      "url": "https://api.crossref.org/journals/1520-5002/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 12,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Crystal Growth & Design",
+      "url": "https://api.crossref.org/journals/1528-7505/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Journal of Crystal Growth",
+      "url": "https://api.crossref.org/journals/0022-0248/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "rangeTotal": null,
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "APL Materials",
+      "url": "https://api.crossref.org/journals/2166-532X/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 0,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "2D Materials",
+      "url": "https://api.crossref.org/journals/2053-1583/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 1,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    },
+    {
+      "source": "Acta Materialia",
+      "url": "https://api.crossref.org/journals/1359-6454/works?filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "rangeTotal": 0,
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "检索窗11/25–30；仅按实际在线日筛分。无返回不代表零新增。"
+    }
+  ],
+  "publisherSnapshots": [
+    {
+      "key": "aps-prl",
+      "url": "https://journals.aps.org/prl/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-prb",
+      "url": "https://journals.aps.org/prb/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-prmaterials",
+      "url": "https://journals.aps.org/prmaterials/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-prx",
+      "url": "https://journals.aps.org/prx/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "nature",
+      "url": "https://www.nature.com/nature/research-articles",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "nphys",
+      "url": "https://www.nature.com/nphys/research-articles",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "ncomm",
+      "url": "https://www.nature.com/ncomms/research-articles",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "npj",
+      "url": "https://www.nature.com/npjquantmats/research-articles",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "comm-mat",
+      "url": "https://www.nature.com/commsmat/research-articles",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "nmat",
+      "url": "https://www.nature.com/nmat/research-articles",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "science",
+      "url": "https://www.science.org/journal/science/firstrelease",
+      "attempts": [
+        "403",
+        "403"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "sciadv",
+      "url": "https://www.science.org/toc/sciadv/current",
+      "attempts": [
+        "403",
+        "403"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "am",
+      "url": "https://advanced.onlinelibrary.wiley.com/toc/15214095/0/0",
+      "attempts": [
+        "403",
+        "403"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "afm",
+      "url": "https://advanced.onlinelibrary.wiley.com/toc/16163028/0/0",
+      "attempts": [
+        "403",
+        "403"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "nanolett",
+      "url": "https://pubs.acs.org/toc/nalefd/0/0",
+      "attempts": [
+        "403",
+        "403"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "acsnano",
+      "url": "https://pubs.acs.org/toc/ancac3/0/0",
+      "attempts": [
+        "403",
+        "403"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "jacs",
+      "url": "https://pubs.acs.org/toc/jacsat/0/0",
+      "attempts": [
+        "403",
+        "403"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "cm",
+      "url": "https://pubs.acs.org/toc/cmatex/0/0",
+      "attempts": [
+        "403",
+        "403"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "cgd",
+      "url": "https://pubs.acs.org/toc/cgdefu/0/0",
+      "attempts": [
+        "403",
+        "403"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "jcg",
+      "url": "https://www.sciencedirect.com/journal/journal-of-crystal-growth/articles-in-press",
+      "attempts": [
+        "403",
+        "403"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "acc-prl",
+      "url": "https://journals.aps.org/prl/accepted",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "acc-prb",
+      "url": "https://journals.aps.org/prb/accepted",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "acc-prmaterials",
+      "url": "https://journals.aps.org/prmaterials/accepted",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-pra",
+      "url": "https://journals.aps.org/pra/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-prc",
+      "url": "https://journals.aps.org/prc/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-prd",
+      "url": "https://journals.aps.org/prd/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-pre",
+      "url": "https://journals.aps.org/pre/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-prresearch",
+      "url": "https://journals.aps.org/prresearch/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-prapplied",
+      "url": "https://journals.aps.org/prapplied/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-rmp",
+      "url": "https://journals.aps.org/rmp/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-prxquantum",
+      "url": "https://journals.aps.org/prxquantum/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-prxenergy",
+      "url": "https://journals.aps.org/prxenergy/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-prfluids",
+      "url": "https://journals.aps.org/prfluids/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-prab",
+      "url": "https://journals.aps.org/prab/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "aps-prper",
+      "url": "https://journals.aps.org/prper/recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "npg",
+      "url": "https://www.nature.com/am/research-articles",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "nano",
+      "url": "https://www.nature.com/nnano/research-articles",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "prl-accepted2",
+      "url": "https://journals.aps.org/prl/accepted?sort=recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "prb-accepted2",
+      "url": "https://journals.aps.org/prb/accepted?sort=recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "prresearch-accepted2",
+      "url": "https://journals.aps.org/prresearch/accepted?sort=recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "prmaterials-accepted2",
+      "url": "https://journals.aps.org/prmaterials/accepted?sort=recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "prapplied-accepted2",
+      "url": "https://journals.aps.org/prapplied/accepted?sort=recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "prx-accepted2",
+      "url": "https://journals.aps.org/prx/accepted?sort=recent",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "cross-superconductivity",
+      "url": "https://api.crossref.org/works?query.bibliographic=superconductivity&filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=100",
+      "attempts": [
+        "200"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "cross-quantum",
+      "url": "https://api.crossref.org/works?query.bibliographic=quantum+materials&filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=100",
+      "attempts": [
+        "200"
+      ],
+      "hits": 7,
+      "included": 0,
+      "rows": [
+        {
+          "title": "Skip-connected hybrid quantum-classical convolutional networks bring quantum machine learning to cybersecurity for QR code phishing detection",
+          "doi": "10.1007/s44464-026-00060-6",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+        },
+        {
+          "title": "The commutant-projected Petz transpose: a quantum Bayes’ rule for non-commuting states",
+          "doi": "10.1007/s11128-026-05405-9",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+        },
+        {
+          "title": "Critical quantum sensing in a trapped bosonic Josephson junction",
+          "doi": "10.1007/s44464-026-00055-3",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+        },
+        {
+          "title": "Anonymous certification of multipartite coherence via histogram-based Chernoff discrimination",
+          "doi": "10.1007/s11128-026-05404-w",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+        },
+        {
+          "title": "General bounds for the runtime of diagonal adiabatic minimisation algorithms with applications to ramsey numbers and linear cryptanalysis",
+          "doi": "10.1007/s11128-026-05425-5",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+        },
+        {
+          "title": "Attention-Guided Neuromorphic Vision via 2D Synaptic Transistors with Quantum Dot Floating Gate",
+          "doi": "10.1021/acsami.6c21258",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "主要为能源工程、应用器件或化学；未核到优先的独立量子物性证据。"
+        },
+        {
+          "title": "Counterdiabatic Raman Atom Optics for High-Fidelity Sequential Large-Momentum-Transfer Interferometry",
+          "doi": "10.1007/s11128-026-05406-8",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+        }
+      ],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "cross-crystal",
+      "url": "https://api.crossref.org/works?query.bibliographic=crystal+growth&filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=100",
+      "attempts": [
+        "429",
+        "429"
+      ],
+      "hits": null,
+      "included": 0,
+      "rows": [],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    },
+    {
+      "key": "cross-magnetic",
+      "url": "https://api.crossref.org/works?query.bibliographic=magnetic+topology&filter=from-online-pub-date%3A2026-11-25%2Cuntil-online-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=100",
+      "attempts": [
+        "200"
+      ],
+      "hits": 2,
+      "included": 0,
+      "rows": [
+        {
+          "title": "Cyclic versus Linear Diblock Copolymers: Topology-Directed Homopolymer Partition and Phase Transition",
+          "doi": "10.1021/acs.macromol.6c02636",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "主要为能源工程、应用器件或化学；未核到优先的独立量子物性证据。"
+        },
+        {
+          "title": "TOPOLOGY OPTIMIZATION AND ADDITIVE MANUFACTURING EVALUATION OF AN L7 VEHICLE CHASSIS COMPONENT",
+          "doi": "10.46519/ij3dptdi.2049327",
+          "date": "2026-11-30",
+          "decision": "exclude",
+          "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+        }
+      ],
+      "note": "200仅表示入口访问；若无当日可提取条目记未核到，不等于零。"
+    }
+  ],
+  "arxivOfficialCounts": {
+    "date": "2026-11-26",
+    "new": 86,
+    "cross": 40,
+    "replacements": 81,
+    "total": 207,
+    "isIssueDate": false,
+    "announcementPending": true,
+    "source": "https://arxiv.org/list/cond-mat/new",
+    "holiday": "https://info.arxiv.org/help/availability.html#2026-holidays"
+  },
+  "arxivOfficial": [
+    {
+      "source": "cond-mat-new",
+      "url": "https://arxiv.org/list/cond-mat/new?show=2000",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "headings": [
+        "Showing new listings for Thursday, 26 November 2026",
+        "New submissions (showing 86 of 86 entries)",
+        "Cross submissions (showing 40 of 40 entries)",
+        "Replacement submissions (showing 81 of 81 entries)"
+      ]
+    },
+    {
+      "source": "cond-mat-retry",
+      "url": "https://arxiv.org/list/cond-mat/new",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "headings": [
+        "Showing new listings for Thursday, 26 November 2026",
+        "New submissions (showing 86 of 86 entries)",
+        "Cross submissions (showing 40 of 40 entries)",
+        "Replacement submissions (showing 81 of 81 entries)"
+      ]
+    },
+    {
+      "source": "cond-mat-fresh",
+      "url": "https://arxiv.org/list/cond-mat/new?skip=0&show=2000",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "headings": [
+        "Showing new listings for Thursday, 26 November 2026",
+        "New submissions (showing 86 of 86 entries)",
+        "Cross submissions (showing 40 of 40 entries)",
+        "Replacement submissions (showing 81 of 81 entries)"
+      ]
+    },
+    {
+      "source": "cond-mat-recent",
+      "url": "https://arxiv.org/list/cond-mat/recent",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "headings": [
+        "Authors and titles for recent submissions",
+        "Thu, 26 Nov 2026 (showing first 50 of 126 entries )"
+      ]
+    }
+  ],
+  "officialBatchDecisions": [
+    {
+      "id": "2611.33274",
+      "title": "Theory of Anomalous Diffusion and Superdiffusion in Integrable Spin Chains",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech) ; Quantum Gases (cond-mat.quant-gas); Quantum Physics (quant-ph)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33286",
+      "title": "Pairing from anti-Hund's coupling under infinite Hubbard repulsion",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el) ; Superconductivity (cond-mat.supr-con)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33288",
+      "title": "Spontaneous Time-Reversal-Symmetry-Breaking State in Proximity-Induced Superconductivity",
+      "subjects": "Subjects: Superconductivity (cond-mat.supr-con) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33289",
+      "title": "Can the chemical potential and the many-body correlated phases of a two-dimensional dipolar fluid be approximated analytically? A Quantum Monte-Carlo study of a universal behavior of dipolar excitons",
+      "subjects": "Subjects: Quantum Gases (cond-mat.quant-gas) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33294",
+      "title": "Spin superfluid transport of magnons in altermagnetic insulators",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；与本期优先的具体晶体生长、磁性与量子输运实验关联不足。"
+    },
+    {
+      "id": "2611.33298",
+      "title": "Spin-Wave Excitations in $\\mathrm{La_3Ni_2O_7}$: A Dynamical Mean-Field Theory and Bethe-Salpeter Equation Study",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el) ; Superconductivity (cond-mat.supr-con)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33306",
+      "title": "Bosonic Magic Resources at Quantum Criticality",
+      "subjects": "Subjects: Quantum Gases (cond-mat.quant-gas) ; Statistical Mechanics (cond-mat.stat-mech); Quantum Physics (quant-ph)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33338",
+      "title": "On the binding and stability of CeO2 molecules on low-index Au surfaces",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Chemical Physics (physics.chem-ph)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33381",
+      "title": "Magnetically Guided Sequential Multi-Filler Alignment Enables Anisotropic Heat Pathways in Stretchable Composites for Soft Electronics",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33405",
+      "title": "Unveiling ferroelectricity in wafer-scale beta-phase In$_2$Se$_3$",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "duplicate",
+      "reason": "已收录或本轮更早期已计入，避免重复。"
+    },
+    {
+      "id": "2611.33416",
+      "title": "Large-deformation constitutive modeling of viscoelastic foams: Application to an open-cell foam material",
+      "subjects": "Subjects: Soft Condensed Matter (cond-mat.soft) ; Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33422",
+      "title": "Spectroscopic Signatures of Polaronic Density Wave Fluctuations in Superconducting Bismuthates",
+      "subjects": "Subjects: Superconductivity (cond-mat.supr-con) ; Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "new",
+      "decision": "duplicate",
+      "reason": "已收录或本轮更早期已计入，避免重复。"
+    },
+    {
+      "id": "2611.33429",
+      "title": "Dancing dervishes, spinning skirts and whirling waves",
+      "subjects": "Subjects: Soft Condensed Matter (cond-mat.soft)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33431",
+      "title": "Exact high-order spectral moments and moment-based reconstruction of polaron spectra at finite temperature for arbitrary linear electron-phonon coupling",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33443",
+      "title": "Extrinsic thermodynamic geometry, symmetry, and the cost of constraint",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33473",
+      "title": "Electron--phonon interactions in a pseudo--atomic orbital basis: superconductivity, transport, spectroscopy and thermal emission from one interpolated vertex",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Superconductivity (cond-mat.supr-con)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33495",
+      "title": "Low-barrier-height Hf$_\\text{1-x}$Zr$_\\text{x}$O$_2$ ferroelectric tunnel junctions with large ON-state currents",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "pending",
+      "reason": "26日旧批次复核；11月26日同批复核；HfZrO₂ 隧穿器件与铁电相关，待核相分数和势垒测量，未取得可提取正文。"
+    },
+    {
+      "id": "2611.33526",
+      "title": "Soft Matter, Hard Rules: Emulsions Follow the Laws of Granular Suspension Rheology",
+      "subjects": "Subjects: Soft Condensed Matter (cond-mat.soft)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；主要为化学、软物质、生物、能源工程或一般应用；非本期量子材料实证主题。"
+    },
+    {
+      "id": "2611.33538",
+      "title": "ILMlip: fast and universal machine-learning interatomic potentials",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33543",
+      "title": "Effects of Yttrium doping on Proton Conductivity in Ba(Fe, Co, Zr, Y)O$_{3-δ}$ Cathode Materials for Proton Ceramic Fuel Cells",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33544",
+      "title": "Machine-Learning Spin-Fermion Models for Strongly Disordered Magnets: Sb-Doped MnTe",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Disordered Systems and Neural Networks (cond-mat.dis-nn); Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33566",
+      "title": "The Phases of Hierarchy",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech) ; Systems and Control (eess.SY); Adaptation and Self-Organizing Systems (nlin.AO); Physics and Society (physics.soc-ph)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33630",
+      "title": "Graphical Rules for Zero-energy Quantum-Interference Patterns in Bipartite Lattices",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Computational Physics (physics.comp-ph)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33637",
+      "title": "Electron exchange matters in electron spectroscopy",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33717",
+      "title": "Crystal-Symmetry-Dependent Field-Free Superconducting Diode Effect in CoPt/Nb Heterostructures",
+      "subjects": "Subjects: Superconductivity (cond-mat.supr-con)",
+      "section": "new",
+      "decision": "duplicate",
+      "reason": "已收录或本轮更早期已计入，避免重复。"
+    },
+    {
+      "id": "2611.33723",
+      "title": "Superconductivity from the Berry connection from many-electron wave functions: $U(1)$ gauge fluctuation, gauge invariance, and superconductivity",
+      "subjects": "Subjects: Superconductivity (cond-mat.supr-con) ; Quantum Physics (quant-ph)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33770",
+      "title": "Solvent-Mediated Disintegration of a Vitrimer Network",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33795",
+      "title": "Exact subtraction of electron self-interaction from the Kohn-Sham equations",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33803",
+      "title": "Superconductivity from a Cooper surface instability in a nodal Bose metal",
+      "subjects": "Subjects: Superconductivity (cond-mat.supr-con)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33807",
+      "title": "Controlling truncation errors in loop tensor network renormalization",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el) ; Statistical Mechanics (cond-mat.stat-mech); High Energy Physics - Theory (hep-th)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33814",
+      "title": "Spin-vibronic order in Ba$_2$MgReO$_6$",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "new",
+      "decision": "pending",
+      "reason": "26日旧批次复核；11月26日同批复核；双钙钛矿自旋振动序主题相关，待核谱学数据是否独立新增；理论部分不当作实测。"
+    },
+    {
+      "id": "2611.33868",
+      "title": "Self-Assembled Triangular Sc-rich Nanodomains: The Orign of Anomalous Alloy Scattering in ScAlN/GaN Heterostructures",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "duplicate",
+      "reason": "已收录或本轮更早期已计入，避免重复。"
+    },
+    {
+      "id": "2611.33869",
+      "title": "Structural Anisotropy in Bi$_2$Se$_3$/$λ$-(BETS)$_2$GaCl$_4$ Topological Insulator/Superconductor Bilayer",
+      "subjects": "Subjects: Superconductivity (cond-mat.supr-con) ; Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "duplicate",
+      "reason": "已收录或本轮更早期已计入，避免重复。"
+    },
+    {
+      "id": "2611.33891",
+      "title": "Cascading LO-phonon-mediated resonant energy transfer from excitons to Eu3+ for ultrahigh color purity red luminescence in europium-doped GaN",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "pending",
+      "reason": "26日旧批次复核；11月26日同批复核；Eu:GaN 主要为发光动力学，待补样品制备及缺陷证据；本期未收录。"
+    },
+    {
+      "id": "2611.33912",
+      "title": "Phono3GPU: GPU-Accelerated Linear Tetrahedron Integration for Phonon Thermal Transport",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；与本期优先的具体晶体生长、磁性与量子输运实验关联不足。"
+    },
+    {
+      "id": "2611.33913",
+      "title": "PerovAgent: Autonomous Ligand Design for Halide Perovskite Nanocrystals",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33929",
+      "title": "Revisiting the Schottky-Mott Relation for Metal/ Transition Metal Dichalcogenide Interfaces: The Role of Interface Dipoles",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33984",
+      "title": "Universal Work Extraction from Individual Sequences by Finite--State Information Engines",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech) ; Information Theory (cs.IT)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33988",
+      "title": "Exploring Physical Mechanisms Underlying the Emergence of Collective Order",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech) ; Soft Condensed Matter (cond-mat.soft)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33999",
+      "title": "Rotation curves of dwarf galaxies and dark matter as a condensate of $q$-deformed bosons: reconstruction and fits of the deformation profile",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34000",
+      "title": "Wannier-Based Low-Energy Electronic Structure Analysis of $λ$-(STF)$_2$GaCl$_4$",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Strongly Correlated Electrons (cond-mat.str-el); Superconductivity (cond-mat.supr-con)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34069",
+      "title": "Toward a quantum resistance standard above liquid nitrogen temperature",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "new",
+      "decision": "pending",
+      "reason": "26日旧批次复核；11月26日同批复核；量子电阻标准有输运相关性，已得正文；本期优先制备及关联物性，待核与材料改变独立相关的精度。"
+    },
+    {
+      "id": "2611.34072",
+      "title": "Frustration in system with intercalated and bilayer smectic structure",
+      "subjects": "Subjects: Soft Condensed Matter (cond-mat.soft)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34076",
+      "title": "Quantum Geometric Origin of Néel-Order-Driven Magneto-Optical Response in MnTe",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34116",
+      "title": "Tunable quantum metric driven nonlinear valley Hall effect in the PT-symmetric sliding antiferroelectric MoS$_2$",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34118",
+      "title": "Quantum Metric Connects Bond Delocalization to Phonon Softening",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Computational Physics (physics.comp-ph)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34145",
+      "title": "Nontrivial criticality and weakly first-order transitions in the frustrated spin-1 chain with single-ion anisotropy",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34156",
+      "title": "Foundation interatomic potentials capture structural disorder in metallic glasses",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34194",
+      "title": "Length-scales and fractal scaling in dairy gels: comparisons of the insights from ultra-small angle neutron scattering and rheology",
+      "subjects": "Subjects: Soft Condensed Matter (cond-mat.soft)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；主要为化学、软物质、生物、能源工程或一般应用；非本期量子材料实证主题。"
+    },
+    {
+      "id": "2611.34204",
+      "title": "Quantum-centric assessment of saturated ferromagnetism beyond the flat-band limit",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34225",
+      "title": "Hidden f-wave TIVC and Quantum Phase Transitions in Metallic States of Twisted Bilayer Graphene",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34244",
+      "title": "Patterns and correlations in time-reversal symmetry breaking",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34255",
+      "title": "Fractional Chern Insulator in a Finite-Range One-Band Model",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34259",
+      "title": "Anisotropic magnetic-field modulation of hysteretic sheet resistance in few-layer ferroelectric WTe2",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "duplicate",
+      "reason": "已收录或本轮更早期已计入，避免重复。"
+    },
+    {
+      "id": "2611.34281",
+      "title": "Magnetization, susceptibility, and entanglement entropy in antiferromagnetic star-shaped homometallic tetranuclear and pentanuclear Cu(II) complexes",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34286",
+      "title": "Collective relaxation dynamics and vitrification in hexatic smectic binary equimolar mixtures containing component with varying C$_3$F$_7$CH$_2$OC$_m$H$_{2m}$- chain length",
+      "subjects": "Subjects: Soft Condensed Matter (cond-mat.soft)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34309",
+      "title": "Designing quantum dynamics in squeezed potentials",
+      "subjects": "Subjects: Quantum Gases (cond-mat.quant-gas) ; Atomic Physics (physics.atom-ph)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；与本期优先的具体晶体生长、磁性与量子输运实验关联不足。"
+    },
+    {
+      "id": "2611.34345",
+      "title": "Intrinsically nonlinear nanomechanical resonator toward the single-phonon Kerr regime",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Quantum Physics (quant-ph)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34356",
+      "title": "Electronic topological modes in hexagonal NbSi$_{2}$ with a double helix",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34375",
+      "title": "Spin-Orbit Coupling in Symmetry-Forbidden Reactions: A Selection Rule Tested on the Chalcogen Trimers",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el) ; Chemical Physics (physics.chem-ph)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34415",
+      "title": "A Thermodynamically Consistent Model of a Rechargeable Salt-in-Polyelectrolyte Battery",
+      "subjects": "Subjects: Soft Condensed Matter (cond-mat.soft)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34455",
+      "title": "Exact Lyapunov spectrum and localization length of the multichannel disordered Schrödinger equation",
+      "subjects": "Subjects: Disordered Systems and Neural Networks (cond-mat.dis-nn) ; Statistical Mechanics (cond-mat.stat-mech); Mathematical Physics (math-ph)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34471",
+      "title": "Signatures of multiorbital density waves in the electronic Raman response of bilayer nickelates",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34482",
+      "title": "Seebeck and Hall effects in charge-neutral ballistic graphene as probes of electron-electron interactions",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；与本期优先的具体晶体生长、磁性与量子输运实验关联不足。"
+    },
+    {
+      "id": "2611.34484",
+      "title": "Mode-resolved spin-wave spectroscopy by a single paramagnetic center",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "new",
+      "decision": "pending",
+      "reason": "26日旧批次复核；11月26日同批复核；单 NV 自旋波模态测量，待核材料样品、定标和模态归属。"
+    },
+    {
+      "id": "2611.34500",
+      "title": "LetzElPhC: an electron-phonon code for efficient exciton-phonon workflows",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34507",
+      "title": "AFM metrology for 3D high aspect ratio semiconductor structures",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Systems and Control (eess.SY)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；与本期优先的具体晶体生长、磁性与量子输运实验关联不足。"
+    },
+    {
+      "id": "2611.34513",
+      "title": "Magnetic Reconfiguration Controls Spin Splitting and Spin-Orbit-Coupled Responses in Compensated Magnets",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34532",
+      "title": "Diffusion Effects on a Stochastic Amplifier Driven by the Square of a Gaussian Field: Discontinuous Transition to Intermittency",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34541",
+      "title": "High-Throughput Orientation Extraction via Symmetry-Adapted Filters",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；与本期优先的具体晶体生长、磁性与量子输运实验关联不足。"
+    },
+    {
+      "id": "2611.34551",
+      "title": "EGQCA Code: automated high-throughput thermodynamic modeling of solid solutions",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34556",
+      "title": "Measuring the Roughness of Quasi-Circular Interfaces at Finite Resolution",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech) ; Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34565",
+      "title": "Origin of the anomalous shape of the $γ$-loop in paramagnetic Fe1-xCrx alloys from coupled Atomistic Spin Dynamics and ab initio Molecular Dynamics",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34636",
+      "title": "Data-enhanced self-learning projective quantum Monte Carlo with Rydberg-atom measurements",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech) ; Quantum Gases (cond-mat.quant-gas); Quantum Physics (quant-ph)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34638",
+      "title": "Frozen Phonons on Dense $\\mathbf{q}$-Grids Using Set Covers",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34665",
+      "title": "Transverse Shifts Driven by Geometric Orbital Torque in Altermagnets",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34713",
+      "title": "From Spin Glass Theory to Optimization in High Dimensions and Modern Artificial Neural Networks",
+      "subjects": "Subjects: Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34780",
+      "title": "Emergent Chern metal in strongly correlated moiré bilayers",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34812",
+      "title": "Localization of an Individual Charge Fluctuator in a Si/SiGe Spin Qubit Device",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34847",
+      "title": "Measuring a buried Bi$_2$Te$_3$ epitaxial film through a protective Te cap: an exact three-layer terahertz analysis",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "duplicate",
+      "reason": "已收录或本轮更早期已计入，避免重复。"
+    },
+    {
+      "id": "2611.34853",
+      "title": "Monotonic probes of asymmetry and robustness of the quantum Mpemba effect",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech) ; Quantum Physics (quant-ph)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34880",
+      "title": "Spin Loop Currents and Bulk-Edge Structure in Correlated Topological States of WSe$_2$/MoTe$_2$ Bilayers",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34900",
+      "title": "Brightening spin- and parity-forbidden interlayer excitons through rhombohedral stacking",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Materials Science (cond-mat.mtrl-sci)",
+      "section": "new",
+      "decision": "duplicate",
+      "reason": "已收录或本轮更早期已计入，避免重复。"
+    },
+    {
+      "id": "2611.34908",
+      "title": "Moiré-induced self-trapping in a Bose-Einstein Condensate",
+      "subjects": "Subjects: Quantum Gases (cond-mat.quant-gas)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34926",
+      "title": "Magnons in solids with correlated atomic and nanoscale disorder",
+      "subjects": "Subjects: Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+      "section": "new",
+      "decision": "pending",
+      "reason": "26日旧批次复核；11月26日同批复核；相关原子和纳米无序磁振子：待核是否额外独立样品实验，当前未读全文。"
+    },
+    {
+      "id": "2611.34937",
+      "title": "A microscopic continuum model for moiré transition metal dichalcogenides",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "new",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33195",
+      "title": "Verified experience improves materials prediction with large language models",
+      "subjects": "Subjects: Computation and Language (cs.CL) ; Materials Science (cond-mat.mtrl-sci); Artificial Intelligence (cs.AI)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33208",
+      "title": "A computer-assisted proof of one-cell snaking and lattice trapping for a nonlinear square lattice",
+      "subjects": "Subjects: Mathematical Physics (math-ph) ; Materials Science (cond-mat.mtrl-sci)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33281",
+      "title": "Neural Network Field Theory and the AdS/CFT Correspondence",
+      "subjects": "Subjects: High Energy Physics - Theory (hep-th) ; Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33283",
+      "title": "Energy plateau cascades from complex-time local quenches in thermal two-dimensional CFTs",
+      "subjects": "Subjects: High Energy Physics - Theory (hep-th) ; Statistical Mechanics (cond-mat.stat-mech); Quantum Physics (quant-ph)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33302",
+      "title": "Two Timescales of Forgetting in Fine-tuning of Language Models: Fast Behavioral Suppression and Slow Representational Drift",
+      "subjects": "Subjects: Machine Learning (cs.LG) ; Disordered Systems and Neural Networks (cond-mat.dis-nn); Computation and Language (cs.CL); Machine Learning (stat.ML)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33328",
+      "title": "Chiral Domain-Wall Modes in Topological Adaptive Quantum Dynamics",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Disordered Systems and Neural Networks (cond-mat.dis-nn); Statistical Mechanics (cond-mat.stat-mech); Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33348",
+      "title": "Anomalous scaling of coalescence in a Hele-Shaw cell",
+      "subjects": "Subjects: Fluid Dynamics (physics.flu-dyn) ; Soft Condensed Matter (cond-mat.soft)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33354",
+      "title": "Identifying Renormalization Group Interfaces of Massless WZW Flows $\\widehat{\\mathfrak{su}}(2)_k \\to \\widehat{\\mathfrak{su}}(2)_1$",
+      "subjects": "Subjects: High Energy Physics - Theory (hep-th) ; Statistical Mechanics (cond-mat.stat-mech); Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33360",
+      "title": "Nitrogen-Vacancy Nuclear Magnetic Resonance Spectroscopy of $^{15}$N Spins in Potassium Nitrite Solution",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；与本期优先的具体晶体生长、磁性与量子输运实验关联不足。"
+    },
+    {
+      "id": "2611.33449",
+      "title": "Quantifying combined rate- and noise-induced transitions in a multiscale system",
+      "subjects": "Subjects: Dynamical Systems (math.DS) ; Statistical Mechanics (cond-mat.stat-mech); Biological Physics (physics.bio-ph)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33472",
+      "title": "Optimal Controlled Quantum Instrument for Monitored Many-Body Dynamics",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33481",
+      "title": "Infrared-absorption magnetometry in a diamond nanocavity: demonstration and limits at the nanoscale",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Applied Physics (physics.app-ph); Optics (physics.optics)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33569",
+      "title": "Noise-induced Extinction in Hierarchical Food Webs",
+      "subjects": "Subjects: Populations and Evolution (q-bio.PE) ; Statistical Mechanics (cond-mat.stat-mech); Dynamical Systems (math.DS); Probability (math.PR); Adaptation and Self-Organizing Systems (nlin.AO)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33590",
+      "title": "A scalable dense silicon qubit architecture with logical operations",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Applied Physics (physics.app-ph)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33702",
+      "title": "Systematic study of the performance of small robots on controlled laboratory substrates",
+      "subjects": "Subjects: Biological Physics (physics.bio-ph) ; Soft Condensed Matter (cond-mat.soft); Robotics (cs.RO); Systems and Control (eess.SY); Quantitative Methods (q-bio.QM)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33740",
+      "title": "Exclusion and internal structure in the association/dissociation kinetics of DNA-binding proteins in the fast diffusion limit",
+      "subjects": "Subjects: Biomolecules (q-bio.BM) ; Soft Condensed Matter (cond-mat.soft); Statistical Mechanics (cond-mat.stat-mech); Quantitative Methods (q-bio.QM)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33830",
+      "title": "Geometry Sets the Neutral MLIP-DFT Gap in Non-Covalent Binding, and Charged Systems Fail",
+      "subjects": "Subjects: Chemical Physics (physics.chem-ph) ; Materials Science (cond-mat.mtrl-sci)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33933",
+      "title": "Transport Layer-Driven Optimization of Color and Efficiency in TADF OLEDs for Large-Area Applications",
+      "subjects": "Subjects: Optics (physics.optics) ; Materials Science (cond-mat.mtrl-sci)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.33944",
+      "title": "Energy cascade spectrum in wave turbulence of a two-dimensional quantum fluid",
+      "subjects": "Subjects: Fluid Dynamics (physics.flu-dyn) ; Quantum Gases (cond-mat.quant-gas); Chaotic Dynamics (nlin.CD)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.33987",
+      "title": "Unified preparation of exact and asymptotic quantum many-body scars from Dicke states",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Quantum Gases (cond-mat.quant-gas); Statistical Mechanics (cond-mat.stat-mech); Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34004",
+      "title": "Discrete truncated Wigner approximation of the quantum phase transition in the transverse-field Ising model",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34033",
+      "title": "On the level lines of bilayer potentials with a finite number of harmonics",
+      "subjects": "Subjects: Mathematical Physics (math-ph) ; Materials Science (cond-mat.mtrl-sci)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34129",
+      "title": "Reconstructing massive quivers on a defect circle",
+      "subjects": "Subjects: High Energy Physics - Theory (hep-th) ; Statistical Mechanics (cond-mat.stat-mech); Mathematical Physics (math-ph)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34154",
+      "title": "When High Capacity Becomes Undeployable: Pore-Filling Constraints for Multi-Objective Optimization of Direct Air Capture Sorbents",
+      "subjects": "Subjects: Machine Learning (cs.LG) ; Materials Science (cond-mat.mtrl-sci)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；主要为化学、软物质、生物、能源工程或一般应用；非本期量子材料实证主题。"
+    },
+    {
+      "id": "2611.34301",
+      "title": "The transverse spin-gradient approximation in noncollinear spin density functional theory",
+      "subjects": "Subjects: Mathematical Physics (math-ph) ; Materials Science (cond-mat.mtrl-sci); Quantum Gases (cond-mat.quant-gas); Statistical Mechanics (cond-mat.stat-mech); Quantum Physics (quant-ph)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34310",
+      "title": "Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements",
+      "subjects": "Subjects: Machine Learning (cs.LG) ; Materials Science (cond-mat.mtrl-sci); Probability (math.PR); Computational Physics (physics.comp-ph)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；主要为化学、软物质、生物、能源工程或一般应用；非本期量子材料实证主题。"
+    },
+    {
+      "id": "2611.34367",
+      "title": "Unfreezing topology using out-of-equilibrium replica exchanges",
+      "subjects": "Subjects: High Energy Physics - Lattice (hep-lat) ; Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34439",
+      "title": "Inverted Pendulum in the Sky: Floquet Stabilization of Cosmological Axions",
+      "subjects": "Subjects: High Energy Physics - Phenomenology (hep-ph) ; Cosmology and Nongalactic Astrophysics (astro-ph.CO); Strongly Correlated Electrons (cond-mat.str-el); High Energy Physics - Theory (hep-th)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34448",
+      "title": "Quantum dynamics of a charged particle on rotating curved surfaces and space curves in electromagnetic fields",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34459",
+      "title": "Uphill Diffusion in Yukawa Plasmas",
+      "subjects": "Subjects: Plasma Physics (physics.plasm-ph) ; High Energy Astrophysical Phenomena (astro-ph.HE); Solar and Stellar Astrophysics (astro-ph.SR); Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34547",
+      "title": "SCO-Hyper-Meta-Double-GroupNN: A Double-Group SU(2) Hyper-/Meta-Graph Neural Network for Cooperative Spin-Crossover Potential Energy Surfaces",
+      "subjects": "Subjects: Computational Engineering, Finance, and Science (cs.CE) ; Disordered Systems and Neural Networks (cond-mat.dis-nn); Computational Physics (physics.comp-ph)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34552",
+      "title": "Arbitrarily Weak Losses Destroy Fractal Bandstructure in Temporal Fibonacci Quasicrystals",
+      "subjects": "Subjects: Optics (physics.optics) ; Materials Science (cond-mat.mtrl-sci)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34553",
+      "title": "Distribution of the ratio of the two smallest eigenphases of the Jacobi unitary ensemble",
+      "subjects": "Subjects: Mathematical Physics (math-ph) ; Disordered Systems and Neural Networks (cond-mat.dis-nn); High Energy Physics - Theory (hep-th)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34682",
+      "title": "Slow mixing of Gibbs sampling for the quantum Curie-Weiss model",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Statistical Mechanics (cond-mat.stat-mech); Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34715",
+      "title": "Rényi multi-entropy from Riemann surfaces",
+      "subjects": "Subjects: High Energy Physics - Theory (hep-th) ; Statistical Mechanics (cond-mat.stat-mech); Mathematical Physics (math-ph); Quantum Physics (quant-ph)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34796",
+      "title": "Discotic columnar phase in a three-dimensional monomer-tetramer model of Heilmann and Lieb with side-to-side attraction",
+      "subjects": "Subjects: Mathematical Physics (math-ph) ; Soft Condensed Matter (cond-mat.soft); Statistical Mechanics (cond-mat.stat-mech); Probability (math.PR)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34883",
+      "title": "Transition Path Sampling for Rare Events in Non-Markovian Open Quantum Systems",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Statistical Mechanics (cond-mat.stat-mech); Chemical Physics (physics.chem-ph); Optics (physics.optics)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34909",
+      "title": "The thermodynamic budget of objectivity",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Statistical Mechanics (cond-mat.stat-mech); Instrumentation and Detectors (physics.ins-det)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；以计算、通用器件或模型为主，未核出本期优先的晶体/薄膜制备与独立目标物性。"
+    },
+    {
+      "id": "2611.34921",
+      "title": "Bound Entanglement with Negative Partial Transpose Exists",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Other Condensed Matter (cond-mat.other); Computational Complexity (cs.CC); Information Theory (cs.IT)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2611.34922",
+      "title": "Vacuum correlation measures as CFT partition functions",
+      "subjects": "Subjects: High Energy Physics - Theory (hep-th) ; Statistical Mechanics (cond-mat.stat-mech); Mathematical Physics (math-ph); Quantum Physics (quant-ph)",
+      "section": "cross",
+      "decision": "exclude",
+      "reason": "26日旧批次复核；11月26日同批复核；题目与可见摘要未核出本期需要的明确材料生长或实测物性证据；保留来源供核。"
+    },
+    {
+      "id": "2307.06839",
+      "title": "Quartet currents in a biased three-terminal diffusive Josephson junction",
+      "subjects": "Subjects: Superconductivity (cond-mat.supr-con) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2408.12533",
+      "title": "Tripartite entanglement dynamics following a quantum quench",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech) ; Strongly Correlated Electrons (cond-mat.str-el); High Energy Physics - Theory (hep-th); Quantum Physics (quant-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2503.14461",
+      "title": "Tomographic Electron Flow in Confined Geometries: Beyond the Dual-Relaxation-Time Approximation",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Quantum Gases (cond-mat.quant-gas); Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2508.06493",
+      "title": "Fate of an impurity strongly interacting with a thermal Bose gas",
+      "subjects": "Subjects: Quantum Gases (cond-mat.quant-gas) ; Atomic Physics (physics.atom-ph); Quantum Physics (quant-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2511.04222",
+      "title": "Predicted high-$T_{\\rm c}$ superconductivity above 130 K in metastable cubic MH$_4$ compounds at ambient pressure",
+      "subjects": "Subjects: Superconductivity (cond-mat.supr-con) ; Materials Science (cond-mat.mtrl-sci); Quantum Physics (quant-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2601.16029",
+      "title": "The flux of particles in a one-dimensional Fleming-Viot process",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2601.20763",
+      "title": "Multiscale Numerical Modelling of Ultrafast Laser-Matter Interactions: Maxwell Two Temperature Model Molecular Dynamics (M-TTM-MD)",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Computational Physics (physics.comp-ph); Optics (physics.optics)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2602.02256",
+      "title": "A van der Waals photon-ratchet for enhancing spin defect emission and quantum sensing",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Optics (physics.optics); Quantum Physics (quant-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2602.13763",
+      "title": "Coulomb Interaction and Density-Independent Exciton-Scattering Processes in Atomically Thin Semiconductors",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2602.15969",
+      "title": "Breaking of clustering and macroscopic coherence under the lens of asymmetry measures",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2602.21438",
+      "title": "Rotational Phonons Activated by Magnetism as a Key Ingredient of Cuprate Physics",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2603.23367",
+      "title": "AlphaDiffract: Automated Crystallographic Analysis of Powder X-ray Diffraction Data",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2603.24860",
+      "title": "Efficient all-electron Bethe-Salpeter implementation using crystal symmetries",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2604.05264",
+      "title": "Stability and superstructural ordering of alkali-triel-pnictide clathrates A$_8$T$_{27}$Pn$_{19}$",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2604.15380",
+      "title": "Exascale Multi-Task Graph Foundation Models for Imbalanced, Multi-Fidelity Atomistic Data",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Artificial Intelligence (cs.AI)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2604.16740",
+      "title": "Intrinsic grain-size gradients upon grain growth near a free surface",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2604.22371",
+      "title": "Covariant Onsager and Onsager-Machlup principles for active and inertial dynamics",
+      "subjects": "Subjects: Soft Condensed Matter (cond-mat.soft)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2604.24553",
+      "title": "Energetics of stochastic limit-cycle oscillators: when does coupling reduce dissipation?",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2604.24557",
+      "title": "Information-Theoretic Diagnostics of Collective Modes and Vortex Dynamics in Rotating Two-Dimensional Bose-Einstein Condensates",
+      "subjects": "Subjects: Quantum Gases (cond-mat.quant-gas) ; Quantum Physics (quant-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2605.02732",
+      "title": "Geometric Formulation of Power-Efficiency Bounds in Carnot-like Engines",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2605.07714",
+      "title": "Machine-Learning-Enhanced Mapping of Activity and Selectivity in CO$_2$ Hydrogenation across Metal-Alloy Surfaces",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Chemical Physics (physics.chem-ph); Computational Physics (physics.comp-ph); Data Analysis, Statistics and Probability (physics.data-an)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2605.12393",
+      "title": "Variational approach to droplet motion on uneven solid surfaces, including contact line dynamics and evaporation",
+      "subjects": "Subjects: Soft Condensed Matter (cond-mat.soft) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Statistical Mechanics (cond-mat.stat-mech); Dynamical Systems (math.DS); Fluid Dynamics (physics.flu-dyn)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2605.19960",
+      "title": "PEPSKit.jl: A Julia package for projected entangled-pair state simulations",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el) ; Computational Physics (physics.comp-ph); Quantum Physics (quant-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2605.20785",
+      "title": "Anisotropic Crystallization Kinetics and Interfacial Dynamics of Phase-Change Material Sb$_2$S$_3$",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2606.20168",
+      "title": "Norms, overlaps and Yangian descendants for the Haldane-Shastry spin chain",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech) ; Strongly Correlated Electrons (cond-mat.str-el); High Energy Physics - Theory (hep-th); Mathematical Physics (math-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2606.23628",
+      "title": "Two-dimensional stealthy hyperuniform polycrystalline disk packings",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Disordered Systems and Neural Networks (cond-mat.dis-nn); Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2607.07660",
+      "title": "Probing spin dynamics in MnSi under pressure by energy-integrated time-of-flight small-angle neutron scattering",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "replacement",
+      "decision": "pending",
+      "reason": "26日旧批次复核；11月26日同批复核；MnSi 压力自旋动态实验；替换稿，未全量对比修订，暂不计新。"
+    },
+    {
+      "id": "2607.11395",
+      "title": "A method for measuring the dispersion of elastic waves in disordered computer-solids",
+      "subjects": "Subjects: Soft Condensed Matter (cond-mat.soft)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2607.12388",
+      "title": "Magnetic Contributions to Phase Stability in the Co-Ni Binary: A First-Principles CALPHAD Study",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2607.17717",
+      "title": "Emergent odd response in active chiral films",
+      "subjects": "Subjects: Soft Condensed Matter (cond-mat.soft) ; Fluid Dynamics (physics.flu-dyn)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2607.19265",
+      "title": "Symmetry-protected cubic-touching topological surface bands with tunable singularities",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2607.24671",
+      "title": "Skew scattering induced contribution to orbital Hall response",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2607.26667",
+      "title": "Computational Study of Water Adsorption and Dissociative Mechanisms Impacting g-C3N4's Optical and Electronic Properties",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2608.17424",
+      "title": "Many-Anyon Braiding in Non-Abelian Fractional Quantum Hall Effect with Hybrid Monte Carlo Simulation",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2608.19031",
+      "title": "The role of weak interfaces in the tensile deformation and fracture of particle-filled polymers studied by phase-field model",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Computational Physics (physics.comp-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2608.20166",
+      "title": "Photogalvanic transport of nonreciprocal Cooper-pair fluctuations",
+      "subjects": "Subjects: Superconductivity (cond-mat.supr-con)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2608.20902",
+      "title": "Systematic and accurate anharmonic formation free energies of metastable defects via a constrained Bayesian Adaptive Biasing Force framework",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2608.30790",
+      "title": "Excited-state structure and photoluminescence of the M-center in Si",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2609.06411",
+      "title": "Electron Spin Pumping by Thermal Radiation",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2609.16668",
+      "title": "1/f frequency noise in mechanical resonators scales inversely with volume, not with quality factor",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Quantum Physics (quant-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2610.11733",
+      "title": "A General Algorithm for Minimal Uncoupled Stress--Strain Calculations of Elastic Constants",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Other Condensed Matter (cond-mat.other)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2610.15945",
+      "title": "Probing the wave-vector gap in nanoscale magnonics",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2610.19793",
+      "title": "Orientation-Dependent Universality of Spin-Conductance Fluctuations in d-Wave Altermagnets",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2610.27428",
+      "title": "In Situ Thermal Preparation by CO2-Laser and Chemical Characterization of Oxide Substrates Across Multiple Crystallographic Orientations",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2610.40651",
+      "title": "Renormalization for Robust Memory without Synchronization",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech) ; Soft Condensed Matter (cond-mat.soft); Quantum Physics (quant-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2611.04845",
+      "title": "Hidden Triakontadipole Order in the Triangular-Lattice Magnet CeMgAl$_{11}$O$_{19}$",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2611.07933",
+      "title": "Non-Perturbative Resolution of Luttinger's Theorem Violations in Strongly Correlated Systems",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2611.10177",
+      "title": "Optimizing one-dimensional lithographically defined nanowires in semiconducting heterostructures",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2611.14501",
+      "title": "Mutual Linearity in Nonlinear Population Dynamics",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech) ; Biological Physics (physics.bio-ph); Populations and Evolution (q-bio.PE)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2611.15152",
+      "title": "Kitaev Exchange and Altermagnetism in the Double Perovskite Sr$_2$CoTeO$_6$: An Ab Initio Study",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2611.15693",
+      "title": "$^{55}$Mn-NMR/NQR study on the kagome metal Sc$_3$Mn$_3$Al$_7$Si$_5$: Re-examining the possibility of spin-singlet paired state",
+      "subjects": "Subjects: Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "replacement",
+      "decision": "pending",
+      "reason": "26日旧批次复核；11月26日同批复核；kagome Sc-Mn 铝硅化物 NMR，今日替换，待确认修订实质。"
+    },
+    {
+      "id": "2611.26714",
+      "title": "Time Interfaces Enable Free-Space Excitation of Frozen Electromagnetic Waves and Topological Edge States in Graphene",
+      "subjects": "Subjects: Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Optics (physics.optics)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2611.29814",
+      "title": "Inferring Experimental Objectives in Microscopy Experiments from Decision Traces",
+      "subjects": "Subjects: Materials Science (cond-mat.mtrl-sci) ; Machine Learning (cs.LG)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2611.31360",
+      "title": "Morphogenic necking of surfaces",
+      "subjects": "Subjects: Soft Condensed Matter (cond-mat.soft) ; Mathematical Physics (math-ph); Biological Physics (physics.bio-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2611.31609",
+      "title": "From Growth Inhibition to Fluctuations: Testing an Ising Model of Bacterial Responses to Antibiotics",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech) ; Soft Condensed Matter (cond-mat.soft)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2611.32743",
+      "title": "Lattice models of chiral random motion: A short review",
+      "subjects": "Subjects: Statistical Mechanics (cond-mat.stat-mech) ; Biological Physics (physics.bio-ph); Quantitative Methods (q-bio.QM)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2611.32832",
+      "title": "Snap-Through Symmetry Breaking in Multicellular Aggregates",
+      "subjects": "Subjects: Soft Condensed Matter (cond-mat.soft) ; Biological Physics (physics.bio-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2307.12247",
+      "title": "Reflected entropy and Markov gap in Lifshitz theories",
+      "subjects": "Subjects: High Energy Physics - Theory (hep-th) ; Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2509.00593",
+      "title": "Genuine multientropy, dihedral invariants and Lifshitz theory",
+      "subjects": "Subjects: High Energy Physics - Theory (hep-th) ; Strongly Correlated Electrons (cond-mat.str-el); Quantum Physics (quant-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2509.10603",
+      "title": "The Classification of 3+1d Symmetry Enriched Topological Order",
+      "subjects": "Subjects: Mathematical Physics (math-ph) ; Strongly Correlated Electrons (cond-mat.str-el); High Energy Physics - Theory (hep-th); Category Theory (math.CT); Quantum Algebra (math.QA)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2510.05072",
+      "title": "The role of entropy production and thermodynamic uncertainty relations in the asymmetric thermalization of open quantum systems",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2602.00406",
+      "title": "Ultrasensitive, universal single-ion nanodetector",
+      "subjects": "Subjects: Applied Physics (physics.app-ph) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2602.09031",
+      "title": "A complete phase-field fracture model for brittle materials subjected to thermal shocks",
+      "subjects": "Subjects: Computational Physics (physics.comp-ph) ; Materials Science (cond-mat.mtrl-sci)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2602.09665",
+      "title": "Tunable many-body burst in isolated quantum systems",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2604.11635",
+      "title": "Robust quantum metrology using disordered probes",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Disordered Systems and Neural Networks (cond-mat.dis-nn); Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2604.12316",
+      "title": "The Quantum Kicked Rotor: A Paradigm of Quantum Chaos. Foundational aspects and new perspectives",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Statistical Mechanics (cond-mat.stat-mech); Chaotic Dynamics (nlin.CD)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2605.05111",
+      "title": "Time-Dependent Classical and Quantum Integrability in Sigma Models: From the $λ$-Model to the Perturbed $SU(2)_1$ WZW Model",
+      "subjects": "Subjects: Mathematical Physics (math-ph) ; Strongly Correlated Electrons (cond-mat.str-el); High Energy Physics - Theory (hep-th)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2605.09709",
+      "title": "Quantum rotation sensing from superintegrability",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Quantum Gases (cond-mat.quant-gas)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2606.20145",
+      "title": "Volatility Forecasts with Market Trends",
+      "subjects": "Subjects: Statistical Finance (q-fin.ST) ; Statistical Mechanics (cond-mat.stat-mech); Data Analysis, Statistics and Probability (physics.data-an); Mathematical Finance (q-fin.MF); Risk Management (q-fin.RM)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2607.14417",
+      "title": "Dynamics of confined acoustic phonon modes in nanocrystalline silicon membranes",
+      "subjects": "Subjects: Optics (physics.optics) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2607.20662",
+      "title": "Scalable Low-Cost Laboratory Automation: A Digital Twin-Integrated Robotic Platform for Autonomous Liquid Handling (RAINBOT)",
+      "subjects": "Subjects: Robotics (cs.RO) ; Materials Science (cond-mat.mtrl-sci)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2608.09705",
+      "title": "Dynamical Complexity of Projected Ensembles: A Geometric Quantum State Approach",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Statistical Mechanics (cond-mat.stat-mech); Chaotic Dynamics (nlin.CD)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2608.19325",
+      "title": "Statistical Mechanics of Non-Abelian Learnability Transitions",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Statistical Mechanics (cond-mat.stat-mech); Strongly Correlated Electrons (cond-mat.str-el)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2608.19619",
+      "title": "Moore--Read construction and explicit monodromies of Laughlin states on Riemann surfaces",
+      "subjects": "Subjects: Mathematical Physics (math-ph) ; Strongly Correlated Electrons (cond-mat.str-el); High Energy Physics - Theory (hep-th)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2609.22715",
+      "title": "Discrete-time Kuramoto model with phase lag: Linear stability analysis and onset of synchronization",
+      "subjects": "Subjects: Adaptation and Self-Organizing Systems (nlin.AO) ; Statistical Mechanics (cond-mat.stat-mech)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2609.24327",
+      "title": "Quantized response of amplification in non-Hermitian photonic time quasicrystals",
+      "subjects": "Subjects: Optics (physics.optics) ; Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2610.00636",
+      "title": "CompMat-Bench: Benchmarking AI Agents for Computational Materials Science",
+      "subjects": "Subjects: Artificial Intelligence (cs.AI) ; Materials Science (cond-mat.mtrl-sci); Machine Learning (cs.LG)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2610.03864",
+      "title": "Realizing Braided Fusion 2-Categories as (3+1)D Mixed-State Topological Orders",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Strongly Correlated Electrons (cond-mat.str-el); High Energy Physics - Theory (hep-th); Mathematical Physics (math-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2610.40299",
+      "title": "Bulk gap stability and spectral flow for fermions with weak long-range interactions",
+      "subjects": "Subjects: Mathematical Physics (math-ph) ; Other Condensed Matter (cond-mat.other); Quantum Physics (quant-ph)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2611.16015",
+      "title": "The importance of shear strain in narrow Si/SiGe quantum wells",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    },
+    {
+      "id": "2611.18888",
+      "title": "Gate-tunable spin splitting for Andreev spin qubits in Ge quantum well heterostructures",
+      "subjects": "Subjects: Quantum Physics (quant-ph) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "section": "replacement",
+      "decision": "not-reselected",
+      "reason": "26日旧批次复核；11月26日同批复核；替换稿已读当日题名摘要，未证实足以独立收录的实质增量。"
+    }
+  ],
+  "arxivDateApi": [
+    {
+      "name": "初投日期 UTC 27",
+      "http": "200",
+      "entryCount": 81,
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ]
+    },
+    {
+      "name": "初投日期 UTC 28",
+      "http": "200",
+      "entryCount": 0,
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ]
+    },
+    {
+      "name": "初投日期 UTC 29",
+      "http": "200",
+      "entryCount": 0,
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ]
+    },
+    {
+      "name": "初投日期 UTC 30",
+      "http": "200",
+      "entryCount": 0,
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ]
+    }
+  ],
+  "api27Screening": [
+    {
+      "id": "2611.37075",
+      "title": "Single-Cone Chiral Ising Universality from Quantum Monte Carlo on the Sphere",
+      "submitted": "2026-11-27T08:35:46Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37817",
+      "title": "Gate-tunable weak localization and magnetoconductance in La-doped SrSnO3 thin-film devices",
+      "submitted": "2026-11-27T17:44:31Z",
+      "decision": "include",
+      "reason": "API与单篇v1、公开PDF均核实；30日发现，官方公告批次仍滞后。"
+    },
+    {
+      "id": "2611.37763",
+      "title": "Thermodynamic inference from excursions into hidden states: theory and quantum-dot experiment",
+      "submitted": "2026-11-27T17:06:28Z",
+      "decision": "exclude",
+      "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+    },
+    {
+      "id": "2611.37747",
+      "title": "Stationary superfluid wakes above the critical velocity",
+      "submitted": "2026-11-27T16:54:46Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37449",
+      "title": "Interplay of Electronic Correlations and Magnetism in Two-Dimensional Lanthanides",
+      "submitted": "2026-11-27T13:36:36Z",
+      "decision": "pending",
+      "reason": "二维镧系关联与磁性，理论主题候补，未确认真实制备样品。"
+    },
+    {
+      "id": "2611.37401",
+      "title": "Boundaryless non-Hermitian skin effect and exceptional points in the Baxter--Fendley $Z_N$ spin chain",
+      "submitted": "2026-11-27T13:02:58Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.36794",
+      "title": "Size asymmetry and dynamic cluster persistence in quasi-two-dimensional colloids with competitive interactions",
+      "submitted": "2026-11-27T02:01:26Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37494",
+      "title": "Roton-Based Unified Origin of Low-Temperature Anomalies in SrTiO$_3$",
+      "submitted": "2026-11-27T14:08:15Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37325",
+      "title": "Two-Cooper-pair Josephson junction from Cooper-pair splitting",
+      "submitted": "2026-11-27T12:00:27Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.36877",
+      "title": "Boundary-controlled algebraic vorticity order in Shakti artificial spin ice",
+      "submitted": "2026-11-27T04:20:07Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37294",
+      "title": "Non-adiabatic electron-ion dynamics in anharmonic Moire structures",
+      "submitted": "2026-11-27T11:29:22Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37172",
+      "title": "Exponentially many protected zero modes and spectral universality in Floquet many-body systems",
+      "submitted": "2026-11-27T10:06:57Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.36999",
+      "title": "The qRIXS instrument at the Linac Coherent Light Source",
+      "submitted": "2026-11-27T07:01:55Z",
+      "decision": "pending",
+      "reason": "qRIXS仪器工作，技术背景可参考，未纳入材料论文。"
+    },
+    {
+      "id": "2611.36903",
+      "title": "Stationary fluxon properties in the Josephson junction ladder and their compact - non-compact transitions",
+      "submitted": "2026-11-27T05:03:22Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.36819",
+      "title": "Gapless Cornwall--Jackiw--Tomboulis description of a weakly interacting one-dimensional Bose gas",
+      "submitted": "2026-11-27T02:44:38Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37279",
+      "title": "Collective Criticality through Adaptive Investor-Market Feedback",
+      "submitted": "2026-11-27T11:16:54Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37934",
+      "title": "A Quantum Duality for Grokking Transformers",
+      "submitted": "2026-11-27T18:56:43Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37785",
+      "title": "Fractionalized chiral edge dynamics from initial product states",
+      "submitted": "2026-11-27T17:20:15Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37628",
+      "title": "Extinction spectroscopy of a single colloidal perovskite quantum dot coupled to a tunable microcavity",
+      "submitted": "2026-11-27T15:42:12Z",
+      "decision": "pending",
+      "reason": "单胶体钙钛矿量子点光谱，偏微腔耦合，待核材料增量。"
+    },
+    {
+      "id": "2611.37606",
+      "title": "Transport coefficients from equilibrium thermodynamics: a unified formulation tested on the Lennard-Jones fluid",
+      "submitted": "2026-11-27T15:27:56Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37503",
+      "title": "Local conditional information in anomalous diffusion beyond second-order statistics: A masked generative measurement",
+      "submitted": "2026-11-27T14:13:07Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37047",
+      "title": "Nonlinear Antimagnonics",
+      "submitted": "2026-11-27T08:09:08Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37212",
+      "title": "The effect of the microgel internal structure on its adsorbing abilities: the DPD simulation study",
+      "submitted": "2026-11-27T10:30:39Z",
+      "decision": "exclude",
+      "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+    },
+    {
+      "id": "2611.37086",
+      "title": "Lattice softening and bandgap evolution in transition-metal-doped ferroelectric AlN: a systematic DFT study",
+      "submitted": "2026-11-27T08:45:04Z",
+      "decision": "pending",
+      "reason": "AlN掺杂DFT计算，待独立实际结构样品。"
+    },
+    {
+      "id": "2611.37958",
+      "title": "Mixed-valence fractional Chern insulators and fractionalized Fermi liquid in a topologically trivial band",
+      "submitted": "2026-11-27T18:59:59Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37862",
+      "title": "Modular linear-optics collision model for quantum readout",
+      "submitted": "2026-11-27T18:20:53Z",
+      "decision": "exclude",
+      "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+    },
+    {
+      "id": "2611.37739",
+      "title": "Electrostatics of homogeneous anisotropic dielectrics: Green's function, metric-adapted multipoles, and consequences for buried charges, surface probes and inclusions",
+      "submitted": "2026-11-27T16:51:14Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37677",
+      "title": "Magneto-optical spectroscopy of (In)GaSb/AlGaSb quantum dots",
+      "submitted": "2026-11-27T16:10:42Z",
+      "decision": "include",
+      "reason": "API与单篇v1、公开PDF均核实；30日发现，官方公告批次仍滞后。"
+    },
+    {
+      "id": "2611.37630",
+      "title": "GeoSaddle: Geometry-Guided Saddle Networks for Periodic Ion Migration",
+      "submitted": "2026-11-27T15:43:25Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37531",
+      "title": "Reversing the Chern Number with Quasiperiodic Disorder",
+      "submitted": "2026-11-27T14:31:38Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37518",
+      "title": "Cyclotomic Resonances and Generic Non-D-finiteness of the Three-Dimensional Ising Model",
+      "submitted": "2026-11-27T14:24:34Z",
+      "decision": "exclude",
+      "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+    },
+    {
+      "id": "2611.37314",
+      "title": "Longer disordered rings conduct better",
+      "submitted": "2026-11-27T11:44:36Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37310",
+      "title": "Thermocontrolled drug uptake and release by a microgel via mesoscale simulations",
+      "submitted": "2026-11-27T11:42:18Z",
+      "decision": "exclude",
+      "reason": "生物、医学或非本简报量子材料。"
+    },
+    {
+      "id": "2611.37222",
+      "title": "Non-Optimality of Fermionic Gaussian Entanglement of Formation",
+      "submitted": "2026-11-27T10:39:37Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37135",
+      "title": "Scrambling Mpemba Effect",
+      "submitted": "2026-11-27T09:26:07Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37684",
+      "title": "Uncovering the Electronic and Structural Origins of Oxygen-Vacancy Formation Energies through Data-Driven Learning",
+      "submitted": "2026-11-27T16:15:16Z",
+      "decision": "exclude",
+      "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+    },
+    {
+      "id": "2611.37672",
+      "title": "Tracking exciton diffusion across distance and time in rubrene microcrystals",
+      "submitted": "2026-11-27T16:08:02Z",
+      "decision": "pending",
+      "reason": "rubrene微晶激子扩散，真实材料物性候补；待核晶体制备和独立物性。"
+    },
+    {
+      "id": "2611.37575",
+      "title": "Algebraic Framework and Optimal Thresholds for Topological Codes in Spacetime",
+      "submitted": "2026-11-27T15:00:23Z",
+      "decision": "exclude",
+      "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+    },
+    {
+      "id": "2611.37537",
+      "title": "Nonlinear translational-gauge dynamics of acoustic Goldstone modes in crystals",
+      "submitted": "2026-11-27T14:37:17Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37516",
+      "title": "Nonlinear Breathing and Caustic Collapse in Quenched Long-Range Interacting Gases",
+      "submitted": "2026-11-27T14:22:10Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37504",
+      "title": "Porous Silicon Microcavities Coupling Resonant Raman Enhancement with Light-Driven Biomolecular Redox Control",
+      "submitted": "2026-11-27T14:13:45Z",
+      "decision": "exclude",
+      "reason": "生物、医学或非本简报量子材料。"
+    },
+    {
+      "id": "2611.37488",
+      "title": "Edge resonances and random-matrix saturation of global-symmetry violation in a chaotic many-body system",
+      "submitted": "2026-11-27T14:02:52Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37004",
+      "title": "Does the surface-tension anomaly of supercooled water reach the oil-water interface?",
+      "submitted": "2026-11-27T07:09:28Z",
+      "decision": "exclude",
+      "reason": "主要为能源工程、应用器件或化学；未核到优先的独立量子物性证据。"
+    },
+    {
+      "id": "2611.36964",
+      "title": "Thermally Reentrant Charge-2e Coherence in a Charge-4e Superconductor",
+      "submitted": "2026-11-27T06:27:56Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.36938",
+      "title": "Enhanced broadband yellow emission from charge-transfer states in a TADF organic ionic pair",
+      "submitted": "2026-11-27T05:53:49Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.36838",
+      "title": "Spin-triplet superconductivity induced by Zeeman fields",
+      "submitted": "2026-11-27T03:18:18Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.36837",
+      "title": "NEP-EM26: A Neuroevolution Potential for Accurate and Efficient Detonation Velocity Prediction in CHNO Energetic Materials",
+      "submitted": "2026-11-27T03:17:38Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37433",
+      "title": "Data-driven assessment of spectral modes in restricted Boltzmann machines for magnetization reconstruction",
+      "submitted": "2026-11-27T13:20:41Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37430",
+      "title": "Shielded order",
+      "submitted": "2026-11-27T13:19:29Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37417",
+      "title": "Spectral and directional super-Planckian thermal emission of subwavelength dielectric surface discs",
+      "submitted": "2026-11-27T13:14:25Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37364",
+      "title": "Optical Hall valve and light-induced Berry curvature dipole in monolayer Ising metals",
+      "submitted": "2026-11-27T12:39:59Z",
+      "decision": "pending",
+      "reason": "单层Ising金属Berry曲率相关的理论/光学候补，待核实验。"
+    },
+    {
+      "id": "2611.37872",
+      "title": "Fimbriation alters bacterial colony morphogenesis in polymeric environments",
+      "submitted": "2026-11-27T18:25:31Z",
+      "decision": "exclude",
+      "reason": "生物、医学或非本简报量子材料。"
+    },
+    {
+      "id": "2611.37776",
+      "title": "Na/Vacancy Ordering and Its Interplay with Phase Stability, Redox Chemistry, and Local Structure in Na$_x$V$_2$(PO$_4$)$_3$",
+      "submitted": "2026-11-27T17:15:29Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37715",
+      "title": "Casimir effect of symmetrically gapped chiral fermions",
+      "submitted": "2026-11-27T16:35:31Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.36801",
+      "title": "Monte Carlo Analysis of Topological Unfolding Pathways in Complex Knotted Proteins",
+      "submitted": "2026-11-27T02:16:45Z",
+      "decision": "exclude",
+      "reason": "生物、医学或非本简报量子材料。"
+    },
+    {
+      "id": "2611.36781",
+      "title": "Topologically compensated polar skyrmions in twisted oxide membranes",
+      "submitted": "2026-11-27T01:39:51Z",
+      "decision": "include",
+      "reason": "API与单篇v1、公开PDF均核实；30日发现，官方公告批次仍滞后。"
+    },
+    {
+      "id": "2611.37196",
+      "title": "Multiplicative noise without the interpretation dilemma: spatially correlated diffusion and diffusion in viscosity landscapes",
+      "submitted": "2026-11-27T10:21:25Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.36816",
+      "title": "Quantum impurity solver for DFT+DMFT: real-frequency spectral function of Fe-heme on a trapped-ion quantum processor",
+      "submitted": "2026-11-27T02:41:04Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.36995",
+      "title": "Statistical mechanics of episodic memory in LLMs",
+      "submitted": "2026-11-27T06:57:08Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37895",
+      "title": "What a chaotic Floquet system remembers: Universal Krylov spread and an endpoint transition",
+      "submitted": "2026-11-27T18:43:55Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37847",
+      "title": "Interpreting Latent Electrostatics in Charge-Aware Machine Learning Potentials for Battery Electrolytes",
+      "submitted": "2026-11-27T18:09:07Z",
+      "decision": "exclude",
+      "reason": "主要为能源工程、应用器件或化学；未核到优先的独立量子物性证据。"
+    },
+    {
+      "id": "2611.37820",
+      "title": "Efficient recursive vertex-contraction algorithm for the evaluation of Matsubara sums in finite-temperature many-body perturbation theory",
+      "submitted": "2026-11-27T17:46:54Z",
+      "decision": "exclude",
+      "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+    },
+    {
+      "id": "2611.37791",
+      "title": "Frequency-Controlled Penetration and Scattering of Driven Particles at Obstacle Lattices",
+      "submitted": "2026-11-27T17:23:04Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37788",
+      "title": "Chern Insulators as Fixed Points of Entanglement Renormalization",
+      "submitted": "2026-11-27T17:22:01Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37665",
+      "title": "Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming",
+      "submitted": "2026-11-27T16:03:06Z",
+      "decision": "exclude",
+      "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+    },
+    {
+      "id": "2611.37482",
+      "title": "Network Formation in Dairy Gels Revealed with Time-Resolved Very Small-Angle Neutron Scattering",
+      "submitted": "2026-11-27T14:00:58Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37456",
+      "title": "Shape Asymmetry Turns Curved Flows and Orienting Fields into Versatile Tools for Microswimmer Sorting, Trapping, and Phase Control",
+      "submitted": "2026-11-27T13:41:24Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37330",
+      "title": "Noncommutative Skin Effect from Commuting Coordinates",
+      "submitted": "2026-11-27T12:09:17Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37326",
+      "title": "Combined two-temperature model molecular dynamics simulations of Al-Cu alloys",
+      "submitted": "2026-11-27T12:01:51Z",
+      "decision": "exclude",
+      "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+    },
+    {
+      "id": "2611.36741",
+      "title": "Symmetric and Hall-type transverse harmonics in strained honeycomb lattices: adiabatic and nonperturbative corrections to Berry-curvature semiclassics",
+      "submitted": "2026-11-27T00:18:51Z",
+      "decision": "exclude",
+      "reason": "更正或非独立研究条目。"
+    },
+    {
+      "id": "2611.37904",
+      "title": "Mutual information in fluctuating hydrodynamics: Role of nonequilibrium long-range correlations",
+      "submitted": "2026-11-27T18:46:49Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37833",
+      "title": "Observing Bosonic Enhancement and Suppression of Forward Light-Atom Scattering",
+      "submitted": "2026-11-27T17:55:20Z",
+      "decision": "exclude",
+      "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+    },
+    {
+      "id": "2611.37809",
+      "title": "Gross--Pitaevskii--Poisson condensates from anti-de Sitter holography",
+      "submitted": "2026-11-27T17:40:12Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37228",
+      "title": "Local and global susceptibility equality out of equilibrium for entropic and kinetic perturbations",
+      "submitted": "2026-11-27T10:44:46Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37050",
+      "title": "Plasmon enhancement and magnetic-field suppression of radio-frequency refectometry signal from electrons on liquid helium",
+      "submitted": "2026-11-27T08:10:38Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.37011",
+      "title": "Magnetic-Field-Induced Contraction in Sintered CrSb0.5Te0.5",
+      "submitted": "2026-11-27T07:14:29Z",
+      "decision": "include",
+      "reason": "API与单篇v1、公开PDF均核实；30日发现，官方公告批次仍滞后。"
+    },
+    {
+      "id": "2611.36958",
+      "title": "Machine-learned electron densities for self-consistent field calculations in plane-wave Kohn-Sham density functional theory",
+      "submitted": "2026-11-27T06:23:38Z",
+      "decision": "exclude",
+      "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+    },
+    {
+      "id": "2611.36901",
+      "title": "KTaO$_3$-based Double Quantum Dots in the single-electron limit",
+      "submitted": "2026-11-27T05:02:44Z",
+      "decision": "include",
+      "reason": "API与单篇v1、公开PDF均核实；30日发现，官方公告批次仍滞后。"
+    },
+    {
+      "id": "2611.36887",
+      "title": "Decoupling Bias Position and Timing in Metadynamics",
+      "submitted": "2026-11-27T04:38:23Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    },
+    {
+      "id": "2611.36818",
+      "title": "Ultraviolet regularization of singular switching optima in an Ising--Kuramoto model",
+      "submitted": "2026-11-27T02:42:19Z",
+      "decision": "exclude",
+      "reason": "理论/数值/通用器件为主，无本期优先的实际材料制备和直接物性验证。"
+    },
+    {
+      "id": "2611.37069",
+      "title": "Carrollian Flat Bands: Quantum Geometry and a Hierarchy of Immobility",
+      "submitted": "2026-11-27T08:30:25Z",
+      "decision": "exclude",
+      "reason": "题名或可见摘要不充分支持本期核心材料与实测物性，或研究对象弱相关；未纳入。"
+    }
+  ],
+  "arxivIdAtom": [
+    {
+      "id": "http://arxiv.org/abs/2611.37817v1",
+      "published": "2026-11-27T17:44:31Z",
+      "updated": "2026-11-27T17:44:31Z",
+      "title": "Gate-tunable weak localization and magnetoconductance in La-doped SrSnO3 thin-film devices"
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.33869v1",
+      "published": "2026-11-25T06:50:42Z",
+      "updated": "2026-11-25T06:50:42Z",
+      "title": "Structural Anisotropy in Bi$_2$Se$_3$/$λ$-(BETS)$_2$GaCl$_4$ Topological Insulator/Superconductor Bilayer"
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.37677v1",
+      "published": "2026-11-27T16:10:42Z",
+      "updated": "2026-11-27T16:10:42Z",
+      "title": "Magneto-optical spectroscopy of (In)GaSb/AlGaSb quantum dots"
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.36781v1",
+      "published": "2026-11-27T01:39:51Z",
+      "updated": "2026-11-27T01:39:51Z",
+      "title": "Topologically compensated polar skyrmions in twisted oxide membranes"
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.33717v1",
+      "published": "2026-11-25T03:28:27Z",
+      "updated": "2026-11-25T03:28:27Z",
+      "title": "Crystal-Symmetry-Dependent Field-Free Superconducting Diode Effect in CoPt/Nb Heterostructures"
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.37011v1",
+      "published": "2026-11-27T07:14:29Z",
+      "updated": "2026-11-27T07:14:29Z",
+      "title": "Magnetic-Field-Induced Contraction in Sintered CrSb0.5Te0.5"
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.36901v1",
+      "published": "2026-11-27T05:02:44Z",
+      "updated": "2026-11-27T05:02:44Z",
+      "title": "KTaO$_3$-based Double Quantum Dots in the single-electron limit"
+    }
+  ],
+  "crossrefIdChecks": [
+    [
+      "by-id",
+      "https://export.arxiv.org/api/query?id_list=2611.33717,2611.33869,2611.37011,2611.37817,2611.36781,2611.37677,2611.36901",
+      "200",
+      19556
+    ],
+    [
+      "by-id-alt",
+      "https://arxiv.org/api/query?id_list=2611.33717,2611.33869,2611.37011,2611.37817,2611.36781,2611.37677,2611.36901",
+      "200",
+      19556
+    ],
+    [
+      "2611.33717",
+      "https://api.crossref.org/works/10.48550/arXiv.2611.33717",
+      "404",
+      19
+    ],
+    [
+      "2611.33869",
+      "https://api.crossref.org/works/10.48550/arXiv.2611.33869",
+      "404",
+      19
+    ],
+    [
+      "2611.37011",
+      "https://api.crossref.org/works/10.48550/arXiv.2611.37011",
+      "404",
+      19
+    ],
+    [
+      "2611.37817",
+      "https://api.crossref.org/works/10.48550/arXiv.2611.37817",
+      "429",
+      0
+    ],
+    [
+      "2611.36781",
+      "https://api.crossref.org/works/10.48550/arXiv.2611.36781",
+      "429",
+      0
+    ],
+    [
+      "2611.37677",
+      "https://api.crossref.org/works/10.48550/arXiv.2611.37677",
+      "404",
+      19
+    ],
+    [
+      "2611.36901",
+      "https://api.crossref.org/works/10.48550/arXiv.2611.36901",
+      "404",
+      19
+    ],
+    [
+      "day28",
+      "https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.%2A+AND+submittedDate%3A%5B202611280000+TO+202611282359%5D&max_results=500",
+      "200",
+      807
+    ],
+    [
+      "day29",
+      "https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.%2A+AND+submittedDate%3A%5B202611290000+TO+202611292359%5D&max_results=500",
+      "200",
+      807
+    ],
+    [
+      "day30",
+      "https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.%2A+AND+submittedDate%3A%5B202611300000+TO+202611302359%5D&max_results=500",
+      "200",
+      807
+    ]
+  ],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 5,
+    "selectedAccessibleFullTexts": 5,
+    "fullReads": 5,
+    "publisherFullReads": 0,
+    "earlyManuscriptReads": 0,
+    "siOnly": 0,
+    "abstractOnly": 2,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "Thickness and Annealing Temperature Dependence of Imprint in HZO Ferroelectric Thin Films",
+        "reason": "仅摘要：Crossref公开摘要，HTML/PDF返回403，SI未取得；机构会话未建立。"
+      },
+      {
+        "title": "High Thermoelectric Performance of Triple Half-Heusler Composition ZnV2Co3Sb3",
+        "reason": "仅摘要：Crossref公开摘要，ACS HTML/PDF 403，SI及公开稿待取得。"
+      }
+    ]
+  },
+  "fullTextAttempts": [
+    [
+      "ybco",
+      "https://www.nature.com/articles/s42005-026-02942-8",
+      [
+        "200"
+      ],
+      253340
+    ],
+    [
+      "tas2",
+      "https://www.nature.com/articles/s41699-026-00750-w",
+      [
+        "200"
+      ],
+      229033
+    ],
+    [
+      "hzo",
+      "https://api.crossref.org/works/10.1021/acsami.6c19303",
+      [
+        "200"
+      ],
+      19123
+    ],
+    [
+      "heusler",
+      "https://api.crossref.org/works/10.1021/acsami.6c18373",
+      [
+        "429",
+        "200"
+      ],
+      28251
+    ],
+    [
+      "polar",
+      "https://api.crossref.org/works/10.1021/jacs.6c16599",
+      [
+        "200"
+      ],
+      32879
+    ],
+    [
+      "rare",
+      "https://api.crossref.org/works/10.1103/wftw-8nz7",
+      [
+        "200"
+      ],
+      13974
+    ],
+    [
+      "spin",
+      "https://api.crossref.org/works/10.1103/tpm2-778n",
+      [
+        "200"
+      ],
+      19835
+    ],
+    [
+      "ligand",
+      "https://api.crossref.org/works/10.1021/jacs.6c14903",
+      [
+        "200"
+      ],
+      21467
+    ],
+    [
+      "aps-mn",
+      "https://api.crossref.org/works/10.1103/gtbr-9q7s",
+      [
+        "200"
+      ],
+      10177
+    ],
+    {
+      "source": "ybco-pdf/SI",
+      "access": "200，公开PDF读取"
+    },
+    {
+      "source": "tas2-pdf/SI",
+      "access": "200，理论候补"
+    },
+    {
+      "source": "arXiv 7项v1",
+      "access": "官方abs及PDF有效"
+    },
+    {
+      "source": "ACS HZO/THH HTML/PDF",
+      "access": "403"
+    },
+    {
+      "source": "ACS Figshare检索",
+      "access": "403"
+    },
+    {
+      "source": "ACS 题名arXiv查询",
+      "access": "200空结果"
+    }
+  ],
+  "limits": [
+    "本轮逐轨扫描41个期刊ISSN的Crossref在线日期25–30日，并逐查APS全系列最近期/接受稿、Nature Portfolio、AAAS、Wiley、ACS、JCG等公开入口；ACS/AAAS/Wiley及部分Crossref请求403/429或网络异常均保留。搜索结果在审计按实际日期筛分；覆盖未完全核实，不能把空结果当作无文。",
+    "arXiv官方cond-mat/new三路直接均显示26日86新投、40交叉、81替换共207条，逐题逐摘要比对历史；30日加nocache、www及子分区仍旧，export镜像甚至25日。感恩节及周末公告安排见官方日历；28/29日报为30日回补，并非当日实时抓取。",
+    "arXiv日期API查27日UTC返回81条（与26日官网批次ID无交集），28–30日UTC初投查询200空且复试为空；7个本轮选入ID的Atom复读200，独立abs/PDF可取，直接Crossref arXiv DOI结果404或429。30日公告总目录未更新，不能宣称已完全核查新投与交叉数。API候选逐题摘要审计见JSON。",
+    "未确认浙大有效机构访问；28日Nature在刊PDF与SI已读；29日两篇公开预印本回补；30日五篇公开PDF已读，两篇ACS在线摘要可取但HTML/PDF/SI受限，公开稿搜索未获。机构PDF无上传。"
+  ]
+}

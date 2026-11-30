@@ -1,0 +1,217 @@
+{
+  "date": "2026-11-29",
+  "issue": "096",
+  "headline": "2篇，2个板块；正式期刊0篇，独立arXiv2篇；入选可访问全文2、实际正文精读2、仅摘要0。未验证机构会话。 两篇均为11月26日的回溯补读。",
+  "hotspot": "周日补读两篇高相关26日预印本：晶体磁镜对称性选择CoPt/Nb零场二极管，以及有机超导体上的Bi₂Se₃沉积方向效应。",
+  "searchWindow": "北京时间2026-11-29自然日范围；2026-11-30 15:07进行回补核验。当天优先媒体无已核实的高相关实证新增，回溯11月26–28日，纳入26日公告、此前未收录且现取得正文的两篇。",
+  "accessSummary": "2篇，2个板块；正式期刊0篇，独立arXiv2篇；入选可访问全文2、实际正文精读2、仅摘要0。未验证机构会话。 两篇均为11月26日的回溯补读。",
+  "papers": [
+    {
+      "id": "2611.33717",
+      "title": "Crystal-Symmetry-Dependent Field-Free Superconducting Diode Effect in CoPt/Nb Heterostructures",
+      "titleZh": "CoPt/Nb 异质结构中依赖晶体对称性的零外场超导二极管效应",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.33717v1",
+      "fullText": "https://arxiv.org/pdf/2611.33717v1",
+      "category": "高温与非常规超导",
+      "material": "MgO(111)/A1-CoPt/Nb",
+      "authors": "Yu, He; Chen, Jiaxin; Zhang, Yi; Zhao, Gan; Shao, Yizhen; Li, Jiaxu; He, Yu; Wang, Qiusha; Zhu, Yuanliang; Han, Bin; Qu, Junda; Lyu, Haochang; Dong, Bowen; Qi, Jie; Zhu, Dapeng; Zhu, Daoqian; Zhao, Yunchi; Liu, Liang; Wang, Shouguo; Zhao, Weisheng; Yang, Guang",
+      "institutions": "作者单位：当前v1正文及官方题录未列，待核",
+      "date": "2026-11-26 arXiv 公告（29 日回溯补读）",
+      "versionNote": "v1，官方26日目录；初投UTC 2026-11-25；29日回溯，非29日新增。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "access": "全文精读：v1 正文23页，Results、Methods、图1–5；独立SI未取得，正文引用S1–S2及Note 6。",
+      "method": "v1 正文23页，Results、Methods、图1–5；独立SI未取得，正文引用S1–S2及Note 6。",
+      "conclusion": "定向外延A1-CoPt/Nb产生随电流晶向三重周期变化的非互易临界电流，磁化反转或转60°使极性换向，磁镜轴抑制；二次谐波支持涡旋解释，未直接成像涡旋。",
+      "sections": [
+        {
+          "title": "背景、设计和制备",
+          "text": "普通超导二极管可借几何不对称与外场形成I_c不对称，本实验把控制量改成磁性外延层晶向与剩磁。6 nm A1-CoPt在MgO(111)单晶上DC磁控共溅射，名义Co30Pt70，基压<4×10⁻⁸ Torr，基底325℃。随后室温沉积30 nm Nb，基压<2×10⁻⁸ Torr。Hall bar宽5 μm，光刻后Ar离子铣削。CoPt为A1无序fcc相、[111]膜面法向，HR-XRD θ–2θ、面内方位扫描鉴定外延和三重相关轴；元素纯度、实际Co/Pt比、溅射功率、通量和生长时间、独立批数、EDS/ICP、截面TEM及界面扩散定量正文未报告。应严格把名义组成与位置占有及化学有序度分开，A1不能等同L1₀/L1₁。CoPt的近方形AHE回线与近100%剩磁比说明垂直磁化稳定，邻近Nb有内部磁场，零外场仍存在磁化和杂散场。"
+        },
+        {
+          "title": "定向输运和控制",
+          "text": "图1的R–T测量100 μA，50%正常态电阻判据Tc=7.65 K。图2将电流方向以30°步长从0°到180°排列；10 K先+1 T面外磁化，超过约5100 Oe矫顽场；0.7Tc（约5.4 K）扫+40至−40 Oe。记录正负电流开关及回捕；0、60、120、180°方向有明显不对称，30、90、150°近零。0、120°的极性与60、180°相反，进一步反转剩磁也反向。用ΔIc=Ic+−|Ic−|及η=ΔIc/(Ic++|Ic−|)定义，避免混淆正负号。独立Nb对照器件无类似效应，回捕电流近相等使单纯热回捕解释不充分。作者图2的5 mA尺度非各轴的精确零场数值，不从低分辨图臆读η。"
+        },
+        {
+          "title": "对称性与微观机制",
+          "text": "磁镜轴的反幺正镜面—时间反演操作限制正反临界电流，最低阶三重角函数与磁化符号共同选择二极管极性。正常态CoPt电流诱导磁化翻转也有类似角依赖，提供晶体学的交叉验证；不能将正常态SOT等同超导涡旋速度。作者用随电流温度变化的二次谐波和磁化输运支持取向依赖的界面边缘势垒导致涡旋入射非互易。该机制仍可能掺入不同晶向粗糙边、残余磁场、局域磁畴及磁通俘获。若存在自旋轨道诱导配对本征非互易，需要排除这些介观因素才能推断。当前证据支持对称性选择；没有直接涡旋成像和配对态测量。"
+        },
+        {
+          "title": "实用与可证伪复验",
+          "text": "图5展示电写磁态、低温超导读出的原理验证，写入在室温、读出低温，不能用它证明低温原位写入。Methods载有AHE 1 mA、SOT 30 μs脉冲、读出2 ms；不同协议的热影响不可忽略。建议在同片同方向做多个等宽桥，对称端子、成对镜向；用空白Nb及不磁化的合适缓冲对照，柵压/电流不变，分别进行正负预磁化、退磁及严格零场标定。对照5、10 μm等几何与边缘形貌，若谐波随宽度和磁态显著变化而三重相位稳健，有利于识别晶向涡旋入射而非随机缺陷。需要读取SI的真实角度、取向精度、测量重复及磁滞协议。用MFM或低温磁通成像观察边缘局域相差，停止条件是镜轴零点在重复样中不出现或随器件位置随机漂移。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "三日回溯"
+      ],
+      "rating": "★★★★★",
+      "readingGuide": {
+        "priority": "极高，磁性界面/超导薄膜",
+        "first": "图1–3及Methods，后读图4–5",
+        "focus": "取向零点、剩磁、温度和热回捕",
+        "next": "同片角阵列及成像对照"
+      },
+      "arxivId": "2611.33717"
+    },
+    {
+      "id": "2611.33869",
+      "title": "Structural Anisotropy in Bi2Se3/λ-(BETS)2GaCl4 Topological Insulator/Superconductor Bilayer",
+      "titleZh": "Bi₂Se₃/λ-(BETS)₂GaCl₄ 拓扑绝缘体/超导体双层中的结构各向异性",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.33869v1",
+      "fullText": "https://arxiv.org/pdf/2611.33869v1",
+      "category": "磁性、拓扑与自旋",
+      "material": "Bi₂Se₃/λ-(BETS)₂GaCl₄",
+      "authors": "Santana, Fathan M.; Agustin, Arifa D.; Firdaus, Aulia A.; Baqiya, Malik A.; Darminto, Darminto; Nuryadin, Muhammad K.; Sasaki, Takahiko; Watanabe, Isao; Kobayashi, Takuya; Taniguchi, Hiromi; Ishii, Yasuyuki; Marra, Pasquale; Mele, Paolo; Sari, Dita P.",
+      "institutions": "芝浦工业大学；RIKEN；印尼泗水理工学院；日本CROSS；东北大学；北海道大学；埼玉大学；上智大学",
+      "date": "2026-11-26 arXiv 公告（29 日回溯补读）",
+      "versionNote": "v1，官方26日目录；初投UTC 2026-11-25；29日回溯，非29日新增。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "access": "全文精读：v1 6页，实验段、图1–5及晶胞参数表。",
+      "method": "v1 6页，实验段、图1–5及晶胞参数表。",
+      "conclusion": "Bi₂Se₃沉积于有机λ-Ga单晶，FIB与SC-XRD直接证实界面和取向依赖结构；ab面4 min变化最大，ac面变化弱；能带为基于精修结构的DFT，未证实拓扑超导。",
+      "sections": [
+        {
+          "title": "样品与证据",
+          "text": "室温PLD在λ-(BETS)₂GaCl₄不同晶面沉积Bi₂Se₃（LOTIS-TII YG-PLAD-241），改变覆盖层并观察有机晶格，而非只把名义双层称为界面态。截面FIB在8 min样看到沉积层与基底，衍射斑点仍尖锐，结构保持单晶。沉积层Bi/Se逐渐增加来自作者引述前文EPMA/SEM-EDS，当前样精确化学计量未测定；4 min约110 nm为前文对应厚度非本次每个晶面直接测量值。本篇原料纯度、批次、全炉程、完整薄膜空间群与界面占位待原始制备文，不能直接假设Bi₂Se₃薄膜完全均匀。"
+        },
+        {
+          "title": "方向选择与数据",
+          "text": "图3、表中ac面晶胞体积接近原始1786.01(9) Å³；ab面随沉积30 s、4 min、8 min为1786.99(9)、1802.8(8)、1793.7(4) Å³，中间过程最大，非单调随厚度放大。不同衍射反射数作为表征辅助，受测量条件影响。图1的反射光谱是Bi₂Se₃/SiO₂见证片与原始λ-Ga，KK变换的光电导依赖外推，不是界面输运；对比偏振需要明确晶轴。图5 DFT输入为实际精修晶格和原子坐标、未作离子弛豫，结果针对结构变化的电子响应，不能当作实测拓扑态或超导能隙。"
+        },
+        {
+          "title": "复现实验",
+          "text": "同一母晶切ab/ac，30 s、4 min、8 min及无涂层，分别测膜厚、实际成分、界面应变和衍射峰宽。先确认热/真空处理空白，可能由沉积热史、应力或溶剂残留引起；再测低温四探针和磁化，才讨论超导邻近效应。作者仍未完成若干样品磁化和膜成分；如果仅结构变化但没有独立低温证据，不提出新配对态。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "三日回溯"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "高，晶体界面各向异性",
+        "first": "图2–3、参数表、图5",
+        "focus": "精修体积、方向及对应厚度",
+        "next": "同晶片双取向与未沉积热史对照"
+      },
+      "arxivId": "2611.33869"
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-11-29/evidence-29.svg",
+      "title": "相对30 s样的ab面沉积结构变化",
+      "source": "https://arxiv.org/abs/2611.33869v1",
+      "caption": "据26日预印本 arXiv:2611.33869v1 图3与晶胞精修表，ab面V=1786.99(9)、1802.8(8)、1793.7(4) Å³；差值相对30 s，非重复统计。仅表示晶格变化，非拓扑/超导转变。公开v1，独立数据重绘。"
+    }
+  ],
+  "sourceAudit": [],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 3,
+    "selectedAccessibleFullTexts": 2,
+    "fullReads": 2,
+    "publisherFullReads": 0,
+    "earlyManuscriptReads": 0,
+    "siOnly": 0,
+    "abstractOnly": 0,
+    "institutionalSuccess": false,
+    "pending": []
+  },
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-11-30",
+    "scope": "2026-11-30 回补29日期简报；已搜索母材料、候选式和目标物性、专利及学位线索。",
+    "limitations": [
+      "待查新的物理假设：候选未合成、未计算、未测量；尚不能确认新颖性、相稳定或固溶度。"
+    ],
+    "ideas": [
+      {
+        "id": "co-pt-pd-111-nb-magnetic-mirror",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "A1-Co₃₀Pt₇₀₋zPd_z/Nb中保持(111)对称性的等价金属置换",
+        "material": "MgO(111)/A1-Co₃₀Pt₇₀₋zPd_z(6 nm)/Nb(30 nm)，z低量原子百分比；Pt/Pd同族，名义替代Pt的无序fcc子晶格，实际有序及分凝未知。",
+        "evidenceLevel": "历史材料延伸：26日公告 arXiv:2611.33717v1，29日补读正文图1–5和Methods；0/60/120/180°非互易，30/90/150°近零、磁化反转换符号。",
+        "question": "保持A1(111)及垂直剩磁时，用较弱SOC的Pd稀替Pt能否削弱归一化二极管幅值，同时保留晶体磁镜轴零点？",
+        "prediction": "若三重磁镜对称保持，零点和60°反号应保持；在相同磁化和Nb参数下预期三重谐波幅值降低。若幅值不降或增强且边缘、磁矩相近，则更支持涡旋边缘势与散射而非简单SOC控制。",
+        "basis": "Pt 5d与Pd 4d同族名义价电子接近，金属半径相近，SOC降低是定性类比；Pd也可受Co诱导极化，交换、界面势与PMA可能改变，不能断言磁矩保持。A1无序固溶允许局部键长变动；若出现有序L1₁或相分离，磁镜对称也会改变。",
+        "difference": "CoPt/CoPd外延及Co/Pd/Pt非对称多层已有研究；这里是保持名义Co含量的A1三元层与Nb，分离等价置换对SDE角相位和幅度的作用。",
+        "plan": [
+          "先用共溅射制z=0、两低Pd量的试片，HR-XRD面内方位及相、XRR厚度、EDS或独立成分、AHE/MOKE磁性。仅当保持A1和垂直磁化时做Nb叠层。",
+          "同片布置7方向桥，测同T/Tc及正负剩磁、零场与场扫，拟合三重角谐波；同宽度和边缘粗糙度，二次谐波/低温磁通成像辅助判机制。"
+        ],
+        "controls": [
+          "z=0母体、两档低Pd、富Pd端元仅作相/磁性参考、Nb对照；保持实际Co比例及Nb厚度，匹配磁化、Tc、桥形。"
+        ],
+        "falsifiers": [
+          "无(111)A1或磁化倾斜，停止据SOC直接比较。",
+          "实际名义对称轴零点消失或角相位随器件变化则否定对称性保持；定标后幅值不降低则否定SOC单调方向。"
+        ],
+        "feasibility": "常规多靶溅射及XRD可筛，需5 μm微加工、低温输运和磁场标定。",
+        "risks": "Pd/Pt偏析、不同有序度与PMA、界面散射和涡旋钉扎改变。",
+        "nextStep": "先核三元外延合金的相图和专利覆盖；不把稀置换当成已验证设计。",
+        "queries": [
+          "CoPt Pd CoPtPd CoPd Nb superconducting diode symmetry vortex interface alloy",
+          "CoPtPd (111) CoPt Pd thin film magnetron SOT anisotropy",
+          "CoPtPd superconducting Nb diode patent thesis",
+          "CoPtPd magnetic alloy patent CoPt Pd sputtered perpendicular magnetic anisotropy thesis"
+        ],
+        "remainingChecks": [
+          "查到公开论文、专利与学位搜索线索，未穷尽三元无序外延和专利权利要求；未完成定量SOC或磁性计算。"
+        ],
+        "priorArt": [
+          {
+            "title": "26日CoPt/Nb母文",
+            "url": "https://arxiv.org/abs/2611.33717",
+            "overlap": "三重角选择及磁化控制。",
+            "access": "v1正文"
+          },
+          {
+            "title": "Structure Analysis of CoPt and CoPd Alloy Thin Films Formed on MgO(111)",
+            "url": "https://www.jstage.jst.go.jp/article/msjmag/36/6/36_1210R003/_pdf",
+            "overlap": "已知二元(111)合金，PMA和有序结构依赖沉积条件。",
+            "access": "公开论文"
+          },
+          {
+            "title": "Artificial magnetic material with bulk spin-momentum coupling",
+            "url": "https://pure.korea.ac.kr/en/publications/enhanced-perpendicular-magnetocrystalline-anisotropy-energy-in-an/",
+            "overlap": "Co/Pd/Pt多层已有PMA讨论。",
+            "access": "公开摘要或题录"
+          },
+          {
+            "title": "Enhanced controllable triplet proximity effect in superconducting spin valves",
+            "url": "https://arxiv.org/abs/2404.12950",
+            "overlap": "Nb/Pt/Co/Pt邻近效应已有研究。",
+            "access": "公开摘要或题录"
+          },
+          {
+            "title": "磁性合金PMA学位研究",
+            "url": "https://docnum.univ-lorraine.fr/public/DDOC_T_2015_0091_LAMBERT.pdf",
+            "overlap": "CoPt与Co/Pd多层的近邻磁性背景。",
+            "access": "学位PDF搜索片段"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "用Co/Pd/Pt层状结构增强PMA",
+        "reason": "已存在公开实验；排除此泛设计。",
+        "url": "https://pure.korea.ac.kr/en/publications/enhanced-perpendicular-magnetocrystalline-anisotropy-energy-in-an/"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-11-29/audit.json",
+  "searchTerms": [
+    "本轮逐轨扫描41个期刊ISSN的Crossref在线日期25–30日，并逐查APS全系列最近期/接受稿、Nature Portfolio、AAAS、Wiley、ACS、JCG等公开入口；ACS/AAAS/Wiley及部分Crossref请求403/429或网络异常均保留。搜索结果在审计按实际日期筛分；覆盖未完全核实，不能把空结果当作无文。",
+    "arXiv官方cond-mat/new三路直接均显示26日86新投、40交叉、81替换共207条，逐题逐摘要比对历史；30日加nocache、www及子分区仍旧，export镜像甚至25日。感恩节及周末公告安排见官方日历；28/29日报为30日回补，并非当日实时抓取。",
+    "arXiv日期API查27日UTC返回81条（与26日官网批次ID无交集），28–30日UTC初投查询200空且复试为空；7个本轮选入ID的Atom复读200，独立abs/PDF可取，直接Crossref arXiv DOI结果404或429。30日公告总目录未更新，不能宣称已完全核查新投与交叉数。API候选逐题摘要审计见JSON。",
+    "未确认浙大有效机构访问；28日Nature在刊PDF与SI已读；29日两篇公开预印本回补；30日五篇公开PDF已读，两篇ACS在线摘要可取但HTML/PDF/SI受限，公开稿搜索未获。机构PDF无上传。",
+    "29日的npj 2D Materials and Applications具体TaS₂/graphene理论论文已核到PDF与SI，以计算物性为主，无实物证据；作为候选排除，使用三日回溯。"
+  ]
+}
