@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-01",
+  "issue": "098",
+  "headline": "11篇，4个板块；正式期刊1篇，独立arXiv 10篇（9篇30日公告补读，1篇新检出官方总目录公告待核）；入选可访问全文11篇，正文精读11篇（含官方HTML+SI），仅摘要0篇。未验证浙大机构订阅会话。",
+  "hotspot": "今日重点为EuTaO₃外延薄膜的价态磁输运、镍酸盐相位相干/破对角对称性、Sr₄Ru₃O₁₀浮区单晶与磁弹；另有YbN混合价、Nb簇局域结构、高压氧化物、磁性掺杂、超导微柱/表面及纳米线界面。",
+  "searchWindow": "北京时间2026-12-01 00:00–14:19。当前期刊正日无已核足高相关正式稿；官方arXiv仍列11月30日批次，回溯11月28–30日，补入11月30日正式稿1篇、预印本9篇；另收API和官方单篇核实的11月30日UTC初投1篇，12月1日公告待核。",
+  "accessSummary": "11篇，4个板块；正式期刊1篇，独立arXiv 10篇（9篇30日公告补读，1篇新检出官方总目录公告待核）；入选可访问全文11篇，正文精读11篇（含官方HTML+SI），仅摘要0篇。未验证浙大机构订阅会话。",
+  "papers": [
+    {
+      "id": "2611.35924",
+      "title": "Discovery of 5d transition metal ferromagnet EuTaO3 epitaxial films",
+      "titleZh": "5d 过渡金属铁磁体 EuTaO₃ 外延薄膜的发现",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.35924v1",
+      "fullText": "https://arxiv.org/pdf/2611.35924v1",
+      "category": "晶体生长和物性调控",
+      "material": "EuTaO₃/GdScO₃、LSAT、SrTiO₃",
+      "authors": "Okuma, Hikaru; Terada, Yusuke; Ueno, Kazunori",
+      "institutions": "东京大学",
+      "date": "2026-11-30 arXiv公告（12月1日补读）",
+      "versionNote": "v1，11月30日官网公告新投或交叉列；初投UTC 2026-11-26，12月1日补读。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "access": "全文精读：v1正文、制备段、图1–4、附图S1–S9（20页合并稿）。",
+      "method": "v1正文、制备段、图1–4、附图S1–S9（20页合并稿）。",
+      "conclusion": "高能量PLD稳定Eu²⁺与多价Ta状态，形成外延金属膜；约3 K铁磁温标及Hall响应与Eu磁矩耦合。基底决定晶体质量，但Ta还原程度和形貌要独立控制。",
+      "sections": [
+        {
+          "title": "研究问题和材料选择",
+          "text": "在5d氧化物里，较宽的d带、自旋轨道耦合与稀土局域磁矩可能在同一钙钛矿中耦合。EuTiO₃、EuNbO₃、EuMoO₃并不处于相同电子和价态条件，氧缺陷、沉积非平衡和B位价态是关键。新稿用PLD获得EuTaO₃外延膜，并用绝缘基底输运以及另一个非磁基底的磁化测量建立金属/铁磁证据。化学计量Eu²⁺Ta⁴⁺O₃对应Ta d¹，但本文的谱峰指向多个Ta价态，不能直接把名义d¹视为实际载流子浓度。研究价值在于能用制备路径与不同失配比一起调控磁输运，并要求先厘清价态再解释拓扑项。"
+        },
+        {
+          "title": "靶、外延与样品系列",
+          "text": "靶名义EuTaO₄，Eu₂O₃与Ta₂O₅等摩尔固相，900℃ 24 h预烧、1200℃ 12 h烧结，靶XRD Rietveld显示EuTaO₄及EuTa₃O₇、Ta₂O₅共存；并非单相靶。KrF 248 nm进行PLD，基底为GdScO₃(110)（伪立方0.3967 nm）、LSAT(001)（0.3868 nm）及SrTiO₃(001)（0.3905 nm）。GSO与LSAT设900℃、STO 700℃，高能量系列6.8–9.0 J/cm²、5 Hz，基压10⁻⁸ Torr量级。对照低能量膜1.5 J/cm²、10 Hz，在低温局域绝缘。粉末纯度、沉积时段的实际氧分压与气体纯度、具体脉冲数、退火及冷却程序、总体产率/平行批次未报告，不能依据基压补写实际沉积氧活度。基底GSO本身含Gd磁背景，所以磁化用非磁STO基片，输运应避免STO界面导电混入。"
+        },
+        {
+          "title": "质量证据、取向与应变",
+          "text": "图1 RHEED GSO生长有振荡及点状衍射；Cu Kα衍射(002) GSO/LSAT分别45.14°和44.90°，25 nm GSO有Laue条纹，摇摆曲线FWHM 0.077°，LSAT对照0.932°。AFM RMS GSO 25/58 nm为0.7/3.9 nm，LSAT 18/57 nm为0.5/1.7 nm。RSM识别(103)峰、面内/面外晶格GSO 0.403/0.400 nm、LSAT 0.399/0.402 nm，失配估算1.8%和3.2%。这些说明外延、取向、较好晶体质量；不同厚度下不能仅归因于基底，未检出Eu₂O₃亦受检测下限。正文没有实际整体Eu/Ta/O绝对组成、WDS/ICP、截面STEM或氧空位定量，故“立方钙钛矿”按作者结构归属而非逐层原子精修结果。"
+        },
+        {
+          "title": "磁、输运及测量边界",
+          "text": "2–300 K四端PPMS，MPMS3测磁。图2 GSO/LSAT金属行为，GSO约为LSAT的1/5电阻率；STO界面可能因还原导电，不能作为本征输运的唯一依据。58 nm GSO低于3.5 K有电阻率下落，STO上的磁化1/M在0.1 T按Curie–Weiss外推得到约3 K，故3 K为拟合温标，不是无场量热异常。面外磁矩饱和7.9 μB/Eu，作者归因厚度估计误差而与7 μB/Eu的Eu²⁺相容，未见磁滞。图4对垂直B的Hall高场斜率去背景，20 K以下出现异常项，补图S8比较5 T的RAHE与同温磁化近线性；不同基底磁性与输运样并不完全相同。AHE–σxx标度支持无序抑制至本征Berry曲率的交叉，微小驼峰存在多种解释；单独驼峰不能证明实空间自旋拓扑或Weyl节点。"
+        },
+        {
+          "title": "价态、风险和下一炉",
+          "text": "Al Kα XPS对19.2 nm LSAT膜做Ar⁺深度剥蚀，表层Eu³⁺峰与约0.5 nm去除后出现Eu²⁺相关；Ta 4f峰分解指向2+–5+。应同时考虑离子溅射诱导还原与氧空位/夹杂，作者的价态模型尚非独立计量。强证据是外延结构、绝缘基底的金属性、Eu磁化与Hall温变三者关联；薄弱环节是磁输运不同基底以及Ta价态和成分的独立定量。建议下一炉用同一基片厚度梯度、分别改变能量和氧活度，配不沉积靶的空白退火片；记录RHEED、RSM及面内外相结构。价态用非溅射/低损伤XAS或软X射线吸收和截面EELS交叉校验，同时测实际氧、Eu/Ta、磁背景及载流子密度。相同结构和成分的多个样上测2 K附近磁化、Hall与纵电阻，如果3 K下落与Eu磁响应不能重复，则暂缓将其归于铁磁共耦合。"
+        },
+        {
+          "title": "载流子与异常霍尔的独立可检验性",
+          "text": "图4中作者用高场正常霍尔斜率将普通和异常成分分离，2 K下LSAT与GSO的单带估算浓度分别为1.3×10²²和1.1×10²² cm⁻³。虽然两者载流子浓度近似，GSO的纵向电阻率明显较低，提示迁移率或散射的差别不可忽略。这里的浓度是有效霍尔数，并非化学分析实测电子计数；多带、电子空穴补偿、厚度误差甚至并联导电均会使单带换算失真。GSO低场出现小驼峰，LSAT没有；作者考虑能带结构差异或非共面自旋导致的贡献，但也可能来自多个磁畴或多个并联通道各自的异常霍尔回线。S8比较5 T磁矩与异常霍尔电阻，S9对低场异常作进一步展示，S5提供低温电阻率差异。最有说服力的后续检查是在同一种基底上测同一片的磁矩与完整场循环，比较正反扫、不同扫速、不同倾斜角和不同降温场，而不是从一次Hall曲线相减就定义拓扑霍尔效应。若驼峰在温度及厚度上遵循两个磁通道转换且可用各自的反常贡献描述，对实空间拓扑的证据就变弱；若磁成像显示对应非共面磁结构仍需要定量估算由它产生的Hall项。"
+        },
+        {
+          "title": "分离材料形成与物性调控",
+          "text": "补充图S6中较低激光能量密度的膜在低温绝缘，深度剥蚀后Ta⁵⁺仍占主要成分。此处不仅能量从高能系列降至1.5 J/cm²，频率也同时从5 Hz变为10 Hz，因此等效到达通量、靶面状态以及每个脉冲粒子能量均可能变化。不能凭这组对照断言只要提高激光能量就必然稳定目标相。S7以脉冲数和厚度的关系校准样品体积，磁矩归一到每个Eu依赖膜厚和密度，因此建议同一基片重复XRR、截面厚度校准，必要时以面磁矩先比较后归一化。外延膜可动力学稳定，而混相靶与非平衡沉积离子通量可能有不同成分传递，不能直接把薄膜结果外推至烧结块材或浮区生长。建议先用匹配厚度的LSAT/GSO两组分别扫描能量与频率，氧活度、温度保持不变，记录靶预烧相组成、脉冲数与基底表面处理；再在固定通量条件下比较氧后处理。实际Ta价态若随沉积变化而膜内氧定量不变，应考虑靶面选择性溅射及XPS损伤；若氧量、晶格参数和电输运共变才支持缺陷调节。建议重复至少两个独立靶批和基片批，记录薄膜是否剥离、非外延成分和厚度偏差，采用衍射相纯、重复价态谱以及可测通道电阻三项进行放行。失败薄膜不应只因室温导电而计作成功的EuTaO₃。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "三日回溯"
+      ],
+      "rating": "★★★★★",
+      "readingGuide": {
+        "priority": "极高，适合外延材料制备和磁输运",
+        "first": "图1、制备段、图3–4与S2/S6–S9",
+        "focus": "XPS损伤、厚度、磁背景及Hall分解",
+        "next": "基底与氧缺陷正交对照"
+      },
+      "arxivId": "2611.35924"
+    },
+    {
+      "id": "2611.40196",
+      "title": "Decoupled symmetries of phase coherence and pairing in Eu-doped infinite-layer nickelates",
+      "titleZh": "Eu 掺杂无限层镍酸盐中相位相干与配对的对称性解耦",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.40196v1",
+      "fullText": "https://arxiv.org/pdf/2611.40196v1",
+      "category": "高温与非常规超导",
+      "material": "Sm₀.₉₅₋ₓCa₀.₀₅EuₓNiO₂",
+      "authors": "Xu, Minyi; Fu, Xiaofang; Feng, Yusen; Wu, Junlong; Chen, Shengkun; Li, Zeyou; Li, Peng; Zhang, Guangming; Qiao, Liang",
+      "institutions": "电子科技大学；清华大学；上海科技大学；帝国理工学院",
+      "date": "2026-11-30 UTC初投（12月1日检索）",
+      "versionNote": "v1；初投日UTC 2026-11-30，12月1日API/官方单篇及PDF均核实，正式总目录公告日期未核。",
+      "readingStatus": "full",
+      "selectionStatus": "api-confirmed-list-pending",
+      "access": "全文精读：v1 38页，Results、Methods、图1–4、Extended Data及文内补充分析。",
+      "method": "v1 38页，Results、Methods、图1–4、Extended Data及文内补充分析。",
+      "conclusion": "同器件角分辨脉冲I–V分离低电流相序和高电流破对代理量；低电流推得C2相刚度，高电流Ic主要C4，线性T电阻斜率与相序负相关。两种响应的对称性不同不直接确定序参量形式。",
+      "sections": [
+        {
+          "title": "问题与样品设计",
+          "text": "超导中的配对形成与相位相干不总在同一温度或电流尺度。若以普通低临界电流的C2各向异性直接判定非常规配对，可能将涡旋解束缚、畴或弱连接错判为能隙。作者将电流矢量方向连续旋转，在同一器件对比低电流非线性和高电流电阻切换。图2标注Sm₀.₇₅Ca₀.₀₅Eu₀.₂₀NiO₂；Methods详细制备对应x=0.34的靶与前驱体。系列包含不同x，需核具体图及实际成分对应，不能将x=.34的靶当作Fig.2成分实测。"
+        },
+        {
+          "title": "制备、还原与保护",
+          "text": "给出的Sm₀.₆₁Ca₀.₀₅Eu₀.₃₄NiOᵧ靶原料为Sm₂O₃、Eu₂O₃、CaCO₃、NiO按名义计量，1250℃ 12 h脱碳，研磨再压片，1300和1270℃各12 h烧结。约10 nm前驱钙钛矿通过KrF PLD生长于5×5 mm² LSAT(001)，600℃、100 mTorr氧、2.6–2.8 J/cm²、2–3 Hz；无STO盖层。CaH₂粉末真空拓扑化学还原，热电偶约270–310℃、0.5–1.5 h，监测两端电阻至最小附近终止。XRD θ–2θ确认取向及无限层转化，XRR Parratt拟合厚度。原料纯度、实际Sm/Eu/Ca比例与还原后残余氧、相分数误差及批次正文未逐一给出。无帽层避免额外应变，但样品空气/湿气敏感。Ar手套箱转移，−60℃近基片蒸镀Ag/Au各20 nm；低温光刻与Ar/CHF₃刻蚀（−30℃），圆盘半径10 μm，8径向电极、线宽10 μm、对准约0.5 μm；在所报器件工艺之后起始Tc约25 K。"
+        },
+        {
+          "title": "两种输运判据和误差",
+          "text": "两路同步正交直流微脉冲矢量合成，方向分辨约0.1°；周期1 s, 50 μs，占空比0.005%，每测点连续三次取平均，将两正交电压投影到电流平行和垂直方向。低电流在36个方向、10°步长、2–21 K拟合V∝I^α，通过α=3的BKT判据提取TBKT与Js=2kBTBKT/π；另用70 μA、面外0–14 T的热激活涡旋流Arrhenius势垒与ln B斜率交叉核对。两者都是模型/输运派生量；α=3由选定连续log窗口得到，误差为OLS斜率标准误，非跨批次独立统计。高电流以dV/dI峰定义Ic，切换后电阻接近正常态且Ic(T)按GL [1−(T/Tc)²]³/²拟合；脉冲显著抑制平均热，但瞬时加热、边缘电流拥挤与界面退化仍需考虑。"
+        },
+        {
+          "title": "证据与限度",
+          "text": "图2低电流得到C2主导，Ic主要C4，45°附近最大、90°附近最小；作者进行0、2、4次角谐波分解。图3 onset近各向同性，1%RN定义Tc,0与TBKT主轴一致且明显C2。正常态R=R₀+A₁T，A₁在180°附近较小，恰对应相序较强；图4比较反相关，而Ic外推零温值不呈相同关系。直接是电阻/电压切换及角分布，BKT刚度、GL破对及线性T系数依赖模型；C4 depairing响应可受相刚度、有效质量、相干长度、接触/几何共同影响，不足以独立证明特定d波序参量。最强点为同一个器件同角坐标下两个电流尺度和两个相序代理的一致性；薄弱点是相位刚度非独立电动力学测量，角向局域结构及实际化学均匀未知。"
+        },
+        {
+          "title": "下一次测量和复现",
+          "text": "先复做相同成分和还原状态的90°旋转电极，校正8接点电流分布、极性互换、脉冲宽度和占空比梯度，并测真实薄膜温度/能量。相同晶轴上同时做低频/THz电动力学超流密度和独立间隙谱；将拟合窗口、近零电压分辨率、Tc判据写进记录。对不同x、厚度和基底的样品至少多晶圆比较；若低电流C2随器件方向旋转而非晶轴或高电流C4对脉宽敏感，则优先检查外在形貌和热效应。若独立超流密度和谱学保持不同对称性，才强化本征解耦。"
+        },
+        {
+          "title": "相位相干尺度不等同于直接热力学测量",
+          "text": "涡旋热激活耗散的分析使用U(B)对ln B的依赖，作者的薄膜模型中斜率正比于厚度与λ⁻²的乘积，需限定面外场范围和线性Arrhenius温区。读图时先确认不同电流角度的势垒是否都在同一温度/场域用同样准则拟合，排除仪器噪声底、正常态背景以及跨过不同涡旋机制的区段。图2的α=3提取的是方向相关输运阈值；若用均匀二维刚度张量的平衡BKT模型，整体相变涉及两个方向刚度的组合，而不是每个方向必然各自对应一个独立的热力学相变。把各角的TBKT换算为方向刚度代理适用于比较作者的数据，但不能直接解释成许多个真正独立的BKT转变。扩展数据中补充了角向拟合及不同实验判据的对照；附加图S4/S5在正文被引用，此处不能将所有独立SI实验误标为已经核查。特别关注固定电流70 μA在不同角度相对于各自Ic的比例；比例不同即可改变耗散，有必要把同一绝对电流和同一归一化电流两种比较都画出来。"
+        },
+        {
+          "title": "角谐波、正常态与配对判别的对照",
+          "text": "正常态的R=R₀+ATⁿ近线性不是仅凭挑选窄温区就能确定一个普适奇异金属指数。建议报告每个方向拟合的温度上下限、指数自由拟合和固定n=1结果与残差、温标不确定度，以及不同方向抵抗的归一化，检查改变拟合窗口是否保留A₁与相序的反相关。相位和高电流两个尺度来自同一几何，能消除跨样品对比的部分成分变化，但接触电阻、边缘有效宽度及正交晶畴可能赋予两个尺度不同的角依赖。将R、Ic与低电流量各自分解为平均项、二次和四次角谐波，检查相位角是否绑定晶轴，记录高阶谐波残差；不应只比较最大最小比而忽略旋转相位。若增大脉宽后电阻切换阈值和四次项同步下降而低电流二次项基本不变，应先评估热模型，不宜把C4直接归于配对波函数。若90°旋转接触后相位方向绑定晶轴且独立微波或太赫兹电动力学测量支持相同二次刚度，局域氧/应变地图也均匀，才更有依据把解耦作为本征。尤其是顶化学还原可以引起厚度方向残氧梯度：室温结构衍射不能完全排除纳米尺度残余相或还原不均形成的弱连接。复现应保存同一晶圆还原前后衍射、薄膜厚度与面内连续性，再对跨器件及不同冷却周期做角扫描，报告重复性及失败器件，而不只展示最优图。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "公告待核"
+      ],
+      "rating": "★★★★★",
+      "readingGuide": {
+        "priority": "极高，高温非常规镍酸盐",
+        "first": "图1–4、Methods、Extended Data 4–6",
+        "focus": "实测/派生量、x值和微脉冲热伪影",
+        "next": "正交晶轴器件及独立刚度/能隙"
+      },
+      "arxivId": "2611.40196"
+    },
+    {
+      "id": "2611.35219",
+      "title": "Magnetoelastic coupling in Triple-layer Ferromagnetic Sr4Ru3O10",
+      "titleZh": "三层铁磁体 Sr₄Ru₃O₁₀ 的磁弹耦合",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.35219v1",
+      "fullText": "https://arxiv.org/pdf/2611.35219v1",
+      "category": "磁性、拓扑与自旋",
+      "material": "Sr₄Ru₃O₁₀",
+      "authors": "Kiefer, Lara; Ghazinezhad, Zahrasadat; Wirth, Felix; Mettler, Jens; Zaharko, Oksana; Pomjakushin, Vladimir; Steffens, Paul; Schmalzl, Karin; Nugroho, Agung; Braden, Markus",
+      "institutions": "科隆大学；PSI；ILL；于利希研究中心；万隆理工学院",
+      "date": "2026-11-30 arXiv公告（12月1日补读）",
+      "versionNote": "v1，11月30日官网公告新投或交叉列；初投UTC 2026-11-25，12月1日补读。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "access": "全文精读：v1 18页、Experimental、结构/磁精修、图2–14及各表。",
+      "method": "v1 18页、Experimental、结构/磁精修、图2–14及各表。",
+      "conclusion": "优化光学浮区生长抑制邻近RP杂相；Bbem中内外RuO₆变形不同，低温c轴铁磁，中间相更可能仅内层Ru小角度倾斜。",
+      "sections": [
+        {
+          "title": "生长是本研究的重要增量",
+          "text": "三层RP Sr₄Ru₃O₁₀易夹带n=2 Sr₃Ru₂O₇及SrRuO₃，RuO₂挥发导致熔区组分梯度。早期慢速和过量RuO₂反而出现杆中心SrRuO₃、边部Sr₃Ru₂O₇。作者使用Canon SC1-MDH-11020光学浮区，将给料杆设相对计量20% RuO₂过量，给料35–40 mm/h、结晶30–40 mm/h、反转30 rpm，9.5 bar、Ar约90%、O₂约10%，流量2.0与0.3 L/min（原文均记录）。该组合取得大晶体、杂相可忽略。原料纯度、炉程中的晶体温度、料杆尺寸、每炉产率、准确ICP组成与氧含量未逐项列出，料杆方案引用前文。相纯粉末能量色散、单晶衍射与磁化和电阻曲线共同检验；不能直接把投料20%当晶体Ru超量。"
+        },
+        {
+          "title": "磁结构与结构自由度",
+          "text": "Bbem旋转八面体及内外两个Ru环境，不只是理想刚性转动。四探针与MPMS-XL7测宏观；粉末中子、单晶中子和X射线；ILL 8 mm×30 mm钒容器，波长1.494 Å/1.885 Å，FULLPROF联合结构和磁相。图3–4可见有序温区c轴晶格反常、八面体转动的超晶格反射变化；居里温标约105 K，下方还有T*。内层配位更扁并有额外面内变形、外层八面体拉长；轨道占据和SOC各向异性解释不同Ru位。中间相60 K附近，低温则c轴铁磁；比较磁结构多个模型，内层单独16(5)°倾斜最符合，内外同角也仅稍差Rwp≈7.8%，反向角9(3)° Rwp≈7.9%，只转外层Rwp≈9.0%。孪晶导致不能区别转向a/b，过小单斜变形低于检测限。"
+        },
+        {
+          "title": "证据分层与复现",
+          "text": "直接证据为衍射强度、热膨胀、磁矩/电阻温变；角度与磁矩为精修模型结果，图12及多模型可靠因子必须一起看；轨道占据、单离子各向异性相关为物理归属。宏观磁化含杂相或孪晶，不能独立证明内层倾斜。强项为大晶体、多衍射手段及微观几何与磁性的对应；不足是相近精修模型与孪晶。对用户生长下一炉，可先沿熔棒径向和轴向取样测XRD、EDS/WDS及磁转变，保持相同光学浮区速度、氧压和实际Ru比例；以更慢生长作对照观察Ru损失和n=2/n=∞杂相。另可用单畴/偏振中子消除孪晶模型歧义，若只在同一孪晶状态拟合出小倾角，则不可声称唯一磁结构。"
+        },
+        {
+          "title": "中子结构怎样区分内外层",
+          "text": "60 K数据对比给出纯c轴铁磁精修Rwp约9.0%，内外矩分别1.30(10)与0.83(9) μB；只让内层向a倾斜后为Rwp=7.1%、χ²=1.64，内层1.23(9) μB、倾角16(5)°，外层0.88(8) μB仍沿c。面内铁磁模型的Rwp约75%，外层反铁磁模型约78%，二者明显不支持。两层均倾斜的某些模型却与最优值接近，需要区分强排除和弱偏好。由于孪晶，转向a或b不可区分；由小面内矩推演的单斜磁对称性并未在粉末中子/XRD直接看到可分辨的晶格单斜畸变。这是模型所要求的可能对称性，不应写成已测出单斜晶胞。图12/13比较布拉格峰和摇摆扫描，建议先确认高温基线、吸收/消光校正和孪晶体积分数，再看结构拟合是否与磁峰同步，否则热依赖的晶体强度或孪晶分数也可能干扰弱磁信号。"
+        },
+        {
+          "title": "磁弹变形与生长验证的交叉链条",
+          "text": "作者讨论内外Ru环境近邻数不同（内层6、外层5），内外八面体转动、轴向与面内键长改变与轨道能级、带宽和磁各向异性相关。图中c轴在低温出现反常伸长，c(T)在T*附近经过极小值，低温矩向c轴对齐的温区与晶格变化相遇；结构和磁信号的共变支持磁弹耦合，却不能仅凭温度共变确定哪一方首先触发。建议进一步在同一晶体上做零场/加场温变衍射，同时记录退磁因子修正后的磁化；分别沿c及面内施压，观察T*及相关反射变化方向。如果仅是热膨胀背景，应在抑制磁倾转的磁场下仍基本保持同样异常；若两者强耦合，场会同时改变异常温标和幅度。对于浮区炉，重点不仅是长出大棒，还要让整个棒在径向和轴向都保持n=3相。建议逐段称重、记录熔区图像是否波动、检测Ru损失及凝固前后元素比；将头、中、尾的切片分别做粉末衍射，再选择相纯段用Laue定向做磁化与中子实验。若不同位置的SrRuO₃特征磁性、晶格参数或转变温度明显不一致，必须停止将整棒作为同质材料合并；若提高速度减少挥发却增加裂纹和热梯度，也不能仅以宏观尺寸判断成功。先保证成分与相纯再优化孪晶/单畴，对照试验仅改变速度或给料中过量RuO₂一个变量；由于石英/炉体件具体安全压力未在这里核验，变更气压须以设备规范为边界，不直接照搬参数。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "三日回溯"
+      ],
+      "rating": "★★★★★",
+      "readingGuide": {
+        "priority": "极高，浮区单晶与磁弹性",
+        "first": "Experimental、图2–4、10–14",
+        "focus": "熔区梯度、磁精修竞争模型",
+        "next": "径向取样和单畴磁结构"
+      },
+      "arxivId": "2611.35219"
+    },
+    {
+      "id": "10.1103/h23r-xshj",
+      "title": "Direct spectroscopic evidence of mixed valence and correlated 4f electronic states in epitaxial YbN thin films",
+      "titleZh": "YbN 外延薄膜中混合价及关联 4f 电子态的直接谱学证据",
+      "journal": "Physical Review Materials",
+      "doi": "https://doi.org/10.1103/h23r-xshj",
+      "fullText": "https://journals.aps.org/prmaterials/pdf/10.1103/h23r-xshj",
+      "category": "重费米子与量子临界",
+      "material": "YbN/MgO(001)",
+      "authors": "Anupam Bera; Renuka Karanje; Sourav Rudra; Kiran Baraik; Bivas Saha",
+      "institutions": "印度JNCASR；Raja Ramanna Centre for Advanced Technology；Homi Bhabha National Institute",
+      "date": "2026-11-30（12月1日补读）",
+      "versionNote": "Phys. Rev. Materials 10, 114606；9月8日收稿、11月2日接受、11月30日正式发表。12月1日补读，历史未收录。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "access": "全文精读：出版社VoR 12页，Methods、图1–6及讨论；独立SI未读。",
+      "method": "出版社VoR 12页，Methods、图1–6及讨论；独立SI未读。",
+      "conclusion": "表面及近边吸收光谱均支持Yb²⁺/Yb³⁺，与外延氮化物局域4f及杂化状态关联。生长缺陷与氧氮计量是重要控制，而不能由混合价直接推出重费米子态。",
+      "sections": [
+        {
+          "title": "样品、生长和防氧化",
+          "text": "1×1 cm² MgO(001)，反应直流磁控溅射，基压2×10⁻⁹ Torr。Yb靶99.9%预溅射4 h，50 W，Ar/N₂ 9/2 sccm 10 mTorr，基底800℃，膜厚75 nm；其上约10 nm AlN盖层，99.999% Al靶100 W，同气氛。盖层用于减缓氧化。原料气体纯度、沉积时长与实际氮计量、批次和完整深度化学分布待核。高分辨XRD显示(111)外延而非基底(001)同向，摇摆0.47°，极图显示四组三重旋转畴；局域rock-salt配位由XAS/EXAFS支持，不能依据单个衍射峰断言单畴或排除微量相。"
+        },
+        {
+          "title": "混合价证据与模型",
+          "text": "Indus-2 BL-10同步辐射PES、RPES/XPS，4d到4f Fano共振呈不同能量贡献。摘要报Yb 4f¹⁴、4f¹³特征距价带顶约1.8、7.6 eV，正文相关图以EF为参考；读图、对齐和能量标定应按各自标注，避免将两套零点混同。Yb LIII XANES出现对应两价态的组分，与PES互证；EXAFS拟合局域配位（拟合区1–4.5 Å），强调是吸收原子周围结构。DFT+U、受限占据是解释，不能视为直接测得轨道占据率。气氛、表面剥蚀可能生成Yb²⁺；作者指出溅射膜氮空位和氧杂质是可解释差异的要素，过去MBE薄膜曾报告纯三价。"
+        },
+        {
+          "title": "复现优先级",
+          "text": "最有价值是同一材料多种价态探针，不是重费米子质量本身（本篇未给低温比热、Kondo标度或质量增强）。建议同一基底温度用N₂分压和盖层对照，实测N/O与Yb，原位无离子清洗和不同探测深度谱学比较；若只在剥蚀后出现二价组分，则不能认为体相混合价。补取SI核(111)择优、拟合误差及价态定量，另测低温输运及磁化以确定后续关联物性。"
+        }
+      ],
+      "tags": [
+        "正式期刊",
+        "三日回溯"
+      ],
+      "rating": "★★★★★",
+      "readingGuide": {
+        "priority": "高，关联稀土薄膜",
+        "first": "实验方法、图1–5",
+        "focus": "价态能量参考、氮缺陷与盖层",
+        "next": "氮计量及非剥蚀XAS"
+      }
+    },
+    {
+      "id": "2611.35075",
+      "title": "A Four-State Potts Model in Nb4Se4I4",
+      "titleZh": "Nb₄Se₄I₄ 中的四态 Potts 模型",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.35075v1",
+      "fullText": "https://arxiv.org/pdf/2611.35075v1",
+      "category": "晶体生长和物性调控",
+      "material": "Nb₄Se₄I₄",
+      "authors": "Meiler, Luke J.; Stewart, Veronica J.; Bunstine, Wyatt L.; Xu, Yuanyuan; Redemann, Benjamin W. Y.; Drichko, Natalia; McQueen, Tyrel M.",
+      "institutions": "约翰斯·霍普金斯大学",
+      "date": "2026-11-30 arXiv公告（12月1日补读）",
+      "versionNote": "v1，11月30日官网公告新投或交叉列；初投UTC 2026-11-25，12月1日补读。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "access": "全文精读：v1 11页，Experimental Methods、图1–10、局域结构与计算讨论。",
+      "method": "v1 11页，Experimental Methods、图1–10、局域结构与计算讨论。",
+      "conclusion": "93 K的热容异常与绝缘、无磁性异常并存，总散射PDF及Raman支持Nb四面体局域位移，作者将其解释为fcc四态Potts型Jahn–Teller序。",
+      "sections": [
+        {
+          "title": "合成与样品",
+          "text": "粉体采用CVT 14英寸抽空管Nb:Se:I=1:1:1.1，880/790/790℃梯度96 h；另一中子粉样用1:1:1.2、6英寸抽空管900℃ 24 h固相，粉末相对易得而不适于大单晶。Cu Kα粉末XRD确认物相；原料纯度、压力、晶体产率、尺寸与实际成分、单晶生长参数未逐项完整报告。两种批次的热容93 K位置相合，对合成差别是内部检验。"
+        },
+        {
+          "title": "局域与平均结构",
+          "text": "呼吸烧绿石型角共享Nb₄四面体，四种等价局域畸变构成Potts态。图2压片电阻仍绝缘、10000 Oe磁化率无典型磁序跳变、两样热容异常；平均结构衍射不能唯一给出低温序。同步辐射X射线与POWGEN中子10/70/90/140 K总散射，PDFgetX3、PDFgui、ISODISTORT；局域结构配合Raman（514.5 nm、10 mW，作者提示约10 K激光热偏差）。图9计算三角位移引出1.28 eV分裂、SOC约70 meV间隙，为模型能量非直接实测。图10对比他人结构解与实验不完全符合，四态解释仍待长程序证据。"
+        },
+        {
+          "title": "复现实验",
+          "text": "最强为局域PDF和热容/Raman相互支持，最弱是唯一态占据与转变机制。先做CVT与固相均一成分，低温热容和不同激光功率Raman，对同批高Q总散射取相同r拟合窗；配非Potts局域变形竞争模型。若不同局域模型拟合相当，不能称四态模型已唯一实证。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "三日回溯"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "高，CVT/局域相变",
+        "first": "Methods、图2–5、图9–10",
+        "focus": "不同批次、总散射Q/r与热偏差",
+        "next": "低功率Raman和局域结构竞争精修"
+      },
+      "arxivId": "2611.35075"
+    },
+    {
+      "id": "2611.35074",
+      "title": "Contrasting anisotropic lattice responses of the 5d^1 wolframites MgReO4 and ZnReO4",
+      "titleZh": "5d¹ 黑钨矿型 MgReO₄ 与 ZnReO₄ 中不同的各向异性晶格响应",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.35074v1",
+      "fullText": "https://arxiv.org/pdf/2611.35074v1",
+      "category": "晶体生长和物性调控",
+      "material": "MgReO₄ / ZnReO₄",
+      "authors": "Miniotaite, Ugne; Sakurai, Hiroya; Sugiyama, Jun; Ishigaki, Toru; Månsson, Martin; Sassa, Yasmine",
+      "institutions": "KTH皇家理工学院；NIMS；日本CROSS",
+      "date": "2026-11-30 arXiv公告（12月1日补读）",
+      "versionNote": "v1，11月30日官网公告新投或交叉列；初投UTC 2026-11-25，12月1日补读。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "access": "全文精读：v1 16页，Methods、图1–4、合并SI样本及拟合表。",
+      "method": "v1 16页，Methods、图1–4、合并SI样本及拟合表。",
+      "conclusion": "7–300 K均保持平均P2/c，Mg样b平台和c浅极小值不同于Zn平滑膨胀；与此前约275–280 K异常临近但微观起源待定。",
+      "sections": [
+        {
+          "title": "样品与测量",
+          "text": "两种高压合成多晶（6 GPa、1300℃，引用前文），水敏感，在惰性手套箱装样，约0.5 g粉末放入内径5 mm钒圆筒、In封。原料纯度、实际配比、保温、冷却、产率及批次组成未报告；已有未识别杂相反射，在拟合屏蔽区展示。iMATERIA飞行时间中子粉衍射，高分辨BS ∆d/d约0.15%、SE 2θ约90°。Zn约1 K/min升温，Mg降温实际约0.4–0.8 K/min（300–40 K），20 min积分温度窗。"
+        },
+        {
+          "title": "数据与边界",
+          "text": "两种粉样仍单斜P2/c且无可辨额外Bragg峰或劈裂；Mg b在约200–280 K平台、c约250 K浅极小，a和V仍单调增大。图3用Rietveld、BS/SE Le Bail及静态高计数复核，说明主要趋势不依赖某一完整结构模型。精修误差不能排除温漂及热滞后；异常范围接近过去T*~275–280 K而c最低约250 K不完全重合。以前TN=83 K与此为不同温标；本文不证明新磁序。"
+        },
+        {
+          "title": "复现",
+          "text": "最重要是升/降温方向不同及温窗卷积。用同一合成批两种端元做相同静态温阶、双方向温扫并检查杂相；再加磁化/热容同步标定并做局域PDF或应变测量，若同一温标不重现则暂缓磁弹解释。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "三日回溯"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "高，高压氧化物与晶格反常",
+        "first": "Methods、图2–3及SI",
+        "focus": "温窗、杂相与Le Bail独立性",
+        "next": "同温阶双向测试"
+      },
+      "arxivId": "2611.35074"
+    },
+    {
+      "id": "2611.36015",
+      "title": "Magnetic phase evolution and Hall effect modulation in Cr-doped stoichiometric Mn3Sn",
+      "titleZh": "Cr 掺杂化学计量 Mn₃Sn 中的磁相演化与霍尔效应调控",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.36015v1",
+      "fullText": "https://arxiv.org/html/2611.36015v1",
+      "category": "磁性、拓扑与自旋",
+      "material": "(CrₓMn₁₋ₓ)₃Sn",
+      "authors": "Maderson, Padraig; Cheng, Zhiyuan; Serra, Iris; Sibille, Romain; Zhang, Jiacheng; Guo, Yangfeng; Qureshi, Navid; Bhattacharyya, Semonti; Jacobsen, Henrik; Kamminga, Machteld E.",
+      "institutions": "乌得勒支大学；莱顿大学；PSI；上海科技大学；ILL；哥本哈根大学",
+      "date": "2026-11-30 arXiv公告（12月1日补读）",
+      "versionNote": "v1，11月30日官网公告新投或交叉列；初投UTC 2026-11-26，12月1日补读。 PDF主文解析存在损坏，使用公开HTML与PDF附录可读部分。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "access": "全文精读：官方v1 HTML正文、方法、图1–5及附表；PDF主文解析异常，利用HTML和可读SI。",
+      "method": "官方v1 HTML正文、方法、图1–5及附表；PDF主文解析异常，利用HTML和可读SI。",
+      "conclusion": "Bi助熔保证Mn+Cr与Sn近3:1，少量Cr抑制非公度相并降低霍尔翻转矫顽场，高掺杂出现可辨不同磁相。",
+      "sections": [
+        {
+          "title": "制备与实测组成",
+          "text": "Bi助熔，(Mn+Cr):Sn:Bi=3:1:3，氧化铝坩埚/石英管部分Ar，15 h升至1150℃、10 h保温，5℃/h慢冷至700℃、10 h保温，再2℃/h降至300℃、50 h保温，离心分离；Mn 99.9%、Cr 99.5%、Sn/Bi 99.999%。晶体长1.8–3.5 mm、径0.7–1.7 mm。八晶体用ICP-OES测体相，实际Cr均高于名义、三件接近；表S1–S4同时EDS看Bi夹杂与切面数据。表面点谱不能替代全晶，ICP消解不一致是重要误差来源。实际Mn+Cr占位近计量3:1、低Cr系列用于区别原先过量Mn占Sn位。温度冷却细节与成分选择优先核原始表。"
+        },
+        {
+          "title": "磁与霍尔",
+          "text": "母体约290 K由逆三角AFM入非公度螺旋，低温约40 K有自旋玻璃；实测x约0.04–0.05的样品稳定逆三角相至低T，非公度转变未见，对应Hall翻转场大降。x=.08单晶中子10–473 K研究新磁相及沿c倾斜，较高掺杂趋铁磁。PPMS van der Pauw输运、正负磁场预处理、5 K撤场后升温，反对称提取零场Hall。直接数据为磁化、Hall和衍射，拓扑输运归因需校正多带与磁结构。"
+        },
+        {
+          "title": "下一炉与否定条件",
+          "text": "最强是实际ICP+低掺杂磁相图与单晶中子，最薄弱是Bi夹杂、Cr/Mn实际偏析和某些倾角归属。建议同一Bi批做目标低Cr梯度、每颗晶体多切面WDS/ICP并测磁化矫顽，而不是只报名义x；在同一取向热循环测Hall与磁回线，剩磁与AHE零场分量不一致时查非共面结构及多畴。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "三日回溯"
+      ],
+      "rating": "★★★★★",
+      "readingGuide": {
+        "priority": "高，直接Bi flux生长与磁输运",
+        "first": "Methods、图2–5、SI ICP表",
+        "focus": "实际Cr与近计量、磁相区间",
+        "next": "组成匹配晶体重复Hall"
+      },
+      "arxivId": "2611.36015"
+    },
+    {
+      "id": "2611.36078",
+      "title": "Surface-dependent superconductivity and zero-energy end states in UTe2",
+      "titleZh": "UTe₂ 中表面依赖的超导与零能端态",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.36078v1",
+      "fullText": "https://arxiv.org/pdf/2611.36078v1",
+      "category": "高温与非常规超导",
+      "material": "UTe₂(001)/(013)",
+      "authors": "Zheng, Fanbang; Li, Wenhui; Wu, Dingsong; Zhang, Bin-Bin; Yang, Zhongzheng; Qu, Shuai; Li, Ning; Zhang, Chaofan; Li, Gang; Chen, Yulin; Yan, Shichao",
+      "institutions": "上海科技大学；牛津大学；南湖实验室",
+      "date": "2026-11-30 arXiv公告（12月1日补读）",
+      "versionNote": "v1，11月30日官网公告新投或交叉列；初投UTC 2026-11-26，12月1日补读。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "access": "全文精读：v1 12页主文、图1–4及DFT讨论；独立SI示意链接未读。",
+      "method": "v1 12页主文、图1–4及DFT讨论；独立SI示意链接未读。",
+      "conclusion": "原子分辨STM区分两种重构晶面；(001)无清晰超导隙，(013)保持隙及各向异性涡旋，台阶链端零偏峰被场抑制。不能凭峰或涡旋形状认定Majorana。",
+      "sections": [
+        {
+          "title": "样品表面与制备信息",
+          "text": "正交UTe₂两种Te位，Laue确定(001)后解理。图1同平坦区域有链状与矩形晶格，周期约3.1和6.1 Å，DFT模拟支持完整/半占位Te(2)重构。图2另一表面原始坡角约34±3°，按1/cosθ校正后归为(013)。主文把生长和完整质量（炉程、纯度、实际U/Te组成、尺寸批次、Tc、XRD参数及STM详细条件）引向独立SI，当前未取得，因而逐项未知。"
+        },
+        {
+          "title": "证据和限制",
+          "text": "(001)不同终止谱可变但未观察稳健超导隙；(013)存在清晰超导隙、磁场下涡旋dI/dV图呈Y形且各向异性，中心零偏峰沿a可延伸约12 nm。台阶链端局域零偏峰在外场受抑、不明显分裂。都是局域谱；DFT表面模型与形貌相合，但表面态、Andreev束缚、缺陷电荷、Kondo或普通涡旋能级等可形成相近特征，峰非拓扑证明。"
+        },
+        {
+          "title": "复现建议",
+          "text": "同晶体各晶面、多个台阶方向、已知Tc和同一STM热/能量分辨率，比较不同终止层隙、谱归一和背景；温度跨Tc及磁场方向，测峰位置与宽度和空间分布。若不同端点或非超导面均有峰，优先非拓扑解释。最有价值是表面识别，后续先补取生长质量SI。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "三日回溯"
+      ],
+      "rating": "★★★★★",
+      "readingGuide": {
+        "priority": "极高，重费米子超导局域谱",
+        "first": "图1–4、待核SI",
+        "focus": "真实晶面、谱峰与能隙",
+        "next": "同晶体多晶面比较"
+      },
+      "arxivId": "2611.36078"
+    },
+    {
+      "id": "2611.36638",
+      "title": "Reentrant Superconductivity in Strontium Titanate Micropillars Under Elastic Stress",
+      "titleZh": "弹性应力作用下钛酸锶微柱中的再入超导",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.36638v1",
+      "fullText": "https://arxiv.org/pdf/2611.36638v1",
+      "category": "高温与非常规超导",
+      "material": "SrTi₀.₉₉₆Nb₀.₀₀₄O₃",
+      "authors": "Franklin, Jacob; Bedard, Joshua; Petrelli, Brenna; Sochnikov, Ilya",
+      "institutions": "康涅狄格大学",
+      "date": "2026-11-30 arXiv公告（12月1日补读）",
+      "versionNote": "v1，11月30日官网公告新投或交叉列；初投UTC 2026-11-26，12月1日补读。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "access": "全文精读：v1 18页，实验制备与扫描SQUID、图1–4、文末SI。",
+      "method": "v1 18页，实验制备与扫描SQUID、图1–4、文末SI。",
+      "conclusion": "压应力微柱局域抗磁响应先抑后增强，作者提出四方结构畴重排，未直接测得受力时极化或畴转动。",
+      "sections": [
+        {
+          "title": "制样与几何",
+          "text": "Nb 0.004名义掺杂SrTiO₃基片5×5×0.5 mm³，磨至约30 μm、等离子FIB制约6 μm直径12 μm高柱，最终低束流24 pA修平；前后SEM未见明显永久变形。原晶生长、原料纯度、实际Nb/O、多个柱重复和结构精修正文未报告，需区分FIB表面损伤。20 μm拾取环覆盖柱，柔性悬臂位移电容标定力，低温SQUID接触后应力由力/面积换算；最大约100 MPa、估应变0.1%；Ti柱同几何对照。"
+        },
+        {
+          "title": "实测与推断",
+          "text": "图2–3不同温度抗磁率随压先下降（约0–10 MPa），10–50 MPa明显增。无压Tc约380 mK，低压据曲线约250 mK，高压>405 mK；结果不是简单四探针零电阻。作者推断压低时压c轴、高压四方畴重新排列使c垂直应力；Ti对照不呈极端先抑后增强。真实局域应力非均匀、SQUID耦合随距离以及畴变化未独立测量；不能把再入等同费米面变化或受压铁电已证明。"
+        },
+        {
+          "title": "复现",
+          "text": "同块母晶制多个尺寸与取向柱，压力循环、温度和SQUID背景同时标定，比较未刻蚀面与Ti；应变下独立低温局域结构/偏振或电阻测试。如果力随位移非线性和接触几何足以重现曲线，需否定单纯磁性归属。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "三日回溯"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "高，量子临界相关超导应变",
+        "first": "图1–3与SI应力标定",
+        "focus": "接触力、畴重排及损伤",
+        "next": "多微柱并测畴分布"
+      },
+      "arxivId": "2611.36638"
+    },
+    {
+      "id": "2611.35967",
+      "title": "High-Temperature Interfacial Antiferromagnetism in Graphene-Confined EuO/Co Heterostructures",
+      "titleZh": "石墨烯限域 EuO/Co 异质结构中的高温界面反铁磁性",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.35967v1",
+      "fullText": "https://arxiv.org/pdf/2611.35967v1",
+      "category": "磁性、拓扑与自旋",
+      "material": "graphene/EuO/Co/Re(0001)",
+      "authors": "Jugovac, Matteo; Cojocariu, Iulia; Bihlmayer, Gustav; Menteş, Tevfik Onur; Locatelli, Andrea; Perna, Paolo",
+      "institutions": "意大利CNR材料结构研究所；的里雅斯特大学；Elettra同步辐射；德国于利希研究中心；西班牙IMDEA Nanociencia",
+      "date": "2026-11-30 arXiv公告（12月1日补读）",
+      "versionNote": "v1，11月30日官网公告新投或交叉列；初投UTC 2026-11-26，12月1日补读。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "access": "全文精读：v1 11页主文，制备、图1–4、Methods及光谱/成像讨论；独立SI未读。",
+      "method": "v1 11页主文，制备、图1–4、Methods及光谱/成像讨论；独立SI未读。",
+      "conclusion": "夹在石墨烯/Co之间的EuO双层形成有序结构，元素分辨磁成像显示与Co畴反向至至少483 K，不能解释成自由EuO体相TN。",
+      "sections": [
+        {
+          "title": "制备与表征",
+          "text": "UHV下Co/Re(0001)上石墨烯，约400 K沉积1/3 ML Eu形成√3×√3R30°表面结构，540 K退火插层；约470 K选择氧化后再补1/3 ML Eu于540 K恢复有序EuO(100)，三旋转畴。LEED 35 eV，倒易矢量给EuO约5.125 Å，与体值5.14 Å接近；XPS O1s和LEEM-IV用于化学/层厚区分。目标层名义双层，完整流量、杂质下限、各批次及独立SI待查。"
+        },
+        {
+          "title": "磁性和电子证据",
+          "text": "元素分辨磁性图像对Eu、Co显示反相关畴，至少483 K仍反向，界面交换可使原本体相低居里温度EuO保持相对磁序。ARPES观察石墨烯π带强电子掺杂及重整，与第一性原理支持；模型不是磁性实测本身。界面反平行耦合不代表EuO本体反铁磁绝对临界温度，也不能保证独立双层气氛或退火稳定。"
+        },
+        {
+          "title": "复验",
+          "text": "最强是层序LEED/XPS和元素分辨磁像同平台对应，最弱是超薄层氧化状态和界面磁矩量化。建议同片Co无Eu、Eu无氧和不同覆盖度，元素选择磁图随温和滞回；独立界面厚度和O/Eu计量。若反差主要随Co信号泄漏或氧化相变化，则重新判界面反铁磁。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "三日回溯"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "高，界面工程与磁序",
+        "first": "图1、元素分辨磁像、Methods",
+        "focus": "EuO层厚及反平行证据",
+        "next": "同片覆盖量和氧化对照"
+      },
+      "arxivId": "2611.35967"
+    },
+    {
+      "id": "2611.36679",
+      "title": "Structural and electronic transport investigation of in situ grown InAs-ZnTe core-shell nanowires",
+      "titleZh": "原位生长 InAs–ZnTe 核壳纳米线的结构与电子输运研究",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2611.36679v1",
+      "fullText": "https://arxiv.org/pdf/2611.36679v1",
+      "category": "晶体生长和物性调控",
+      "material": "InAs/ZnTe",
+      "authors": "Mosiiets, Danylo; Shum, Chung Wa; Freeman, Spencer; Hertog, Martien Den; Tan, Susheng; Cibert, Joël; Bellet-Amalric, Edith; Frolov, Sergey; Hocevar, Moïra",
+      "institutions": "格勒诺布尔大学/CNRS；CEA；匹兹堡大学",
+      "date": "2026-11-30 arXiv公告（12月1日补读）",
+      "versionNote": "v1，11月30日官网公告新投或交叉列；初投UTC 2026-11-26，12月1日补读。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "access": "全文精读：v1 16页、正文生长段、图1–5、表I；独立SI未取得。",
+      "method": "v1 16页、正文生长段、图1–5、表I；独立SI未取得。",
+      "conclusion": "近晶格匹配原位MBE ZnTe壳层可调、轴向均匀；有壳FET迁移率可比裸芯且匹配样滞后减少。外位样有界面氧，未表现明确迁移率差。",
+      "sections": [
+        {
+          "title": "样品与生长",
+          "text": "Au催化VLS InAs芯，Au平均粒径40–80 nm，III–V系统原位UHV转至II–VI腔或As非晶盖保护外位转移。ZnTe壳320–340℃生长，壳厚由累积横向束流/时间与半径共同决定。表I在总半径35 nm假定下模型h=0.4–10.9 nm，实际单线TEM所见约1–15 nm，必须区分。C1/CS1、C6/CS6同日同芯生长，具有匹配对照。原料纯度、完整束流温度和时间、批次成分精确量引SI待核。"
+        },
+        {
+          "title": "质量及输运",
+          "text": "HR-TEM纤锌矿InAs，部分粗线有层错或闪锌矿夹段；HAADF、SAED、EDS、GPA确认壳外延及形态。外位样可能有残氧，并不意味着氧独自决定载流子迁移率。低温接触穿过绝缘壳层，门控输运迁移率与裸芯可比，匹配核壳的门滞后减弱。栅电容/几何模型会影响提取迁移率，电阻并不直接测到壳内带间距；后续半导体/超导隧穿器件仍是潜力。"
+        },
+        {
+          "title": "复现建议",
+          "text": "同芯同直径、同壳厚的原位/外位与As帽控制，用截面EDS/EELS确认氧、壳厚和缺陷；同温度/扫描速率/扫幅测门滞后和重复。若改厚度时栅电容及接触差异不能排除，先报告电导与电荷调控，而不把迁移率差归为界面化学。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "三日回溯"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "高，MBE外延壳层和表界面",
+        "first": "表I、图1–3、输运节",
+        "focus": "真实/模型壳厚、氧、匹配样",
+        "next": "同芯三路线表征"
+      },
+      "arxivId": "2611.36679"
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-01/eutao3-rocking.svg",
+      "title": "EuTaO₃ 两种外延样品的摇摆曲线宽度",
+      "source": "https://arxiv.org/abs/2611.35924v1",
+      "caption": "根据公开 arXiv:2611.35924v1 图1c、S2及正文数值重绘。GSO和LSAT失配、厚度及表面质量均有差别；支持前者所报结晶质量较好，不能独立归因基底或证明价态。仅绘制事实数据。"
+    },
+    {
+      "src": "/reports/2026-12-01/sto-pillar-tc.svg",
+      "title": "Nb:SrTiO₃ 微柱在应力下的转变趋势",
+      "source": "https://arxiv.org/abs/2611.36638v1",
+      "caption": "根据 arXiv:2611.36638v1 图3及正文重绘。估计自AC磁化响应，约0–10 MPa先下降、约10–50 MPa增强；高压405 mK仅下限，图柱按下限画。支持反常应力依赖，不能证明直接畴重排。公开v1。"
+    }
+  ],
+  "sourceAudit": [],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 11,
+    "selectedAccessibleFullTexts": 11,
+    "fullReads": 11,
+    "publisherFullReads": 1,
+    "earlyManuscriptReads": 0,
+    "siOnly": 0,
+    "abstractOnly": 0,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "Crystal Growth, Defect Structures and Properties of Thorium-Doped BaF$_2$ Single Crystal for Solid-State Nuclear Optical Clocks",
+        "reason": "专用核光钟晶体研究；与本期常规凝聚态实验重点距离较远，未纳入。"
+      },
+      {
+        "title": "Adiabatic magnetization and the magnetocaloric effect in kagome antiferromagnets",
+        "reason": "kagome磁热效应模型和过去数据比较，非本期新实验样。"
+      },
+      {
+        "title": "Nuclear magnetic resonance in ultra high magnetic fields: Recent applications to quantum spin systems",
+        "reason": "超高磁场NMR综述，无独立今日材料制备。"
+      },
+      {
+        "title": "Electrostatic Boundary Engineering for Room-Temperature Ferroelectric Retention in α-In2Se3/Graphene Neuromorphic Devices",
+        "reason": "二维铁电保持涉及真实器件；主要为存储/神经形态表现，列候补待核材料制备和独立极化证据。"
+      },
+      {
+        "title": "Large area exciton funneling in suspended monolayer WSe2",
+        "reason": "悬空WSe₂应变与激子聚集有材料关联；候补，待取得正文并确认应变、样品与测量。"
+      },
+      {
+        "title": "Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring",
+        "reason": "CVD石墨烯残留物形成微岛，偏传感器，候补待核结构与相干证据。"
+      },
+      {
+        "title": "Rutile GeO2 Thin Films Grown by Pulsed-Laser Deposition on Differently Oriented Sapphire Substrates for Solar-Blind UV-C Photodetection",
+        "reason": "金红石GeO₂薄膜基底取向控制有外延价值；器件应用优先级较低，待核相纯和物性。"
+      },
+      {
+        "title": "Extinction spectroscopy of a single colloidal perovskite quantum dot coupled to a tunable microcavity",
+        "reason": "胶体钙钛矿点光谱与腔耦合，偏光子器件候补。"
+      },
+      {
+        "title": "Tracking exciton diffusion across distance and time in rubrene microcrystals",
+        "reason": "rubrene微晶激子显微传播真实物性，候补，优先级低于本期强关联晶体。"
+      },
+      {
+        "title": "Coherent control of optically addressable gallium-vacancy centers in diamond",
+        "reason": "金刚石镓空位自旋操控，偏缺陷量子光学候补。"
+      },
+      {
+        "title": "Identification of Paramagnetic Impurities in Calcium Fluoride Doped with Various Inner Transition Metals",
+        "reason": "CaF₂掺杂杂质EPR表征有光学晶体背景，待核与本期关联。"
+      },
+      {
+        "title": "Competing spiral periods and first-order transitions in layered kagome magnets",
+        "reason": "层状kagome磁体竞争螺旋周期，需确认实测样品与理论范围；候补。"
+      }
+    ]
+  },
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-01",
+    "scope": "以本期实际读过的EuTaO₃外延母体为起点，按母/端元、固溶系列、磁输运、专利和学位检索。",
+    "limitations": [
+      "待查新的物理假设。已完成定性推演，候选未合成、未计算、未测量；尚未确认稳定性、可合成性与新颖性。"
+    ],
+    "ideas": [
+      {
+        "id": "eutao3-sr-eu4f-dilution",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "Eu₁₋ₓSrₓTaO₃₋δ 外延膜：等价A位稀释，检验局域4f磁矩与5d输运的耦合",
+        "material": "Eu₁₋ₓSrₓTaO₃₋δ，x低量组成梯度；Eu²⁺→Sr²⁺名义等价A位稀释，Ta的实际平均价态、δ、占位及氧非计量可能不相同。",
+        "evidenceLevel": "关联本期第1篇 arXiv:2611.35924v1，2026-11-30公告，12月1日阅读主文图1–4及S1–S9。EuTaO₃外延膜显示约3 K Curie–Weiss外推温标、低温电阻下降、与Eu磁化相关Hall；GSO与LSAT样品实际结晶质量不同，Ta多价来源尚不能唯一确认。",
+        "question": "在同厚度、相同应变、实际Ta价态及载流子尽量匹配的前提下，A位稀释局域Eu磁矩是否降低铁磁/异常Hall，而保持Ta 5d金属性？",
+        "prediction": "若形成同构A位固溶并维持相近Ta电子状态，Eu密度降低将削弱总磁矩及Eu介导交换；按膜体积或面积归一化的低温AHE幅值可能下降。每个剩余Eu的饱和矩应在误差内保持近母体水平，但Tc及AHE可能因散射或带结构变化出现非单调行为。若AHE在匹配导电性与磁矩下保持或增强，支持不同于简单磁稀释的Ta带、界面或散射机制。",
+        "basis": "Eu²⁺和Sr²⁺在钙钛矿A位配位一致时离子尺寸相近，可减少名义化学压变化；Eu²⁺为4f7局域矩，Sr²⁺闭壳无局域磁矩，优于替换会带额外自旋的稀土。Ta4+/5d1是化学计量的形式计数，实际多价和氧缺陷是母文的重要不确定量；Sr替代不保证氧缺陷相同。应分别测实际价态和Hall密度，B位同族Nb替换会同时改变SOC及载流子，暂不作为首次变量。Sr、Eu钙钛矿端元可能面临氧化态和竞争相；不能仅从等价半径推定固溶。",
+        "difference": "SrTaO₃的外延及EuTiO₃/其他Eu氧化物磁输运已有观测；这里限定EuTaO₃母相、A位同价稀磁及匹配Ta价态和载流量后的Hall-磁矩标度关系。未主张SrTaO₃或全部Eu–Sr–Ta–O为新材料。",
+        "plan": [
+          "先准备x=0与两档低名义Sr配比的靶和同批同基底试膜，保持膜厚、PLD参数相同；分开检验靶相、实际Sr/Eu/Ta比例、氧含量、RSM及两相分离；RHEED和摇摆曲线验证外延后才进一步低温测量。",
+          "在GSO或其他低背景绝缘基底做电输运，并选择磁性空白可扣除的相同或匹配基片做磁化；定量非溅射XAS/低损伤谱及Hall，按真实体积和Eu数分别归一化。比较磁矩、Tc、σxx、AHE的场温标度，单独检查小驼峰是否可由多回线/多带拟合。",
+          "若有计算资源，可先用多个A位占位构型及氧缺陷对比局域结构和磁交换；需先确定相稳定，不能预设能量及Tc。"
+        ],
+        "controls": [
+          "EuTaO₃母膜；至少两档低Sr；已有或可获得的SrTaO₃端元结构/输运对照；裸基片同热史；固定膜厚、同向基底、氧条件组及实际占位；重复外延。"
+        ],
+        "falsifiers": [
+          "如出现Sr偏析、非晶或明显不同相、Ta价态与载流子无法匹配，停止将数据归因于A位磁稀释。",
+          "同等Ta状态和结构下若总体磁矩及低温AHE不随Eu含量下降或出现强反向趋势，则否定简单局域Eu磁矩控制图景。",
+          "若Hall差只随σxx而变化，不能当作直接证明磁交换变化；若从裸基片也得到类似信号，先排除界面导电。"
+        ],
+        "feasibility": "合适的多靶或组成靶PLD、RHEED/XRD、实际成分与非损伤价态表征、低于3 K的磁输运有需求。先筛相、结构和价态，失败及时停止。",
+        "risks": "多价Ta、Eu氧化为三价、A位偏析、竞争相和氧非计量可能联动；极低温测量及磁基底背景可能干扰。",
+        "nextStep": "核查Eu–Sr–Ta–O相关相图、既有固溶和薄膜专利后先制少量低Sr样品，只有证实同构及匹配载流条件才开展磁量测。候选未合成、计算、测量。",
+        "queries": [
+          "2026-12-01: \"EuTaO3\" \"SrTaO3\" solid solution Eu Sr tantalate ferromagnet perovskite",
+          "2026-12-01: \"EuTaO3\" ferromagnet epitaxial films Eu Sr substitution",
+          "2026-12-01: Eu1-xSrxTaO3 Eu Sr tantalate solid solution perovskite patent",
+          "2026-12-01: \"europium\" \"strontium\" \"tantalate\" EuTaO3 (Eu,Sr)TaO3",
+          "2026-12-01: SrTaO3 perovskite thin film patent thesis hybrid molecular beam epitaxy"
+        ],
+        "remainingChecks": [
+          "已查公开母文、SrTaO₃外延会议与研究、Sr–Ta–O专利和钙钛矿学位仓储；尚未穷尽相图、同义组成数据库、专利全文同等权利项及未公开学位全文。",
+          "未确认Eu/Sr固溶、Ta价态、氧空位和相稳定；不能保证该配比可合成或新颖。"
+        ],
+        "priorArt": [
+          {
+            "title": "Discovery of 5d transition metal ferromagnet EuTaO3 epitaxial films",
+            "url": "https://arxiv.org/abs/2611.35924v1",
+            "overlap": "母相外延、混合Ta价与磁输运。",
+            "access": "正文及SI"
+          },
+          {
+            "title": "Epitaxial SrTaO3 and Heterostructures Grown by Hybrid Molecular Beam Epitaxy",
+            "url": "https://meetings-archive.aps.org/mar/2024/f16/6/",
+            "overlap": "SrTaO₃外延金属钙钛矿已经有制备线索；排除端元首创。",
+            "access": "公开题录/摘要"
+          },
+          {
+            "title": "Apparatus for forming strontium-tantalum-oxide thin film",
+            "url": "https://patents.google.com/patent/US6486047B2/en",
+            "overlap": "Sr–Ta–O薄膜既有专利，权利项工艺和化学计量与拟议方案的交集待完整核。",
+            "access": "专利摘要、权利项"
+          },
+          {
+            "title": "Surface and Interfacial Studies of Perovskite Oxides Grown by Hybrid Molecular Beam Epitaxy",
+            "url": "https://etd.auburn.edu/handle/10415/8120",
+            "overlap": "钙钛矿外延与界面控制学位线索；不声称包含该掺杂。",
+            "access": "高校学位摘要"
+          },
+          {
+            "title": "Growth control of oxygen stoichiometry in homoepitaxial SrTiO3 films by pulsed laser epitaxy in high vacuum",
+            "url": "https://arxiv.org/abs/1602.03820",
+            "overlap": "不同PLD条件可影响氧计量，支持分别控制缺陷；非相同Ta体系。",
+            "access": "公开题录/摘要"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把SrTaO₃外延薄膜及Sr–Ta–O工艺称作新方向",
+        "reason": "已见SrTaO₃外延相关公开研究及Sr–Ta–O薄膜专利，保留特定Eu磁稀释假说。",
+        "url": "https://meetings-archive.aps.org/mar/2024/f16/6/"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-01/audit.json",
+  "searchTerms": [
+    "逐查41个ISSN的Crossref在线日期、APS全系列近刊及Accepted、Nature Portfolio、AAAS、Wiley AM/AFM、ACS、CGD、JCG等入口，保留HTTP异常及可见日期。APS的11月30日高相关在刊和接受稿单独记录。今日查询可见期刊当日高相关实验尚未核足；本期正式论文YbN原始正式发布时间11月30日。",
+    "arXiv直接cond-mat/new三份同批均为11月30日165新投、52交叉、95替换共312条，本轮逐题逐摘要复核，与昨日已收5篇按ID去重。www、nocache及recent亦显示11月30日；export镜像更新更慢，日期不一致。不可宣称12月1日的官方新投为零。",
+    "API按UTC 11月30日初投查11条，其中Eu镍酸盐独立核实；12月1日初投接口200空，复查仍空。十篇候选通过ID Atom、官方单篇核验，直接Crossref arXiv DOI返回404；公告日期与初投日有别。仅将已核11月30日官方公告的9篇标补读，另一篇API检出标待核。",
+    "候选所选全文11篇已打开正文、图与方法，其中仅取得部分附录者在各文明确。Mn₃Sn官方PDF主文解析损坏、重试超时，官方HTML 200，可读SI。YbN出版社PDF200，独立SI未取得；机构登录未验证。所有总结与原创数据图，不上传任何PDF。"
+  ]
+}

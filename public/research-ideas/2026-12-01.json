@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-01",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-01",
+  "scope": "以本期实际读过的EuTaO₃外延母体为起点，按母/端元、固溶系列、磁输运、专利和学位检索。",
+  "limitations": [
+    "待查新的物理假设。已完成定性推演，候选未合成、未计算、未测量；尚未确认稳定性、可合成性与新颖性。"
+  ],
+  "ideas": [
+    {
+      "id": "eutao3-sr-eu4f-dilution",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "title": "Eu₁₋ₓSrₓTaO₃₋δ 外延膜：等价A位稀释，检验局域4f磁矩与5d输运的耦合",
+      "material": "Eu₁₋ₓSrₓTaO₃₋δ，x低量组成梯度；Eu²⁺→Sr²⁺名义等价A位稀释，Ta的实际平均价态、δ、占位及氧非计量可能不相同。",
+      "evidenceLevel": "关联本期第1篇 arXiv:2611.35924v1，2026-11-30公告，12月1日阅读主文图1–4及S1–S9。EuTaO₃外延膜显示约3 K Curie–Weiss外推温标、低温电阻下降、与Eu磁化相关Hall；GSO与LSAT样品实际结晶质量不同，Ta多价来源尚不能唯一确认。",
+      "question": "在同厚度、相同应变、实际Ta价态及载流子尽量匹配的前提下，A位稀释局域Eu磁矩是否降低铁磁/异常Hall，而保持Ta 5d金属性？",
+      "prediction": "若形成同构A位固溶并维持相近Ta电子状态，Eu密度降低将削弱总磁矩及Eu介导交换；按膜体积或面积归一化的低温AHE幅值可能下降。每个剩余Eu的饱和矩应在误差内保持近母体水平，但Tc及AHE可能因散射或带结构变化出现非单调行为。若AHE在匹配导电性与磁矩下保持或增强，支持不同于简单磁稀释的Ta带、界面或散射机制。",
+      "basis": "Eu²⁺和Sr²⁺在钙钛矿A位配位一致时离子尺寸相近，可减少名义化学压变化；Eu²⁺为4f7局域矩，Sr²⁺闭壳无局域磁矩，优于替换会带额外自旋的稀土。Ta4+/5d1是化学计量的形式计数，实际多价和氧缺陷是母文的重要不确定量；Sr替代不保证氧缺陷相同。应分别测实际价态和Hall密度，B位同族Nb替换会同时改变SOC及载流子，暂不作为首次变量。Sr、Eu钙钛矿端元可能面临氧化态和竞争相；不能仅从等价半径推定固溶。",
+      "difference": "SrTaO₃的外延及EuTiO₃/其他Eu氧化物磁输运已有观测；这里限定EuTaO₃母相、A位同价稀磁及匹配Ta价态和载流量后的Hall-磁矩标度关系。未主张SrTaO₃或全部Eu–Sr–Ta–O为新材料。",
+      "plan": [
+        "先准备x=0与两档低名义Sr配比的靶和同批同基底试膜，保持膜厚、PLD参数相同；分开检验靶相、实际Sr/Eu/Ta比例、氧含量、RSM及两相分离；RHEED和摇摆曲线验证外延后才进一步低温测量。",
+        "在GSO或其他低背景绝缘基底做电输运，并选择磁性空白可扣除的相同或匹配基片做磁化；定量非溅射XAS/低损伤谱及Hall，按真实体积和Eu数分别归一化。比较磁矩、Tc、σxx、AHE的场温标度，单独检查小驼峰是否可由多回线/多带拟合。",
+        "若有计算资源，可先用多个A位占位构型及氧缺陷对比局域结构和磁交换；需先确定相稳定，不能预设能量及Tc。"
+      ],
+      "controls": [
+        "EuTaO₃母膜；至少两档低Sr；已有或可获得的SrTaO₃端元结构/输运对照；裸基片同热史；固定膜厚、同向基底、氧条件组及实际占位；重复外延。"
+      ],
+      "falsifiers": [
+        "如出现Sr偏析、非晶或明显不同相、Ta价态与载流子无法匹配，停止将数据归因于A位磁稀释。",
+        "同等Ta状态和结构下若总体磁矩及低温AHE不随Eu含量下降或出现强反向趋势，则否定简单局域Eu磁矩控制图景。",
+        "若Hall差只随σxx而变化，不能当作直接证明磁交换变化；若从裸基片也得到类似信号，先排除界面导电。"
+      ],
+      "feasibility": "合适的多靶或组成靶PLD、RHEED/XRD、实际成分与非损伤价态表征、低于3 K的磁输运有需求。先筛相、结构和价态，失败及时停止。",
+      "risks": "多价Ta、Eu氧化为三价、A位偏析、竞争相和氧非计量可能联动；极低温测量及磁基底背景可能干扰。",
+      "nextStep": "核查Eu–Sr–Ta–O相关相图、既有固溶和薄膜专利后先制少量低Sr样品，只有证实同构及匹配载流条件才开展磁量测。候选未合成、计算、测量。",
+      "queries": [
+        "2026-12-01: \"EuTaO3\" \"SrTaO3\" solid solution Eu Sr tantalate ferromagnet perovskite",
+        "2026-12-01: \"EuTaO3\" ferromagnet epitaxial films Eu Sr substitution",
+        "2026-12-01: Eu1-xSrxTaO3 Eu Sr tantalate solid solution perovskite patent",
+        "2026-12-01: \"europium\" \"strontium\" \"tantalate\" EuTaO3 (Eu,Sr)TaO3",
+        "2026-12-01: SrTaO3 perovskite thin film patent thesis hybrid molecular beam epitaxy"
+      ],
+      "remainingChecks": [
+        "已查公开母文、SrTaO₃外延会议与研究、Sr–Ta–O专利和钙钛矿学位仓储；尚未穷尽相图、同义组成数据库、专利全文同等权利项及未公开学位全文。",
+        "未确认Eu/Sr固溶、Ta价态、氧空位和相稳定；不能保证该配比可合成或新颖。"
+      ],
+      "priorArt": [
+        {
+          "title": "Discovery of 5d transition metal ferromagnet EuTaO3 epitaxial films",
+          "url": "https://arxiv.org/abs/2611.35924v1",
+          "overlap": "母相外延、混合Ta价与磁输运。",
+          "access": "正文及SI"
+        },
+        {
+          "title": "Epitaxial SrTaO3 and Heterostructures Grown by Hybrid Molecular Beam Epitaxy",
+          "url": "https://meetings-archive.aps.org/mar/2024/f16/6/",
+          "overlap": "SrTaO₃外延金属钙钛矿已经有制备线索；排除端元首创。",
+          "access": "公开题录/摘要"
+        },
+        {
+          "title": "Apparatus for forming strontium-tantalum-oxide thin film",
+          "url": "https://patents.google.com/patent/US6486047B2/en",
+          "overlap": "Sr–Ta–O薄膜既有专利，权利项工艺和化学计量与拟议方案的交集待完整核。",
+          "access": "专利摘要、权利项"
+        },
+        {
+          "title": "Surface and Interfacial Studies of Perovskite Oxides Grown by Hybrid Molecular Beam Epitaxy",
+          "url": "https://etd.auburn.edu/handle/10415/8120",
+          "overlap": "钙钛矿外延与界面控制学位线索；不声称包含该掺杂。",
+          "access": "高校学位摘要"
+        },
+        {
+          "title": "Growth control of oxygen stoichiometry in homoepitaxial SrTiO3 films by pulsed laser epitaxy in high vacuum",
+          "url": "https://arxiv.org/abs/1602.03820",
+          "overlap": "不同PLD条件可影响氧计量，支持分别控制缺陷；非相同Ta体系。",
+          "access": "公开题录/摘要"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "把SrTaO₃外延薄膜及Sr–Ta–O工艺称作新方向",
+      "reason": "已见SrTaO₃外延相关公开研究及Sr–Ta–O薄膜专利，保留特定Eu磁稀释假说。",
+      "url": "https://meetings-archive.aps.org/mar/2024/f16/6/"
+    }
+  ]
+}
