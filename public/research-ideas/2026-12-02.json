@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-02",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-02",
+  "scope": "在公开论文、预印本、学位线索及专利网页限定检索Eu–Cu–Zn–Cd–As互生系列。",
+  "limitations": [
+    "待查新的物理假设。合成、位点、稳定性及新颖性仍需验证。"
+  ],
+  "ideas": [
+    {
+      "id": "eu3446-cd-zintl-spacer",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "title": "Eu₃Cu₄(Zn₁₋ₓCdₓ)₄As₆ 的 Zintl 层间距与磁各向异性",
+      "material": "Eu₃Cu₄(Zn₁₋ₓCdₓ)₄As₆，低x。假设Cd²⁺主要替换四配位Zn²⁺。实际占位和价态待测，保留Eu、Cu和As的名义计量。",
+      "evidenceLevel": "已读母文 arXiv:2611.38671v1 的II节、图1–6、表I及S1–S3、S7。表I给出R−3m互生结构，3446为一个Cu–As导电块和两个Zn–As Zintl块。磁化、热容、输运有低温异常，Eu倾斜为归属。",
+      "question": "保留同一1∶2块层周期和Eu占位时，增大Zn–As层局域配位尺寸是否会改变Eu层间交换和净磁矩，同时较少改变Cu–As主导的金属通道？",
+      "prediction": "若Cd确实进入Zn位，预期该块的平均M–As键或厚度升高。本站假说是层间磁耦合的可辨特征比相内电输运更敏感，磁场再取向特征或低场净矩相对于Eu含量出现连续变化。改变方向须由实测决定，三维交换受键角和导电电子调制。",
+      "basis": "文献事实是母体的块层结构与磁输运，EuZn₂As₂、EuCd₂As₂均有CaAl₂Si₂型块层实例。物理类比采用同族d¹⁰、名义二价的Zn和Cd，四配位下Cd尺寸更大，4d更延展，局域电负性、共价性及SOC也可能变。区别于用异价掺杂直接调载流子、或换Eu造成磁稀释，这里优先扰动间隔块而保留Eu矩和Cu链。RKKY路径、欧姆载流迁移率与键角也可能随Cd变化，因此需要成分和Hall对照。",
+      "difference": "已知EuCd₂As₂、EuZn₂As₂是端元块的参照。实验问题限定在3446的同一超周期下做低量Zn位替换，比较阻隔层和金属层的变化。母文未给这个固溶系列的可执行验证。",
+      "plan": [
+        "先测母体同炉重复的WDS、单晶超结构及块层厚度；将低名义Cd组与零Cd组同炉条件筛选，使用有资质的晶体生长设备，保留籽片和助熔剂沉淀分析。",
+        "用WDS/SEM从表面到截面检查偏析，以SCXRD或能谱分辨精修Cd位点和层距，用粉末衍射筛掉1212、EuCd₂As₂、Eu₂Cd₂As₃及残余助熔剂。只有相和占位核验后，对同批取向片测磁化、交流磁化、热容及Hall。",
+        "有微观测量条件时比较母体、低占位样的有序波矢及Eu矩；必要时再对实际结构进行交换趋势的定性计算。"
+      ],
+      "controls": [
+        "x=0母体及两档低名义Cd；EuZn₂As₂、EuCd₂As₂端元块；同批相纯1212用于误入结构识别；同形状方向、相同Pb背景和残余电阻处理。"
+      ],
+      "falsifiers": [
+        "Cd不进Zn位、相分离或改变超周期则停止以化学压力解释。",
+        "实际占位可证而M–As几何与层间距无可重复变化，将削弱尺寸驱动假设。",
+        "若磁参数的变化完全跟随Hall载流代理或残余电阻，应优先检验缺陷和交换载流路径；若独立控制后磁性无超出误差的变化，则限定低量Cd对层间磁性的可调范围。"
+      ],
+      "feasibility": "需适用的有色金属助熔剂设备、含As和Cd材料的额定工艺条件、显微WDS、SCXRD和低温磁输运。先做相筛选，减少高压设备需求。",
+      "risks": "Cd挥发、与Pb助熔剂分配、位点反占、Eu价态或As亏损、多种竞争相及堆垛错层。相稳定、有效互溶区和实际各向异性尚未知。",
+      "nextStep": "先将母体的两种块层距离及衍射指标建立为放行基准。进入磁输运前，确认实际Cd量随名义输入变化并且多片晶体同质。",
+      "queries": [
+        "2026-12-02 | Eu3Cu4Zn4As6 Cd / Eu3Cu4Cd4As6 arsenide",
+        "2026-12-02 | EuCu2CdAs2 Eu3Cu4Cd4As6 Eu Cu Zn Cd As intergrowth patent dissertation",
+        "2026-12-02 | Eu(Zn,Cd)2As2 EuZn2As2 EuCd2As2 solid solution",
+        "2026-12-02 | EuCd2As2 arsenide crystal site:patents.google.com OR site:edu"
+      ],
+      "remainingChecks": [
+        "公开检索见母体、两个已知端元块与竞争相。学位和专利仅作搜索引擎有限覆盖，专利分类、各语种同义式、相图、全文各权利项和晶体数据索引仍待核。",
+        "尚未稳定制备、精修、计算或测量该固溶系列。"
+      ],
+      "priorArt": [
+        {
+          "title": "Stacking-ratio-tuned interlayer coupling in EuCu2ZnAs2 and Eu3Cu4Zn4As6 intergrowths",
+          "url": "https://arxiv.org/abs/2611.38671v1",
+          "overlap": "直接母体及其层状互生证据。",
+          "access": "公开正文与随稿SI"
+        },
+        {
+          "title": "Canted antiferromagnetic order in EuZn2As2 single crystals",
+          "url": "https://www.nature.com/articles/s41598-022-19026-6",
+          "overlap": "Zn端元块及微观磁结构。",
+          "access": "公开摘要"
+        },
+        {
+          "title": "Unusual electrical and magnetic properties in layered EuZn2As2",
+          "url": "https://arxiv.org/abs/2202.05884",
+          "overlap": "提供相同家族中Zn与Cd参照。",
+          "access": "公开摘要"
+        },
+        {
+          "title": "New ternary phosphides and arsenides. Syntheses, crystal structures, physical properties of Eu2ZnP2, Eu2Zn2P3 and Eu2Cd2As3",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022459613003216",
+          "overlap": "Eu₂Cd₂As₃竞争相已有制备。",
+          "access": "公开摘要"
+        },
+        {
+          "title": "Ternary Rare-Earth Coinage Metal Arsenides",
+          "url": "https://tud.qucosa.de/landing-page/?tx_dlf%5Bid%5D=https%3A%2F%2Ftud.qucosa.de%2Fapi%2Fqucosa%253A24376%2Fmets",
+          "overlap": "稀土Cu/As相的学位资料，覆盖不同组成。",
+          "access": "学位仓储摘要"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "把EuCd₂As₂作为新材料",
+      "reason": "端元块已知。保留3446互生相内低Cd替换和固定周期的比较。",
+      "url": "https://www.ornl.gov/publication/unusual-electrical-and-magnetic-properties-layered-euzn2as2"
+    }
+  ]
+}
