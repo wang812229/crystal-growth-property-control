@@ -1,6 +1,102 @@
 // 从已审阅报告生成，研究设想不计入论文目录。
 export default [
   {
+    "date": "2026-12-03",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-03",
+    "scope": "母相、K/Rb端元、固溶式、层间磁关联的公开文献、学位和专利限定检索。",
+    "limitations": [
+      "待查新的物理假设。稳定性、可合成性、互溶和新颖性均待验证。"
+    ],
+    "ideas": [
+      {
+        "id": "rb-k-nickel-selenite-interlayer-correlation",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 3,
+        "title": "(Rb₁₋ₓKₓ)₂Ni(SeO₃)₂ 中磁各向异性和层间相关的组成依赖",
+        "material": "(Rb₁₋ₓKₓ)₂Ni(SeO₃)₂。假设K⁺占Rb⁺间隔位，保留八面体Ni²⁺与Se(IV)亚硒酸根。真实占位、互溶区和缺陷待测。",
+        "evidenceLevel": "已读母文 arXiv:2612.03536v1 的结构、Methods、μSR、单晶和粉末中子及随稿层无序模型。Rb端300 K c=19.3614(3) Å，1.5 K磁散射沿c*弥散。先前K端的结构与磁各向异性、Rb端的相图已有独立论文。",
+        "question": "在保留R−3m平均骨架和Ni含量的前提下，沿K/Rb组成变动，层间相关长度是否在各向异性变号前已改变？随机化学无序能否与平均间隔尺寸效应区分？",
+        "prediction": "本站假说是低量K提高平均层间几何压缩，若未增加结构层错，可使磁散射沿L的最大值及峰宽发生可辨变化，并可能提升层间相关。单离子各向异性可持续保留Rb端型；若相关长度只跟各向异性变号关联，几何路径的独立作用减弱。",
+        "basis": "文献事实：两端元为相同平均三方结构，K端c轴更短。物理类比：同配位K⁺较小，Rb⁺/K⁺闭壳同价，无需名义电荷补偿，也不直接稀释Ni²⁺磁矩。此项优于以异价离子或3d/4d/5d替换Ni，后者会同时改变局域矩、SOC和价电子。K/Rb电负性及局域配位的差别仍可改变Ni–O及长程交换，三角几何可能继续抵消层间相位锁定。无序、占位、Ni/Se缺陷和竞争相都是未知量。",
+        "difference": "K、Rb端元及两端磁各向异性差异已有报道。本项的具体检验是配对中子核峰和磁峰，将实际组成、磁各向异性与沿L相关长度分开扫描，关注是否在各向异性翻转之前改变。",
+        "plan": [
+          "以母相配方作起点做母体、两个低名义K的重复小批，以及K端公开工艺对照。按设备规范处理硒盐体系，首轮先核相和均匀性。",
+          "粉末XRD排除二聚体K₂Ni₂(SeO₃)₃、NiSeO₃及两端元混相。单晶精修和截面K/Rb元素定量给占位、实际x和层错。",
+          "同取向比较H∥ab与H∥c磁化、热容，并在母体及实际均匀的中间样上做同Q范围、基底温度和分辨率的中子L扫描。若只有粉末设备，先筛低温热力学和各向异性。"
+        ],
+        "controls": [
+          "纯Rb、纯K端元与至少两档低K实测组成。相同温场方向、样品形状、冷却路径和低温中子背景。无取代样另做结构压力或可控应变参照以区分化学无序。"
+        ],
+        "falsifiers": [
+          "若两相共存或K不能进入Rb位，停止用固溶解释。",
+          "若平均c轴随x减小且核散射干净，但磁相关长度不增强，压缩增强层间相干的简单假设受限。",
+          "若核与磁弥散随x同步变宽，先考虑结构层错和组分不均；若仅在各向异性变号后磁相改变，优先考虑单离子项。"
+        ],
+        "feasibility": "常规密封生长、衍射、WDS与PPMS/MPMS可完成初筛。区分层间相关需要有低温中子机时及合适体积的单晶。",
+        "risks": "溶解度间隙、K/Rb偏析、竞争亚硒酸盐、微小层错产生假弥散、不同尺寸导致中子分辨限制。稳定性和磁趋势均待证。",
+        "nextStep": "先确定两端元在各自热史下的相纯基线，再筛两档分别实测的低K样。若未证单相且均匀，暂缓申报中子机时。",
+        "queries": [
+          "2026-12-03 | Rb2Ni(SeO3)2 K2Ni(SeO3)2 solid solution triangular interlayer",
+          "2026-12-03 | (Rb,K)2Ni(SeO3)2 OR Rb1-xKx nickel selenite magnetic",
+          "2026-12-03 | potassium rubidium nickel selenite dissertation patent",
+          "2026-12-03 | site:patents.google.com nickel rubidium potassium selenite",
+          "2026-12-03 | arXiv:2610.21154 PDF 内检索 solid solution 与 substitution"
+        ],
+        "remainingChecks": [
+          "有限检索核到端元、竞争相、相关学位和近邻专利。尚未覆盖所有语言、晶体结构数据库及专利全文权利项，未见的同义式仍须检查。",
+          "互溶、实际占位、稳定性及新颖性未确认。"
+        ],
+        "priorArt": [
+          {
+            "title": "Two-Dimensional Magnetic Order with Vanishing Interlayer Coherence in a Spin-1 Triangular-Lattice Antiferromagnet",
+            "url": "https://arxiv.org/abs/2612.03536v1",
+            "overlap": "母体实验证据。",
+            "access": "公开正文和随稿SI"
+          },
+          {
+            "title": "K2Ni(SeO3)2: A Perfect S = 1 Triangular-Lattice Antiferromagnet with Strong Geometric Frustration and Easy-Plane Anisotropy",
+            "url": "https://doi.org/10.1021/acs.cgd.3c00386",
+            "overlap": "已制备K端，易面磁各向异性。",
+            "access": "公开题录或摘要"
+          },
+          {
+            "title": "Modified anisotropy and distinct phase diagrams in the nearly isotropic S=1 triangular-lattice antiferromagnet Rb2Ni(SeO3)2",
+            "url": "https://arxiv.org/abs/2610.21154",
+            "overlap": "Rb端单独研究，比较K端及各向异性差别。",
+            "access": "公开稿题录及关键词查找"
+          },
+          {
+            "title": "Magnetism in the S=1 triangular dimer lattice antiferromagnet K2Ni2(SeO3)3",
+            "url": "https://doi.org/10.1103/PhysRevB.109.224413",
+            "overlap": "K端相关竞争相和不同Ni拓扑。",
+            "access": "公开题录或摘要"
+          },
+          {
+            "title": "Cristallochimie de Nouveaux Composés d’Oxyde du Se4+ et du Se6+",
+            "url": "https://pepite-depot.univ-lille.fr/LIBRE/EDSMRE/2015/50376-2015-Kovrugin.pdf",
+            "overlap": "学位论文中的Ni亚硒酸盐，与本拟议碱金属固溶不同。",
+            "access": "公开学位论文索引"
+          },
+          {
+            "title": "Rubidium nickel sulfate hexahydrate crystal for ultraviolet light band filter",
+            "url": "https://patents.google.com/patent/CN101476158A/en",
+            "overlap": "近邻词命中，硫酸根水合物。",
+            "access": "公开专利摘要及权利项"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "将K₂Ni(SeO₃)₂与Rb₂Ni(SeO₃)₂两个已知端元作为新材料",
+        "reason": "两端元均有晶体和磁性证据，保留对中间实际组成、层间相关和各向异性的区分。",
+        "url": "https://doi.org/10.1021/acs.cgd.3c00386"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "schemaVersion": 1,
     "reviewedAt": "2026-12-02",

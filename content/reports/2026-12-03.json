@@ -1,0 +1,558 @@
+{
+  "date": "2026-12-03",
+  "issue": "100",
+  "headline": "8篇，4个板块。正式期刊1篇，仅摘要1篇；独立arXiv 7篇，7篇可访问全文并精读。浙大机构会话未验证。",
+  "hotspot": "α-Ta 薄膜的面内单变体证据与 LaCoO₃ 氧化和相干性的配对比较是本期生长重点。三角磁体沿层间的散射、有机超导同炉晶体、NdAlSi 自旋激子与氮化硼自旋输运提供独立测量案例。",
+  "searchWindow": "北京时间 2026-12-03 00:00–14:36，按12月3日官方公告或期刊在线日入选。arXiv初投稿时间按UTC单列。",
+  "accessSummary": "8篇，4个板块。正式期刊1篇，仅摘要1篇；独立arXiv 7篇，7篇可访问全文并精读。浙大机构会话未验证。",
+  "papers": [
+    {
+      "id": "2612.04013",
+      "title": "Single-Crystal Epitaxial α-Ta(111) and α-Ta(110) Films on c- and a-Plane Sapphire by Sputter Epitaxy",
+      "titleZh": "通过溅射外延在 c 面和 a 面蓝宝石上生长单晶 α-Ta(111) 和 α-Ta(110) 薄膜",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2612.04013v1",
+      "fullText": "https://arxiv.org/pdf/2612.04013v1",
+      "category": "晶体生长和物性调控",
+      "material": "α-Ta/Al₂O₃",
+      "authors": "Price, Nate; Gutiérrez-Londoño, José; Corona-García, Carlos A.; Ponce-Pérez, Rodrigo; Eyink, Kurt; Guerrero-Sánchez, Jonathan; Corbett, Joseph P.",
+      "institutions": "迈阿密大学、墨西哥国立自治大学纳米科学与纳米技术中心、美国空军研究实验室",
+      "date": "2026-12-03 arXiv公告",
+      "versionNote": "v1。2026-12-03 官方新投批次，初投日UTC 2026-12-02。",
+      "readingStatus": "full",
+      "selectionStatus": "today",
+      "access": "全文精读｜公开 v1 的 II A–C 生长、衍射与计算方法，III 结果及 IV 讨论，重点检查极图、RSM、摇摆曲线与 XRR。",
+      "method": "公开 v1 的 II A–C 生长、衍射与计算方法，III 结果及 IV 讨论，重点检查极图、RSM、摇摆曲线与 XRR。",
+      "conclusion": "蓝宝石面向结合长时间原位退火，可在所测面积内选出单一面内取向的体心立方 α-Ta。界面占位仍需原子尺度化学检验。",
+      "sections": [
+        {
+          "title": "从相纯追到变体纯",
+          "text": "这篇文章解决的是工艺窗口和界面结构。金属Ta可出现体心立方α相和亚稳β相，后者会显著改变薄膜电阻和后续器件的超导参数。即使对称扫描只有α-Ta的一个面外系列，同一面法向仍可能容纳多个面内取向或旋转孪晶。作者分别选蓝宝石(0001)和(11−20)，将样品衬底的反射作为同一极图坐标的方向标定，随后把面外物相、面内取向及界面结构分开论证。这样可以区分具有纤维织构的择优取向、可分辨的多变体外延以及衍射检测限内的宏观单变体。文中重点是结构，超导转变、微波表面损耗和器件相干时间没有据此测定。"
+        },
+        {
+          "title": "沉积、升温退火与入射氧",
+          "text": "两种膜在定制超高真空直流磁控溅射系统于650℃外延，基压约10⁻¹⁰ Torr，使用Ar。沉积后升至1000℃并原位真空退火，c 面25 h、a 面15 h。XRR拟合Ta层厚度为56.9和46.6 nm。正文说明有不同退火时长，本文详细表征的是两种满足单一面内变体的样品。两种基底既改变界面几何，也对应不同退火时长和膜厚，从这两个终点无法推出长退火的普适阈值。作者以残余气体分析限制含氧分压并讨论基片表面预处理。气相读数反映总腔体气氛，材料到达时的表面氧化学势还会受水汽、衬底吸附和靶表面状态影响。复现需要同时记录RGA、靶稳定化历史、温控热电偶与实际片面温度偏差。原位升温后的体相Ta氧定量和批次成品率正文未报告。"
+        },
+        {
+          "title": "衍射怎样排除特定取向",
+          "text": "c 面上Ta(111)的{222}三个极点与蓝宝石{024}对应旋转60°，结合面外扫描排除可分辨的180°旋转孪晶，并给出Ta面内⟨1−10⟩与蓝宝石⟨11−20⟩平行。a 面Ta(110)用Ta的非对称反射及{200}极图，Ta⟨111⟩与蓝宝石[0001]平行，未见约70.5°的另一变体。c面摇摆曲线宽0.278°。a面窄分量为0.057°，约占积分强度62%，另有宽底及可能来自衬底倾斜亚晶的卫星。所表征的分量、厚度和反射不同。完整对照需要仪器标准样、统一拟合及片内取点。扫描时先拍裸衬底图识别仪器与亚晶信号，再验证伴随峰与正旋方向是否一致。"
+        },
+        {
+          "title": "界面的直接量与拟合量",
+          "text": "XRR分别用表面氧化层、Ta层和界面过渡层描述电子密度剖面。折射率建模可以确认过渡区参与反射，但粗糙度、互扩散、孔隙或非化学计量可能在拟合中互相补偿。AFM可见a面较清楚的单层台阶及c面台阶聚束。DFT对多种堆垛与终止比较相对能量，需截面STEM和EELS区分界面氧和表面自然氧化层。高温退火后，两类基片的羟基、台阶和局部氧可能迁移到不同位置，最终的界面密度不足以约束整个生长时序。通过两种离子能量或两类电子束方向做独立元素剖面时，也要检查制样诱导重构。RSM横纵峰宽应同时按衬底分辨率校准，对称扫描未见β-Ta只约束检测限。"
+        },
+        {
+          "title": "一批薄膜如何判断能否放大",
+          "text": "以同一靶、同一RGA本底对c面与a面同时沉积，固定膜厚，构建未退火、短时、长时的配对片。先对整片固定坐标取多处极图与摇摆曲线，同时测裸基底的反射和亚晶，再截面检查界面密度模型。若变体比例随时间衰减、片面连续且粗糙度没有相应恶化，支持退火促进选相。若大片仅局部呈单变体，则按区域统计覆盖率。若对称扫描中β相始终低于检测限而输运电阻和残余电阻比在炉次间漂移，应检查氧、界面和微裂纹。建议同步用AFM台阶方向映射边缘与中部，并保存每片的退火起始和冷却温程，排除温差引发的二次晶粒选择。延伸到量子器件时，测同批薄膜的R(T)、互感或屏蔽、表面氧化及损耗。优先读稿内方法、极图和RSM，再用计算讨论定位截面检测部位。"
+        },
+        {
+          "title": "工艺图和终点样承担不同证据",
+          "text": "文中的伴随工艺图用氧通量和温度给出相选择边界，这篇精读的两种单取向样主要提供高温退火后的结构终点。作者以残余气体中含氧物种约低于10⁻⁹ Torr来约束不期望的气相氧供给，并讨论衬底表面即使在更低本底下也可能提供氧。记录时应将气相监测位置、衬底准备与开挡板时刻对应，避免以抽气完的单个读数替代实际沉积条件。若靶预溅后第一个样片总出现异常，先检查放电负载与靶面恢复；若换衬底后氧和第二变体总同时出现，应将成核和后续再结晶分开测。"
+        },
+        {
+          "title": "一套跨炉验收的序列",
+          "text": "可先用对称扫描筛晶相，再对离轴反射做φ扫描及极图，有条件时以面内局域衍射确认薄膜边缘和中心。把窄峰的积分比例、宽底和卫星分别记录，保持相同背景、狭缝和探测器。进入电学时先测室温面积图，再由片厚换算电阻率，并以同膜厚、同表面处理的配对样为比较对象。高温可能使岛、台阶及界面氧同时重排，若面积图出现断路或局部收缩，即使摇摆曲线较窄也不能作为连续器件膜的合格证。针对目前两个样片，最弱环节是缺少跨炉和片内的统一指标统计。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "今日公告"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "晶体生长首读。",
+        "first": "II A/B、极图、摇摆曲线及XRR。",
+        "focus": "记录极点方位、宽度分量、体积分布和厚度。",
+        "next": "等厚双基底做未退火／不同时间的配对实验。"
+      },
+      "arxivId": "2612.04013"
+    },
+    {
+      "id": "2612.03451",
+      "title": "Interplay of Oxygen Incorporation and Crystalline Coherence in Governing the Magnetic, Electronic and Thermoelectric Properties of Epitaxial LaCoO3 Thin Films",
+      "titleZh": "氧引入与晶体相干性共同影响外延 LaCoO₃ 薄膜的磁性、电子与热电性质",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2612.03451v1",
+      "fullText": "https://arxiv.org/pdf/2612.03451",
+      "category": "晶体生长和物性调控",
+      "material": "LaCoO₃/SrTiO₃(001)",
+      "authors": "Zhu, Tongwei; Das, Brajagopal; Cohen, Amit; Debord, Régis; Bouregaa, Nadia Baskali; Lamirand, Anne; Botella, Claude; Furgeaud, Clarisse; Saint-Girons, Guillaume; Pailhès, Stéphane; Kornblum, Lior; Bachelet, Romain",
+      "institutions": "里昂纳米技术研究所、里昂第一大学及法国国家科学研究中心、以色列理工学院等",
+      "date": "2026-12-03 arXiv公告",
+      "versionNote": "v1。2026-12-03 官方新投批次，初投日UTC 2026-12-02。",
+      "readingStatus": "full",
+      "selectionStatus": "today",
+      "access": "全文精读｜arXiv 公开 PDF 在线阅读 Experimental、图1–8及SI概览。本地 PDF 解析0页，在线公开原文可读。",
+      "method": "arXiv 公开 PDF 在线阅读 Experimental、图1–8及SI概览。本地 PDF 解析0页，在线公开原文可读。",
+      "conclusion": "在同种基底与名义阳离子通量下，氧条件和摇摆曲线展宽分别关联磁性及电阻。最强磁性来自该装置的中等功率样，氧量和迁移率仍需独立定量。",
+      "sections": [
+        {
+          "title": "四片样品构成两组比较",
+          "text": "外延LaCoO₃的磁性可能同时受Co–O配位、自旋态、价态、应变和薄膜缺陷控制。作者将两个分压和三个RF设置分配到四片样品。同为10⁻⁵ Torr的三片有相同的名义面内支撑，而氧活化不同。比较0与200 W可观察相近摇摆宽度下的平均晶格及磁性变化。比较200与400 W则观察平均晶格接近时摇摆曲线宽度与磁性的关联。两次对照提高了区分变量的能力，仍需平行炉次。RF功率还可能同时改变粒子能量、到达率和表面粗化的动力学，不能直接等同氧化学势。"
+        },
+        {
+          "title": "外延生长和形貌验收",
+          "text": "固体源氧化物MBE，RF氧源，基压低于10⁻⁹ Torr，(001) STO基底在200℃紫外处理30 min，生长温度700℃。La与Co共蒸发，QCM原位校通量，膜约30 nm，速率约1 nm/min。LCO_poly为10⁻⁶ Torr且关等离子体；LCO_0、200、400均10⁻⁵ Torr，RF分别0、200和400 W。生长后按约40℃/min在原氧条件下降至室温。低氧样RHEED环纹和点状信号提示混合晶粒，中高氧有外延条纹。AFM所列RMS粗糙度23.9、3.31、3.05、1.74 Å，最后一组视野1 μm，其余0.5 μm，横向对照应统一视野和滤波。XRR、XRD、XPS及ICP-MS分别检查几何与化学。Co在厚度方向的价态分布及局部氧空位数量未被唯一确定，膜内结构畴也不能仅凭表面粗糙度推断。"
+        },
+        {
+          "title": "磁量测和两类结构指标",
+          "text": "图6采用MPMS3比较约85 K磁性转变和10 K磁滞。0／200／400 W饱和磁矩约0.65、1.1、0.8 μB／晶胞，200与400 W的矫顽场约1960及2925 Oe。对比200与400 W，平均晶格参数在实验误差内接近，摇摆曲线FWHM约从0.07°增至0.10°。作者用晶格局部倾斜、低角度边界、交换网络和畴壁钉扎解释变化。转变温标和磁滞是观测，缺陷归属要配磁畴成像和价态图。要比对裸STO热历史磁背景、衬底轻微弯曲、薄膜体积归一化及饱和场，避免不同矫顽场的样品在不完全饱和时进行比较。"
+        },
+        {
+          "title": "室温电阻与热电拟合要分开",
+          "text": "自制高阻装置在300–350 K读面内电阻，采用逐步加压使I–V线性，维持11 kg接触负载。作者说明PPMS有效量程不足，无法可靠取得低温电阻和Hall。氧化条件变化带来约25倍室温电阻变化，平均晶格相近的200／400 W也有差别。小极化子模型将Co 3d–O 2p重叠与热激活跳跃联系。图8预设迁移率0.026 cm²/(V·s)，以电阻推载流代理，再按Heikes关系估Seebeck系数，应与直接测量及接触热电信号区分。计算载流子密度时固定的迁移率可能随晶体相干性改变。复核时应保留原始I–V和温变阻值，比较不同激活区间的拟合残差，先查接触热循环与泄漏再推机制。"
+        },
+        {
+          "title": "下一炉保留两个可控制变量",
+          "text": "先在相同基底和厚度重复0／200／400 W，补氧化后退火和关等离子体对照。记录等离子源距基板、到达活性氧代理与成膜速率，用RSM确认面内应变。对低氧样做氧和Co价态深度剖面，检查相分解或低角界。用同视野和反射拟合，限制粗糙度、厚度和电子密度间的参数相关性。若两片含氧量与价态相近而峰宽、矫顽场、残余高阻仍有可重复关联，支持晶体相干性解释。若氧量、Co价态和磁矩同步变化，即使c轴相同也要重新检查氧化学。用预制电极和守卫电路复测，不同接触压力下电阻差若消失，先修正电极几何。用跨炉和重复基底定位误差，而非挑选表面最平的一片判断磁性。"
+        },
+        {
+          "title": "把工艺依赖转成可移植指标",
+          "text": "对不同氧源设备记录射频功率只是起点。优先同时保存RHEED同晶向照片、底压及热史，再给每片对称和非对称衍射，检查峰宽变化是否伴随退相干的面内比例增加。实测载流密度不足时，可用独立的电导激活与热电符号作初筛。只关心生长时先读实验段、图1–2和图6的配对，先跳过器件展望。若目标在提升磁性之外还要降低电阻，应在同一片上同时复核两者，并明确是哪一温度和哪一套归一化。"
+        },
+        {
+          "title": "观察与归因各自需要对照",
+          "text": "在配对比较中，氧条件还会通过飞行粒子、表面动力学及粗糙度影响结构。化学分析可以支持阳离子通量设定得到接近相同计量，然而在约30 nm膜上，体平均值不能排除界面一层有不同氧化态。测同一片多处和多个炉次的磁矩，保留空片误差条及场方向。若0 W样高场仍未完全饱和，应以相同拟合背景重新比较，而非把未饱和磁矩当成材料每晶胞本征矩。相干性和粗糙度也不完全等价，400 W视野下较平的表面仍可能与更宽的摇摆曲线共存。"
+        },
+        {
+          "title": "温度区间限制了输运推断",
+          "text": "高阻装置因量程优势提供了较高温的阻值，仍需变温几何、环境湿度和衬底空白共同校准。计划复现时可以先稳态保持，检查接触压力变化后I–V是否保留相同斜率，再确认升降温滞后。高温拟合与约85 K磁温标的关联目前是结构和电子模型层面的综合解释，需要更低温量测才能知道磁转变处有无输运异常。若改用更宽量程后检测到饱和漏电，优先重复三组的裸基底并量化仪器背景，避免把电流下限写成材料绝缘转变。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "今日公告"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "氧化物薄膜物性调控重点。",
+        "first": "Experimental、图2、图6与图7/8。",
+        "focus": "峰宽和磁矩并列，分清拟合热电量。",
+        "next": "做同氧量、不同相干性的重复片，再测深度价态和输运。"
+      },
+      "arxivId": "2612.03451"
+    },
+    {
+      "id": "2612.03536",
+      "title": "Two-Dimensional Magnetic Order with Vanishing Interlayer Coherence in a Spin-1 Triangular-Lattice Antiferromagnet",
+      "titleZh": "自旋 1 三角晶格反铁磁体中层间相干性消失的二维磁有序",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2612.03536v1",
+      "fullText": "https://arxiv.org/pdf/2612.03536v1",
+      "category": "磁性、拓扑与自旋",
+      "material": "Rb₂Ni(SeO₃)₂",
+      "authors": "Zhang, Shanfeng; Su, Cheng; Gao, Jianxin; Zhang, Jianglong; Peng, Tengfei; Ressouche, Eric; Schmalzl, Karin; Shen, Feiran; He, Lunhua; Hicken, Thomas J.; Luetkens, Hubertus; Deng, Hao; Li, Wei; Jin, Wentao",
+      "institutions": "北京航空航天大学、中国科学院理论物理研究所、上海科技大学、ILL、CSNS、PSI等",
+      "date": "2026-12-03 arXiv公告",
+      "versionNote": "v1。2026-12-03 官方新投批次，初投日UTC 2026-12-02。",
+      "readingStatus": "full",
+      "selectionStatus": "today",
+      "access": "全文精读｜v1 Methods、图1–6中的磁化/热容、μSR和衍射，随稿S1与层无序模拟。",
+      "method": "v1 Methods、图1–6中的磁化/热容、μSR和衍射，随稿S1与层无序模拟。",
+      "conclusion": "三角层内有序与层间相干缺失可共存。关键证据是低温中子散射沿层内尖锐、沿 c* 弥散。",
+      "sections": [
+        {
+          "title": "生长与结构",
+          "text": "Rb₂CO₃≥99.8%、NiO和SeO₂均99.99%，Rb盐与SeO₂略过量，精确过量正文未报告。研磨后置氧化铝坩埚和抽空石英管，570℃保温1000 min，2℃/min至470℃再炉冷，水洗获约3×3×1 mm³黄片。产率、批次和实占位分布未报告。粉末XRD精修R−3m（166），300 K的a=5.5333(1)、c=19.3614(3) Å。与K端元相比面内增约0.8%、c轴约4.8%。(003)摇摆宽0.075(1)°，S1 Laue点清楚，1.5 K单晶中子与20 K粉末中子保持三方核结构。"
+        },
+        {
+          "title": "有序的三个层次",
+          "text": "MPMS按H∥ab／c测磁化率，PPMS多场热容划定短程关联及转变。约7 K以下出现关联，6.2 K热容转变。PSI GPS零场μSR记录自发准静态内场，确认局域磁性。D23在1.5 K用2.380 Å中子沿(H,H,0)及(1/3,1/3,L)扫描，20 K作背景。沿L缺少锐峰，面内有三子晶格波矢。约1.2 g粉末中子3 K与20 K对照，随机堆垛层内约120°构型较能复现实测线形。"
+        },
+        {
+          "title": "如何排除样品无序",
+          "text": "核峰尖锐且磁峰方向选择性弥散是最强证据，不能据此求得交换严格为零。120°是多个模型中较好的描述，磁畴和短程层间关联尚需定量。同炉不同片和不同冷却历史重复c*扫描，换布里渊区和温度做分辨率校正。用高分辨核散射检查结构层错，区分本征磁几何阻挫与缺陷。结合K／Rb端元和实测组成系列比较层间相关长度及磁各向异性。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "今日公告"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "磁有序维度重点。",
+        "first": "图1、Methods、沿L扫描与粉末模型。",
+        "focus": "核对20 K背景、核峰、磁峰和分辨率。",
+        "next": "同炉不同片做核与磁散射。"
+      },
+      "arxivId": "2612.03536"
+    },
+    {
+      "id": "2612.03057",
+      "title": "Morphology-Dependent Inhomogeneous Superconducting Shielding in κ-(ET)4Hg3-δBr8 Single Crystals",
+      "titleZh": "κ-(ET)₄Hg₃₋δBr₈ 单晶中随形貌变化的非均匀超导屏蔽",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2612.03057v1",
+      "fullText": "https://arxiv.org/pdf/2612.03057v1",
+      "category": "高温与非常规超导",
+      "material": "κ-(ET)₄Hg₃₋δBr₈",
+      "authors": "Tupe, Ishana V.; Firdaus, Aulia A.; Agustin, Arifa D.; Takahashi, Tsukasa; Ishii, Yasuyuki; Taniguchi, Hiromi; Sari, Dita P.",
+      "institutions": "埼玉大学、芝浦工业大学、理化学研究所等",
+      "date": "2026-12-03 arXiv公告",
+      "versionNote": "v1。2026-12-03 官方新投批次，初投日UTC 2026-12-02。",
+      "readingStatus": "full",
+      "selectionStatus": "today",
+      "access": "全文精读｜v1 实验、图1–4、表I及讨论。",
+      "method": "v1 实验、图1–4、表I及讨论。",
+      "conclusion": "同炉两类形貌的抗磁起始和屏蔽不同，退磁修正及等归一温度比较后差异仍在。",
+      "sections": [
+        {
+          "title": "同炉形貌是天然对照",
+          "text": "按导电bc面边长比分类，近菱形A约1.0–1.2，细长B约1.2–1.6。采用电化学生长，具体电流、电解液和温程引用既往方法，正文未逐项报告。代表片A/B质量2.26/1.45 mg，厚度0.28/0.26 mm。EDX查成分，Hg空位仍要衍射或独立体相计量。"
+        },
+        {
+          "title": "低场屏蔽和零阻口径",
+          "text": "SQUID测H垂直bc，2–6 K，校正约−0.7 Oe余场，低场绝对值1–2.4 Oe。2 K磁滞扫±500 Oe。B抗磁起始4.6(1) K，A为3.2(1) K，2 K退磁校正ZFC约80%和30%。同T/Tc≈0.62时B约0.77–0.85，A约0.26–0.33。该差距可来自连通或体积差别，不能将ZFC等同绝对相分数。4.6 K是抗磁起始，常引的4.3 K为电阻中点。"
+        },
+        {
+          "title": "配对测量",
+          "text": "先看图1形貌和厚度、图3余场与退磁，再读图4钉扎回线。建议同片先记录微区成分和取向，再做热容、输运与磁成像。伴随论文的XRD和拉曼提供机制线索，样品未完全逐片对应。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "今日公告"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "同炉样品差异优先。",
+        "first": "图1、图3及退磁公式。",
+        "focus": "核区分抗磁起始、输运中点、ZFC与FC。",
+        "next": "同晶片测成分、热容和屏蔽。"
+      },
+      "arxivId": "2612.03057"
+    },
+    {
+      "id": "2612.03063",
+      "title": "Crystal Structure and Molecular Charge of Two Crystal Morphologies of κ-(ET)4Hg3-δX8 (X = Cl, Br)",
+      "titleZh": "κ-(ET)₄Hg₃₋δX₈（X = Cl, Br）两种晶体形貌的晶体结构与分子电荷",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2612.03063v1",
+      "fullText": "https://arxiv.org/pdf/2612.03063v1",
+      "category": "晶体生长和物性调控",
+      "material": "κ-(ET)₄Hg₃₋δBr₈、κ-(ET)₄Hg₃₋δCl₈",
+      "authors": "Sari, Dita Puspita; Agustin, Arifa D.; Firdaus, Aulia A.; Takahashi, Tsukasa; Tupe, Ishana; Santana, Fathan M.; Nuryadin, Muhammad K.; Ishii, Yasuyuki; Watanabe, Isao; Rzeznicka, Izabela I.; Taniguchi, Hiromi",
+      "institutions": "芝浦工业大学、理化学研究所、综合科学研究机构、北海道大学、埼玉大学",
+      "date": "2026-12-03 arXiv公告",
+      "versionNote": "v1。2026-12-03 官方新投批次，初投日UTC 2026-12-02。",
+      "readingStatus": "full",
+      "selectionStatus": "today",
+      "access": "全文精读｜v1 Experimental、图1–2、表I与分子电荷反演。",
+      "method": "v1 Experimental、图1–2、表I与分子电荷反演。",
+      "conclusion": "两种形貌平均层间距接近。Br-A为伪正交P2₁/c，拉曼提示形貌相关电荷差，Hg占位和孪晶尚待复核。",
+      "sections": [
+        {
+          "title": "与屏蔽论文的证据互补",
+          "text": "采用电化学生长，原料纯度、电解液、温程、电流、产率正文未逐项报告。302(2) K用Mo Kα单晶衍射，SHELXL解平均结构，未建模非公度调制。B型Br与两种Cl均C2/c，A型Br多片快扫为原始单斜，最佳晶体用P2₁/c、β近90°，有违反C心的反射。两种Br形貌胞体积与层间重复长度相差约0.2%以内；换Cl则体积下降约3%。"
+        },
+        {
+          "title": "拉曼电荷为模型估计",
+          "text": "632.8 nm背散射bc面，分辨2.6 cm⁻¹，每片多点60 s，Si 520.7 cm⁻¹校准。以ET电荷敏感ν₂₇派生模式推平均分子电荷。假定Hg²⁺、X⁻后x=4−2ρ；Br-A推得较低ET电荷及较高有效Hg，Cl两形貌差在误差内。未对散射光作偏振分析，谱峰重叠有不确定性，模型未纳入非公度占位。"
+        },
+        {
+          "title": "同片复核",
+          "text": "先看表I和消光，再看图2峰拟合。将同一片的空间衍射映射、偏振拉曼、跨区域EPMA与低温磁屏蔽做配对。若电荷变化只在某个光谱模型出现，应先降低峰重叠并独立测Hg占位。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "今日公告"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "与屏蔽论文并读。",
+        "first": "表I、图1与电荷计数式。",
+        "focus": "保留平均结构和非公度结构的区别。",
+        "next": "同片联测电荷代理与屏蔽。"
+      },
+      "arxivId": "2612.03063"
+    },
+    {
+      "id": "2612.03281",
+      "title": "Spin Excitons Modulated by Magnetic Orders in a Magnetic Weyl Semimetal NdAlSi",
+      "titleZh": "磁性 Weyl 半金属 NdAlSi 中由磁有序调制的自旋激子",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2612.03281v1",
+      "fullText": "https://arxiv.org/pdf/2612.03281v1",
+      "category": "磁性、拓扑与自旋",
+      "material": "NdAlSi",
+      "authors": "Zhang, Bo; Liao, Junbo; Xia, Lihao; Huang, Zhentao; Shangguan, Yanyan; Cheng, Shufan; Xu, Hao; Song, Zihang; Dong, Shuai; Wu, Maofeng; Wang, Wei; Kajimoto, Ryoichi; Nakamura, Mitsutaka; Bao, Song; Dong, Zhao-Yang; Yu, Shun-Li; Li, Jian-Xin; Wen, Jinsheng",
+      "institutions": "南京大学、苏州职业技术大学、中科院高能物理研究所、CSNS、J-PARC等",
+      "date": "2026-12-03 arXiv公告",
+      "versionNote": "v1。2026-12-03 官方新投批次，初投日UTC 2026-12-02。",
+      "readingStatus": "full",
+      "selectionStatus": "today",
+      "access": "全文精读｜v1 热容与中子谱图，各相晶场—随机相位近似模型。样品制备引用先前文献。",
+      "method": "v1 热容与中子谱图，各相晶场—随机相位近似模型。样品制备引用先前文献。",
+      "conclusion": "色散激子顺磁相已有，在非公度反铁磁相展宽并移能，在公度亚铁磁相分支可辨。",
+      "sections": [
+        {
+          "title": "样品和相区",
+          "text": "NdAlSi单晶自助熔剂生长，详细配比、温程、产率由参考文献追溯，本稿未逐项报告。PPMS热力学定位相区，非弹性中子分辨能量和动量，代表谱入射能量10.0 meV。"
+        },
+        {
+          "title": "实验与模型",
+          "text": "顺磁相可见色散，非公度相宽化与频移、公度相分裂均为直接结果。模型加入局域晶场重整化和分子场破坏Kramers简并。重整化与巡游电子结构的联系来自解释。建议使用同晶批的磁结构衍射定相，在相界两侧用相同能量分辨复测相同Q点，比较能移与宽化的独立变化。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "今日公告"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "稀土磁性与晶场优先。",
+        "first": "各相实测谱对模型及热容。",
+        "focus": "核对能量分辨和峰宽。",
+        "next": "同Q重复相边界。"
+      },
+      "arxivId": "2612.03281"
+    },
+    {
+      "id": "2612.02567",
+      "title": "Infinite-Temperature Spin Transport in a Strongly-Interacting Two-Dimensional Ensemble of Color Centers in Hexagonal Boron Nitride",
+      "titleZh": "六方氮化硼中强相互作用二维色心系综的无限温度自旋输运",
+      "journal": "arXiv",
+      "doi": "https://arxiv.org/abs/2612.02567v1",
+      "fullText": "https://arxiv.org/pdf/2612.02567v1",
+      "category": "二维材料与量子器件",
+      "material": "同位素 h¹⁰B¹⁵N 的 Vᵦ⁻ 色心",
+      "authors": "Lee, Wonjae; Zhang, Zhelun; Hallén, Jonathan N.; Kim, Sangha; Liu, Vincent S.; Gong, Ruotian; Poirier, Thomas; Ye, Bingtian; Zu, Chong; Edgar, James H.; Laumann, Chris R.; Yao, Norman Y.",
+      "institutions": "哈佛大学、波士顿大学、圣路易斯华盛顿大学、加州大学伯克利分校、堪萨斯州立大学、北京大学",
+      "date": "2026-12-03 arXiv公告",
+      "versionNote": "v1。2026-12-03 官方新投批次，初投日UTC 2026-12-01。",
+      "readingStatus": "full",
+      "selectionStatus": "today",
+      "access": "全文精读｜v1 多体噪声谱、自相关、表I和随稿样品制备、AFM与ODMR。",
+      "method": "v1 多体噪声谱、自相关、表I和随稿样品制备、AFM与ODMR。",
+      "conclusion": "当缺陷间距大于厚度时出现偶极主导的二维动力学，局域纵向自相关的输运比三维对照慢。",
+      "sections": [
+        {
+          "title": "几何与密度一起控制",
+          "text": "使用富集¹⁰B及¹⁵N的hBN，母晶由含Ni、Cr和同位素硼的熔体制备。中子辐照后剥离并用AFM分组。表I比较约3 nm薄片和大于30 nm对照，跨三个辐照剂量。有效带负电空位密度需光谱与噪声模型另行估计。"
+        },
+        {
+          "title": "自相关分离输运与失相干",
+          "text": "沿c轴约37 mT分开自旋投影，532 nm光初始化和读出，微波脉冲测噪声及自相关。无限温度指系综对有效自旋相互作用能标。偶极模型与动力学计算解释二维及三维时标差。后续需固定独立估计的空位浓度，测薄厚交叉及其他空位态比例。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "今日公告"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "二维自旋缺陷。",
+        "first": "图1、表I、自相关及附录制备。",
+        "focus": "看浓度、厚度和偶极相互作用尺度。",
+        "next": "同密度配对样本对照。"
+      },
+      "arxivId": "2612.02567"
+    },
+    {
+      "id": "10.1021/jacs.6c15860",
+      "title": "Mapping Bulk Depolarization of the Room-Temperature Organic Ferroelectric Azangulene",
+      "titleZh": "室温有机铁电体 Azangulene 的体相退极化映射",
+      "journal": "JACS",
+      "doi": "https://doi.org/10.1021/jacs.6c15860",
+      "fullText": "https://doi.org/10.1021/jacs.6c15860",
+      "category": "晶体生长和物性调控",
+      "material": "Azangulene 分子晶体",
+      "authors": "Nina Aagaard; Alejandro Alvarez; Maria Petrov; Johanna Kölbel; Alexander Ragins-Da Rosa; Megan Goh; Lampros Panagis; Michael T. Ruggiero; Ren A. Wiscons",
+      "institutions": "阿默斯特学院、罗切斯特大学、斯特拉斯克莱德大学",
+      "date": "2026-12-03 正式在线",
+      "versionNote": "Crossref published-online 2026-12-03及正式期刊DOI。ACS正文、PDF和SI入口403，Figshare入口202空。阅读Crossref登记摘要。",
+      "readingStatus": "abstract",
+      "selectionStatus": "today",
+      "access": "仅摘要｜只读 DOI 登记摘要。出版社正文和SI均待补读。",
+      "method": "只读 DOI 登记摘要。出版社正文和SI均待补读。",
+      "conclusion": "摘要报道用定量共聚焦发光成像分辨构象平面化与不可逆单晶相变，提出64℃为铁电相工作温度上限。",
+      "sections": [
+        {
+          "title": "摘要的证据范围",
+          "text": "作者利用分子构象相关的发射位移对退极化做空间观察，称可逆铁电性能衰退可与不可逆单晶到单晶转化区分。64℃是作者提出的工作上限，尚不能核实升温速率、不确定度、循环次数和加场方向。晶体生长、尺寸、空间群、衍射、同步极化、光谱拟合条件和SI均未知。"
+        },
+        {
+          "title": "补读项目",
+          "text": "取得全文后先查温标、发光位移与极化响应的同温对照，检验回冷后能否恢复。分别测定不可逆相变阈与可逆极化衰减，区分局域光学图和总体测量。"
+        }
+      ],
+      "tags": [
+        "正式期刊",
+        "在线发表"
+      ],
+      "rating": "★★★☆☆",
+      "readingGuide": {
+        "priority": "正文候补。",
+        "first": "全文取得后先看温变共聚焦、结构与极化测量。",
+        "focus": "核对64℃判据及误差。",
+        "next": "再查机构作者库和出版商公开SI。"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-03/lco-saturation.svg",
+      "title": "LaCoO₃ 薄膜的氧活化与磁矩",
+      "source": "https://arxiv.org/abs/2612.03451v1",
+      "caption": "按公开 arXiv:2612.03451v1 图6(b)及正文数据重绘。氧分压10⁻⁵ Torr；磁矩在200 W最大，样间相干性也变化。"
+    },
+    {
+      "src": "/reports/2026-12-03/hgbr-diamagnetic-onset.svg",
+      "title": "有机超导同炉晶体的抗磁起始",
+      "source": "https://arxiv.org/abs/2612.03057v1",
+      "caption": "按公开 arXiv:2612.03057v1 图3及3.2节重绘。磁场垂直导电bc面，低场1–2.4 Oe；这是抗磁起始而非零阻或绝对体积分数。"
+    }
+  ],
+  "sourceAudit": [],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 7,
+    "selectedAccessibleFullTexts": 7,
+    "fullReads": 7,
+    "publisherFullReads": 0,
+    "earlyManuscriptReads": 0,
+    "siOnly": 0,
+    "abstractOnly": 1,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "Comparing Bragg coherent diffraction imaging and molecular statics simulations to investigate three-dimensional strain field in metallic nanocrystals",
+        "reason": "金属纳米晶应变与相干衍射实测，仍需核测量对照及与本期材料生长的关系。"
+      },
+      {
+        "title": "Chiral Interference Controls Spin Transport in Te-Encapsulated Carbon Nanotubes",
+        "reason": "Te填充碳纳米管，自旋信号和直接制备证据待补读。"
+      },
+      {
+        "title": "Crystal-Field-Dependent Magnetocaloric Effects in Triangular-Lattice Rare-Earth Borates: Insights into Sub-Kelvin Adiabatic Demagnetization Refrigeration",
+        "reason": "稀土硼酸盐有实测磁热效应，优先级低于本期同温区的磁结构主线，候补核样品与热漏校正。"
+      },
+      {
+        "title": "Stacking disorder and photoluminescence quenching in the two-dimensional hybrid perovskite (PEA)$_2$PbI$_4$ under pressure",
+        "reason": "二维杂化钙钛矿的压力结构和光谱明确，候补核剪切无序、升降压路径及准静水控制。"
+      },
+      {
+        "title": "Terahertz second harmonic generation by transient thermoelectric currents in centrosymmetric Cd$_3$As$_2$",
+        "reason": "Cd₃As₂有太赫兹二次谐波，重点更接近膜厚梯度与热电光学，留作候补。"
+      },
+      {
+        "title": "Non-Gaussian 1/f Noise as a Probe of Correlated Skyrmion Dynamics in Magnetic Heterostructure",
+        "reason": "霍尔噪声是斯格明子动力学代理，留作需要同片磁成像和噪声校准的候补。"
+      },
+      {
+        "title": "Strain susceptibility of vanadium in silicon carbide",
+        "reason": "SiC钒点缺陷应变实测，候补核缺陷占位和制备差别。"
+      },
+      {
+        "title": "Emergent Polar Metal Phase in a Van der Waals Mott Magnet",
+        "reason": "FePSe₃旧稿的替换，需逐版对照高压结构与磁性的实质新增再决定。"
+      },
+      {
+        "title": "Mapping Bulk Depolarization of the Room-Temperature Organic Ferroelectric Azangulene",
+        "reason": "正式版403，Figshare无内容；补读温变成像、衍射、极化与SI。"
+      }
+    ]
+  },
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-03",
+    "scope": "母相、K/Rb端元、固溶式、层间磁关联的公开文献、学位和专利限定检索。",
+    "limitations": [
+      "待查新的物理假设。稳定性、可合成性、互溶和新颖性均待验证。"
+    ],
+    "ideas": [
+      {
+        "id": "rb-k-nickel-selenite-interlayer-correlation",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 3,
+        "title": "(Rb₁₋ₓKₓ)₂Ni(SeO₃)₂ 中磁各向异性和层间相关的组成依赖",
+        "material": "(Rb₁₋ₓKₓ)₂Ni(SeO₃)₂。假设K⁺占Rb⁺间隔位，保留八面体Ni²⁺与Se(IV)亚硒酸根。真实占位、互溶区和缺陷待测。",
+        "evidenceLevel": "已读母文 arXiv:2612.03536v1 的结构、Methods、μSR、单晶和粉末中子及随稿层无序模型。Rb端300 K c=19.3614(3) Å，1.5 K磁散射沿c*弥散。先前K端的结构与磁各向异性、Rb端的相图已有独立论文。",
+        "question": "在保留R−3m平均骨架和Ni含量的前提下，沿K/Rb组成变动，层间相关长度是否在各向异性变号前已改变？随机化学无序能否与平均间隔尺寸效应区分？",
+        "prediction": "本站假说是低量K提高平均层间几何压缩，若未增加结构层错，可使磁散射沿L的最大值及峰宽发生可辨变化，并可能提升层间相关。单离子各向异性可持续保留Rb端型；若相关长度只跟各向异性变号关联，几何路径的独立作用减弱。",
+        "basis": "文献事实：两端元为相同平均三方结构，K端c轴更短。物理类比：同配位K⁺较小，Rb⁺/K⁺闭壳同价，无需名义电荷补偿，也不直接稀释Ni²⁺磁矩。此项优于以异价离子或3d/4d/5d替换Ni，后者会同时改变局域矩、SOC和价电子。K/Rb电负性及局域配位的差别仍可改变Ni–O及长程交换，三角几何可能继续抵消层间相位锁定。无序、占位、Ni/Se缺陷和竞争相都是未知量。",
+        "difference": "K、Rb端元及两端磁各向异性差异已有报道。本项的具体检验是配对中子核峰和磁峰，将实际组成、磁各向异性与沿L相关长度分开扫描，关注是否在各向异性翻转之前改变。",
+        "plan": [
+          "以母相配方作起点做母体、两个低名义K的重复小批，以及K端公开工艺对照。按设备规范处理硒盐体系，首轮先核相和均匀性。",
+          "粉末XRD排除二聚体K₂Ni₂(SeO₃)₃、NiSeO₃及两端元混相。单晶精修和截面K/Rb元素定量给占位、实际x和层错。",
+          "同取向比较H∥ab与H∥c磁化、热容，并在母体及实际均匀的中间样上做同Q范围、基底温度和分辨率的中子L扫描。若只有粉末设备，先筛低温热力学和各向异性。"
+        ],
+        "controls": [
+          "纯Rb、纯K端元与至少两档低K实测组成。相同温场方向、样品形状、冷却路径和低温中子背景。无取代样另做结构压力或可控应变参照以区分化学无序。"
+        ],
+        "falsifiers": [
+          "若两相共存或K不能进入Rb位，停止用固溶解释。",
+          "若平均c轴随x减小且核散射干净，但磁相关长度不增强，压缩增强层间相干的简单假设受限。",
+          "若核与磁弥散随x同步变宽，先考虑结构层错和组分不均；若仅在各向异性变号后磁相改变，优先考虑单离子项。"
+        ],
+        "feasibility": "常规密封生长、衍射、WDS与PPMS/MPMS可完成初筛。区分层间相关需要有低温中子机时及合适体积的单晶。",
+        "risks": "溶解度间隙、K/Rb偏析、竞争亚硒酸盐、微小层错产生假弥散、不同尺寸导致中子分辨限制。稳定性和磁趋势均待证。",
+        "nextStep": "先确定两端元在各自热史下的相纯基线，再筛两档分别实测的低K样。若未证单相且均匀，暂缓申报中子机时。",
+        "queries": [
+          "2026-12-03 | Rb2Ni(SeO3)2 K2Ni(SeO3)2 solid solution triangular interlayer",
+          "2026-12-03 | (Rb,K)2Ni(SeO3)2 OR Rb1-xKx nickel selenite magnetic",
+          "2026-12-03 | potassium rubidium nickel selenite dissertation patent",
+          "2026-12-03 | site:patents.google.com nickel rubidium potassium selenite",
+          "2026-12-03 | arXiv:2610.21154 PDF 内检索 solid solution 与 substitution"
+        ],
+        "remainingChecks": [
+          "有限检索核到端元、竞争相、相关学位和近邻专利。尚未覆盖所有语言、晶体结构数据库及专利全文权利项，未见的同义式仍须检查。",
+          "互溶、实际占位、稳定性及新颖性未确认。"
+        ],
+        "priorArt": [
+          {
+            "title": "Two-Dimensional Magnetic Order with Vanishing Interlayer Coherence in a Spin-1 Triangular-Lattice Antiferromagnet",
+            "url": "https://arxiv.org/abs/2612.03536v1",
+            "overlap": "母体实验证据。",
+            "access": "公开正文和随稿SI"
+          },
+          {
+            "title": "K2Ni(SeO3)2: A Perfect S = 1 Triangular-Lattice Antiferromagnet with Strong Geometric Frustration and Easy-Plane Anisotropy",
+            "url": "https://doi.org/10.1021/acs.cgd.3c00386",
+            "overlap": "已制备K端，易面磁各向异性。",
+            "access": "公开题录或摘要"
+          },
+          {
+            "title": "Modified anisotropy and distinct phase diagrams in the nearly isotropic S=1 triangular-lattice antiferromagnet Rb2Ni(SeO3)2",
+            "url": "https://arxiv.org/abs/2610.21154",
+            "overlap": "Rb端单独研究，比较K端及各向异性差别。",
+            "access": "公开稿题录及关键词查找"
+          },
+          {
+            "title": "Magnetism in the S=1 triangular dimer lattice antiferromagnet K2Ni2(SeO3)3",
+            "url": "https://doi.org/10.1103/PhysRevB.109.224413",
+            "overlap": "K端相关竞争相和不同Ni拓扑。",
+            "access": "公开题录或摘要"
+          },
+          {
+            "title": "Cristallochimie de Nouveaux Composés d’Oxyde du Se4+ et du Se6+",
+            "url": "https://pepite-depot.univ-lille.fr/LIBRE/EDSMRE/2015/50376-2015-Kovrugin.pdf",
+            "overlap": "学位论文中的Ni亚硒酸盐，与本拟议碱金属固溶不同。",
+            "access": "公开学位论文索引"
+          },
+          {
+            "title": "Rubidium nickel sulfate hexahydrate crystal for ultraviolet light band filter",
+            "url": "https://patents.google.com/patent/CN101476158A/en",
+            "overlap": "近邻词命中，硫酸根水合物。",
+            "access": "公开专利摘要及权利项"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "将K₂Ni(SeO₃)₂与Rb₂Ni(SeO₃)₂两个已知端元作为新材料",
+        "reason": "两端元均有晶体和磁性证据，保留对中间实际组成、层间相关和各向异性的区分。",
+        "url": "https://doi.org/10.1021/acs.cgd.3c00386"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-03/audit.json",
+  "searchTerms": [
+    "逐轨筛查 Physical Review 全系列、Nature Portfolio、AAAS、Wiley AM/AFM、ACS、CGD、JCG和同等级期刊。Crossref在线日期筛41个ISSN，有些接口未返回可用数据，部分直站403。JACS摘要确认温变共聚焦和退极化实验，正文待读。",
+    "官方 cond-mat/new 三入口一致显示 12月3日，96新投、36交叉、66替换，共198条，逐题及摘要初筛。按ID和规范化题名对照历史，伴随有机盐两篇以独立证据链区分。替换稿高相关者保留待核版本差。",
+    "Atom日期接口12月2日UTC返回100条，12月3日UTC空结果复查。以官方公告为准，按ID Atom返回7条，全数核实v1；Crossref查arXiv DOI为404，独立DOI及开放全文通过官方单篇核验。",
+    "7篇开放预印本读到主文与方法或关键图表。LaCoO₃本地PDF解析失败，arXiv公开PDF在线查正文。JACS正文/SI 403，Figshare 202空，作者公开稿未核到。机构订阅会话未验证。"
+  ]
+}
