@@ -81,3 +81,155 @@ html,body{max-width:100%;overflow-x:hidden}
 @media(max-width:1280px){.toc-fab{display:flex}.reading-mode-tabs{top:12px}.evidence-dashboard{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){.toc-fab{right:13px;bottom:76px;padding:11px 14px}.reading-mode-tabs{margin-inline:-8px;gap:3px;padding:5px;top:8px}.reading-mode-tabs button{padding:9px 5px;font-size:11px}.quick-story{padding:22px 19px}.quick-metrics{grid-template-columns:1fr}.quick-metrics>div{min-height:auto}.evidence-dashboard{grid-template-columns:1fr 1fr}.recipe-grid{grid-template-columns:1fr}.furnace-actions{align-items:stretch;flex-direction:column}.furnace-actions button{width:100%}.mobile-toc-drawer{width:94vw;padding-inline:15px}}
 @media(prefers-reduced-motion:reduce){.reader-progress i,.drawer-meter i{transition:none}.toc-fab:hover{transform:none}.mobile-toc-drawer{transition:none}}
+
+/* Centennial edition. The markup is scoped to the 2026-12-03 report. */
+.issue-milestone {
+  --milestone-light: #f4f8ff;
+  --milestone-blue: #152d58;
+  --milestone-gold: #ffdb8b;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: clamp(9rem, 26vw, 21rem) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1rem, 4vw, 3.5rem);
+  max-width: 1260px;
+  margin: 18px clamp(16px, 5vw, 72px) 0;
+  padding: clamp(1rem, 3vw, 2.5rem);
+  border: 1px solid #305382;
+  border-radius: 24px;
+  overflow: hidden;
+  color: var(--milestone-light);
+  background: radial-gradient(ellipse at 5% 20%, #27579f 0%, transparent 48%),
+    linear-gradient(111deg, #152d58 0%, #13345a 62%, #184b61 100%);
+  box-shadow: 0 12px 38px #152d581c;
+}
+
+@media (min-width: 1404px) {
+  .issue-milestone { margin-inline: auto; }
+}
+
+.issue-milestone-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: clamp(7rem, 14vw, 12rem);
+  margin: 0;
+  background: radial-gradient(circle, #9ed8ff35 1px, transparent 1.5px) center / 15px 15px;
+}
+
+.issue-milestone-number {
+  position: relative;
+  z-index: 1;
+  margin-left: -.08em;
+  color: var(--milestone-gold);
+  font: 850 clamp(5rem, 13vw, 11rem)/.94 'Geist Local', system-ui, sans-serif;
+  letter-spacing: -.09em;
+  text-shadow: 0 3px 20px #0e2247a6;
+}
+
+.issue-milestone-ray {
+  position: absolute;
+  width: .6rem;
+  height: .6rem;
+  background: #fff5d1;
+  box-shadow: 0 0 20px 3px #f7ca6566;
+  transform: rotate(45deg);
+  animation: issue-milestone-twinkle 950ms ease-out both;
+}
+.issue-milestone-ray-a { top: 9%; left: 18%; }
+.issue-milestone-ray-b { right: 6%; bottom: 18%; width: .34rem; height: .34rem; animation-delay: 160ms; }
+.issue-milestone-ray-c { right: 14%; top: 5%; width: .44rem; height: .44rem; animation-delay: 260ms; }
+
+@keyframes issue-milestone-twinkle {
+  0% { opacity: .35; transform: rotate(45deg) scale(.6); }
+  45% { opacity: 1; transform: rotate(45deg) scale(1.55); }
+  100% { opacity: .78; transform: rotate(45deg) scale(1); }
+}
+
+.issue-milestone-copy h2 {
+  margin: .15rem 0 .45rem;
+  color: var(--milestone-light);
+  font: 750 clamp(1.45rem, 3.5vw, 2.65rem)/1.2 var(--font-display, system-ui, sans-serif);
+  letter-spacing: -.03em;
+}
+.issue-milestone-copy p,
+.issue-milestone-recap li p { margin: 0; color: #d9e9ff; }
+.issue-milestone-copy .issue-milestone-kicker {
+  color: var(--milestone-gold);
+  font: 720 .78rem/1.65 var(--font-sans, system-ui, sans-serif);
+  letter-spacing: .09em;
+}
+.issue-milestone-link,
+.issue-milestone-recap summary {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 44px;
+  margin-top: .8rem;
+  padding: .45rem .85rem;
+  border: 1px solid #ffdb8b87;
+  border-radius: .55rem;
+  color: var(--milestone-gold);
+  background: #122952;
+  font-weight: 710;
+  text-decoration: none;
+  cursor: pointer;
+}
+.issue-milestone-link:hover,
+.issue-milestone-recap summary:hover { background: #244373; color: #fff3d0; }
+.issue-milestone :is(a, summary):focus-visible {
+  outline: 2px solid #fff3d0;
+  outline-offset: 4px;
+}
+.issue-milestone-report {
+  margin-bottom: 0;
+  scroll-margin-top: 100px;
+}
+.issue-milestone-recap {
+  grid-column: 1 / -1;
+  margin-top: -1rem;
+}
+.issue-milestone-recap summary::before { content: '+'; }
+.issue-milestone-recap[open] summary::before { content: '−'; }
+.issue-milestone-recap .issue-milestone-close,
+.issue-milestone-recap[open] .issue-milestone-open { display: none; }
+.issue-milestone-recap[open] .issue-milestone-close { display: inline; }
+.issue-milestone-recap ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .8rem;
+  margin: .85rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.issue-milestone-recap li {
+  padding: .75rem;
+  border: 1px solid #b1d3ff44;
+  border-radius: .65rem;
+  background: #122952bf;
+  color: var(--milestone-light);
+}
+.issue-milestone-recap time {
+  display: block;
+  color: #b8d8ff;
+  font: .76rem/1.4 'Geist Mono Local', monospace;
+}
+.issue-milestone-recap li a { color: var(--milestone-gold); text-decoration: underline; text-underline-offset: .2em; }
+.issue-milestone-recap li p { font-size: .88rem; line-height: 1.65; }
+
+@media (max-width: 560px) {
+  .issue-milestone {
+    grid-template-columns: 1fr;
+    gap: .7rem;
+    margin-inline: 12px;
+    border-radius: 18px;
+  }
+  .issue-milestone-art { min-height: 5.35rem; }
+  .issue-milestone-number { font-size: 5.5rem; }
+  .issue-milestone-recap { margin-top: 0; }
+  .issue-milestone-recap ol { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .issue-milestone-ray { animation: none; }
+}

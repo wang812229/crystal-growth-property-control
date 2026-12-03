@@ -2,6 +2,7 @@
 import ResearchIdeasPanel from './research/ResearchIdeasPanel';
 import report from '../content/reports/2026-12-03.json';
 import HomePersonalDigest from './research/HomePersonalDigest';
+import {renderIssueMilestone} from '../lib/issue-milestone.mjs';
 
 const categories=[
  {name:'超导与低温材料',note:'常规超导合金、射频材料与低温制备调控',mark:'低'},
@@ -15,9 +16,11 @@ const categories=[
 export default function Home(){
  const full=report.papers.filter(p=>(p.access.includes('全文精读')||p.access.startsWith('早期公开稿'))).length;
  const formal=report.papers.filter(p=>p.tags.includes('正式期刊')).length;
+ const milestone=renderIssueMilestone(report.date);
  return <main>
   <header className="site-header"><a className="brand" href="/"><span className="brand-mark">文</span><span>每日文献简报</span></a><nav aria-label="主导航"><a className="active" href="/reports/2026-12-03">今日简报</a><a href="/materials">材料时间线</a><a href="/search">智能检索</a><a href="/weekly">本周趋势</a><a href="/ideas">研究设想</a><a href="/workspace">我的研究</a><a href="/archive">归档</a></nav><div className="live-chip"><span/> 每日更新</div></header>
   <nav aria-label="近期简报" className="issue-switcher"><a href="/reports/2026-11-13">11 月 13 日简报</a><a href="/reports/2026-11-14">11 月 14 日简报</a><a href="/reports/2026-11-15">11 月 15 日简报</a><a href="/reports/2026-11-16">11 月 16 日简报</a><a href="/reports/2026-11-17">11 月 17 日简报</a><a href="/reports/2026-11-18">11 月 18 日简报</a><a href="/reports/2026-11-19">11 月 19 日简报</a><a href="/reports/2026-11-20">11 月 20 日简报</a><a href="/reports/2026-11-21">11 月 21 日简报</a><a href="/reports/2026-11-22">11 月 22 日简报</a><a href="/reports/2026-11-23">11 月 23 日简报</a><a href="/reports/2026-11-24">11 月 24 日简报</a><a href="/reports/2026-11-25">11 月 25 日简报</a><a href="/reports/2026-11-26">11 月 26 日简报</a><a href="/reports/2026-11-27">11 月 27 日简报</a><a href="/reports/2026-11-28">11 月 28 日简报</a><a href="/reports/2026-11-29">11 月 29 日简报</a><a href="/reports/2026-11-30">11 月 30 日简报</a><a href="/reports/2026-12-01">12 月 1 日简报</a><a href="/reports/2026-12-02">12 月 2 日简报</a><a href="/reports/2026-12-03">12 月 3 日简报</a></nav>
+  {milestone&&<div dangerouslySetInnerHTML={{__html:milestone}}/>}
   <section className="hero" id="top"><div className="hero-copy"><p className="eyebrow">DAILY LITERATURE BRIEF · EVIDENCE FIRST</p><h1>每天把复杂论文，<br/><em>整理成可核查的证据。</em></h1><p className="hero-lead">从正式期刊、作者公开稿和 arXiv 全文中，拆解问题、样品、生长、测量、关键证据、局限和下一步实验。访问不到的数据会明确标记，不用经验补写。</p><form className="home-quick-search" action="/search"><input aria-label="首页文献关键词" name="query" placeholder="输入材料、作者或生长方法"/><button>检索文献 →</button></form><div className="hero-actions"><a className="primary-btn" href="/reports/2026-12-03">阅读今日简报 <span>→</span></a><a className="secondary-btn" href="/search">智能检索与证据问答</a><span className="date-stamp">2026.12.03 · 第 100 期</span></div></div><div className="crystal-field"><div className="orb orb-a"/><div className="orb orb-b"/><div className="orb orb-c"/><div className="beam beam-a"/><div className="beam beam-b"/><div className="beam beam-c"/><div className="field-label"><b>{String(report.papers.length).padStart(2,'0')} PAPERS</b><span>{full} full reads · {new Set(report.papers.map(p=>p.category)).size} active sections</span></div><p>正式期刊优先 · 全文证据分级 · 原创图解</p></div></section>
   <section className="ticker"><div><strong>{report.papers.length}</strong><span>当日核验与补读</span></div><div><strong>{full}</strong><span>全文精读</span></div><div><strong>{String(formal).padStart(2,'0')}</strong><span>正式期刊</span></div><div><strong>{String(report.papers.length-formal).padStart(2,'0')}</strong><span>arXiv 独立稿</span></div><p>已核对 DOI、版本关系、全文可访问状态和历史去重</p></section>
   <section className="section"><p className="eyebrow">2026.10.09–10.22 · 正式期刊补查</p><h2>近两周大期刊补漏复核</h2><p>57条强相关线索已独立成刊并接入智能检索；每篇分别标明已精读范围、公开稿版本及补读状态。跨期补录不等于当天新发表。</p><a className="secondary-btn" href="/reports/2026-10-22-major-journals/">阅读完整补充专刊 →</a> <a className="secondary-btn" href="/audits/2026-10-09_22/">查看逐刊审计与补读队列 →</a></section>
