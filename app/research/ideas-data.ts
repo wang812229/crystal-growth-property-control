@@ -1,6 +1,101 @@
 // 从已审阅报告生成，研究设想不计入论文目录。
 export default [
   {
+    "date": "2026-12-04",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-04",
+    "scope": "母相、P/As端元、固溶式、压力与电输运弛豫的论文、预印本、专利及学位限定检索。",
+    "limitations": [
+      "待查新的物理假设。相稳定性、固溶、可合成性及新颖性未确认。"
+    ],
+    "ideas": [
+      {
+        "id": "eucd2-p-as-pressure-relaxation",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 2,
+        "title": "EuCd₂(P₁₋ₓAsₓ)₂ 的组成与高压电输运弛豫",
+        "material": "EuCd₂(P₁₋ₓAsₓ)₂。设计 As 占据配位等价的 P 位，按 Eu²⁺、Cd²⁺ 和三价阴离子作形式计数。As 的真实占位、Cd 缺位和低掺杂互溶范围未知。",
+        "evidenceLevel": "已读母体 arXiv:2612.04864v1 主文图1–6和SI。约4.5 GPa 后出现开放I–V，5.7 GPa 的最大弛豫时间近0.3 s，约0.5 T抑制回线；室温高压衍射至约15 GPa未见结构转变。",
+        "question": "低量 P/As 替换若改变层间距，电记忆的压力阈值与外压诱导的磁竞争可否用同一结构变量描述？",
+        "prediction": "定性假说：如果 As 使平均层间几何膨胀、实际 Cd 空位与载流子浓度接近母体，并且局域交换仍属同一竞争族，开放回线的出现将移向更高静水压力。若按实测层间距重标后仍系统分离，则同一化学压力变量解释失败。",
+        "basis": "文献事实：两端元属于三方 EuT₂Pn₂ 结构族，已有端元声子谱与 EuCd₂As₂ 高压磁性工作。物理类比：P与As同族同价，As共价尺寸较大且4p更延展，可改变 Cd–Pn 键长、键角、Eu层间交换及 p–d 混成；形式价电子计数不变，但真实载流子可能被 Cd/Eu 缺位改变。较重的 As 提高配体 SOC 的可能性、交换符号和带位置都需实测；不直接替换 Eu，保留局域矩网络，避免把磁性稀释与化学尺寸同时引入。平均 P−3m1 结构不保证局域环境相同，随机占位也可能增宽弛豫。竞争相、互溶限、内应力和实际稳定性仍未知。",
+        "difference": "端元比较、常压磁噪声和砷端高压磁结构均已报道。这里用实测 x 与层间距对照压力阈值、回线幅值及 τ，以同片多压力和相同电流几何检验化学压力描述的边界。",
+        "plan": [
+          "先复核已公开两端元的生长方法和本实验室对 Cd/As 材料的设备条件。母体和两个低名义 As 点各做独立重复小批，砷端作结构和磁性比较。",
+          "用粉末/单晶 XRD、Laue 和截面 WDS 同时查平均空间群、晶格尺度、As 均匀性及 Eu/Cd 偏离；看富 Cd 或 Eu 的竞争相与空间偏析。常压温变磁化和 Hall 作筛选。",
+          "对通过结构和成分筛选的晶体先用同片常压四端基线，再同标尺和准静水介质完成 4–6 GPa 区间扫描。固定温度、电流振幅及磁场协议，测频率响应、I=0 等待脉冲与引线互换。必要时扩压，先报告实际压力和无可辨回线的灵敏度。"
+        ],
+        "controls": [
+          "EuCd₂P₂ 母体、EuCd₂As₂ 端元与两档低量实测固溶样，匹配实际 Cd 含量和常压载流子尺度。",
+          "母体和固溶体分别测无场、抑制场与空回路；每个样测升降压及两组电压端，比较相同耗散下的回线。"
+        ],
+        "falsifiers": [
+          "若 As 不在 P 位、出现两相或明显成分偏析，暂停用组分阈值解释。",
+          "若层间距增大而回线阈值下降，或按层间距匹配仍不能使 τ 归并，简单化学压力假说受限。",
+          "若阈值随 Cd 缺位或接线更强地改变，先验证载流子和几何效应。"
+        ],
+        "feasibility": "常规衍射、WDS、PPMS/MPMS 可完成筛选。核心判别需要带多电极和压力校准的 DAC、低噪声电源、磁场及低温。设备和材料条件不足时止于结构与常压筛选。",
+        "risks": "As/P分配不均、Cd 缺位和损失、砷端电子结构不同，压力梯度、接触漂移或热回线可能掩盖趋势。稳定性、可合成性、新颖性均待核。",
+        "nextStep": "先在母体同片复测高压回线的压力和频率依赖，并在两档低 As 批次得到可量化的实际保有量。未证单相均匀之前暂缓分配高压机时。",
+        "queries": [
+          "2026-12-04｜EuCd2(P1-xAsx)2 OR EuCd2P2-xAsx OR EuCd2As2-xPx magnetoresistance pressure",
+          "2026-12-04｜EuCd2P2 EuCd2As2 solid solution P/As substitution pressure electrical memory relaxation",
+          "2026-12-04｜arXiv EuCd2Pn2 chemical pressure P As Cd vacancy",
+          "2026-12-04｜site:patents.google.com EuCd2P2 EuCd2As2 phosphorus arsenic 及 EuCd2Pn2 dissertation"
+        ],
+        "remainingChecks": [
+          "公开检索见母体、同结构端元、同族近邻研究及相关学位索引。尚未逐项覆盖非英文专利、结构库、化学式变体和未索引论文。实验状态及创新性待确认。"
+        ],
+        "priorArt": [
+          {
+            "title": "Pressure-induced intrinsic electrical memory in the magnetic semimetal EuCd2P2",
+            "url": "https://arxiv.org/abs/2612.04864v1",
+            "overlap": "母体压力下的输运证据。",
+            "access": "公开正文和随稿补充"
+          },
+          {
+            "title": "Comparative Raman spectroscopy of magnetic topological material EuCd2X2 (X=P, As)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35362463/",
+            "overlap": "两个端元的声子比较，非本设计的中间组成高压弛豫测试。",
+            "access": "公开摘要"
+          },
+          {
+            "title": "Evolution of magnetism, valence, and crystal lattice in EuCd2As2 under pressure",
+            "url": "https://doi.org/10.1103/PhysRevB.107.245121",
+            "overlap": "纯砷端高压磁性、价态及衍射对照。",
+            "access": "APS 公开题录与摘要"
+          },
+          {
+            "title": "Robust magnetic polaron percolation in the antiferromagnetic CMR system EuCd2P2",
+            "url": "https://www.nature.com/articles/s41535-026-00859-7",
+            "overlap": "母体的磁噪声和 μSR，提供常压相竞争参照。",
+            "access": "公开全文相关章节"
+          },
+          {
+            "title": "Chemical pressure due to impurities in trigonal compounds EuT2Pn2",
+            "url": "https://arxiv.org/abs/2409.00531",
+            "overlap": "明确讨论端元和缺位的化学压力效应。",
+            "access": "公开预印本摘要"
+          },
+          {
+            "title": "Crystal Symmetry and Physical Properties of Selected Intermetallic Compounds",
+            "url": "https://repository.lsu.edu/gradschool_dissertations/6088/",
+            "overlap": "Eu–Cd–As 结构族与 EuZn₂As₂ 近邻学位线索。",
+            "access": "公开学位摘要"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把 V₃(Si,Ge) 体固溶作为新材料",
+        "reason": "既有报告给出了中间组成和 Tc、晶格常数趋势，原固溶路线移除。",
+        "url": "https://www.osti.gov/servlets/purl/4931776#page=4"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "schemaVersion": 1,
     "reviewedAt": "2026-12-03",
