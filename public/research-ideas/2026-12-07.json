@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-07",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-07",
+  "scope": "围绕镍锑氧化物的 Y/La 替换、相近砷化物和正交畸变检索论文、预印本、专利和学位索引。",
+  "limitations": [
+    "待查新的物理假设。Y占位、可合成性、稳定性和创新性尚待验证。"
+  ],
+  "ideas": [
+    {
+      "id": "la-y-ni5sb3-orthorhombic-strain",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "title": "(La₁₋ᵧYᵧ)₂O₂Ni₅Sb₃ 中稀土氧层对正交畸变的影响",
+      "material": "(La₁₋ᵧYᵧ)₂O₂Ni₅Sb₃，假设等价 Y³⁺ 优先进入萤石型稀土氧层的 La³⁺ 位。实测占位、空位补偿和可达组成尚未知。",
+      "evidenceLevel": "arXiv:2612.06697v1 图1–4及实验。Sb 端室温 Immm，变温索引在室温至 825 K 的 a−b 从约 0.019 降至 0.008 Å。As 端和 As/Sb 中间组成的对称性提供参照。",
+      "question": "在 Ni/Sb 比与氧计量接近母体时，缩小稀土氧层的有效尺寸，能否削弱 Ni–Sb 块层与间隔层之间维持的面内正交畸变？",
+      "prediction": "本站假说是小量 Y 进入 La 位后，等温正交应变 |a−b|/(a+b) 下降，且 (200)/(020) 与 (215)/(125) 两对分裂一起收敛。即使峰差减小，也要核分辨率、可逆性和占位才可判断是否进入四方相。",
+      "basis": "已知事实是镍锑块与稀土氧层交替、Sb 端结构随温度和 As/Sb 组成改变。物理类比是 La³⁺ 和 Y³⁺ 在同配位数下的尺寸差，Y 的配位偏好可改变氧层与块层面内匹配及局部键角；Y 不带开放 4f 局域矩，比引入 Pr/Nd 更便于隔离尺寸作用。它也不像直接把 Ni 的 3d 位替换为 Cu 或 4d/5d 元素那样直接改变 Ni–Ni 路径与电子计数。名义同价不保证氧不变，Y 局域电负性、键强、占位及 SOC 经配体杂化的间接改变仍可能伴随相分离和无序。",
+      "difference": "母文扫描 As/Sb 与 Ni/Cu，相关前作扫描了含 As 的稀土系列。本设想固定 Sb 和 Ni，改氧间隔层，配对母体的物理应变与成分应变。",
+      "plan": [
+        "先按已公开母相热程做母体和两档低名义 Y 的重复多晶批，端元只作相组成探索。",
+        "用内标 PXRD 对正交、四方和混相进行拟合，WDS 做多晶粒 Y/La/Ni/Sb 定量并检查 Y₂O₃、镍锑化物及稀土锑化物。必要时补衍射占位与 O 定量。",
+        "对单相样做同温点升降温衍射，配套母体低压弹性数据，只在确认可逆均匀后测电阻和磁响应。"
+      ],
+      "controls": [
+        "同炉热史母体、低量实测 Y 梯度及探索性名义 Y 端。维持 Ni/Sb 与烧结密度接近，控制 XRD 内标和热漂移。",
+        "母体可另做外压对照，检查压缩和取代的效应是否能用同一面内或层间几何量表述。"
+      ],
+      "falsifiers": [
+        "若 Y 主要进竞争相，或只能看到随 y 增宽的峰，停止用均匀固溶解释。",
+        "若 c 或平均面内晶格收缩但两对分裂均增大，简单失配释放假说受限。若仅一对峰变宽，先核织构、孪晶和微应变。"
+      ],
+      "feasibility": "常规惰性装料、粉末衍射、微区成分与变温台可先完成低量筛选。实际占位和局域氧环境可视结果申请高分辨衍射或显微分析。",
+      "risks": "Y₂O₃ 残留、稀土–Sb 竞争相、互溶度不足、薄弱的峰分裂和微应变混淆。稳定性、可合成性和新颖性均待验证。",
+      "nextStep": "用未掺杂和两个低量加入点做独立同热史批，先核 Y 含量及两对结构峰的重现性。未达到单相与均匀条件，暂缓扩展高温和压力测试。",
+      "queries": [
+        "2026-12-07｜La2O2Ni5Sb3 OR La2Ni5Sb3O2 + Y2O2Ni5Sb3 OR yttrium chemical pressure",
+        "2026-12-07｜Ni5Sb3 + oxyantimonide + yttrium lanthanum solid solution",
+        "2026-12-07｜La2O2Ni5As3 OR La2Ni5As3O2 + rare earth + site:edu OR site:ac.cn dissertation",
+        "2026-12-07｜La2O2Ni5Sb3 OR Y2O2Ni5Sb3 + site:patents.google.com"
+      ],
+      "remainingChecks": [
+        "公开网页、arXiv 检索和机构仓储已核见 Ni–As 近邻与母相。限定专利、学位检索尚不足以覆盖结构数据库、公式索引变体及未数字化档案。"
+      ],
+      "priorArt": [
+        {
+          "title": "Discovery of novel Ni-Based Layered Structure and its Derivatives",
+          "url": "https://arxiv.org/abs/2612.06697v1",
+          "overlap": "锑端母体及结构畸变、As/Sb 和 Ni/Cu 数据。",
+          "access": "公开正文"
+        },
+        {
+          "title": "Structure and Transport Properties in Itinerant Antiferromagnet RE2(Ni1–xCux)5As3O2 (RE = Ce, Sm)",
+          "url": "https://doi.org/10.1021/acs.inorgchem.8b03360",
+          "overlap": "稀土层与磷族块层近邻，配体为 As，未检验本题的含 Sb、低 Y 系列。",
+          "access": "机构公开稿首页与结构和讨论段"
+        },
+        {
+          "title": "c-Axis dimer inducing dome-like superconductivity in weakly correlated RE2Cu5As3O2 (RE = La, Pr)",
+          "url": "https://arxiv.org/abs/1808.06857",
+          "overlap": "相关稀土氧间隔层与二聚键，主体是 Cu–As。",
+          "access": "公开题录和引用交叉核对"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "重复做 Ni 位 Cu 替换或 As 位 Sb 替换作为新组成",
+      "reason": "母文已经扫描这些组分，所以改用稀土氧层的 Y/La 占位提出独立变量。",
+      "url": "https://arxiv.org/abs/2612.06697v1"
+    }
+  ]
+}

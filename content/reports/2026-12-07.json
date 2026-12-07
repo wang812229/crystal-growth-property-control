@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-07",
+  "issue": "102",
+  "headline": "5篇，3个板块。正式期刊独立收录1篇，独立arXiv 4篇，入选公开全文可访问5篇，精读5篇，仅摘要0篇。浙大机构会话未验证。",
+  "hotspot": "镍基层状氧锑化物的峰分裂和竞争相最适合从下一炉着手。YbFe₂O₄ 以三种探针拆分电荷和应变时间，PbTe 用单晶界和体样对照检验氧钝化。",
+  "searchWindow": "北京时间 2026-12-07 00:00–14:52；按官方公告日或期刊在线日归期。",
+  "accessSummary": "5篇，3个板块。正式期刊独立收录1篇，独立arXiv 4篇，入选公开全文可访问5篇，精读5篇，仅摘要0篇。浙大机构会话未验证。",
+  "papers": [
+    {
+      "id": "2612.06697",
+      "title": "Discovery of novel Ni-Based Layered Structure and its Derivatives",
+      "titleZh": "新型镍基层状结构及其衍生物的发现",
+      "doi": "https://arxiv.org/abs/2612.06697v1",
+      "fullText": "https://arxiv.org/pdf/2612.06697v1",
+      "journal": "arXiv",
+      "authors": "Chen, Xu；Guo, Jian-gang；Ying, Tianping",
+      "institutions": "中国科学院物理研究所、北京凝聚态物理国家研究中心",
+      "category": "晶体生长和物性调控",
+      "material": "La₂O₂Ni₅Sb₃、LaONi₂₋δCu₂Sb₂、LaOCu₂₋δSb",
+      "date": "2026-12-07 arXiv公告",
+      "versionNote": "arXiv:2612.06697v1，初投 UTC 2026-12-04，2026-12-07 官方公告。",
+      "selectionStatus": "today-announcement",
+      "readingStatus": "full",
+      "access": "全文精读｜公开 v1，Experimental Methods、图1–4及结论，逐项核对正文引用的表S1和图S1–S7信息，独立补充未取得。",
+      "method": "公开 v1，Experimental Methods、图1–4及结论，逐项核对正文引用的表S1和图S1–S7信息，独立补充未取得。",
+      "conclusion": "Sb 端元的正交峰分裂在 825 K 仍可分辨，Cu 系列跨过名义 x≈0.4 后出现不同的层状相。三个代表样在 1.8–400 K 以金属型电阻为主。",
+      "sections": [
+        {
+          "title": "研究问题与起点",
+          "text": "作者把稀土氧层与镍–硫族以外的配体块层当成可组合的结构单元，问 As/Sb 同族替换和 Ni/Cu 替换能否改出可辨的新堆垛。论文的增量来自可复核的粉末衍射、成分分析和常压输运。高压镍酸盐是研究动机。本工作用的是含锑或砷的氧化物层与金属磷族配体块层，不能用其中的常压金属电阻注册超导。至少在测到的最低 1.8 K，这三个代表样未展示超导转变。"
+        },
+        {
+          "title": "制备与样品编号",
+          "text": "四组样品为 La₂O₂Ni₅(As₁₋ₓSbₓ)₃、La₂O₂(Ni₁₋ₓCuₓ)₅Sb₃、LaONi₂₋δCu₂Sb₂、LaOCu₂₋δSb 多晶。方法列 LaAs/Sb、Cu₃As/Sb、NiAs/Sb 二元前驱物，描述 1000 K 20 h，但该步骤的原料句只明确列出 As 粉，Sb 前驱反应条件是否完全同一热程需补核。将前驱体与 La₂O₃、Ni、Cu 按名义配比研磨，在 Ar 手套箱下以 50 MPa 压片，Al₂O₃ 坩埚装入抽空硅管，1000 K 20 h 后 1250 K 40 h 烧结。原料纯度、封管残压、升降温速率、试样尺寸、再退火历史、收率和逐批可重复率正文未报告。"
+        },
+        {
+          "title": "结构判据比晶胞体积更关键",
+          "text": "图1(a)的 As/Sb 系列 x=0、0.33、0.67、1。中间两点用 I4/mmm 指认，衍射峰随 Sb 增加总体低角移。纯 Sb 端选择性地分裂 (200)/(020) 和 (215)/(125)，符合 Immm。图1(b)对粉末用 Fullprof 精修，a=4.1979(1)、b=4.1688(2)、c=23.5516(9) Å，Rwp=3.39%，χ²=2.74。变温图1(c)用逐温索引，室温约 4.182 和 4.163 Å，825 K 达 4.185 和 4.177 Å。两口径的室温值有差别。应比较同一序列的 a−b，避免把独立精修和变温索引跨图拼接成曲线。分裂在测量上限尚未消失，实际转变温度仍待验证。"
+        },
+        {
+          "title": "Cu 系列揭示竞争相",
+          "text": "图2和图3的关键是名义 x 达到约 0.4 一带之后不能继续用一个 I4/mmm 或 Immm 固溶结构来解释全谱。作者把分离出的 LaONi₂₋δCu₂Sb₂ 和 LaOCu₂₋δSb 另外独立合成，分别索引为 P4/nmm 与 Cmma。前者 a=4.2078(1)、c=14.8576(6) Å，后者 a=5.8289(3)、b=5.7976(3)、c=10.2386(5) Å，常温 Rwp 分别 2.82% 和 5.65%。全 Cu 名义端又出现 LaCu₀.₈₇Sb₂、Cu₂Sb 和 Cu₄Sb 混合。观察上支持组成跨入竞争相区，名义 x 不等于任何一相的真实 Cu 占据。EDS 支持成分指认，Ni/Cu 相邻元素的位点区分、O 定量、孔隙和微区偏析仍需与更有对比度的测量互证。"
+        },
+        {
+          "title": "物性读到哪一步",
+          "text": "PPMS 四线测 1.8–400 K，三相均总体呈金属型。LaONi₂₋δCu₂Sb₂ 的 260 K 折点重复出现，9 T 未抹去。论文以 10–300 K 粉末衍射和低温电子衍射未见对应结构转变或卫星作为边界，并讨论自旋密度波等候选解释。其存在仍需磁散射或局域探针。1 T 变温磁化的 Curie–Weiss 拟合中，La₂O₂Ni₅Sb₃ 与 LaONi₂₋δCu₂Sb₂ 分别为约 0.45 与 0.35 μB/Ni，θ 约 −98 与 −86 K。拟合不是磁序温度。运输电流、接线方向、压片孔隙取值及拟合参数完整置信区间正文未报告。"
+        },
+        {
+          "title": "强证据和替代解释",
+          "text": "最稳的是同族替换后可用两对选择性分裂峰验证平均对称性，Cu 系列跨相区还给出独立合成的谱图和微区成分。薄弱处在位点占据和 260 K 异常机制。粉末中细小成分梯度可以使峰变宽并伪装成不明显的分裂，导电颗粒间接触也会让折点变化。用含宽化和混相备选模型的峰形对照，报告参考标准给的仪器线宽。先测同一烧结体表面和内部图像，再取多块独立四线数据比对，避免把致密度差别直接写成组分对磁性的因果效应。"
+        },
+        {
+          "title": "下一炉的最小矩阵",
+          "text": "将 As 端、Sb 端和名义相界两侧分炉而非混装，保留粉末一份，压片两份。一份作加内标的室温与变温衍射，另一份作截面 WDS 和四线复测。先确认 Sb 端正交分裂的热循环可逆性，再决定扩升温，单独监测氧化或质量损失。对 Cu 衍生相把原始 EDS 谱、金属比、致密度和实测截面一起归档。在 260 K 假设区用细温步测升降温、磁化和比热，中子测量只在跨批异常稳定后投入。快读优先看图1分裂与图3对照，可略过关于类铜氧化物电子计数的背景讨论。"
+        },
+        {
+          "title": "跨空间群比较先对齐晶胞口径",
+          "text": "图2(b)把 La₂O₂(Ni₁₋ₓCuₓ)₅Sb₃ 的 c 除以 2，把 LaOCu₂₋δSb 的 a 和 b 除以 √2，才用同一图比较重复层长。图里的缩约轴不能直接抄作原空间群晶格常数。实验记录中同时保存原晶胞、比较所用的缩约口径，以及名义组分和成分实测，避免把超胞选择造成的跳变写成层间键突然增长。对 00l 峰，先核两个强度可复现的新周期是否随成分同向出现，再查各相特征峰，不能凭一条低角峰估三相分数。"
+        },
+        {
+          "title": "从拟合优度走到结构可证伪",
+          "text": "对于 825 K 近合并双峰，单峰的较低残差可能只来自温台的线宽。做标准样的升降温校准，对多对只有 a、b 不等才允许分裂的峰共同拟合，保存分裂的统计区间和一次升温后的常温回测。若双峰消失后回到常温没有恢复，要先核砷锑挥发、氧化以及相比例，再解释为结构转变。若体晶格变化清楚、微区多呈不同的实际 Sb/As，比起对平均样拟合一个空间群，应先求出相组成和样间差异。"
+        },
+        {
+          "title": "检验 260 K 异常先从低成本对照做起",
+          "text": "题录里出现超导语境，实际 260 K 异常出现在 Cu 衍生物的常压输运中。建议以四线倒换电压端和多电流测量检查自热，给出原始电阻和导数的温度步长，比较独立压片、烧结体和致密度不同的容差。如果换接线或退火后折点消失，但平均衍射不变，应先追 Si 管、坩埚残留、氧和微裂纹。如果两炉相纯样的折点与磁化、热容或磁性散射同时出现，再提出有序参数的候选。对低温电阻上翘也应保留粒界势垒与本征无序两种解释，并注明场向和估计几何误差。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "今日公告",
+        "La₂O₂Ni₅Sb₃、LaONi₂₋δCu₂Sb₂、LaOCu₂₋δSb"
+      ],
+      "rating": "★★★★★",
+      "readingGuide": {
+        "priority": "优先读",
+        "first": "图1(a–c)、图3(a–d)、图4及实验方法",
+        "focus": "分开精修与变温索引，查 Cu 名义含量及杂相",
+        "next": "首轮比较相界两侧的同热史 XRD、WDS 和四线电阻"
+      },
+      "arxivId": "2612.06697"
+    },
+    {
+      "id": "2612.07065",
+      "title": "Electronically driven ultrafast polarization in charge-ordered ferroelectric YbFe2O4",
+      "titleZh": "电荷有序铁电体 YbFe₂O₄ 中电子驱动的超快极化",
+      "doi": "https://arxiv.org/abs/2612.07065v1",
+      "fullText": "https://arxiv.org/pdf/2612.07065v1",
+      "journal": "arXiv",
+      "authors": "Fukaya, Ryo；Nguyen, Le Thi My；Nasu, Misato；Fujii, Yuha；Fujinaga, Hana；Ishikawa, Tadahiko；Sugisawa, Akihiro；Wang, Xiaopu；Fujiwara, Kosuke；Asghar, Ali；Nozawa, Shunsuke；Nakao, Hironori；Osaka, Taito；Kida, Noriaki；Kubota, Yuya；Togashi, Tadashi；Yabashi, Makina；Kumai, Reiji；Adachi, Shin-ichi；Fujii, Tatsuo；Ikeda, Naoshi；Okimoto, Yoichi",
+      "institutions": "高能加速器研究机构 KEK、综合研究大学院大学、胡志明市技术与教育大学、冈山大学、东京科学大学、QST、RIKEN、JASRI、东京大学",
+      "category": "晶体生长和物性调控",
+      "material": "YbFe₂O₄/YSZ(111)",
+      "date": "2026-12-07 arXiv公告",
+      "versionNote": "arXiv:2612.07065v1，初投 UTC 2026-12-04，2026-12-07 官方公告。",
+      "selectionStatus": "today-announcement",
+      "readingStatus": "full",
+      "access": "全文精读｜公开 v1，Methods、图1–4、随稿 SI 的补充注释1–4与结构、泵浦依赖图。",
+      "method": "公开 v1，Methods、图1–4、随稿 SI 的补充注释1–4与结构、泵浦依赖图。",
+      "conclusion": "电荷超结构峰及面内 SHG 在约百飞秒内响应，膜厚方向平均应变的强变化约 15 ps。不同时间标尺支持电子序先响应，极化分量来自综合推断。",
+      "sections": [
+        {
+          "title": "问题和样品",
+          "text": "电子铁电体中，电荷转移、局域极化、平均晶格位移常被同时激发。要分辨先后，作者在同一材料体系把 Fe²⁺→Fe³⁺ 间位跃迁作为泵浦入口，以超结构峰捕捉电荷序相关散射，同时追踪 (009) 基本峰的位置和 SHG。样品是约 100 nm 的外延膜，样品几何和光的穿透深度决定各探针的体积平均，因此“超结构强度减少”与“极化值下降多少”属于不同测量问题。"
+        },
+        {
+          "title": "可复核的生长参数",
+          "text": "YSZ(111) 单晶衬底清洗后在真空中 900 ℃ 退火 10 min，900 ℃先沉积 3 min，1150 ℃主生长 120 min。RF 反应共溅射 Fe 和 Yb₂O₃，功率 28 和 30 W，Ar/O₂ 6.5 和 0.085 sccm，主生长期氧分压约 10⁻⁹ Torr。薄膜 XRF 给 Fe/Yb=1.94。作者用六方指标给 aₕ=bₕ=3.44 Å、cₕ=25.11 Å，电荷有序相面内 a、b 则按单斜 Cm 描述。c 轴垂直衬底，补充图1用对称和方位扫描核外延、图2核温变超结构峰。精确氧占据、靶材纯度、截面 TEM、实验批次和成膜产率正文未报告。"
+        },
+        {
+          "title": "测量对照",
+          "text": "SACLA 10 keV、低于 10 fs 的探针脉冲，1.55 eV、30 fs 泵浦，正负泵浦交替，逐发同步校正后约 7 fs RMS。泵和探针 FWHM 约 500×500 与 50×50 μm²。PF-AR 15 keV、约 100 ps 探针将窗口延长到纳秒，使用较宽的光斑覆盖及交替门控。主图 XRD 和 SHG 代表通量约 3.7 和 3.2 mJ/cm²，测到的响应可跨探针对照时间量级。应保留光斑重叠、入射角、吸收深度和不同仪器响应，避免用名义通量直接比较两个信号的绝对振幅。文章不涉及移动电接触，直流电流和外加磁场无需作为主图参数。"
+        },
+        {
+          "title": "直接读数与拟合",
+          "text": "(009) 峰移、超结构积分强度、SHG 信号变化是不同直接读数。快速电荷相关响应约 100 fs，平均应变约 15 ps 建立。相干振荡的阻尼拟合给 715.9±13.2 fs、衰减 411.8±29.3 fs，频率约 1.397 THz。以膜厚/时间估拟声速约 6.7 nm/ps，与独立相干声子给的 5.88 nm/ps 同量级。纳秒窗口中，超结构强度最大衰减约 1 ns，明显晚于平均晶格应变的转折。峰积分和峰位来自高斯拟合，超快超结构点还涉及固定角度取 ROI，不能把这一路直接读数当成无背景、无采样坡度影响的完整结构因子。"
+        },
+        {
+          "title": "最强证据与机制边界",
+          "text": "最有效的交叉是短时的 SHG 与衍射强度同时改变，而平均峰位的应变演化明显更慢。作者根据时序、光选择与峰结构推断电子电荷重排先驱动极化，对纳秒过程提出层间跃迁。这个表述须保留电荷序相干长度、SHG 张量和晶格相干响应对信号的共同影响。局域晶格响应可能早于平均 c 轴应变，光吸收梯度也可让膜表面与底部不同步。不能把无可见平均峰移直接当作局域所有原子固定。"
+        },
+        {
+          "title": "下一批与下一次光谱",
+          "text": "先做两档同衬底、同靶、实测 Fe/Yb 匹配的膜厚，留裸衬底及无泵浦参照。测量半峰宽与面内方位，不以一个基本峰接受单畴。用相同吸收通量对照近共振和离共振泵，配对温变 SHG 及多级超结构反射，优先查快时间是否随膜厚保持而慢应变近似随声程增加。加上完整摇摆或径向剖面，将峰移、展宽和积分强度分量拆开记录。若越薄快信号也按声程缩放，应调低纯电子先行解释的权重。若薄膜的氧和 Fe/Yb 难以匹配，先报告基线差异，暂缓把时间常数变化归到膜厚。"
+        },
+        {
+          "title": "从 1.4 THz 残差核对快过程",
+          "text": "图3用背景与阻尼振荡共同拟合超结构强度。背景扣除前第一极小值约在 0.3 ps，作者把它拆为更快的背景衰减和正半周期振荡叠加。因而应保存原始曲线和选定的背景表达式，核不同拟合窗口下周期和相位漂移。文章拟合相位约 26.6±4.6°，并用接近余弦型的相位支持位移激发的图像。这里的约 1.4 THz 是测量残差的频率，层间反相剪切及其势能面的解释需要结合结构因子和定向实验。"
+        },
+        {
+          "title": "检验快响应是否有局域晶格前驱",
+          "text": "在没有完整局域结构轨迹的前提下，(009) 只给出沿膜厚反射的平均晶格距离变化。试验上可加在面内位移敏感且在电荷有序态有奇偶选择的峰，保持泵通量和相同膜面几何，跟超结构强度做同时或交叉标定。将泵浦后进入固定探测窗口的峰拟合为可能移动或展宽的信号，再查看积分强度是否仍下降。对短时局域畸变，可比对吸收或散射谱的不同偏振。若同一快时间也清楚出现在短键选择探针中，应把电荷和局域晶格共同响应与平均声应变传播分开描述。"
+        },
+        {
+          "title": "能标与照射条件的复测顺序",
+          "text": "复测先拿静态超结构峰随温度的基线和偏振二次谐波，然后用低于饱和区与近饱和区的泵浦通量比较。确认改变重复频率后晚时曲线是否朝同一平衡值恢复，防止泵前基线已经受累积加热影响。独立热扩散参照应记录衬底接触和重复频率，样品之间则报告厚度误差、Fe/Yb 分布及方位宽度。图4把峰响应组织成电子重排、声应变和长时松弛的顺序，其中箭头为物理图像。首读可以略过通用电子铁电背景，优先核图2的原始延迟与图3的拟合假定。"
+        },
+        {
+          "title": "长时与短时分别验收",
+          "text": "正文报告百纳秒窗仍见逐渐恢复。若第二次测量只做到几十皮秒，可检验平均应变的峰值时间和超快振荡，但应把长时电荷回迁列为尚未复验。若能达到纳秒，比较两种泵条件的初始幅度以及后段恢复的归一轨迹，进一步测试是否只由初始激发数决定。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "今日公告",
+        "YbFe₂O₄/YSZ(111)"
+      ],
+      "rating": "★★★★★",
+      "readingGuide": {
+        "priority": "优先读",
+        "first": "图2的时间轴和图3相干拟合，再读 Methods 及补充图1–2",
+        "focus": "不同通量、探测深度、固定角取点与峰位误差",
+        "next": "两膜厚、按吸收通量比较的泵浦对照"
+      },
+      "arxivId": "2612.07065"
+    },
+    {
+      "id": "2612.07831",
+      "title": "Persistent field tunability of three-state nematicity driven by triple-Q spin textures",
+      "titleZh": "三 Q 自旋织构驱动的三态向列性可由磁场持久调控",
+      "doi": "https://arxiv.org/abs/2612.07831v1",
+      "fullText": "https://arxiv.org/pdf/2612.07831v1",
+      "journal": "arXiv",
+      "authors": "Park, Pyeongjae；Cho, Woonghee；Sibille, Romain；Chen, Si Athena；Frontzek, Matthias D.；Park, Je-Geun；Batista, Cristian D.；Crooker, Scott A.",
+      "institutions": "橡树岭国家实验室、首尔大学、保罗谢勒研究所、田纳西大学、洛斯阿拉莫斯国家实验室",
+      "category": "磁性、拓扑与自旋",
+      "material": "Co₁/₃TaS₂",
+      "date": "2026-12-07 arXiv公告",
+      "versionNote": "arXiv:2612.07831v1，初投 UTC 2026-12-04，2026-12-07 官方公告。",
+      "selectionStatus": "today-announcement",
+      "readingStatus": "full",
+      "access": "全文精读｜公开 v1，图1–5、Supporting Note S1 的光学和中子几何与后续训练数据。",
+      "method": "公开 v1，图1–5、Supporting Note S1 的光学和中子几何与后续训练数据。",
+      "conclusion": "Co₁/₃TaS₂ 的三态向列畴在畸变 3Q 区可被面内磁场训练，撤场后的配置可穿过 3Q–1Q 转变并保留至约 35 K。",
+      "sections": [
+        {
+          "title": "样品和取向",
+          "text": "使用接近 1/3 但略低 Co 占据的体单晶，同批 TN₂=26.5 K，作者以这一温标作低 Co 缺位的筛选。材料具有 37 K 以下条纹 1Q 与 26.5 K 以下畸变三 Q 磁序。新鲜剥离表面用于反射线二色性。前驱体纯度、配比、完整温区、炉次尺寸和实际 Co 误差正文未报告，合成细节引用前作。"
+        },
+        {
+          "title": "三种实测判据",
+          "text": "以 650 nm 光近法线入射扫描线二色性，参考 42 K 去背景，畴的面内角给 cos2ϕ 信号。WAND2 用 1.486 Å 中子及 6 T 垂直磁体，ZEBRA 用 1.383 Å 和 10 T 磁体，跟踪三组 C₃ 相关磁反射。图2显示磁场能改变畴面积，图3的电阻有训练记忆，图4的衍射比较宏观畴权重。光学区域约 15 μm 尺度与体平均衍射不同，互证需要保存照明位置。"
+        },
+        {
+          "title": "何以持久",
+          "text": "直接观察是三种面内取向可区分，训练依赖低温 3Q 区，撤场后的状态升温至约 35 K 后才丢失。计算把可调性联系到畸变 3Q 的不等振幅和自由能选择。训练改畴占比的证据强于局域三维自旋构型完全重建。缺陷钉扎、应力和升降场路径可能改阈值，尤其 Co 缺位会改变相图。"
+        },
+        {
+          "title": "下一次测量",
+          "text": "从相邻区域切配对样做定量 WDS 与单晶 XRD，按同样面内方位重复零场冷却、同幅正反扫和跨 26.5 K 的训练。对同一晶面画畴位置配准图，将撤场后的光学畴与宏观衍射积分比较。若只有一个批次保留记忆，先用跨批差异和应力对照约束缺陷贡献。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "今日公告",
+        "Co₁/₃TaS₂"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "高",
+        "first": "图2、图4和 Supporting Note S1",
+        "focus": "训练发生温区与记忆保留温区",
+        "next": "同组成重复场协议并核对中子峰权重"
+      },
+      "arxivId": "2612.07831"
+    },
+    {
+      "id": "2612.07899",
+      "title": "Sub-nanosecond reset time and timing jitter in superconducting Fe(Te,Se) microbridge photodetectors above 10 K",
+      "titleZh": "10 K 以上超导 Fe(Te,Se) 微桥光探测器的亚纳秒复位时间与定时抖动",
+      "doi": "https://arxiv.org/abs/2612.07899v1",
+      "fullText": "https://arxiv.org/pdf/2612.07899v1",
+      "journal": "arXiv",
+      "authors": "Pattanayak, Aswini K.；Rout, Jagi；Arnault, Ethan G.；Bharadwaj, Sathwik；Jha, Pankaj K.",
+      "institutions": "锡拉丘兹大学、伍斯特理工学院",
+      "category": "高温与非常规超导",
+      "material": "hBN/FeTe₀.₆Se₀.₄ 微桥",
+      "date": "2026-12-07 arXiv公告",
+      "versionNote": "arXiv:2612.07899v1，初投 UTC 2026-12-04，2026-12-07 官方公告。",
+      "selectionStatus": "today-announcement",
+      "readingStatus": "full",
+      "access": "全文精读｜公开 v1，制备叙述、图1–4、器件 2 对照及限制；稿件列出独立 SI，未取得。",
+      "method": "公开 v1，制备叙述、图1–4、器件 2 对照及限制；稿件列出独立 SI，未取得。",
+      "conclusion": "36 nm 封装 Fe(Te,Se) 薄片的多光子阈值开关在 10.1 K 可自复位。复位时间含微桥、接触和射频链贡献。",
+      "sections": [
+        {
+          "title": "样品和几何",
+          "text": "从名义 FeTe₀.₆Se₀.₄ 块晶机械剥离，在 N₂ 手套箱转移到预制 Au 电极，并原位盖 hBN。AFM 厚 36 nm，桥宽约 0.9–1.0 μm，电极间距 8 μm。50 Ω共面波导读出和 10 kΩ 偏置电阻。块晶的配方、纯度、温程、产率、衍射和成分均匀性正文未报告。四探针零阻是在另一个封装薄片上观察。主器件两探针已经包含接触和引线。"
+        },
+        {
+          "title": "读数和解释",
+          "text": "R(T) 逻辑曲线中点 Tc=13.1±0.1 K。3.7 K I–V 的开关/俘获电流 24.8/21.8 μA。531 nm、68 ps、2.5 MHz 光照下，按脉冲峰值衰减至 30% 计，3.7/10.1 K 平均复位为 206±12/268±13 ps，最小抖动 115/370 ps。第二器件在约 10 K 复现无锁定和约 270 ps 复位。射频振铃、带宽和接触无法从寿命读数单独剥离，作者的电热解释还用到有效能隙和回路假设。"
+        },
+        {
+          "title": "下一次实验",
+          "text": "图4检查功率依赖和触发阈值。保持同批块晶、同厚度和相同电路，改变桥宽时一并复测边缘损伤、Tc 和接触电阻。用双脉冲、50 Ω假负载和带宽标定区分器件恢复与记录系统。该工作显示多光子开关，验证单光子极限仍需独立校准入射与吸收概率。"
+        }
+      ],
+      "tags": [
+        "arXiv",
+        "今日公告",
+        "hBN/FeTe₀.₆Se₀.₄ 微桥"
+      ],
+      "rating": "★★★★☆",
+      "readingGuide": {
+        "priority": "高",
+        "first": "图1(e,f)、图2(c)和图4",
+        "focus": "30%时间定义及两探针接触压降",
+        "next": "同批做桥宽对照，外加双脉冲复测"
+      },
+      "arxivId": "2612.07899"
+    },
+    {
+      "id": "10.1038/s41467-026-80103-9",
+      "title": "Oxygen passivated grain boundaries enable moisture stable sodium doped PbTe with high thermoelectric performance",
+      "titleZh": "氧钝化晶界使钠掺杂 PbTe 兼具耐湿稳定性和高热电性能",
+      "doi": "https://doi.org/10.1038/s41467-026-80103-9",
+      "fullText": "https://www.nature.com/articles/s41467-026-80103-9_reference.pdf",
+      "journal": "Nature Communications",
+      "authors": "Wu, Mengyue；Han, Shuai；Lyu, Haiyan；Wang, Yao；Li, Jianing；Yuan, Ziling；Jung, Chanwon；Jiang, Binbin；Su, Wenbin；Ge, Bangzhi；Yu, Yuan；Zhou, Chongjian",
+      "institutions": "西北工业大学、亚琛工业大学、国立釜庆大学、电子科技大学深圳高等研究院、山东大学",
+      "category": "晶体生长和物性调控",
+      "material": "Pb₀.₉₅Na₀.₀₅Te",
+      "date": "2026-12-07 正式在线",
+      "versionNote": "2026-12-07 正式在线的经同行评议接收稿（Article in Press），DOI 已核；不是排版后的 Version of Record。",
+      "selectionStatus": "today",
+      "readingStatus": "full",
+      "access": "全文精读｜Nature Communications 公开在线接收稿，Results、Discussion、Methods 和图1–4，另读公开 SI 方法及图S1–6、S14–16、S22–23。",
+      "method": "Nature Communications 公开在线接收稿，Results、Discussion、Methods 和图1–4，另读公开 SI 方法及图S1–6、S14–16、S22–23。",
+      "conclusion": "空气研磨后烧结的 Pb₀.₉₅Na₀.₀₅Te 中，APT 和 STEM 均见 Na/O 晶界偏聚。空气批的载流子和耐湿结果来自多种尺度的对照，氧化效应仍与粒径变化耦合。",
+      "sections": [
+        {
+          "title": "问题和对象",
+          "text": "对高空穴掺杂的 PbTe，作者把粉体研磨时引入的氧保留在烧结晶界中，试图同时控制水接触下的稳定性、空穴浓度和声子散射。研究设计的直接性来自体样电热输运、由同类边界抽出的微区 Hall 条和 APT 分布互证，可用于粉体处理和晶界化学复现。"
+        },
+        {
+          "title": "制备与几何",
+          "text": "Pb、Na、Te 纯度依次为 99.999%、99.7%、99.999%，名义 Pb₁₋ₓNaₓTe 的 x=0.01–0.05。碳涂层石英管约 10⁻⁴ Pa 封管，2 h 升至 1323 K 保 10 h，4 h 降至 873 K 再 15 h，自然冷却。锭分别在 Ar 或相对湿度低于 35% 的空气中研磨，真空 SPS 773 K、20 min、30 MPa，约直径 13 mm、厚 11 mm。密度超过 99%。正文未报告总收率。单边界微条约长 12 μm、宽 2–3 μm、厚 1 μm，Ti/Au 接触，电压探针距 4 μm。"
+        },
+        {
+          "title": "结构与成分",
+          "text": "补充图1检查各 Na 量的粉末图谱，EBSD 选对照所跨的单晶界约 28.5° 与 27°，给不完全相等的边界角。图1和 SI 图4–5 的 Cs-STEM/EDS 和 APT 互证空气批 Na/O 同时富集，Ar 批已存在 Na 偏聚而 O 未检出。用于成分重构的 APT 在 40 K 下用 355 nm 激光。粒径中位数也从约 32.41 μm 降到 13.05 μm。微条的局部证据直接度高，扩展到贯通晶界体积分数仍需统计。"
+        },
+        {
+          "title": "观察及拟合",
+          "text": "图1微区 Hall 空穴在空气批 75–325 K 的代表曲线上约由 0.78×10²⁰ 降至 0.4×10²⁰ cm⁻³。峰值 ZT 约 2.4 于 773 K，300–773 K 平均约 1.3，图4(a)的 ZT 以三独立样均值和标准差绘制。耐湿图的对照定时点为 0、1、24、48、96 h，摘要以约百小时表述。近百小时后未看到超出其不确定度的明显恶化。空穴陷获、双能带最优掺杂和 Debye–Callaway 分项散射都是作者归因或模型推断。"
+        },
+        {
+          "title": "复现判据",
+          "text": "优先照图1核同错配角、同测量几何的原始 Hall 曲线，随后对照补充图14–16的粒径与研磨暴露时间。下批采用分割同一锭的配对样，将粒径分布与密度实测后匹配，记录研磨时间、湿度、质量变化和取样位置。若局部 O/Na 仍改变但粒径匹配后热导差缩小，应将粒界尺寸散射与电子效应分别估计。耐湿比较固定加入时间点，用同批三样统计和本批前后复测检验稳定性。浓度与扩散的绝对模型参数暂放在第二轮。"
+        }
+      ],
+      "tags": [
+        "正式期刊",
+        "在线发表",
+        "Pb₀.₉₅Na₀.₀₅Te"
+      ],
+      "rating": "★★★★★",
+      "readingGuide": {
+        "priority": "高",
+        "first": "图1、图4(b)、Methods 的两种研磨路线和 SI 图5、14–16",
+        "focus": "核晶界角、粒径、独立样误差和 96 h 条件",
+        "next": "同锭分割且配对粒径的 Ar/受控氧对照"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-07/nickel-antimonide-splitting.svg",
+      "title": "La₂O₂Ni₅Sb₃ 的正交轴长差",
+      "source": "https://arxiv.org/abs/2612.06697v1",
+      "caption": "使用公开 arXiv:2612.06697v1 图1(c)正文的两个变温索引点重绘。粉末 XRD，按温度分组。轴长差随升温缩小，825 K仍有有限差，不支持在此温度断言四方相。"
+    },
+    {
+      "src": "/reports/2026-12-07/fetse-reset.svg",
+      "title": "Fe(Te,Se) 微桥的复位时间",
+      "source": "https://arxiv.org/abs/2612.07899v1",
+      "caption": "按公开 arXiv:2612.07899v1 图2和正文数字重绘。横坐标为温度，仪器按峰值的30%定义复位。展示器件与整条射频读出结合后的时标，不能单独给出材料恢复时间。"
+    }
+  ],
+  "sourceAudit": [],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 12,
+    "selectedAccessibleFullTexts": 5,
+    "fullReads": 5,
+    "publisherFullReads": 1,
+    "earlyManuscriptReads": 1,
+    "siOnly": 0,
+    "abstractOnly": 0,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "Exceptionally low thermal conductivity of ultra-thin amorphous SrTiO$_3$ films on Si substrate",
+        "reason": "有晶态/非晶超薄 SrTiO₃ 的热输运数据，主要研究界面散热，留待补核 TDTR 反演与晶相。"
+      },
+      {
+        "title": "Probing three-dimensional magnetic configurations in a chiral nanostructure with scanning probe microscopy",
+        "reason": "制备的三维磁纳米结构有 MFM/NV 实测，主要关注几何控制，待核材料生长相关性。"
+      },
+      {
+        "title": "Spectral Hole Burning, Energy Level Structure, and Optical Coherence of Tm$^{3+}$:LiTaO$_3$",
+        "reason": "Tm:LiTaO₃ 谱孔燃烧实测，侧重相干读出，待核掺杂位点和晶体制备。"
+      },
+      {
+        "title": "Signatures of unconventional magnetism in the layered metallic ferromagnet LaCrSb$_3$ from ferromagnetic resonance spectroscopy",
+        "reason": "LaCrSb₃ 旧稿替换，新增的磁共振证据待逐版本核对。"
+      },
+      {
+        "title": "Phase-Controlled Epitaxy and Anisotropic Antiferromagnetism of Polar Wurtzite MnTe",
+        "reason": "MnTe 旧稿替换，需比对版本新增的生长和各向异性证据。"
+      },
+      {
+        "title": "Discovery of novel Ni-Based Layered Structure and its Derivatives",
+        "reason": "全文精读｜公开 v1，Experimental Methods、图1–4及结论，逐项核对正文引用的表S1和图S1–S7信息，独立补充未取得。"
+      },
+      {
+        "title": "Sub-nanosecond reset time and timing jitter in superconducting Fe(Te,Se) microbridge photodetectors above 10 K",
+        "reason": "全文精读｜公开 v1，制备叙述、图1–4、器件 2 对照及限制；稿件列出独立 SI，未取得。"
+      }
+    ]
+  },
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-07",
+    "scope": "围绕镍锑氧化物的 Y/La 替换、相近砷化物和正交畸变检索论文、预印本、专利和学位索引。",
+    "limitations": [
+      "待查新的物理假设。Y占位、可合成性、稳定性和创新性尚待验证。"
+    ],
+    "ideas": [
+      {
+        "id": "la-y-ni5sb3-orthorhombic-strain",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "(La₁₋ᵧYᵧ)₂O₂Ni₅Sb₃ 中稀土氧层对正交畸变的影响",
+        "material": "(La₁₋ᵧYᵧ)₂O₂Ni₅Sb₃，假设等价 Y³⁺ 优先进入萤石型稀土氧层的 La³⁺ 位。实测占位、空位补偿和可达组成尚未知。",
+        "evidenceLevel": "arXiv:2612.06697v1 图1–4及实验。Sb 端室温 Immm，变温索引在室温至 825 K 的 a−b 从约 0.019 降至 0.008 Å。As 端和 As/Sb 中间组成的对称性提供参照。",
+        "question": "在 Ni/Sb 比与氧计量接近母体时，缩小稀土氧层的有效尺寸，能否削弱 Ni–Sb 块层与间隔层之间维持的面内正交畸变？",
+        "prediction": "本站假说是小量 Y 进入 La 位后，等温正交应变 |a−b|/(a+b) 下降，且 (200)/(020) 与 (215)/(125) 两对分裂一起收敛。即使峰差减小，也要核分辨率、可逆性和占位才可判断是否进入四方相。",
+        "basis": "已知事实是镍锑块与稀土氧层交替、Sb 端结构随温度和 As/Sb 组成改变。物理类比是 La³⁺ 和 Y³⁺ 在同配位数下的尺寸差，Y 的配位偏好可改变氧层与块层面内匹配及局部键角；Y 不带开放 4f 局域矩，比引入 Pr/Nd 更便于隔离尺寸作用。它也不像直接把 Ni 的 3d 位替换为 Cu 或 4d/5d 元素那样直接改变 Ni–Ni 路径与电子计数。名义同价不保证氧不变，Y 局域电负性、键强、占位及 SOC 经配体杂化的间接改变仍可能伴随相分离和无序。",
+        "difference": "母文扫描 As/Sb 与 Ni/Cu，相关前作扫描了含 As 的稀土系列。本设想固定 Sb 和 Ni，改氧间隔层，配对母体的物理应变与成分应变。",
+        "plan": [
+          "先按已公开母相热程做母体和两档低名义 Y 的重复多晶批，端元只作相组成探索。",
+          "用内标 PXRD 对正交、四方和混相进行拟合，WDS 做多晶粒 Y/La/Ni/Sb 定量并检查 Y₂O₃、镍锑化物及稀土锑化物。必要时补衍射占位与 O 定量。",
+          "对单相样做同温点升降温衍射，配套母体低压弹性数据，只在确认可逆均匀后测电阻和磁响应。"
+        ],
+        "controls": [
+          "同炉热史母体、低量实测 Y 梯度及探索性名义 Y 端。维持 Ni/Sb 与烧结密度接近，控制 XRD 内标和热漂移。",
+          "母体可另做外压对照，检查压缩和取代的效应是否能用同一面内或层间几何量表述。"
+        ],
+        "falsifiers": [
+          "若 Y 主要进竞争相，或只能看到随 y 增宽的峰，停止用均匀固溶解释。",
+          "若 c 或平均面内晶格收缩但两对分裂均增大，简单失配释放假说受限。若仅一对峰变宽，先核织构、孪晶和微应变。"
+        ],
+        "feasibility": "常规惰性装料、粉末衍射、微区成分与变温台可先完成低量筛选。实际占位和局域氧环境可视结果申请高分辨衍射或显微分析。",
+        "risks": "Y₂O₃ 残留、稀土–Sb 竞争相、互溶度不足、薄弱的峰分裂和微应变混淆。稳定性、可合成性和新颖性均待验证。",
+        "nextStep": "用未掺杂和两个低量加入点做独立同热史批，先核 Y 含量及两对结构峰的重现性。未达到单相与均匀条件，暂缓扩展高温和压力测试。",
+        "queries": [
+          "2026-12-07｜La2O2Ni5Sb3 OR La2Ni5Sb3O2 + Y2O2Ni5Sb3 OR yttrium chemical pressure",
+          "2026-12-07｜Ni5Sb3 + oxyantimonide + yttrium lanthanum solid solution",
+          "2026-12-07｜La2O2Ni5As3 OR La2Ni5As3O2 + rare earth + site:edu OR site:ac.cn dissertation",
+          "2026-12-07｜La2O2Ni5Sb3 OR Y2O2Ni5Sb3 + site:patents.google.com"
+        ],
+        "remainingChecks": [
+          "公开网页、arXiv 检索和机构仓储已核见 Ni–As 近邻与母相。限定专利、学位检索尚不足以覆盖结构数据库、公式索引变体及未数字化档案。"
+        ],
+        "priorArt": [
+          {
+            "title": "Discovery of novel Ni-Based Layered Structure and its Derivatives",
+            "url": "https://arxiv.org/abs/2612.06697v1",
+            "overlap": "锑端母体及结构畸变、As/Sb 和 Ni/Cu 数据。",
+            "access": "公开正文"
+          },
+          {
+            "title": "Structure and Transport Properties in Itinerant Antiferromagnet RE2(Ni1–xCux)5As3O2 (RE = Ce, Sm)",
+            "url": "https://doi.org/10.1021/acs.inorgchem.8b03360",
+            "overlap": "稀土层与磷族块层近邻，配体为 As，未检验本题的含 Sb、低 Y 系列。",
+            "access": "机构公开稿首页与结构和讨论段"
+          },
+          {
+            "title": "c-Axis dimer inducing dome-like superconductivity in weakly correlated RE2Cu5As3O2 (RE = La, Pr)",
+            "url": "https://arxiv.org/abs/1808.06857",
+            "overlap": "相关稀土氧间隔层与二聚键，主体是 Cu–As。",
+            "access": "公开题录和引用交叉核对"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "重复做 Ni 位 Cu 替换或 As 位 Sb 替换作为新组成",
+        "reason": "母文已经扫描这些组分，所以改用稀土氧层的 Y/La 占位提出独立变量。",
+        "url": "https://arxiv.org/abs/2612.06697v1"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-07/audit.json",
+  "searchTerms": [
+    "12月7日官方 cond-mat/new 三入口一致，111 新投、31 交叉、56 替换，共 198 条。按正式上线或公告时间归期，首选窗口已有高相关文，未启用三日回溯。",
+    "Atom 初投日 UTC 12月6日及7日返回空，重试当天仍为空。按周一公告批次的周五初投窗口查询返回116条，按 ID 再验证 4 篇 v1。正式与预印本 DOI 从 Crossref 与原页比对。",
+    "APS各刊及接受入口、AAAS、Wiley、ACS、CGD/JCG 直站出现403，多刊 Crossref 日索引429，保留访问异常。Nature Portfolio 可读，Nature Communications 同期独立发表 PbTe，直接 DOI 核实。",
+    "YBCO、TiSe₂、DyPtSb、HoNiSb、面内异常 Nernst 预印本作为既有期刊报道同题副本排除。",
+    "Nature Communications 读公开接收稿全文及 SI。4篇 arXiv 均读正文；YbFe₂O₄ 与 Co₁/₃TaS₂ 有随稿补充，镍基层状结构和 Fe(Te,Se) 的独立 SI 待补。"
+  ]
+}
