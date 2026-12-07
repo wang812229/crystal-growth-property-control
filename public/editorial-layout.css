@@ -66,3 +66,10 @@
  .edition-row b{font-size:0}.edition-row b:after{content:'→';font-size:1rem}
  .report-toc{display:block!important;position:static!important;max-height:16rem!important;overflow:auto}
 }
+.editorial-papers{padding-top:8px!important}
+.report-hero .report-summary>b{color:#fff!important}
+@media(max-width:900px){
+ .site-header,body>header{height:auto!important;min-height:60px;grid-template-columns:minmax(0,1fr)!important;align-content:center;padding:10px 12px 8px!important;gap:7px!important}
+ .site-header nav[aria-label="主导航"],body>header nav[aria-label="主导航"]{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));position:static!important;min-width:0;width:100%;padding:3px!important;gap:2px!important;box-shadow:none;overflow:visible}
+ .site-header nav[aria-label="主导航"] a,body>header nav[aria-label="主导航"] a{margin:0;min-width:0;padding:6px 2px!important;text-align:center;font-size:clamp(11px,2.8vw,13px);line-height:1.35;white-space:nowrap}
+}
