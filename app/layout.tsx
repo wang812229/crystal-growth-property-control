@@ -4,6 +4,7 @@ import '../public/site-modern.css';
 import '../public/library.css';
 import '../public/research-tools.css';
 import '../public/research-ideas.css';
+import '../public/editorial-layout.css';
 import ReportReaderLoader from './ReportReaderLoader';
 
 export const metadata: Metadata = {

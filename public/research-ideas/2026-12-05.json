@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-05",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-07",
+  "scope": "检索母体与Co₃₊ₓ(Sn₂₋ₓ₋ᵧGeᵧ)S₂的同义式、组分系列、目标物性、专利和学位稿。",
+  "limitations": [
+    "待查新的物理假设。新颖性、稳定性与可合成性待验证。"
+  ],
+  "ideas": [
+    {
+      "id": "ge-sn-kagome-domain-wall",
+      "title": "Ge 取代 Sn 对 Co₃₊ₓSn₂₋ₓS₂ 磁畴动态的影响",
+      "material": "Co₃₊ₓ(Sn₂₋ₓ₋ᵧGeᵧ)S₂。设 Ge 进入 Sn 位，名义等价；两个 Sn 位偏好、与富 Co 反位耦合及有效载流子计数未知。",
+      "evidenceLevel": "母文公开接收稿图1、4–5、Methods 和 SI。x=0.075 的磁畴对比和霍尔残量在磁翻转场区相关。DFT 将显著 DMI 归给面外 Co/Sn 反位。",
+      "question": "当实测富 Co 程度和反位占据可比时，低量 Ge 是否能通过调节层间局域键长改变扫速敏感的畴壁响应？",
+      "prediction": "假说是有效收缩的层间配位使面外反位附近交换约束增强，较慢扫场仍保留畴翻转前的响应，峰场或弛豫时间随实测 Ge 与局域键长有序变化。反方向趋势可能表明 Ge 优先改变交换刚度、S 配位或磁畴钉扎。",
+      "basis": "同族 Ge/Sn 有相同名义价电子数，Ge 共价尺度较小，p 轨道更局域且原子 SOC 较弱。相同位点和假设价态下它提供有别于 Sb 或 In 的近等电子干预。保持 Co Kagome 3d 骨架是待核条件。电负性与 p–d 杂化仍可能改变载流子和反常霍尔背景；若 Ge 进入不同配位或有 Ge–S 竞争相，化学压力无从单独归因。没有假设注入 4d/5d 磁性离子或确定了 DMI 数值。",
+      "difference": "已有 S/Se 与 Sn/Sb、Sn/In 的相关化学调控。本设想比较体相低 Ge、匹配实际 Co 位占据和扫场历程，区别于无匹配的单一成分霍尔或仅表面替换。",
+      "plan": [
+        "先按母相公开自助熔剂路线制备母体、富 Co 对照和两档名义低 Ge，至少检查两处同炉晶片。",
+        "在粉末衍射和单晶取向下检查第二相和层间结构，WDS 定量 Co/Sn/Ge/S 与片内梯度；有必要再用联合衍射或局域结构测量约束占位。",
+        "只在相纯和成分匹配后，同片比较 4.2 K 磁化、面外霍尔与等候时间下的多视野 MFM，至少复做两个匹配扫速。"
+      ],
+      "controls": [
+        "母体 x=y=0、x 偏离但 y=0、只加 Ge 的低点与交叉组分。Ge 名义端元仅用作查相或核竞争相。所有样片使用共同磁场历史与可比几何。"
+      ],
+      "falsifiers": [
+        "未找到均匀受控的实测 Ge 或 Co 反位占据随 y 大变时停止比较磁畴机制。",
+        "在相和占位约束成立时，若键长变而等速响应的峰场、弛豫时间与母体完全重合，所提几何控制受限。"
+      ],
+      "feasibility": "可先用真空封装晶体生长、粉末衍射、WDS 与磁输运筛选；只有组分和霍尔细节重现后才排多批低温 MFM。",
+      "risks": "竞争 Ge–S 相、偏析、反位差和多相 Hall；固溶、稳定性及新颖性尚未确认。",
+      "nextStep": "制备 x≈0.075 对照与两个名义低 Ge 点，定量实际成分和相，先完成可重复的速率依赖 Hall。",
+      "queries": [
+        "2026-12-07｜Co3Sn2S2 + Ge germanium Co3Sn2-xGexS2 kagome",
+        "2026-12-07｜Co3Sn2S2 Ge antipsite domain wall Hall bulk arXiv",
+        "2026-12-07｜Co3Sn2S2 germanium site:patents.google.com；shandite Co Sn Ge sulfide dissertation"
+      ],
+      "remainingChecks": [
+        "核查到公开论文、预印本、德文结构学位稿及公开专利。等价化学式、不同语种晶体结构数据库与完整专利族仍待系统复查。"
+      ],
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "priorArt": [
+        {
+          "title": "Ge 等表面替换与 p–d 杂化",
+          "url": "https://www.nature.com/articles/s41467-023-40942-2",
+          "overlap": "表面电子态与计算替换的近邻，不能替代体固溶、反位控制与低温磁畴联合实验。",
+          "access": "公开正文"
+        },
+        {
+          "title": "Shandite 结构化学学位论文",
+          "url": "https://epub.uni-regensburg.de/33960/1/Wenjie%20Yan%20Uni%20Regensburg%20Dissertation.pdf",
+          "overlap": "含 Se 系列及结构近邻。",
+          "access": "公开仓储相关章"
+        },
+        {
+          "title": "Co₃Sn₂S₂ 热电转换专利",
+          "url": "https://patents.google.com/patent/JP2024136094A/en",
+          "overlap": "原母体为候选热电材料。",
+          "access": "公开专利说明"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "S/Se 作为全新替换方案",
+      "url": "https://www.nature.com/articles/s42005-026-02863-6",
+      "reason": "已有相近 S/Se 化学系列，改检体相 Sn 位低 Ge 与独立扫速控制。"
+    }
+  ]
+}

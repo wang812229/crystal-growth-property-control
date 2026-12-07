@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-06",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-07",
+  "scope": "检索母体与(Sr₁₋ᵧBaᵧ)₂IrO₄的同义式、组分系列、目标物性、专利和学位稿。",
+  "limitations": [
+    "待查新的物理假设。新颖性、稳定性与可合成性待验证。"
+  ],
+  "ideas": [
+    {
+      "id": "ba-sr-iridate-helicity-magnon",
+      "title": "低量 Ba 对 Sr₂IrO₄ 带隙下手性磁振子驱动的影响",
+      "material": "(Sr₁₋ᵧBaᵧ)₂IrO₄。预设 Ba²⁺ 替 Sr²⁺，Ba 位、氧空位及固溶范围以实测确认。",
+      "evidenceLevel": "母文图1–4、Methods、公开 SI，0.5 THz Kerr 振荡在 9 μm 隙下激发翻转圆偏振时反相。现有 Ba 替换结构与静态磁性文献为近邻约束。",
+      "question": "在低 Ba 且保持同一磁相时，归一化的手性奇分量能否随八面体转角系统改变？",
+      "prediction": "假设如果反对称光–磁耦合依赖八面体转角，且实际 Ba 降低转角，扣除吸收、体积和静态灵敏度差异后的螺旋度奇分量会减小。若转角减小而奇分量稳定或增大，应转向对称耦合或光学张量的解释。",
+      "basis": "同配位的 Ba²⁺ 比 Sr²⁺ 大，提供 A 位几何调节，避免 Rh 等 4d 直接置换 Ir 5d 引起的磁矩稀释和强 SOC 变量。A 位等价仍可能改变 Ir–O 键角、层间耦合、畴比例和氧缺陷。已有研究显示少量 Ba 即能明显影响静态磁特征，优先验证是否保持母相。Ba₂IrO₄ 端元结构/入射行波与母相不同，只做对照。",
+      "difference": "A 位 Ba 系列和端元磁谱已有工作。拟检验同一低 Ba 相内，以绝对光学标定比较 9 μm 螺旋度奇响应与局域结构角度的相关性。",
+      "plan": [
+        "并行做 x=0 母相与两档低名义 Ba 混合点，按母相公开自助熔剂热史起步并独立校验偏析与实际 Ba 含量。",
+        "Laue 定向、单晶结构超晶格峰、WDS 多点和氧/磁响应筛查，确定相纯、转角可分辨且仍在同一磁相。",
+        "用同片 9 μm σ+、σ− 和线偏振以及 1.3 μm 对照，保存相位与奇偶通道。归一需独立校准反射、泵浦光斑、静态 Kerr 和探测深度。"
+      ],
+      "controls": [
+        "原母相、两档实际低 Ba、端元公开 RIXS 和衍射；Ba 端元不与母相比作单一变量连续曲线。使用同取向、样品温度和磁历史比较。"
+      ],
+      "falsifiers": [
+        "发现第二相、氧缺陷主导、磁序改变或控制样无法复现母相手性，先停止跨组分比较。",
+        "角度减小、吸收及磁相可比而手性奇分量不降，否定简单转角控制。偏振翻转信号可由仪器背景重现时拒绝磁解释。"
+      ],
+      "feasibility": "首轮现有高温晶体设备、衍射、磁性和成分分析。9 μm 泵浦及相位分辨 Kerr 需中红外平台协作。",
+      "risks": "Ba 偏析、有限互溶、端元结构不同、磁相快变以及吸收深度随组分变。稳定性与新颖性待核。",
+      "nextStep": "先以母相和两档低 Ba 做成分、角度、磁态三道筛查，通过后再分配中红外机时。",
+      "queries": [
+        "2026-12-07｜Sr2IrO4 Ba substitution structure magnetism photoexcitation helicity magnon",
+        "2026-12-07｜Sr2-xBaxIrO4 OR Ba2IrO4 ultrafast Kerr two-magnon arXiv",
+        "2026-12-07｜Sr2IrO4 Ba site:patents.google.com；Ba Sr iridium oxide site:tohoku.repo.nii.ac.jp"
+      ],
+      "remainingChecks": [
+        "已找到 Ba 固溶结构与磁性、Ba₂IrO₄ 磁激发、光掺杂和学位相关工作。精确角度–手性测量的多语全文与专利族覆盖仍待补。"
+      ],
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "priorArt": [
+        {
+          "title": "Ba₂IrO₄ 的磁激发",
+          "url": "https://doi.org/10.1103/PhysRevB.107.054423",
+          "overlap": "已知 Ba 端元磁谱与 Sr 母体不同；端元谱是比较线索。",
+          "access": "作者公开正文"
+        },
+        {
+          "title": "Sr₂IrO₄ 磁交换综述及结构工作入口",
+          "url": "https://web.tohoku.ac.jp/mqp/research/sr2iro4/",
+          "overlap": "已有 Ba 替换结构与静态磁性工作，低量仍须确认所处磁相。",
+          "access": "机构条目与公开学位线索"
+        },
+        {
+          "title": "光掺杂 Sr₂IrO₄ 的超快自旋动力学",
+          "url": "https://doi.org/10.1103/PhysRevX.9.021020",
+          "overlap": "以未取代母体为主的光掺杂 Kerr 近邻。",
+          "access": "公开正文"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "Ba 替换 Sr₂IrO₄ 本身",
+      "url": "https://tohoku.repo.nii.ac.jp/record/70659/files/20150325-ITO-2896-1.pdf",
+      "reason": "已有 Ba 与相关位点替换表征。本期仅提出归一化隙下手性响应与转角的配对检验。"
+    }
+  ]
+}

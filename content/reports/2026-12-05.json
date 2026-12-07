@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-05",
+  "issue": "101A",
+  "backfill": true,
+  "headline": "Kagome 金属的磁翻转取决于扫场历史。六方金刚石用实测拉曼约束键长差，层状碲化物分别提供变磁和磁畴的待补读证据。",
+  "hotspot": "Kagome 金属的磁翻转取决于扫场历史。六方金刚石用实测拉曼约束键长差，层状碲化物分别提供变磁和磁畴的待补读证据。",
+  "searchWindow": "北京时间 2026-12-05 00:00–24:00，12 月 7 日回补核验。期刊以出版社在线日为准。当日已有高相关正式论文，未启动三日回溯。",
+  "accessSummary": "4 篇，2 个板块。正式期刊 4 篇，独立 arXiv 0 篇。公开主文可访问 2 篇，精读 2 篇，仅摘要 2 篇。未核实浙大机构会话。",
+  "papers": [
+    {
+      "id": "10.1038/s43246-026-01433-1",
+      "title": "Defect-engineered magnetic domain-wall textures and topological Hall effect in the Kagome ferromagnet Co3+xSn2-xS2",
+      "titleZh": "缺陷调控的 Kagome 铁磁体 Co₃₊ₓSn₂₋ₓS₂ 中的磁畴壁织构和拓扑霍尔效应",
+      "material": "Co₃₊ₓSn₂₋ₓS₂",
+      "authors": "Dilanath Adhikari；Chanyoung Lee；Yusuff Adeyemi Salawu；Yeonkyu Lee；Jinyoung Yun；Jun Zhou；Yuwaraj K. Kshetri；Geunsik Lee；Jeehoon Kim；Heon-Jung Kim",
+      "institutions": "大邱大学、浦项科技大学、A*STAR、新加坡国立大学、鲜文大学、蔚山科学技术院",
+      "journal": "Communications Materials",
+      "doi": "https://doi.org/10.1038/s43246-026-01433-1",
+      "fullText": "https://www.nature.com/articles/s43246-026-01433-1_reference.pdf",
+      "date": "2026-12-05 正式在线",
+      "versionNote": "出版社 12 月 5 日在线 Article in Press。",
+      "readingStatus": "full",
+      "access": "全文精读｜公开接收稿 Results、Methods、图1–5 与公开 SI 的补充磁化回线及传输图。",
+      "method": "全文精读｜公开接收稿 Results、Methods、图1–5 与公开 SI 的补充磁化回线及传输图。",
+      "conclusion": "Co/Sn 非化学计量样品的霍尔残量对扫场速率敏感，局域 MFM 对比出现在残量增强的场区。计算支持特定反位构型产生局域 DMI。",
+      "category": "磁性、拓扑与自旋",
+      "tags": [
+        "Kagome",
+        "反位缺陷",
+        "自助熔剂",
+        "磁畴",
+        "拓扑霍尔",
+        "正式期刊"
+      ],
+      "rating": "A",
+      "sections": [
+        {
+          "title": "要解释哪一段霍尔曲线",
+          "text": "作者关心具有整体反演中心的层状 Kagome 金属是否会在反位丰富、扫过翻转场时形成磁畴壁织构。名义 x 同时提高 Co、降低 Sn。这个操作可能同时改变实际缺陷的种类、浓度、空间分布和移动电荷的散射，因此不能把每项变化直接归给一种反位。最有用的设计是母体与系列样品的磁输运筛查，再对 x=0.075 把霍尔、磁化和表面磁畴放回同一磁历史观察。论文涉及的是磁化反转过程中出现的残量，容易被漏掉的变量包括磁场扫速、停留时间和前一条磁回线。"
+        },
+        {
+          "title": "样品、生长与成分",
+          "text": "作者将高纯 Co、Sn、S 以 3+x:2−x:2 的名义摩尔比配料，置于氧化铝坩埚，在高真空石英管中封装。12 h 升至 673 K，保温一天，再用 12 h 升至 1323 K 并保温两天，120 h 冷至 873 K 后空气急冷，从大晶体劈开获得有光泽的小片。名义系列包含 x=0 到 0.30，MFM 样片的侧向尺寸约 1.4×1.6 mm²。正文未报告元素标称纯度数值、封管压力、结晶收率、代表样厚度、退火对照、每个 x 的独立炉次数和逐炉良品率。不要为此把热史以外的隐含变量当成固定。以公开热程复现时应记录实际炉温、装料位置和降温回线。"
+        },
+        {
+          "title": "结构和质量证据",
+          "text": "母相为中心对称菱方 shandite 结构，可用 R-3m 描述，Co 构成 Kagome 子晶格。作者用粉末衍射和 EDX 支持样品单相及近名义化学计量。常规粉末衍射和微区平均成分无法分别给出两个 Sn 位上的 Co 占据、层间反位的相关长度或纳米第二相上限。正文未报告对全系列等精度的 Laue 摇摆、WDS/ICP 标样误差、TEM 反位密度、固溶极限的精细相图。DFT 的洁净、面内和面外反位是明确的结构模型。把具体样品中真实占位直接写成 DFT 使用的有序结构会超出表征分辨率。"
+        },
+        {
+          "title": "测量条件与原始信号",
+          "text": "输运方法给出 2–300 K、磁场 ±9 T 的实验范围，方法段同时出现六探针总述与五探针电压描述。复现需从接线照片和原始通道表确认 Vxx 与 Vxy 具体布局。VSM 提供体磁化。图5中磁化和霍尔扫速为 0.05、0.10、0.25、0.50 T/min，MFM 序列为 0.36、0.10、0.05 T/min，二者只有部分扫速重合。MFM 在 4.2 K 测 30×30 μm²、128×128 像素，悬高 300 nm，面外场按方法段预饱和及翻转。图像明暗是漏磁场梯度的频移投影。正文未报告所有回线的测量电流和完整统计误差，保留仪器量程与代表图条件的区别。"
+        },
+        {
+          "title": "最强证据是扫速与场窗的一致性",
+          "text": "图2比较母体与代表掺杂样的磁化和霍尔响应，非化学计量样出现夹腰回线和中间场区异常。图4先扣普通霍尔，再用磁化关联项估算常规反常霍尔，作者将额外残量记作 THE；该残量依赖所选背景模型。图5在 x=0.075 上让 MFM 畴状对比和霍尔峰的磁场窗重叠。0.10 T/min 位于约 0.015 T 的对比出现点是可重核的锚点。低扫速或高扫速改变翻转路径，说明在固定名义组分下仍要报告扫场协议。SI 的其他温区回线用于核出这种重合的边界。最可靠的结论是不同探针对翻转过程给出相关证据。"
+        },
+        {
+          "title": "机制强度与替代解释",
+          "text": "按图1与计算段，面外反位构型 DMI 约 0.38 meV，洁净和面内模型的该项很小。这个数是模型的能量差尺度。MFM 图不足以给自旋绕转方向、真实拓扑荷或整个体样的磁畴比例。场窗与霍尔残量一致也可能部分来自不同磁导区域并联、常规霍尔项随畴比例变化、磁化与输运的采样时标不同。应并列对比用 ρxx 与 M 联合缩放、两磁相叠加和原背景法得到的残量。若在合乎测量不确定度的背景选取下峰位置不稳，就应把残量作为磁翻转相关的额外信号记录。"
+        },
+        {
+          "title": "下一次可直接照做的矩阵",
+          "text": "同一炉挑两片相邻位置 x≈0.075 样和一片母体。先做多点成分与几何量测，再统一正负场饱和、反向、速率及等待时间，做磁化和正反场霍尔回线。对 0.05 和 0.10 T/min 逐个保存到达场点的绝对时间、霍尔电压和整幅 MFM 的完成时间，做固定场等候和升降场交叉对照。优先在多个视野换针尖磁矩或对照较高悬高，排除针尖改写与形貌串扰，最后留一片做元素占位或联合衍射验证。若 MFM 与输运的对应关系在不同位置丢失，下一步优先复测多畴分布，再尝试高成本的空间分辨手性验证。"
+        },
+        {
+          "title": "排查反位变量和样品宏观几何",
+          "text": "首轮用一片样品做表面测量、另一片做截面后处理，便于回查劈裂面上下是否有成分梯度。磁历史比较须区分仪器到达设定场和采集回线数据的时刻，保留扫速切换及磁场过冲记录。若峰值随样片形状或接触交换大幅改变，先比较退磁估算和 Vxx 泄漏，再分配时间做后续磁结构测量。母体和富 Co 样最好各保留一次重复装样结果，避免只用同一对电极估计跨样误差。"
+        },
+        {
+          "title": "图像和残量可如何保留可核对性",
+          "text": "在报告中附磁化归一方式、普通场斜率拟合场窗、反常霍尔参数的拟合区与残差，并对参数误差做传播。图像先保存频移的未阈值化分布，再对每个场点估计面积分数与边界密度。重复相同预饱和、固定等候时长，在回扫、正扫及扫描相反方向重拍。这样能决定是畴壁密度、畴比例还是扫速最能预测额外霍尔信号；如果只有单一视野一致，也要保留其空间代表性的限制。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "优先读",
+        "first": "图1、图4–5、Methods 与 SI 的速率/温度回线",
+        "focus": "普通与反常霍尔扣除、两仪器匹配的扫速和场窗。可略读器件展望。",
+        "next": "母体与 x≈0.075 两炉，匹配扫速和等候时间，同片多位置 MFM。"
+      }
+    },
+    {
+      "id": "10.1038/s41467-026-79888-6",
+      "title": "Computational vibrational spectroscopy identifies the bond asymmetry in hexagonal diamond",
+      "titleZh": "计算振动光谱确定六方金刚石的键长不对称性",
+      "material": "六方金刚石",
+      "authors": "Li Zhu",
+      "institutions": "罗格斯大学纽瓦克分校物理系",
+      "journal": "Nature Communications",
+      "doi": "https://doi.org/10.1038/s41467-026-79888-6",
+      "fullText": "https://www.nature.com/articles/s41467-026-79888-6_reference.pdf",
+      "date": "2026-12-05 正式在线",
+      "versionNote": "出版社 12 月 5 日在线 Article in Press。",
+      "readingStatus": "full",
+      "access": "全文精读｜公开接收稿 Methods、模型与图1–4，公开 SI 的应力、模式和反演校准。",
+      "method": "全文精读｜公开接收稿 Methods、模型与图1–4，公开 SI 的应力、模式和反演校准。",
+      "conclusion": "把三份独立样品的既有拉曼谱带入第一性原理校准。相纯样推得轴向键长于基面键 24±3 mÅ。",
+      "category": "晶体生长和物性调控",
+      "tags": [
+        "Raman",
+        "结构精修",
+        "六方金刚石",
+        "键长",
+        "正式期刊"
+      ],
+      "rating": "A",
+      "sections": [
+        {
+          "title": "把两种精修交给独立物性检验",
+          "text": "该文重读既有块体六方金刚石实测拉曼，加入新计算和结构反演。原始精修对轴键和三条基面键的差异有严重分歧。论文问同一平均结构和可实现应力能否同时复现分配给 P6₃/mmc 的主要带。这里有可核对的原始光谱输入，适合作为晶体结构的交叉检验。新贡献是反演与灵敏度分析。"
+        },
+        {
+          "title": "样品及制备边界",
+          "text": "实测来自论文引用的独立既有样品，包含判为相纯的块体六方相。作者未自行合成或重复采谱。本文 Methods 是计算及反演方法。当前简报没有把原始制备论文的逐炉压力、温度、取向、晶粒尺寸、收率、纯度、Raman 激光功率或激发偏振作为本论文实测确认。先跟主文所引原始谱与衍射，再补原样生长与微区表征。"
+        },
+        {
+          "title": "定量证据与误差",
+          "text": "弛豫结构的轴键 O_B 长于基面 O_A 约 24 mÅ。对称模式 A₁g 对轴键伸缩最敏感，计算斜率约 −2100 cm⁻¹ Å⁻¹，E 模式对基面键敏感。作者沿模型路径做有应力计算，并用模式分裂作为对绝对频率误差较稳的标尺，校准因子约 0.41 mÅ/(cm⁻¹)。相纯样反演给 24±3 mÅ，另两次约 33±8 与 60±45 mÅ。这里的误差属于论文反演，跨来源样品不可当同批重复并加权合成新结论。1529 cm⁻¹ 的谱线未能归给理想六方相，仍应逐点检查层错、局域结构或杂相。"
+        },
+        {
+          "title": "复核与实验优先级",
+          "text": "最强证据是不同模式对轴、面内结构坐标的灵敏度不同，并且分裂与独立样品的谱同时相容。薄弱处在从空间平均的谱反推唯一局域结构，尤其当应力异质、层错和偏振混合存在时。用同一试片和同一测点对准偏振拉曼、微区衍射与显微结构，先以标样校正仪器再比较分裂分布。报告应力与偏振条件、峰拟合协方差、替代归属，以及为何单个偏峰不应一票决定晶体结构。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "关注结构的读者优先",
+        "first": "模式位移和反演校准、Methods、SI",
+        "focus": "检查输入谱来源、峰归属和误差；可先略读历史综述。",
+        "next": "拿同一区域的偏振拉曼和结构精修做配对。"
+      }
+    },
+    {
+      "id": "10.1021/jacs.6c17171",
+      "title": "Cobalt-Substitution-Induced Metamagnetic Tricriticality in a Layered van der Waals Magnet",
+      "titleZh": "钴替换诱导的层状范德华磁体变磁三临界行为",
+      "material": "Fe₂.₄Co₀.₆GaTe₂、Fe₃GaTe₂",
+      "authors": "Shaohua Fan；Baochun Wu；Haoran Guo；Ruichen Xie；Liqiang Zeng；Zhongchong Lin；Yuxuan Peng；Shilei Ding；Zhaochu Luo；Jinbo Yang；Honglin Du",
+      "institutions": "山西师范大学、北京大学、清华大学、苏州实验室、福建师范大学、南洋理工大学、北京大学威海海洋研究院",
+      "journal": "Journal of the American Chemical Society",
+      "doi": "https://doi.org/10.1021/jacs.6c17171",
+      "fullText": "https://pubs.acs.org/doi/10.1021/jacs.6c17171",
+      "date": "2026-12-05 正式在线",
+      "versionNote": "ACS ASAP 12 月 5 日在线，与 Crossref 一致。",
+      "readingStatus": "abstract",
+      "access": "仅摘要｜ACS 明确标为订阅购买，未验证浙大机构会话。公开 SI 入口返回 403，Figshare DOI 路由无正文，DataCite/OpenAlex 未找到可用公开稿。",
+      "method": "摘要报告单晶直流磁化与第一性原理分析。生长及测量细节须查主文。",
+      "conclusion": "作者报告 Fe₂.₄Co₀.₆GaTe₂ 的变磁三临界点约 178 K、7.76 kOe，临界等温线拟合 δ₂=1.97±0.01。",
+      "category": "磁性、拓扑与自旋",
+      "tags": [
+        "范德华磁体",
+        "变磁三临界",
+        "钴替换",
+        "摘要",
+        "正式期刊"
+      ],
+      "rating": "B",
+      "sections": [
+        {
+          "title": "已核实的实验问题与结果",
+          "text": "出版社摘要以铁磁 Fe₃GaTe₂ 为母体，报告 Fe₂.₄Co₀.₆GaTe₂ 单晶表现 A 型反铁磁。直流磁化用于构建 H–T 图，作者给出 178 K、7.76 kOe 的三临界点，并用 Arrott 分析区分一阶与二阶区间。1.97±0.01 是反铁磁分支的指数拟合；摘要未提供拟合区间与其他误差项。第一性原理给出层内铁磁与层间反铁磁交换的定性解释，交换项的计算结论应与原始磁化分开记录。"
+        },
+        {
+          "title": "样品、生长与质量待补",
+          "text": "可确认摘要指单晶。空间群、配料比与实际成分偏差、纯度、助熔剂或输运剂、气氛、温区与时间、后退火、尺寸和取向、产率、批次、XRD/Laue 与 EDS/WDS/ICP/TEM 证据均未核实。摘要也没有确定样品的 Co 位占据或梯度。"
+        },
+        {
+          "title": "测量与下一步",
+          "text": "待核对取向、退磁修正、扫场和等待时长、温区与磁场范围、滞回宽度、背景处理及拟合置信区间。SI 目录列 S1–S4 的交换、磁矩、Bader 电荷表和图 S1 的 PDOS。取得主文后先看相图与正反扫、检验末点磁化跳变是否跨批稳定，再决定是否做母体与两个实测 Co 浓度的同取向等温磁化。若样品化学不均匀导致多个拐点，优先做成分地图与域分辨，暂缓三临界指数归因。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "先看摘要，列入补读",
+        "first": "待取主文相图、Arrott 等温线和 Methods，随后核 SI 表 S1–S4",
+        "focus": "把拟合的三临界点与直接观察的跳变、热滞回分开。",
+        "next": "优先核 Co 实测占据与磁场方向，再使用磁强计做两方向正反扫。"
+      }
+    },
+    {
+      "id": "10.1002/adfm.80083",
+      "title": "Intercalation‑Induced Chiral Magnetic Domains in a van der Waals Ferromagnet",
+      "titleZh": "插层诱导的范德华铁磁体手性磁畴",
+      "material": "自插层 Cr–CrTe₂",
+      "authors": "Ruiqi Liu；Hengli Duan；Chaocheng Liu；Weican Lan；Yafei Chu；Wei Hu；Yuran Niu；Jheng-Cyuan Lin；Francesco Maccherozzi；Rebecca Scatena；Qian Li；Bin Xiang；Yona Soh；Wensheng Yan",
+      "institutions": "中国科学技术大学、Diamond Light Source、Paul Scherrer Institut、安徽大学、隆德大学 MAX IV",
+      "journal": "Advanced Functional Materials",
+      "doi": "https://doi.org/10.1002/adfm.80083",
+      "fullText": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.80083",
+      "date": "2026-12-05 正式在线",
+      "versionNote": "Wiley Early View，12 月 5 日在线 Version of Record，出版商摘要和 Crossref DOI 已核。",
+      "readingStatus": "abstract",
+      "access": "仅摘要｜出版社摘要与 Early View 可核。主文及 SI 的直接入口返回 403，索引标记有出版商 PDF 但本次未取得其正文。未验证机构访问。",
+      "method": "据摘要，由 XMCD-PEEM、Lorentz TEM、输运及微磁模拟联合研究厚度依赖磁畴。",
+      "conclusion": "作者报告约 25% 的 Cr 自插层和厚度可调的条纹、泡状畴，并估计 DMI 约 1.0 mJ/m²。",
+      "category": "磁性、拓扑与自旋",
+      "tags": [
+        "范德华磁体",
+        "插层",
+        "XMCD-PEEM",
+        "磁畴",
+        "摘要",
+        "正式期刊"
+      ],
+      "rating": "B",
+      "sections": [
+        {
+          "title": "摘要能确定的物性证据",
+          "text": "作者报告层状 CrTe₂ 的低比例 Cr 自插层改变对称性。XMCD-PEEM 与 Lorentz TEM 提供磁畴成像，论文结合微磁模拟将厚度相关的条纹与泡畴解释为 Néel 型手性畴，并报告室温以上观察与拓扑霍尔响应。约 1.0 mJ/m² 是作者报告的 DMI 尺度，是否由壁宽、条纹周期或独立测量得到有待正文核实。摘要未给直接的厚度和温区系列。"
+        },
+        {
+          "title": "样品、制备和质量待核",
+          "text": "实际化学计量、表述的约 25% 是相对哪类空位、插层有序度和所在空间群均待查。原料纯度、配比、气氛、熔剂/输运、热史、退火、产率、厚度统计和批次未知。XRD 与衍射占位、成分地图、TEM 原子分辨区域及成像的倾角和投影条件尚未核验。"
+        },
+        {
+          "title": "补读顺序和复现实验",
+          "text": "先看实测插层占位和厚度图，再核 PEEM 与倾转 LTEM 是否建立相同畴壁手性的独立证据，最后看微磁参数对拟合的相关性、背景 Hall 扣除及模拟误差。可在确认同相后做固定厚度的插层梯度和固定组分的厚度梯度，用同一磁历史复测；若相结构随厚度改变，应把相结构和退磁效应一起纳入。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "列入优先补读",
+        "first": "先核样品晶体学、实空间手性判据和 DMI 估计",
+        "focus": "把结构、磁成像、微磁拟合与 Hall 残量分别记录。",
+        "next": "等主文可用后确定同批厚度和成分矩阵。"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-05/hexagonal-diamond-bond-asymmetry.svg",
+      "title": "三个实测 Raman 输入的键长差反演",
+      "source": "https://doi.org/10.1038/s41467-026-79888-6",
+      "caption": "依据公开接收稿摘要及 Raman 反演结果重绘。横坐标为独立输入样品，柱标中心值，文字给论文所列不确定度。反演支持轴键较长；局域层错或指定谱线归属仍待核。根据论文信息重绘，并非论文原图。"
+    }
+  ],
+  "sourceAudit": [],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 2,
+    "selectedAccessibleFullTexts": 2,
+    "fullReads": 2,
+    "publisherFullReads": 2,
+    "earlyManuscriptReads": 2,
+    "siOnly": 0,
+    "abstractOnly": 2,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "Cobalt-Substitution-Induced Metamagnetic Tricriticality in a Layered van der Waals Magnet",
+        "reason": "仅摘要｜ACS 明确标为订阅购买，未验证浙大机构会话。公开 SI 入口返回 403，Figshare DOI 路由无正文，DataCite/OpenAlex 未找到可用公开稿。"
+      },
+      {
+        "title": "Intercalation‑Induced Chiral Magnetic Domains in a van der Waals Ferromagnet",
+        "reason": "仅摘要｜出版社摘要与 Early View 可核。主文及 SI 的直接入口返回 403，索引标记有出版商 PDF 但本次未取得其正文。未验证机构访问。"
+      }
+    ]
+  },
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-07",
+    "scope": "检索母体与Co₃₊ₓ(Sn₂₋ₓ₋ᵧGeᵧ)S₂的同义式、组分系列、目标物性、专利和学位稿。",
+    "limitations": [
+      "待查新的物理假设。新颖性、稳定性与可合成性待验证。"
+    ],
+    "ideas": [
+      {
+        "id": "ge-sn-kagome-domain-wall",
+        "title": "Ge 取代 Sn 对 Co₃₊ₓSn₂₋ₓS₂ 磁畴动态的影响",
+        "material": "Co₃₊ₓ(Sn₂₋ₓ₋ᵧGeᵧ)S₂。设 Ge 进入 Sn 位，名义等价；两个 Sn 位偏好、与富 Co 反位耦合及有效载流子计数未知。",
+        "evidenceLevel": "母文公开接收稿图1、4–5、Methods 和 SI。x=0.075 的磁畴对比和霍尔残量在磁翻转场区相关。DFT 将显著 DMI 归给面外 Co/Sn 反位。",
+        "question": "当实测富 Co 程度和反位占据可比时，低量 Ge 是否能通过调节层间局域键长改变扫速敏感的畴壁响应？",
+        "prediction": "假说是有效收缩的层间配位使面外反位附近交换约束增强，较慢扫场仍保留畴翻转前的响应，峰场或弛豫时间随实测 Ge 与局域键长有序变化。反方向趋势可能表明 Ge 优先改变交换刚度、S 配位或磁畴钉扎。",
+        "basis": "同族 Ge/Sn 有相同名义价电子数，Ge 共价尺度较小，p 轨道更局域且原子 SOC 较弱。相同位点和假设价态下它提供有别于 Sb 或 In 的近等电子干预。保持 Co Kagome 3d 骨架是待核条件。电负性与 p–d 杂化仍可能改变载流子和反常霍尔背景；若 Ge 进入不同配位或有 Ge–S 竞争相，化学压力无从单独归因。没有假设注入 4d/5d 磁性离子或确定了 DMI 数值。",
+        "difference": "已有 S/Se 与 Sn/Sb、Sn/In 的相关化学调控。本设想比较体相低 Ge、匹配实际 Co 位占据和扫场历程，区别于无匹配的单一成分霍尔或仅表面替换。",
+        "plan": [
+          "先按母相公开自助熔剂路线制备母体、富 Co 对照和两档名义低 Ge，至少检查两处同炉晶片。",
+          "在粉末衍射和单晶取向下检查第二相和层间结构，WDS 定量 Co/Sn/Ge/S 与片内梯度；有必要再用联合衍射或局域结构测量约束占位。",
+          "只在相纯和成分匹配后，同片比较 4.2 K 磁化、面外霍尔与等候时间下的多视野 MFM，至少复做两个匹配扫速。"
+        ],
+        "controls": [
+          "母体 x=y=0、x 偏离但 y=0、只加 Ge 的低点与交叉组分。Ge 名义端元仅用作查相或核竞争相。所有样片使用共同磁场历史与可比几何。"
+        ],
+        "falsifiers": [
+          "未找到均匀受控的实测 Ge 或 Co 反位占据随 y 大变时停止比较磁畴机制。",
+          "在相和占位约束成立时，若键长变而等速响应的峰场、弛豫时间与母体完全重合，所提几何控制受限。"
+        ],
+        "feasibility": "可先用真空封装晶体生长、粉末衍射、WDS 与磁输运筛选；只有组分和霍尔细节重现后才排多批低温 MFM。",
+        "risks": "竞争 Ge–S 相、偏析、反位差和多相 Hall；固溶、稳定性及新颖性尚未确认。",
+        "nextStep": "制备 x≈0.075 对照与两个名义低 Ge 点，定量实际成分和相，先完成可重复的速率依赖 Hall。",
+        "queries": [
+          "2026-12-07｜Co3Sn2S2 + Ge germanium Co3Sn2-xGexS2 kagome",
+          "2026-12-07｜Co3Sn2S2 Ge antipsite domain wall Hall bulk arXiv",
+          "2026-12-07｜Co3Sn2S2 germanium site:patents.google.com；shandite Co Sn Ge sulfide dissertation"
+        ],
+        "remainingChecks": [
+          "核查到公开论文、预印本、德文结构学位稿及公开专利。等价化学式、不同语种晶体结构数据库与完整专利族仍待系统复查。"
+        ],
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "priorArt": [
+          {
+            "title": "Ge 等表面替换与 p–d 杂化",
+            "url": "https://www.nature.com/articles/s41467-023-40942-2",
+            "overlap": "表面电子态与计算替换的近邻，不能替代体固溶、反位控制与低温磁畴联合实验。",
+            "access": "公开正文"
+          },
+          {
+            "title": "Shandite 结构化学学位论文",
+            "url": "https://epub.uni-regensburg.de/33960/1/Wenjie%20Yan%20Uni%20Regensburg%20Dissertation.pdf",
+            "overlap": "含 Se 系列及结构近邻。",
+            "access": "公开仓储相关章"
+          },
+          {
+            "title": "Co₃Sn₂S₂ 热电转换专利",
+            "url": "https://patents.google.com/patent/JP2024136094A/en",
+            "overlap": "原母体为候选热电材料。",
+            "access": "公开专利说明"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "S/Se 作为全新替换方案",
+        "url": "https://www.nature.com/articles/s42005-026-02863-6",
+        "reason": "已有相近 S/Se 化学系列，改检体相 Sn 位低 Ge 与独立扫速控制。"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-05/audit.json",
+  "searchTerms": [
+    "逐轨日期检索覆盖 APS 系列、Nature 系列、AAAS、Wiley、ACS、两本生长专刊及同级期刊。保留 403/首次日期索引的 429，已用按 ISSN 合并批次重试。日期索引的 0 是接口回执，不能替代出版社未存档的 Accepted Articles 审计。",
+    "三种 cond-mat/new 入口重读时都显示 12 月 7 日周一批次（111 新投、31 交叉、56 替换）。该批归 12 月 7 日而非周末；上一常规批为京时 12 月 4 日。按 arXiv 官方可用性日程，12 月 5 日、6 日北京时间无计划公告；当天无相应逐题列表。前后批次有论文，不能将接口空响应当作零投递。日期 Atom 重试只用于交叉判断。",
+    "按 DOI、arXiv ID、归一化题名与历史简报交叉去重。",
+    "Cobalt-Substitution… 和 Intercalation‑Induced… 的主文未取得。优先补 ACS 掺杂相图及 Wiley 的插层占位、成像投影与 DMI 提取。"
+  ]
+}

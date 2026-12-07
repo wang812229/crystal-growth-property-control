@@ -1,0 +1,1650 @@
+{
+  "date": "2026-12-06",
+  "window": "北京时间 2026-12-06 00:00–24:00，12 月 7 日回补核验。期刊以出版社在线日为准。当日已有高相关正式论文，未启动三日回溯。",
+  "coverageComplete": false,
+  "counts": {
+    "total": 1,
+    "formal": 1,
+    "arxiv": 0,
+    "full": 1,
+    "abstract": 0,
+    "categories": 1,
+    "ideas": 1,
+    "arxivDailyConfirmed": true,
+    "fallback": 0
+  },
+  "publisherSnapshots": [
+    {
+      "key": "aps-prl",
+      "url": "https://journals.aps.org/prl/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-prb",
+      "url": "https://journals.aps.org/prb/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-prmaterials",
+      "url": "https://journals.aps.org/prmaterials/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-prx",
+      "url": "https://journals.aps.org/prx/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "nature",
+      "url": "https://www.nature.com/nature/research-articles",
+      "attempts": [
+        "200"
+      ]
+    },
+    {
+      "key": "nphys",
+      "url": "https://www.nature.com/nphys/research-articles",
+      "attempts": [
+        "200"
+      ]
+    },
+    {
+      "key": "ncomm",
+      "url": "https://www.nature.com/ncomms/research-articles",
+      "attempts": [
+        "200"
+      ]
+    },
+    {
+      "key": "npj",
+      "url": "https://www.nature.com/npjquantmats/research-articles",
+      "attempts": [
+        "200"
+      ]
+    },
+    {
+      "key": "comm-mat",
+      "url": "https://www.nature.com/commsmat/research-articles",
+      "attempts": [
+        "200"
+      ]
+    },
+    {
+      "key": "nmat",
+      "url": "https://www.nature.com/nmat/research-articles",
+      "attempts": [
+        "200"
+      ]
+    },
+    {
+      "key": "science",
+      "url": "https://www.science.org/journal/science/firstrelease",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "sciadv",
+      "url": "https://www.science.org/toc/sciadv/current",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "am",
+      "url": "https://advanced.onlinelibrary.wiley.com/toc/15214095/0/0",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "afm",
+      "url": "https://advanced.onlinelibrary.wiley.com/toc/16163028/0/0",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "nanolett",
+      "url": "https://pubs.acs.org/toc/nalefd/0/0",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "acsnano",
+      "url": "https://pubs.acs.org/toc/ancac3/0/0",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "jacs",
+      "url": "https://pubs.acs.org/toc/jacsat/0/0",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "cm",
+      "url": "https://pubs.acs.org/toc/cmatex/0/0",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "cgd",
+      "url": "https://pubs.acs.org/toc/cgdefu/0/0",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "jcg",
+      "url": "https://www.sciencedirect.com/journal/journal-of-crystal-growth/articles-in-press",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "acc-prl",
+      "url": "https://journals.aps.org/prl/accepted",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "acc-prb",
+      "url": "https://journals.aps.org/prb/accepted",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "acc-prmaterials",
+      "url": "https://journals.aps.org/prmaterials/accepted",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-pra",
+      "url": "https://journals.aps.org/pra/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-prc",
+      "url": "https://journals.aps.org/prc/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-prd",
+      "url": "https://journals.aps.org/prd/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-pre",
+      "url": "https://journals.aps.org/pre/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-prresearch",
+      "url": "https://journals.aps.org/prresearch/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-prapplied",
+      "url": "https://journals.aps.org/prapplied/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-rmp",
+      "url": "https://journals.aps.org/rmp/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-prxquantum",
+      "url": "https://journals.aps.org/prxquantum/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-prxenergy",
+      "url": "https://journals.aps.org/prxenergy/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-prfluids",
+      "url": "https://journals.aps.org/prfluids/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-prab",
+      "url": "https://journals.aps.org/prab/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-prper",
+      "url": "https://journals.aps.org/prper/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "aps-prxlife",
+      "url": "https://journals.aps.org/prxlife/recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "npg",
+      "url": "https://www.nature.com/am/research-articles",
+      "attempts": [
+        "200"
+      ]
+    },
+    {
+      "key": "nano",
+      "url": "https://www.nature.com/nnano/research-articles",
+      "attempts": [
+        "200"
+      ]
+    },
+    {
+      "key": "prl-accepted2",
+      "url": "https://journals.aps.org/prl/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "prb-accepted2",
+      "url": "https://journals.aps.org/prb/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "prresearch-accepted2",
+      "url": "https://journals.aps.org/prresearch/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "prmaterials-accepted2",
+      "url": "https://journals.aps.org/prmaterials/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "prapplied-accepted2",
+      "url": "https://journals.aps.org/prapplied/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "prx-accepted2",
+      "url": "https://journals.aps.org/prx/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "pra-accepted2",
+      "url": "https://journals.aps.org/pra/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "prc-accepted2",
+      "url": "https://journals.aps.org/prc/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "prd-accepted2",
+      "url": "https://journals.aps.org/prd/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "pre-accepted2",
+      "url": "https://journals.aps.org/pre/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "rmp-accepted2",
+      "url": "https://journals.aps.org/rmp/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "prxquantum-accepted2",
+      "url": "https://journals.aps.org/prxquantum/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "prxenergy-accepted2",
+      "url": "https://journals.aps.org/prxenergy/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "prfluids-accepted2",
+      "url": "https://journals.aps.org/prfluids/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "prab-accepted2",
+      "url": "https://journals.aps.org/prab/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "prper-accepted2",
+      "url": "https://journals.aps.org/prper/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "prxlife-accepted2",
+      "url": "https://journals.aps.org/prxlife/accepted?sort=recent",
+      "attempts": [
+        "403",
+        "403"
+      ]
+    },
+    {
+      "key": "cross-superconductivity",
+      "url": "https://api.crossref.org/works?query.bibliographic=superconductivity&filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Ctype%3Ajournal-article&rows=100",
+      "attempts": [
+        "200"
+      ]
+    },
+    {
+      "key": "cross-quantum",
+      "url": "https://api.crossref.org/works?query.bibliographic=quantum+materials&filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Ctype%3Ajournal-article&rows=100",
+      "attempts": [
+        "200"
+      ]
+    },
+    {
+      "key": "cross-crystal",
+      "url": "https://api.crossref.org/works?query.bibliographic=crystal+growth&filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Ctype%3Ajournal-article&rows=100",
+      "attempts": [
+        "200"
+      ]
+    },
+    {
+      "key": "cross-magnetic",
+      "url": "https://api.crossref.org/works?query.bibliographic=magnetic+topology&filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Ctype%3Ajournal-article&rows=100",
+      "attempts": [
+        "429",
+        "429"
+      ]
+    }
+  ],
+  "journalAudit": [
+    {
+      "source": "prl",
+      "url": "https://api.crossref.org/journals/1079-7114/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1079-7114%2Cissn%3A2469-9969%2Cissn%3A2475-9953%2Cissn%3A2160-3308%2Cissn%3A2643-1564%2Cissn%3A2331-7019%2Cissn%3A2469-9934%2Cissn%3A2470-0053%2Cissn%3A2469-9993%2Cissn%3A2470-0029&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "prb",
+      "url": "https://api.crossref.org/journals/2469-9969/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1079-7114%2Cissn%3A2469-9969%2Cissn%3A2475-9953%2Cissn%3A2160-3308%2Cissn%3A2643-1564%2Cissn%3A2331-7019%2Cissn%3A2469-9934%2Cissn%3A2470-0053%2Cissn%3A2469-9993%2Cissn%3A2470-0029&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "prmaterials",
+      "url": "https://api.crossref.org/journals/2475-9953/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1079-7114%2Cissn%3A2469-9969%2Cissn%3A2475-9953%2Cissn%3A2160-3308%2Cissn%3A2643-1564%2Cissn%3A2331-7019%2Cissn%3A2469-9934%2Cissn%3A2470-0053%2Cissn%3A2469-9993%2Cissn%3A2470-0029&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "prx",
+      "url": "https://api.crossref.org/journals/2160-3308/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1079-7114%2Cissn%3A2469-9969%2Cissn%3A2475-9953%2Cissn%3A2160-3308%2Cissn%3A2643-1564%2Cissn%3A2331-7019%2Cissn%3A2469-9934%2Cissn%3A2470-0053%2Cissn%3A2469-9993%2Cissn%3A2470-0029&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "prresearch",
+      "url": "https://api.crossref.org/journals/2643-1564/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1079-7114%2Cissn%3A2469-9969%2Cissn%3A2475-9953%2Cissn%3A2160-3308%2Cissn%3A2643-1564%2Cissn%3A2331-7019%2Cissn%3A2469-9934%2Cissn%3A2470-0053%2Cissn%3A2469-9993%2Cissn%3A2470-0029&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 1,
+      "included": 0,
+      "rows": [
+        {
+          "doi": "10.1103/k6z3-x2zx",
+          "title": "Effects of non-reciprocity on coupled kuramoto oscillators",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        }
+      ],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "prapplied",
+      "url": "https://api.crossref.org/journals/2331-7019/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1079-7114%2Cissn%3A2469-9969%2Cissn%3A2475-9953%2Cissn%3A2160-3308%2Cissn%3A2643-1564%2Cissn%3A2331-7019%2Cissn%3A2469-9934%2Cissn%3A2470-0053%2Cissn%3A2469-9993%2Cissn%3A2470-0029&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "pra",
+      "url": "https://api.crossref.org/journals/2469-9934/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1079-7114%2Cissn%3A2469-9969%2Cissn%3A2475-9953%2Cissn%3A2160-3308%2Cissn%3A2643-1564%2Cissn%3A2331-7019%2Cissn%3A2469-9934%2Cissn%3A2470-0053%2Cissn%3A2469-9993%2Cissn%3A2470-0029&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "pre",
+      "url": "https://api.crossref.org/journals/2470-0053/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1079-7114%2Cissn%3A2469-9969%2Cissn%3A2475-9953%2Cissn%3A2160-3308%2Cissn%3A2643-1564%2Cissn%3A2331-7019%2Cissn%3A2469-9934%2Cissn%3A2470-0053%2Cissn%3A2469-9993%2Cissn%3A2470-0029&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 1,
+      "included": 0,
+      "rows": [
+        {
+          "doi": "10.1103/cg6k-2h58",
+          "title": "Approximate analytical protein distributions for the three-stage model of stochastic gene expression",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "计算、算法、模型或平台为主，当前未核见优先体系的新制备或核心物性。"
+        }
+      ],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "prc",
+      "url": "https://api.crossref.org/journals/2469-9993/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1079-7114%2Cissn%3A2469-9969%2Cissn%3A2475-9953%2Cissn%3A2160-3308%2Cissn%3A2643-1564%2Cissn%3A2331-7019%2Cissn%3A2469-9934%2Cissn%3A2470-0053%2Cissn%3A2469-9993%2Cissn%3A2470-0029&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "prd",
+      "url": "https://api.crossref.org/journals/2470-0029/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1079-7114%2Cissn%3A2469-9969%2Cissn%3A2475-9953%2Cissn%3A2160-3308%2Cissn%3A2643-1564%2Cissn%3A2331-7019%2Cissn%3A2469-9934%2Cissn%3A2470-0053%2Cissn%3A2469-9993%2Cissn%3A2470-0029&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "rmp",
+      "url": "https://api.crossref.org/journals/1539-0756/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1539-0756%2Cissn%3A2691-3399%2Cissn%3A2768-5608%2Cissn%3A2469-990X%2Cissn%3A2469-9885%2Cissn%3A2469-9893%2Cissn%3A1944-8252%2Cissn%3A1741-3540%2Cissn%3A0925-8388%2Cissn%3A0022-4596&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "prxquantum",
+      "url": "https://api.crossref.org/journals/2691-3399/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1539-0756%2Cissn%3A2691-3399%2Cissn%3A2768-5608%2Cissn%3A2469-990X%2Cissn%3A2469-9885%2Cissn%3A2469-9893%2Cissn%3A1944-8252%2Cissn%3A1741-3540%2Cissn%3A0925-8388%2Cissn%3A0022-4596&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "prxenergy",
+      "url": "https://api.crossref.org/journals/2768-5608/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1539-0756%2Cissn%3A2691-3399%2Cissn%3A2768-5608%2Cissn%3A2469-990X%2Cissn%3A2469-9885%2Cissn%3A2469-9893%2Cissn%3A1944-8252%2Cissn%3A1741-3540%2Cissn%3A0925-8388%2Cissn%3A0022-4596&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "prfluids",
+      "url": "https://api.crossref.org/journals/2469-990X/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1539-0756%2Cissn%3A2691-3399%2Cissn%3A2768-5608%2Cissn%3A2469-990X%2Cissn%3A2469-9885%2Cissn%3A2469-9893%2Cissn%3A1944-8252%2Cissn%3A1741-3540%2Cissn%3A0925-8388%2Cissn%3A0022-4596&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "prab",
+      "url": "https://api.crossref.org/journals/2469-9885/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1539-0756%2Cissn%3A2691-3399%2Cissn%3A2768-5608%2Cissn%3A2469-990X%2Cissn%3A2469-9885%2Cissn%3A2469-9893%2Cissn%3A1944-8252%2Cissn%3A1741-3540%2Cissn%3A0925-8388%2Cissn%3A0022-4596&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "prper",
+      "url": "https://api.crossref.org/journals/2469-9893/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1539-0756%2Cissn%3A2691-3399%2Cissn%3A2768-5608%2Cissn%3A2469-990X%2Cissn%3A2469-9885%2Cissn%3A2469-9893%2Cissn%3A1944-8252%2Cissn%3A1741-3540%2Cissn%3A0925-8388%2Cissn%3A0022-4596&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "ACS Applied Materials & Interfaces",
+      "url": "https://api.crossref.org/journals/1944-8252/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1539-0756%2Cissn%3A2691-3399%2Cissn%3A2768-5608%2Cissn%3A2469-990X%2Cissn%3A2469-9885%2Cissn%3A2469-9893%2Cissn%3A1944-8252%2Cissn%3A1741-3540%2Cissn%3A0925-8388%2Cissn%3A0022-4596&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Chinese Physics Letters",
+      "url": "https://api.crossref.org/journals/1741-3540/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1539-0756%2Cissn%3A2691-3399%2Cissn%3A2768-5608%2Cissn%3A2469-990X%2Cissn%3A2469-9885%2Cissn%3A2469-9893%2Cissn%3A1944-8252%2Cissn%3A1741-3540%2Cissn%3A0925-8388%2Cissn%3A0022-4596&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Journal of Alloys and Compounds",
+      "url": "https://api.crossref.org/journals/0925-8388/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1539-0756%2Cissn%3A2691-3399%2Cissn%3A2768-5608%2Cissn%3A2469-990X%2Cissn%3A2469-9885%2Cissn%3A2469-9893%2Cissn%3A1944-8252%2Cissn%3A1741-3540%2Cissn%3A0925-8388%2Cissn%3A0022-4596&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Journal of Solid State Chemistry",
+      "url": "https://api.crossref.org/journals/0022-4596/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1539-0756%2Cissn%3A2691-3399%2Cissn%3A2768-5608%2Cissn%3A2469-990X%2Cissn%3A2469-9885%2Cissn%3A2469-9893%2Cissn%3A1944-8252%2Cissn%3A1741-3540%2Cissn%3A0925-8388%2Cissn%3A0022-4596&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Nature",
+      "url": "https://api.crossref.org/journals/1476-4687/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1476-4687%2Cissn%3A1745-2481%2Cissn%3A2041-1723%2Cissn%3A2397-4648%2Cissn%3A2397-7132%2Cissn%3A2662-4443%2Cissn%3A2399-3650%2Cissn%3A1476-4660%2Cissn%3A1095-9203%2Cissn%3A2375-2548&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Nature Physics",
+      "url": "https://api.crossref.org/journals/1745-2481/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1476-4687%2Cissn%3A1745-2481%2Cissn%3A2041-1723%2Cissn%3A2397-4648%2Cissn%3A2397-7132%2Cissn%3A2662-4443%2Cissn%3A2399-3650%2Cissn%3A1476-4660%2Cissn%3A1095-9203%2Cissn%3A2375-2548&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Nature Communications",
+      "url": "https://api.crossref.org/journals/2041-1723/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1476-4687%2Cissn%3A1745-2481%2Cissn%3A2041-1723%2Cissn%3A2397-4648%2Cissn%3A2397-7132%2Cissn%3A2662-4443%2Cissn%3A2399-3650%2Cissn%3A1476-4660%2Cissn%3A1095-9203%2Cissn%3A2375-2548&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 28,
+      "included": 1,
+      "rows": [
+        {
+          "doi": "10.1038/s41467-026-80537-1",
+          "title": "Electrum gratings for Extreme lasers",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-79915-6",
+          "title": "Closed-to-open-shell molecular sensing enables highly selective detection of chemical warfare agents",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80030-9",
+          "title": "Decoding the global spatial patterns of surficial organic carbon content on continental margins",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80086-7",
+          "title": "Structural mechanism of alkaline sensation by an ionotropic taste receptor",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80544-2",
+          "title": "Combined genome-wide CRISPR screening reveals host determinants of mycobacteriophage D29 infection in Mycobacterium tuberculosis",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80270-9",
+          "title": "Systematic characterization of Caenorhabditis embryogenesis reveals evolution of developmental variability across species",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-79781-2",
+          "title": "A molecular pump for the synthesis and diversification of mechanically planar chiral rotaxanes",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-79979-4",
+          "title": "Mechanism of phospholipid transport to the bacterial outer membrane by TAM",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80260-x",
+          "title": "Assessment of trends in variations of mutation-induced protein–protein interactions using a protein language-driven method",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-79759-0",
+          "title": "Nonresonant nonlinear magnonics in an antiferromagnet",
+          "date": "2026-12-06",
+          "decision": "include",
+          "reason": "出版社在线日期与 DOI 核对，证据和访问情况见正文。"
+        },
+        {
+          "doi": "10.1038/s41467-026-79962-z",
+          "title": "The spatial landscape of infectious mononucleosis tonsils",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80436-5",
+          "title": "Grid cells encode distance along goal-directed trajectories during path integration in cue-rich environments",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80108-4",
+          "title": "Diffusive ssDNA surveillance and bidirectional exoribonucleolysis by RNase H2 ensure thorough clearance of RNA–DNA hybrids",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80351-9",
+          "title": "Cooperative organocatalysis in polymer science",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "能源、通用器件、生物或传感为主，与本期优先的物性实验相关度低。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80128-0",
+          "title": "Crystallographic observation of Fe–NO bond photoactivation in a nonheme iron nitrosyl complex",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "铁亚硝酰分子光活化结构，目标不属于本期体相晶体生长或关联量子物性。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80347-5",
+          "title": "Super-lubricated suction for stable and flexible joints inspired by human shoulder",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80369-z",
+          "title": "Regio- and diastereoselective annulation of α,β-unsaturated aldimines with 1,3-dienes by rare-earth-catalyzed allylic C(sp3)−H activation",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "能源、通用器件、生物或传感为主，与本期优先的物性实验相关度低。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80202-7",
+          "title": "Continuous-wave lasing in organic semiconductors through triplet–phonon decoupling",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80330-0",
+          "title": "High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "计算、算法、模型或平台为主，当前未核见优先体系的新制备或核心物性。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80023-8",
+          "title": "Powering next-generation synthetic biology by de novo protein design",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "能源、通用器件、生物或传感为主，与本期优先的物性实验相关度低。"
+        },
+        {
+          "doi": "10.1038/s41467-026-79924-5",
+          "title": "Statistical significance of protein structure alignments",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-79877-9",
+          "title": "Nonequilibrium polarization in triboelectric materials",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-79714-z",
+          "title": "Emergent weight morphologies in deep neural networks",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "计算、算法、模型或平台为主，当前未核见优先体系的新制备或核心物性。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80354-6",
+          "title": "Mechanically driven proton pump via carbon dots linked egg white hydrogel for piezo-protonic device",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80104-8",
+          "title": "Centimeter-scale, flexible, conductive metal-organic framework thin films for wireless gas-sensing system",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "导电 MOF 薄膜用于无线气敏，归通用传感。"
+        },
+        {
+          "doi": "10.1038/s41467-026-80046-1",
+          "title": "Representational drift in hippocampal CA1 is geometrically preserved",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-79961-0",
+          "title": "Jet stream driven erosivity dipole intensifies asymmetric soil threats over Eurasian black soils",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1038/s41467-026-79923-6",
+          "title": "Divergent antibody-mediated population immunity to H5, H7 and H9 subtype potential pandemic influenza viruses",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        }
+      ],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "npj Quantum Materials",
+      "url": "https://api.crossref.org/journals/2397-4648/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1476-4687%2Cissn%3A1745-2481%2Cissn%3A2041-1723%2Cissn%3A2397-4648%2Cissn%3A2397-7132%2Cissn%3A2662-4443%2Cissn%3A2399-3650%2Cissn%3A1476-4660%2Cissn%3A1095-9203%2Cissn%3A2375-2548&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "npj 2D Materials and Applications",
+      "url": "https://api.crossref.org/journals/2397-7132/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1476-4687%2Cissn%3A1745-2481%2Cissn%3A2041-1723%2Cissn%3A2397-4648%2Cissn%3A2397-7132%2Cissn%3A2662-4443%2Cissn%3A2399-3650%2Cissn%3A1476-4660%2Cissn%3A1095-9203%2Cissn%3A2375-2548&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Communications Materials",
+      "url": "https://api.crossref.org/journals/2662-4443/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1476-4687%2Cissn%3A1745-2481%2Cissn%3A2041-1723%2Cissn%3A2397-4648%2Cissn%3A2397-7132%2Cissn%3A2662-4443%2Cissn%3A2399-3650%2Cissn%3A1476-4660%2Cissn%3A1095-9203%2Cissn%3A2375-2548&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Communications Physics",
+      "url": "https://api.crossref.org/journals/2399-3650/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1476-4687%2Cissn%3A1745-2481%2Cissn%3A2041-1723%2Cissn%3A2397-4648%2Cissn%3A2397-7132%2Cissn%3A2662-4443%2Cissn%3A2399-3650%2Cissn%3A1476-4660%2Cissn%3A1095-9203%2Cissn%3A2375-2548&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Nature Materials",
+      "url": "https://api.crossref.org/journals/1476-4660/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1476-4687%2Cissn%3A1745-2481%2Cissn%3A2041-1723%2Cissn%3A2397-4648%2Cissn%3A2397-7132%2Cissn%3A2662-4443%2Cissn%3A2399-3650%2Cissn%3A1476-4660%2Cissn%3A1095-9203%2Cissn%3A2375-2548&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Science",
+      "url": "https://api.crossref.org/journals/1095-9203/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1476-4687%2Cissn%3A1745-2481%2Cissn%3A2041-1723%2Cissn%3A2397-4648%2Cissn%3A2397-7132%2Cissn%3A2662-4443%2Cissn%3A2399-3650%2Cissn%3A1476-4660%2Cissn%3A1095-9203%2Cissn%3A2375-2548&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Science Advances",
+      "url": "https://api.crossref.org/journals/2375-2548/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1476-4687%2Cissn%3A1745-2481%2Cissn%3A2041-1723%2Cissn%3A2397-4648%2Cissn%3A2397-7132%2Cissn%3A2662-4443%2Cissn%3A2399-3650%2Cissn%3A1476-4660%2Cissn%3A1095-9203%2Cissn%3A2375-2548&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Advanced Materials",
+      "url": "https://api.crossref.org/journals/1521-4095/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1521-4095%2Cissn%3A1616-3028%2Cissn%3A1530-6992%2Cissn%3A1936-086X%2Cissn%3A1520-5126%2Cissn%3A1520-5002%2Cissn%3A1528-7505%2Cissn%3A0022-0248%2Cissn%3A2166-532X%2Cissn%3A2053-1583&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 3,
+      "included": 0,
+      "rows": [
+        {
+          "doi": "10.1002/adma.76002",
+          "title": "Centrosymmetric Cosolvent‐Tandem Electrolytes for Wide Temperature and High‐Voltage Sodium–Metal Batteries",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1002/adma.75971",
+          "title": "CuO Octahedral HoMS With Vertically‐Aligned Amorphous Nanosheets for Efficient Ammonia Electrosynthesis",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        },
+        {
+          "doi": "10.1002/adma.76042",
+          "title": "Leveraging Collagen Type‐Specific Mechanisms for Effective Hemostasis: Development and Human Clinical Trial of a Recombinant Type I Collagen Sponge",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        }
+      ],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Advanced Functional Materials",
+      "url": "https://api.crossref.org/journals/1616-3028/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1521-4095%2Cissn%3A1616-3028%2Cissn%3A1530-6992%2Cissn%3A1936-086X%2Cissn%3A1520-5126%2Cissn%3A1520-5002%2Cissn%3A1528-7505%2Cissn%3A0022-0248%2Cissn%3A2166-532X%2Cissn%3A2053-1583&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Nano Letters",
+      "url": "https://api.crossref.org/journals/1530-6992/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1521-4095%2Cissn%3A1616-3028%2Cissn%3A1530-6992%2Cissn%3A1936-086X%2Cissn%3A1520-5126%2Cissn%3A1520-5002%2Cissn%3A1528-7505%2Cissn%3A0022-0248%2Cissn%3A2166-532X%2Cissn%3A2053-1583&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 1,
+      "included": 0,
+      "rows": [
+        {
+          "doi": "10.1021/acs.nanolett.6c05226",
+          "title": "Tuning Cobalt Content for High-Stability Lithium-Rich Mn-Based Cathodes within a Cost-Competitive Window",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        }
+      ],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "ACS Nano",
+      "url": "https://api.crossref.org/journals/1936-086X/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1521-4095%2Cissn%3A1616-3028%2Cissn%3A1530-6992%2Cissn%3A1936-086X%2Cissn%3A1520-5126%2Cissn%3A1520-5002%2Cissn%3A1528-7505%2Cissn%3A0022-0248%2Cissn%3A2166-532X%2Cissn%3A2053-1583&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 1,
+      "included": 0,
+      "rows": [
+        {
+          "doi": "10.1021/acsnano.6c18681",
+          "title": "Chlorine-Induced Built-In Spatial Electrostatic Field in Single-Atom Fe–N–C Catalysts for Proton Exchange Membrane Fuel Cells",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "能源、通用器件、生物或传感为主，与本期优先的物性实验相关度低。"
+        }
+      ],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "JACS",
+      "url": "https://api.crossref.org/journals/1520-5126/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1521-4095%2Cissn%3A1616-3028%2Cissn%3A1530-6992%2Cissn%3A1936-086X%2Cissn%3A1520-5126%2Cissn%3A1520-5002%2Cissn%3A1528-7505%2Cissn%3A0022-0248%2Cissn%3A2166-532X%2Cissn%3A2053-1583&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 1,
+      "included": 0,
+      "rows": [
+        {
+          "doi": "10.1021/jacs.6c21646",
+          "title": "Concise Chemoenzymatic Total Synthesis of 14-Membered Cyclophane-Type Peptides",
+          "date": "2026-12-06",
+          "decision": "exclude",
+          "reason": "题名或公开索引中未核见本期优先的材料制备与物性证据。"
+        }
+      ],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Chemistry of Materials",
+      "url": "https://api.crossref.org/journals/1520-5002/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1521-4095%2Cissn%3A1616-3028%2Cissn%3A1530-6992%2Cissn%3A1936-086X%2Cissn%3A1520-5126%2Cissn%3A1520-5002%2Cissn%3A1528-7505%2Cissn%3A0022-0248%2Cissn%3A2166-532X%2Cissn%3A2053-1583&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Crystal Growth & Design",
+      "url": "https://api.crossref.org/journals/1528-7505/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1521-4095%2Cissn%3A1616-3028%2Cissn%3A1530-6992%2Cissn%3A1936-086X%2Cissn%3A1520-5126%2Cissn%3A1520-5002%2Cissn%3A1528-7505%2Cissn%3A0022-0248%2Cissn%3A2166-532X%2Cissn%3A2053-1583&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Journal of Crystal Growth",
+      "url": "https://api.crossref.org/journals/0022-0248/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1521-4095%2Cissn%3A1616-3028%2Cissn%3A1530-6992%2Cissn%3A1936-086X%2Cissn%3A1520-5126%2Cissn%3A1520-5002%2Cissn%3A1528-7505%2Cissn%3A0022-0248%2Cissn%3A2166-532X%2Cissn%3A2053-1583&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "APL Materials",
+      "url": "https://api.crossref.org/journals/2166-532X/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1521-4095%2Cissn%3A1616-3028%2Cissn%3A1530-6992%2Cissn%3A1936-086X%2Cissn%3A1520-5126%2Cissn%3A1520-5002%2Cissn%3A1528-7505%2Cissn%3A0022-0248%2Cissn%3A2166-532X%2Cissn%3A2053-1583&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "2D Materials",
+      "url": "https://api.crossref.org/journals/2053-1583/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1521-4095%2Cissn%3A1616-3028%2Cissn%3A1530-6992%2Cissn%3A1936-086X%2Cissn%3A1520-5126%2Cissn%3A1520-5002%2Cissn%3A1528-7505%2Cissn%3A0022-0248%2Cissn%3A2166-532X%2Cissn%3A2053-1583&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    },
+    {
+      "source": "Acta Materialia",
+      "url": "https://api.crossref.org/journals/1359-6454/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06&rows=250&select=DOI%2Ctitle%2Cpublished%2Cpublished-online%2Clink",
+      "attempts": [
+        [
+          "429",
+          ""
+        ],
+        [
+          "429",
+          ""
+        ]
+      ],
+      "retryStatus": 200,
+      "retryUrl": "https://api.crossref.org/works?filter=from-online-pub-date%3A2026-12-06%2Cuntil-online-pub-date%3A2026-12-06%2Cissn%3A1359-6454&rows=200&select=DOI%2Ctitle%2Cpublished-online%2Cpublished%2CISSN",
+      "hits": 0,
+      "included": 0,
+      "rows": [],
+      "note": "计数为观察到的日期索引，不覆盖未存档接受公告。"
+    }
+  ],
+  "limits": [
+    "逐轨日期检索覆盖 APS 系列、Nature 系列、AAAS、Wiley、ACS、两本生长专刊及同级期刊。保留 403/首次日期索引的 429，已用按 ISSN 合并批次重试。日期索引的 0 是接口回执，不能替代出版社未存档的 Accepted Articles 审计。",
+    "三种 cond-mat/new 入口重读时都显示 12 月 7 日周一批次（111 新投、31 交叉、56 替换）。该批归 12 月 7 日而非周末；上一常规批为京时 12 月 4 日。按 arXiv 官方可用性日程，12 月 5 日、6 日北京时间无计划公告；当天无相应逐题列表。前后批次有论文，不能将接口空响应当作零投递。日期 Atom 重试只用于交叉判断。",
+    "按 DOI、arXiv ID、归一化题名与历史简报交叉去重。",
+    "Sr₂IrO₄ 同题 arXiv:2411.10579v1 为 2024 旧稿，已比对公开正文；仅按 12 月 6 日期刊 Article in Press 计一次。正式稿所列数据仓和机制限定见逐篇条目。"
+  ],
+  "arxivOfficialCounts": {
+    "date": "2026-12-06",
+    "scheduled": false,
+    "new": null,
+    "cross": null,
+    "replacements": null,
+    "nextBatch": "2026-12-07",
+    "previousBatch": "2026-12-04",
+    "schedule": "https://info.arxiv.org/help/availability.html"
+  },
+  "arxivOfficial": [
+    {
+      "url": "https://arxiv.org/list/cond-mat/new?show=2000",
+      "headings": [
+        "Showing new listings for Monday, 7 December 2026",
+        "New submissions (showing 111 of 111 entries)",
+        "Cross submissions (showing 31 of 31 entries)",
+        "Replacement submissions (showing 56 of 56 entries)"
+      ],
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "returnedRows": 198
+    },
+    {
+      "url": "https://arxiv.org/list/cond-mat/new",
+      "headings": [
+        "Showing new listings for Monday, 7 December 2026",
+        "New submissions (showing 111 of 111 entries)",
+        "Cross submissions (showing 31 of 31 entries)",
+        "Replacement submissions (showing 56 of 56 entries)"
+      ],
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "returnedRows": 198
+    },
+    {
+      "url": "https://arxiv.org/list/cond-mat/new?skip=0&show=2000",
+      "headings": [
+        "Showing new listings for Monday, 7 December 2026",
+        "New submissions (showing 111 of 111 entries)",
+        "Cross submissions (showing 31 of 31 entries)",
+        "Replacement submissions (showing 56 of 56 entries)"
+      ],
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "returnedRows": 198
+    },
+    {
+      "url": "https://arxiv.org/list/cond-mat/recent",
+      "headings": [
+        "Authors and titles for recent submissions",
+        "Mon, 7 Dec 2026 (showing first 50 of 142 entries )"
+      ],
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "returnedRows": 50
+    }
+  ],
+  "arxivDateApi": [
+    {
+      "name": "初投日期 UTC 20261206",
+      "url": "https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.%2A+AND+submittedDate%3A%5B202612060000+TO+202612062359%5D&max_results=1000",
+      "http": "200",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "entries": []
+    },
+    {
+      "name": "初投日期 UTC 20261206",
+      "url": "https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.%2A+AND+submittedDate%3A%5B202612060000+TO+202612062359%5D&max_results=1000",
+      "http": "200",
+      "attempts": [
+        [
+          "200",
+          ""
+        ]
+      ],
+      "entries": []
+    }
+  ],
+  "arxivDateApiRetry": {
+    "entries": 0,
+    "endpoint": "https://export.arxiv.org/api/query",
+    "query": "cat:cond-mat.* AND submittedDate:[20261205 TO 20261206]"
+  },
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 1,
+    "selectedAccessibleFullTexts": 1,
+    "fullReads": 1,
+    "publisherFullReads": 1,
+    "earlyManuscriptReads": 1,
+    "siOnly": 0,
+    "abstractOnly": 0,
+    "institutionalSuccess": false,
+    "pending": []
+  },
+  "fullTextAttempts": [
+    [
+      "https://www.nature.com/articles/s41467-026-79759-0",
+      "200",
+      250075
+    ],
+    [
+      "https://www.nature.com/articles/s41467-026-79759-0_reference.pdf",
+      "200",
+      1375318
+    ],
+    [
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-79759-0/MediaObjects/41467_2026_79759_MOESM1_ESM.pdf",
+      "200",
+      11889959
+    ],
+    [
+      "https://api.crossref.org/works/10.1038/s41467-026-79759-0",
+      "200",
+      6547
+    ],
+    [
+      "https://arxiv.org/pdf/2411.10579v1",
+      "200",
+      11006028
+    ]
+  ],
+  "versionCrosscheck": "https://arxiv.org/abs/2411.10579v1"
+}

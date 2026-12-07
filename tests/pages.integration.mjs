@@ -4,7 +4,7 @@ import {readFile,access,readdir} from 'node:fs/promises';
 const dir=new URL('../github-dist/',import.meta.url);
 test('static search entry points to existing prefixed data, CSS and JS',async()=>{const html=await readFile(new URL('search/index.html',dir),'utf8');const base=html.match(/data-base="([^"]*)"/)?.[1]??'';const resources=[...html.matchAll(/(?:src|data-index|href)="([^"]+)"/g)].map(m=>m[1]).filter(v=>v.includes('/assets/'));assert(resources.length>=4);for(const url of resources){assert(url.startsWith(base+'/assets/'));await access(new URL(url.slice(base.length+1),dir))}assert(html.includes('noscript'));assert(html.includes('role="status"'));const js=await readFile(new URL('assets/search-ui/search.js',dir),'utf8');assert(!js.includes('react.development.js'))});
 test('static index preserves all metadata and report anchors exist',async()=>{const catalog=JSON.parse(await readFile(new URL('assets/search-index.json',dir),'utf8'));assert(catalog.length>50);for(const p of catalog){const [path,anchor]=p.reportUrl.split('#');const html=await readFile(new URL(path.slice(1)+'index.html',dir),'utf8');assert(html.includes(`id="${anchor}"`));assert('abstract' in p);assert('citations' in p)}const latest=await readFile(new URL('reports/2026-10-16/index.html',dir),'utf8');assert(latest.includes('今日公告 3 / 前日补读 7'));assert(latest.includes('主文可访问 9 / 主文实读 9'));assert(latest.includes('audit.json'));assert(latest.includes('ruo2-thickness.svg'));});
-test('homepage offers native expandable cards and quick search',async()=>{const html=await readFile(new URL('index.html',dir),'utf8');assert(html.includes('<details class="home-paper-card">')||html.includes('home-empty-state'));assert(html.includes('home-quick-search'));assert(html.includes('name="query"'));const css=await readFile(new URL('assets/library.css',dir),'utf8');assert(css.includes('prefers-reduced-motion'));assert(css.includes(':focus-visible'))});
+test('homepage offers native expandable cards and quick search',async()=>{const html=await readFile(new URL('index.html',dir),'utf8');assert(html.includes('<details class="home-paper-card">')||html.includes('home-empty-state'));assert(html.includes('editorial-search'));assert(html.includes('name="query"'));const css=await readFile(new URL('assets/library.css',dir),'utf8');assert(css.includes('prefers-reduced-motion'));assert(css.includes(':focus-visible'))});
 test('reports ship the mobile reader and structured search index',async()=>{const html=await readFile(new URL('reports/2026-09-13/index.html',dir),'utf8');assert.match(html,/assets\/report-reader\.js/);const reader=await readFile(new URL('assets/report-reader.js',dir),'utf8');assert.match(reader,/30-SECOND STORY/);assert.match(reader,/下一炉建议/);const index=JSON.parse(await readFile(new URL('assets/search-index.json',dir),'utf8'));assert(index.every(p=>p.growthRecipe&&Array.isArray(p.evidenceSegments)&&p.evidenceProfile));});
 
 test('research ideas have a hub, daily section, uncertainty and a complete export',async()=>{
@@ -240,4 +240,25 @@ test('current brief preserves bilingual titles, reading counts and screened sour
  assert.equal(audit.officialBatchDecisions.length,audit.arxivOfficialCounts.total);
  assert(r.researchIdeas.ideas.length>=1&&r.researchIdeas.ideas.length<=3);
  assert(r.researchIdeas.ideas.every(i=>['needs-review','not-found-in-scope'].includes(i.status)));
+});
+
+test('weekend backfills have separate recent, archive, bilingual and idea entries',async()=>{
+ const [home,archive,index]=await Promise.all(['index.html','archive/index.html','assets/search-index.json'].map(path=>readFile(new URL(path,dir),'utf8')));
+ assert.match(home,/editorial-button[^>]*reports\/2026-12-07\//);
+ assert.match(archive,/id="month-2026-12"/);
+ const papers=JSON.parse(index);
+ for (const [date,count] of [['2026-12-05',4],['2026-12-06',1]]){
+  const url='reports/'+date+'/';
+  assert.ok(home.includes(url));
+  assert.ok(archive.includes(url));
+  const [report,ideas]=await Promise.all([url+'index.html','research-ideas/'+date+'.json'].map(path=>readFile(new URL(path,dir),'utf8')));
+  const selected=papers.filter(p=>p.date===date);
+  assert.equal(selected.length,count);
+  for (const p of selected){
+   assert.ok(p.titleZh);
+   assert.ok(report.includes(p.titleZh));
+   assert.ok(report.includes(p.title));
+  }
+  assert.match(ideas,/needs-review/);
+ }
 });

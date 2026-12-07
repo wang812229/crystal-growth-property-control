@@ -77,6 +77,154 @@ export default [
     ]
   },
   {
+    "date": "2026-12-06",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-07",
+    "scope": "检索母体与(Sr₁₋ᵧBaᵧ)₂IrO₄的同义式、组分系列、目标物性、专利和学位稿。",
+    "limitations": [
+      "待查新的物理假设。新颖性、稳定性与可合成性待验证。"
+    ],
+    "ideas": [
+      {
+        "id": "ba-sr-iridate-helicity-magnon",
+        "title": "低量 Ba 对 Sr₂IrO₄ 带隙下手性磁振子驱动的影响",
+        "material": "(Sr₁₋ᵧBaᵧ)₂IrO₄。预设 Ba²⁺ 替 Sr²⁺，Ba 位、氧空位及固溶范围以实测确认。",
+        "evidenceLevel": "母文图1–4、Methods、公开 SI，0.5 THz Kerr 振荡在 9 μm 隙下激发翻转圆偏振时反相。现有 Ba 替换结构与静态磁性文献为近邻约束。",
+        "question": "在低 Ba 且保持同一磁相时，归一化的手性奇分量能否随八面体转角系统改变？",
+        "prediction": "假设如果反对称光–磁耦合依赖八面体转角，且实际 Ba 降低转角，扣除吸收、体积和静态灵敏度差异后的螺旋度奇分量会减小。若转角减小而奇分量稳定或增大，应转向对称耦合或光学张量的解释。",
+        "basis": "同配位的 Ba²⁺ 比 Sr²⁺ 大，提供 A 位几何调节，避免 Rh 等 4d 直接置换 Ir 5d 引起的磁矩稀释和强 SOC 变量。A 位等价仍可能改变 Ir–O 键角、层间耦合、畴比例和氧缺陷。已有研究显示少量 Ba 即能明显影响静态磁特征，优先验证是否保持母相。Ba₂IrO₄ 端元结构/入射行波与母相不同，只做对照。",
+        "difference": "A 位 Ba 系列和端元磁谱已有工作。拟检验同一低 Ba 相内，以绝对光学标定比较 9 μm 螺旋度奇响应与局域结构角度的相关性。",
+        "plan": [
+          "并行做 x=0 母相与两档低名义 Ba 混合点，按母相公开自助熔剂热史起步并独立校验偏析与实际 Ba 含量。",
+          "Laue 定向、单晶结构超晶格峰、WDS 多点和氧/磁响应筛查，确定相纯、转角可分辨且仍在同一磁相。",
+          "用同片 9 μm σ+、σ− 和线偏振以及 1.3 μm 对照，保存相位与奇偶通道。归一需独立校准反射、泵浦光斑、静态 Kerr 和探测深度。"
+        ],
+        "controls": [
+          "原母相、两档实际低 Ba、端元公开 RIXS 和衍射；Ba 端元不与母相比作单一变量连续曲线。使用同取向、样品温度和磁历史比较。"
+        ],
+        "falsifiers": [
+          "发现第二相、氧缺陷主导、磁序改变或控制样无法复现母相手性，先停止跨组分比较。",
+          "角度减小、吸收及磁相可比而手性奇分量不降，否定简单转角控制。偏振翻转信号可由仪器背景重现时拒绝磁解释。"
+        ],
+        "feasibility": "首轮现有高温晶体设备、衍射、磁性和成分分析。9 μm 泵浦及相位分辨 Kerr 需中红外平台协作。",
+        "risks": "Ba 偏析、有限互溶、端元结构不同、磁相快变以及吸收深度随组分变。稳定性与新颖性待核。",
+        "nextStep": "先以母相和两档低 Ba 做成分、角度、磁态三道筛查，通过后再分配中红外机时。",
+        "queries": [
+          "2026-12-07｜Sr2IrO4 Ba substitution structure magnetism photoexcitation helicity magnon",
+          "2026-12-07｜Sr2-xBaxIrO4 OR Ba2IrO4 ultrafast Kerr two-magnon arXiv",
+          "2026-12-07｜Sr2IrO4 Ba site:patents.google.com；Ba Sr iridium oxide site:tohoku.repo.nii.ac.jp"
+        ],
+        "remainingChecks": [
+          "已找到 Ba 固溶结构与磁性、Ba₂IrO₄ 磁激发、光掺杂和学位相关工作。精确角度–手性测量的多语全文与专利族覆盖仍待补。"
+        ],
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "priorArt": [
+          {
+            "title": "Ba₂IrO₄ 的磁激发",
+            "url": "https://doi.org/10.1103/PhysRevB.107.054423",
+            "overlap": "已知 Ba 端元磁谱与 Sr 母体不同；端元谱是比较线索。",
+            "access": "作者公开正文"
+          },
+          {
+            "title": "Sr₂IrO₄ 磁交换综述及结构工作入口",
+            "url": "https://web.tohoku.ac.jp/mqp/research/sr2iro4/",
+            "overlap": "已有 Ba 替换结构与静态磁性工作，低量仍须确认所处磁相。",
+            "access": "机构条目与公开学位线索"
+          },
+          {
+            "title": "光掺杂 Sr₂IrO₄ 的超快自旋动力学",
+            "url": "https://doi.org/10.1103/PhysRevX.9.021020",
+            "overlap": "以未取代母体为主的光掺杂 Kerr 近邻。",
+            "access": "公开正文"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "Ba 替换 Sr₂IrO₄ 本身",
+        "url": "https://tohoku.repo.nii.ac.jp/record/70659/files/20150325-ITO-2896-1.pdf",
+        "reason": "已有 Ba 与相关位点替换表征。本期仅提出归一化隙下手性响应与转角的配对检验。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-07",
+    "scope": "检索母体与Co₃₊ₓ(Sn₂₋ₓ₋ᵧGeᵧ)S₂的同义式、组分系列、目标物性、专利和学位稿。",
+    "limitations": [
+      "待查新的物理假设。新颖性、稳定性与可合成性待验证。"
+    ],
+    "ideas": [
+      {
+        "id": "ge-sn-kagome-domain-wall",
+        "title": "Ge 取代 Sn 对 Co₃₊ₓSn₂₋ₓS₂ 磁畴动态的影响",
+        "material": "Co₃₊ₓ(Sn₂₋ₓ₋ᵧGeᵧ)S₂。设 Ge 进入 Sn 位，名义等价；两个 Sn 位偏好、与富 Co 反位耦合及有效载流子计数未知。",
+        "evidenceLevel": "母文公开接收稿图1、4–5、Methods 和 SI。x=0.075 的磁畴对比和霍尔残量在磁翻转场区相关。DFT 将显著 DMI 归给面外 Co/Sn 反位。",
+        "question": "当实测富 Co 程度和反位占据可比时，低量 Ge 是否能通过调节层间局域键长改变扫速敏感的畴壁响应？",
+        "prediction": "假说是有效收缩的层间配位使面外反位附近交换约束增强，较慢扫场仍保留畴翻转前的响应，峰场或弛豫时间随实测 Ge 与局域键长有序变化。反方向趋势可能表明 Ge 优先改变交换刚度、S 配位或磁畴钉扎。",
+        "basis": "同族 Ge/Sn 有相同名义价电子数，Ge 共价尺度较小，p 轨道更局域且原子 SOC 较弱。相同位点和假设价态下它提供有别于 Sb 或 In 的近等电子干预。保持 Co Kagome 3d 骨架是待核条件。电负性与 p–d 杂化仍可能改变载流子和反常霍尔背景；若 Ge 进入不同配位或有 Ge–S 竞争相，化学压力无从单独归因。没有假设注入 4d/5d 磁性离子或确定了 DMI 数值。",
+        "difference": "已有 S/Se 与 Sn/Sb、Sn/In 的相关化学调控。本设想比较体相低 Ge、匹配实际 Co 位占据和扫场历程，区别于无匹配的单一成分霍尔或仅表面替换。",
+        "plan": [
+          "先按母相公开自助熔剂路线制备母体、富 Co 对照和两档名义低 Ge，至少检查两处同炉晶片。",
+          "在粉末衍射和单晶取向下检查第二相和层间结构，WDS 定量 Co/Sn/Ge/S 与片内梯度；有必要再用联合衍射或局域结构测量约束占位。",
+          "只在相纯和成分匹配后，同片比较 4.2 K 磁化、面外霍尔与等候时间下的多视野 MFM，至少复做两个匹配扫速。"
+        ],
+        "controls": [
+          "母体 x=y=0、x 偏离但 y=0、只加 Ge 的低点与交叉组分。Ge 名义端元仅用作查相或核竞争相。所有样片使用共同磁场历史与可比几何。"
+        ],
+        "falsifiers": [
+          "未找到均匀受控的实测 Ge 或 Co 反位占据随 y 大变时停止比较磁畴机制。",
+          "在相和占位约束成立时，若键长变而等速响应的峰场、弛豫时间与母体完全重合，所提几何控制受限。"
+        ],
+        "feasibility": "可先用真空封装晶体生长、粉末衍射、WDS 与磁输运筛选；只有组分和霍尔细节重现后才排多批低温 MFM。",
+        "risks": "竞争 Ge–S 相、偏析、反位差和多相 Hall；固溶、稳定性及新颖性尚未确认。",
+        "nextStep": "制备 x≈0.075 对照与两个名义低 Ge 点，定量实际成分和相，先完成可重复的速率依赖 Hall。",
+        "queries": [
+          "2026-12-07｜Co3Sn2S2 + Ge germanium Co3Sn2-xGexS2 kagome",
+          "2026-12-07｜Co3Sn2S2 Ge antipsite domain wall Hall bulk arXiv",
+          "2026-12-07｜Co3Sn2S2 germanium site:patents.google.com；shandite Co Sn Ge sulfide dissertation"
+        ],
+        "remainingChecks": [
+          "核查到公开论文、预印本、德文结构学位稿及公开专利。等价化学式、不同语种晶体结构数据库与完整专利族仍待系统复查。"
+        ],
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "priorArt": [
+          {
+            "title": "Ge 等表面替换与 p–d 杂化",
+            "url": "https://www.nature.com/articles/s41467-023-40942-2",
+            "overlap": "表面电子态与计算替换的近邻，不能替代体固溶、反位控制与低温磁畴联合实验。",
+            "access": "公开正文"
+          },
+          {
+            "title": "Shandite 结构化学学位论文",
+            "url": "https://epub.uni-regensburg.de/33960/1/Wenjie%20Yan%20Uni%20Regensburg%20Dissertation.pdf",
+            "overlap": "含 Se 系列及结构近邻。",
+            "access": "公开仓储相关章"
+          },
+          {
+            "title": "Co₃Sn₂S₂ 热电转换专利",
+            "url": "https://patents.google.com/patent/JP2024136094A/en",
+            "overlap": "原母体为候选热电材料。",
+            "access": "公开专利说明"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "S/Se 作为全新替换方案",
+        "url": "https://www.nature.com/articles/s42005-026-02863-6",
+        "reason": "已有相近 S/Se 化学系列，改检体相 Sn 位低 Ge 与独立扫速控制。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "schemaVersion": 1,
     "reviewedAt": "2026-12-04",
