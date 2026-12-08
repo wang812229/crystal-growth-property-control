@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-08",
+  "issue": "103",
+  "headline": "2 篇正式期刊论文，2 个板块。入选公开主文可读 2 篇，精读 2 篇，仅摘要 0 篇。独立 arXiv 收录 0，12 月 8 日官方批次待核。浙大机构会话未验证。",
+  "hotspot": "NbSe₂／双层石墨烯用多位置量子点探测近邻能隙。悬空石墨烯用反射、凝结成像与模拟拆分湿度效应。",
+  "searchWindow": "北京时间 2026-12-08 00:00–14:13。期刊按出版社在线日核对；本期已有高相关正式论文，未启用三日回溯。",
+  "accessSummary": "2 篇正式期刊论文，2 个板块。入选公开主文可读 2 篇，精读 2 篇，仅摘要 0 篇。独立 arXiv 收录 0，12 月 8 日官方批次待核。浙大机构会话未验证。",
+  "papers": [
+    {
+      "id": "10.1021/acs.nanolett.6c04609",
+      "title": "Probing Proximity-Induced Superconductivity in Bilayer Graphene Using Gate-Defined Quantum Dots",
+      "titleZh": "利用栅极定义的量子点探测双层石墨烯中的近邻诱导超导",
+      "material": "NbSe₂／双层石墨烯／hBN",
+      "authors": "Philipp Schmidt；Mathies Funke；Till Tenger；Katarina Stanojević；Hubert Dulisch；Kenji Watanabe；Takashi Taniguchi；Fabian Hassler；Christian Volk；Szabolcs Csonka；Christoph Stampfer",
+      "institutions": "亚琛工业大学、于利希研究中心、日本物质材料研究机构、布达佩斯技术与经济大学、匈牙利科学院—布达佩斯技术与经济大学研究组",
+      "journal": "Nano Letters",
+      "doi": "https://doi.org/10.1021/acs.nanolett.6c04609",
+      "fullText": "https://arxiv.org/pdf/2609.16320v2",
+      "date": "2026-12-08 正式在线",
+      "arxivId": "2609.16320",
+      "versionNote": "期刊 12 月 8 日在线，Crossref 确认 DOI；同题 arXiv v1 为 9 月 14 日，v2 为 11 月 20 日。历史简报未收。核心数据早在预印本可见，v2 降低了对弹道极限的结论强度；期刊排版版的其余差异未核实。",
+      "selectionStatus": "formal-publication",
+      "readingStatus": "full",
+      "access": "全文精读｜合法公开 arXiv v2 正文图1–4与随稿 SI，重点读器件、磁场对照和长度标度。ACS 版及独立 SI 入口未取得，正文数据引用 v2。",
+      "method": "干转移组装 NbSe₂、BLG 和 hBN，微纳栅极在不同位置定义量子点，通过低温有限偏压输运做局域谱学。",
+      "conclusion": "位置可调量子点测得最高约 80 μeV 的诱导能隙，局域态密度压低延至微米尺度。少量空间点与现有拟合尚不足以单独判别弹道和扩散。",
+      "category": "二维材料与量子器件",
+      "tags": [
+        "正式期刊",
+        "双层石墨烯",
+        "NbSe₂",
+        "近邻超导",
+        "干转移",
+        "量子点"
+      ],
+      "rating": "A",
+      "sections": [
+        {
+          "title": "研究问题",
+          "text": "在一条可开带隙的双层石墨烯（BLG）沟道上，如何使谱学探针的位置成为可控变量？侧接触 NbSe₂ 可以从接触一侧给 BLG 引入超导关联，但单次 I–V 无法区分在何处出现态密度压低。作者在同一沟道上设置多根指栅，于不同距离建立量子点。有限偏压库仑谱给出接触关联的附加能量阈值。样品是一种精心设计的近邻系统，观测强项是同一通道的空间比较和母电极的磁场对照。"
+        },
+        {
+          "title": "样品与制备证据",
+          "text": "NbSe₂ 与 BLG 薄片局部搭接，上下 hBN 封装并置于石墨背栅。干转移堆叠后，BLG 用反应离子刻蚀加 Cr/Au 金属定义欧姆接触，NbSe₂ 用图形化石墨引线实现准四端读取。电子束光刻定义 Cr/Au 分裂栅和指栅，两者由 ALD Al₂O₃ 隔开。有效沟道宽约 290–370 nm，指栅宽约 150 nm、栅间距约 420 nm。图1 SEM 与 Au、Se 特征 EDX 线扫定位 NbSe₂ 边缘，补充材料用 AFM 等约束厚度并测母电极。预印本未见本批薄片的供应晶体纯度、配料、原晶生长温程、产率、空间群精修、界面原子分辨图或晶圆级良率。"
+        },
+        {
+          "title": "样品质量怎样进入结论",
+          "text": "器件层叠图是制备目标，SEM/EDX 的主要证据是横向接触边缘及栅的位置，不能单独确定原子尺度透明度、应变或界面污染。量子振荡补充给出近似散射尺度，起振场约 0.3 T、估计载流子密度约 4.0×10¹¹ cm⁻²，按近圆形费米面与起振判据估得量子平均自由程约 250 nm。作者指出它包含小角散射，与控制输运的平均自由程可能不同。这个估算也受温度和阈值影响，值得在同一区段测正常态电导和迁移率，不能代替独立的弹道判别。"
+        },
+        {
+          "title": "低温几何与局域谱",
+          "text": "稀释制冷机标称基温约 80 mK，用直流与低频锁相。图1用背栅和分裂栅改变位移场，把沟道和外侧区域分开。指栅电压从普通势垒进入载流子极性局部翻转的量子点区，出现库仑峰。图3对照源漏偏压、栅压和小面外场。先读库仑钻石两边的斜率和超导上、下阈值，再从峰位换算能量。器件偏压、栅电势分配和薄片边界都会改变定位精度。读取不同栅间距时应把电子温度、杠杆臂误差和隧穿展宽分别保留，不能用基温替代电子温度。"
+        },
+        {
+          "title": "直接观测与模型边界",
+          "text": "低场在若干位置看到附加偏压能隙，最大约 80 μeV。调磁场时隙特征减弱，和母电极超导相关。较远位置仍有局域态密度受抑制的证据。距离是由栅几何和 Se 边缘共同设定的估计，量子点的有限电子波函数与金属边界还可以移动有效位置。SI 中指数拟合给界面外推约 110 μeV、特征长度约 740 nm。它是两个自由参数拟合，正文同时比较驻留时间图景，SI 也明示当前距离点不足以区分扩散和弹道。可从测到的偏压阈值报告有限距离上的关联，外推的界面能隙另列。"
+        },
+        {
+          "title": "最弱环节与补看顺序",
+          "text": "图1(d) 横向 EDX 边界定位、图3 磁场下同一栅谱、图4 距离依赖是三个必须配读的图。局域能量阈值也可能受点耦合、电容杠杆臂及正常态共振背景共同影响。若改变距离同时改变了量子点与电极耦合，一条衰减曲线无法把所有这些因素独立解开。SI 的指数与驻留时间模型放在同一张带误差的数据图上读。可先略过器件通用应用前景和同类量子比特器件的综述。"
+        },
+        {
+          "title": "下一轮实验",
+          "text": "保持同片 BLG 及同一母超导电极，选至少三组可重复建立量子点的位置。每个点同时记录超导态和被外场压低的正常态钻石，用正常态统一标定杠杆臂，按电子温度与锁相激励验证最小可判能隙。在界面加一组不同栅电势但相近位置的对照，检查抽出来的隙是否随点耦合变化。用配套边界成像和 Hall/量子振荡独立确定密度与散射尺度。若栅间差异在正常态已和预期能隙同量级，先复核点耦合与能量换算，再讨论衰减的微观模型。"
+        },
+        {
+          "title": "磁场压低的尺度和备选工艺",
+          "text": "公开稿图3(f)的经验拟合给 BLG 近邻隙临界场约 8 mT，图2的隧穿谱有相符低场尺度。SI 强调更高场母体 NbSe₂ 的阻性转变受到 BLG 磁电阻遮蔽，精确母体临界场尚不能从该曲线反推。图3的理想顺序隧穿模型给源漏偏压方向的钻石端点位移 2Δ*/e；先实测杠杆臂和本底再带入。把每个栅点的局域隧穿形状、正常态响应和电势标定随温场变化归档，可用附加位移场或独立样片限制跨样本差异。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "优先读",
+        "first": "公开稿图1(d–h)、图3–4、SI 的 S1、S3 与空间衰减模型",
+        "focus": "核矩阵同一位置的场依赖、阈值的提取及误差；可后读器件前景。",
+        "next": "同一器件逐栅测正常态标定与超导态谱，追加独立散射长度测量。"
+      }
+    },
+    {
+      "id": "10.1038/s41467-026-79787-w",
+      "title": "Humidity-driven nonlinear modulation of graphene reflectivity via interfacial wetting behavior",
+      "titleZh": "界面润湿行为介导的湿度驱动石墨烯反射率非线性调制",
+      "material": "5 层、10 层悬空石墨烯",
+      "authors": "Yang Liu；Cheng Li；Zhen Wan；Tiantian Ma；Wei Zhou；Shangchun Fan",
+      "institutions": "北京航空航天大学、北京航空航天大学深圳研究院",
+      "journal": "Nature Communications",
+      "doi": "https://doi.org/10.1038/s41467-026-79787-w",
+      "fullText": "https://www.nature.com/articles/s41467-026-79787-w_reference.pdf",
+      "date": "2026-12-08 正式在线",
+      "versionNote": "12 月 8 日上线公开接收稿，2026 年 10 月 26 日接受。相较 Research Square 2025-10 v1 的 10 层主结果，接收稿同时给出 5 层探针、湿度窗口和对照；旧预印本未计入。",
+      "selectionStatus": "formal-publication",
+      "readingStatus": "full",
+      "access": "全文精读｜出版社 Article in Press，Methods、图1–5、正文引述的 SI 光学测量与网格检验；公开 SI PDF 已取得，只有可解析部分用于核对。",
+      "method": "商业铜基石墨烯经免聚合物湿转移形成悬空膜，Fabry–Perot 反射、液滴光学图、ESEM 与 COMSOL 联合对比。",
+      "conclusion": "5/10 层悬空石墨烯反射率随湿度先增后降。报告的调制幅度为 100%/49.8%，液滴径与覆盖率的作用由图像与光学模拟联合支持。",
+      "category": "晶体生长和物性调控",
+      "tags": [
+        "正式期刊",
+        "悬空膜",
+        "湿转移",
+        "石墨烯",
+        "润湿",
+        "物性调控"
+      ],
+      "rating": "A",
+      "sections": [
+        {
+          "title": "为什么纳入",
+          "text": "这项工作的重点是同一类二维膜在可控湿度下的反射非单调性，以及 5/10 层的差异。量子器件只是应用背景。对实验更直接的是水汽暴露、膜形貌和光学校准可作为材料质量与环境控制问题分开记录。图2的原始干涉谱先反映腔对湿度的综合响应。论文还要用独立液滴成像检查这一响应中是否有表面润湿参与。"
+        },
+        {
+          "title": "膜、支撑与处理",
+          "text": "10 层铜基膜购自商业供应商，文中将原膜的一致性与 CVD 相关联。约 1 mm 方块的铜基石墨烯经 5% FeCl₃ 去铜、去离子水稀释，依靠范德华力贴到套管中心孔或 TEM 网。反射由前者测量，微观表征用后者，尺寸与边界条件不同。避免 PMMA 能少一个聚合物残留变量，FeCl₃ 与水转移仍可能留下离子、氧化物、应变褶皱或孔洞。正文未报告供应商的生长气体比例、炉温、时间、原料纯度、湿转移后退火、良率和每片的局部堆垛精修。光纤腔长约 58 μm，环氧封固用于稳定几何。"
+        },
+        {
+          "title": "质量与可重复性",
+          "text": "图1用 SEM 看膜和褶皱，AFM 为名义层数和局部厚度提供依据，Raman 检视 G/2D 及缺陷相关特征，还有表面化学谱。Methods 把 XPS 设备列为 FT-IR 型号，复现需核原始记录与真实仪器型号。膜转到不同几何载体，表征数据和反射数据之间需要批次及位置配对。论文称各实验独立重复至少三次，没有逐片证明所有膜厚、张力和表面状态等同。用空孔、未转移标样和悬空与支撑区同图校准厚度与散射，批次间比较应报告分布。"
+        },
+        {
+          "title": "反射、成像和模型的证据等级",
+          "text": "用饱和盐液约 7.5–66.3% RH、湿度计精度 ±2% RH，采集 1555–1605 nm 的干涉谱。每个 RH 先等信号稳定，切换前用干燥条件恢复。图2 量到两种厚度的反射先升后降。强调 49.8% 和 100% 是按作者参考定义的相对变化。图3通过光学图和轮廓方法估算水滴特征尺寸/面积覆盖，通过不同条件的 ESEM 倾斜成像进一步看润湿。ESEM 试片近 0 °C、压力程序与室温腔不同，接触角更适合作结构和几何参照。"
+        },
+        {
+          "title": "为什么先看测量误差再用湿度窗",
+          "text": "图4的 COMSOL 用周期单元和给定复折射率模拟液滴径、覆盖率及反射。模型支持在特征尺寸接近波长时散射收集改变，密度增加可以放大贡献。测得的是光纤回耦，液滴在非周期分布上的散射、蒸发、膜曲率或腔长变化可能都改变反射。图5 的 53.9–58.9%（10 层）与 54.4–57.2%（5 层）来自本装置的拟合与容差选择。后者总宽约 2.8 个 RH 百分点，已经与计量精度可比。若要把窄范围用于别种设备，必须先重测校准，不能把它作为样品无关的湿度阈值。"
+        },
+        {
+          "title": "下一次测量",
+          "text": "把同批 5 层和 10 层分别转到两只几何相同的腔，把裸光纤反射、无膜参考腔、干燥恢复后的原谱作为共同对照。在转折区加密湿度，以可追溯湿度计和温度记录区分热漂移与真湿度变化，按时间交替升湿、降湿。同步测峰位、条纹对比和微区液滴分布，有条件时测角分辨散射和直通光。若峰位与反射同步漂移但液滴指标不随之变，先查腔长和膜张力。优先读图2、图3、图5及 Graphene transfer/Measurement，之后再看模型网格和误差带。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "关注二维膜制备与光学者优先",
+        "first": "公开稿图1、图2–3、图5，Methods 的转移与测量",
+        "focus": "独立复核湿度计精度、5 层的窄窗拟合和腔长漂移。",
+        "next": "做空腔、裸膜与双厚度对照的升降湿循环，记录原始波长与强度。"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-08/graphene-rh-relative-modulation.svg",
+      "title": "悬空石墨烯的湿度反射调制",
+      "source": "https://doi.org/10.1038/s41467-026-79787-w",
+      "caption": "根据公开接收稿图2及正文事实数据重绘，并非论文原图。横轴为名义层数，纵轴为论文口径的相对变化，室温腔的约 7–66% RH。两组幅度不同，单凭柱高不能区分膜张力、介电响应与液滴几何。"
+    }
+  ],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 2,
+    "selectedAccessibleFullTexts": 2,
+    "fullReads": 2,
+    "publisherFullReads": 1,
+    "earlyManuscriptReads": 1,
+    "siOnly": 0,
+    "abstractOnly": 0,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "Probing Proximity-Induced Superconductivity in Bilayer Graphene Using Gate-Defined Quantum Dots",
+        "reason": "公开 v2 精读完成；ACS 排版版、独立 SI 及与 v2 逐段变更待核。"
+      }
+    ]
+  },
+  "sourceAudit": [],
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-08",
+    "scope": "比较悬空少层石墨烯的 hBN 覆层正反层序、凝结几何与湿度反射的已有论文、预印本、学位与专利。",
+    "limitations": [
+      "待进一步查新。通用 hBN 防湿方案已有公开工作。该正反层序的比较仅是假设。"
+    ],
+    "ideas": [
+      {
+        "id": "suspended-graphene-bn-face-controls",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 2,
+        "title": "用正反面单层 hBN 区分悬空石墨烯的润湿和力学效应",
+        "material": "悬空 hBN(1L)/石墨烯(5L) 与同总层数的反向石墨烯(5L)/hBN(1L) 对照。RH 从上表面单侧引入。层数与覆盖连续性待核。",
+        "evidenceLevel": "12 月 8 日 Liu 等公开接收稿图1–5、Methods 与可读 SI，5/10 层膜的湿度反射非线性并伴随液滴分布变化。已发表的 hBN 润湿和封装石墨烯粗糙度为支持与限制。",
+        "question": "固定膜厚、张力、腔长时，仅改变暴露面终止层，是否足以让液滴分布和非单调反射转折同步移动？",
+        "prediction": "若主导变量是上表面凝结，换成 hBN 暴露面后液滴覆盖–RH 曲线会系统改变，反射转折随表面成像指标移动。把反射按实际径和覆盖率重排后两组差值应缩小。若两种层序的曲率相近而光学差异与液滴无关，应先检验光学边界或湿度驱动张力。",
+        "basis": "文献事实是独立样品的 −OH/含氧环境与膜褶皱讨论、液滴和模型散射之间存在相关。物理类比来自 hBN 热力学较稳定、sp² 六方，并且 B–N 键电性区别于 C–C。结构上保持石墨烯层数与名义面内载流子体系，把单层 hBN 上下互换可约束一部分厚度和刚度变量。该设计无需引入 3d/4d/5d 磁矩或磁稀释。近邻层耦合、褶皱、干转移残留、表面电荷和空气老化仍可改变信号。恐有裂边、气泡、不完全封闭或界面水进入，不能假定只变一个化学参数。",
+        "difference": "石墨烯上覆 hBN 防湿已有专利。当前假设限于两种次序、同层数、同间隙的悬空湿度实验，要求同测滴径、覆盖和干膜形变，分别拟合光学和机械变量。",
+        "plan": [
+          "同一批商业 5 层膜分四组，裸膜、1L hBN 上覆与下覆、空腔。每张在小孔窗口干转移后先做 AFM 台阶和 Raman 线扫核膜完整性。",
+          "同腔长在干燥/稳定湿度对照区测条纹与膜共振，选张力和无孔面积可比的样品。记录 hBN 晶片来源、位向、多点覆盖与不确定度。",
+          "用单侧受控湿度、合格露点计和同步同一区光学成像采集升湿/降湿。对照膜的光谱移动和表面液滴直径、覆盖率，重复多腔。"
+        ],
+        "controls": [
+          "5 层母膜、两种同总厚度层序、空腔，增加支撑区及独立 hBN 润湿片。无湿度时空腔和两种层序分别标定干涉转移函数。"
+        ],
+        "falsifiers": [
+          "仅有不连续 hBN 或两层序的有效张力、温漂差超同批基准时暂停物理归因。",
+          "上表面切换未改变水滴径/密度，反射却明显变化，液滴主导假说不成立。若漂移全由腔长变化解释，停止将其作为湿润散射证据。"
+        ],
+        "feasibility": "先用显微干转移、AFM、Raman、湿度腔与现成光纤谱仪。ESEM 或受控转台只用于通过首轮完整性和重复性的样品。",
+        "risks": "低层数 hBN 转移损伤、湿气沿边进入、微腔太小无法同步成像、膜张力分散和转移污染。可制备性、稳定性和本设计的新颖性仍待验证。",
+        "nextStep": "先做同孔径上下覆层各三片，建立干膜形变和真实 RH 误差。如果层序不能独立于膜张力控制，先缩小比较到已知张力的成对薄膜。",
+        "queries": [
+          "2026-12-08｜suspended few-layer graphene hBN top bottom wetting condensation Fabry Perot reflectivity",
+          "2026-12-08｜graphene hBN suspended encapsulated water condensation wetting arXiv roughness",
+          "2026-12-08｜graphene hBN wettability optical humidity site:patents.google.com；Exploring the Wetting Property dissertation"
+        ],
+        "remainingChecks": [
+          "看过母文、近邻润湿和封装论文、学位仓储与公开专利。继续查正反层序、单侧湿度、腔层厚度的材料数据库与专利族。当前不作穷尽结论。"
+        ],
+        "priorArt": [
+          {
+            "title": "Non-wetting of condensation-induced droplets on smooth monolayer suspended graphene",
+            "url": "https://www.nature.com/articles/s43246-022-00294-8",
+            "overlap": "悬空单层与多层湿润均已有实测，缺少这里设定的同总层厚正反结构对照。",
+            "access": "公开正文 ESEM 与结果"
+          },
+          {
+            "title": "Suppression of intrinsic roughness in encapsulated graphene",
+            "url": "https://doi.org/10.1103/PhysRevB.96.014101",
+            "overlap": "悬空封装会改形貌，固定机械变量有必要。",
+            "access": "公开作者稿粗糙度比较"
+          },
+          {
+            "title": "Exploring the Wetting Property of Selected 2D Materials",
+            "url": "https://eprints-prod-01.library.pitt.edu/45445/",
+            "overlap": "石墨烯、hBN 的润湿与支撑效应已有学位研究。",
+            "access": "学位仓储摘要"
+          },
+          {
+            "title": "Optical sensor and method for manufacturing same",
+            "url": "https://patents.google.com/patent/US20220140163A1/en",
+            "overlap": "用 hBN 覆层保护光学石墨烯免受水吸附已有专利。",
+            "access": "公开专利结构说明"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "以加 hBN 作为全新的石墨烯防湿方案",
+        "url": "https://patents.google.com/patent/US20220140163A1/en",
+        "reason": "公开专利已明确 hBN 钝化以抑制石墨烯吸附空气水分。改为区分薄膜力学与液滴散射的层序对照。"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-08/audit.json",
+  "searchTerms": [
+    "直接请求 cond-mat/new 及查询变体、相关子领域与 recent，仍只见 12 月 7 日批次（新投 111、交叉 31、替换 56）。12 月 8 日 RSS 时戳更新但条目空；重试及子类结果见审计。未取得当天官方逐条清单，因此不宣布 12 月 8 日零新增。",
+    "UTC 12 月 7 日的 arXiv API 窗口返回投稿线索，时间不同于公告，12 月 8 日初投接口为空。另核 2609.16320 的 ID 与对应 Crossref 期刊 DOI。公开可读的 2612.09043v1 是磁原子附近能隙符号成像的理论计算，缺少独立实验，排除。",
+    "APS 主站及接受页、AAAS、Wiley、ACS、生长专刊直站有 403。Crossref 已按合并 ISSN 重试，仍有 429 的轨列作未核。Nature Portfolio 可读；不能据部分期刊的零回执推断全部无新增。",
+    "Nano Letters 排版版和独立 SI 入口未打开，精读口径为公开 arXiv v2 正文与随稿 SI。Nature Communications 公开接收稿有 5 层和 10 层实测；补充仅核可提取内容和主文指引，未把 PDF 截图用于发布。"
+  ],
+  "arxivDailyConfirmed": false
+}

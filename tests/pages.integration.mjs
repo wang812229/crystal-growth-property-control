@@ -237,19 +237,25 @@ test('current brief preserves bilingual titles, reading counts and screened sour
  }
  const archive=await readFile(new URL('archive/index.html',dir),'utf8');
  assert(archive.includes(`/reports/${r.date}`));
- assert.equal(audit.officialBatchDecisions.length,audit.arxivOfficialCounts.total);
+ if(audit.counts.arxivDailyConfirmed) {
+  assert.equal(audit.officialBatchDecisions.length,audit.arxivOfficialCounts.total);
+ } else {
+  assert.equal(audit.arxivOfficialCounts.date,r.date);
+  assert.equal(audit.arxivOfficialCounts.new,null);
+  assert.equal(audit.arxivOfficialCounts.cross,null);
+  assert.equal(audit.arxivOfficialCounts.status,'待核');
+ }
  assert(r.researchIdeas.ideas.length>=1&&r.researchIdeas.ideas.length<=3);
  assert(r.researchIdeas.ideas.every(i=>['needs-review','not-found-in-scope'].includes(i.status)));
 });
 
-test('weekend backfills have separate recent, archive, bilingual and idea entries',async()=>{
+test('weekend backfills have separate archive, bilingual and idea entries',async()=>{
  const [home,archive,index]=await Promise.all(['index.html','archive/index.html','assets/search-index.json'].map(path=>readFile(new URL(path,dir),'utf8')));
- assert.match(home,/editorial-button[^>]*reports\/2026-12-07\//);
+ assert.match(home,/editorial-button[^>]*reports\/\d{4}-\d{2}-\d{2}\//);
  assert.match(archive,/id="month-2026-12"/);
  const papers=JSON.parse(index);
  for (const [date,count] of [['2026-12-05',4],['2026-12-06',1]]){
   const url='reports/'+date+'/';
-  assert.ok(home.includes(url));
   assert.ok(archive.includes(url));
   const [report,ideas]=await Promise.all([url+'index.html','research-ideas/'+date+'.json'].map(path=>readFile(new URL(path,dir),'utf8')));
   const selected=papers.filter(p=>p.date===date);

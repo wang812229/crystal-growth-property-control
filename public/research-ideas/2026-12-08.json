@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-08",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-08",
+  "scope": "比较悬空少层石墨烯的 hBN 覆层正反层序、凝结几何与湿度反射的已有论文、预印本、学位与专利。",
+  "limitations": [
+    "待进一步查新。通用 hBN 防湿方案已有公开工作。该正反层序的比较仅是假设。"
+  ],
+  "ideas": [
+    {
+      "id": "suspended-graphene-bn-face-controls",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 2,
+      "title": "用正反面单层 hBN 区分悬空石墨烯的润湿和力学效应",
+      "material": "悬空 hBN(1L)/石墨烯(5L) 与同总层数的反向石墨烯(5L)/hBN(1L) 对照。RH 从上表面单侧引入。层数与覆盖连续性待核。",
+      "evidenceLevel": "12 月 8 日 Liu 等公开接收稿图1–5、Methods 与可读 SI，5/10 层膜的湿度反射非线性并伴随液滴分布变化。已发表的 hBN 润湿和封装石墨烯粗糙度为支持与限制。",
+      "question": "固定膜厚、张力、腔长时，仅改变暴露面终止层，是否足以让液滴分布和非单调反射转折同步移动？",
+      "prediction": "若主导变量是上表面凝结，换成 hBN 暴露面后液滴覆盖–RH 曲线会系统改变，反射转折随表面成像指标移动。把反射按实际径和覆盖率重排后两组差值应缩小。若两种层序的曲率相近而光学差异与液滴无关，应先检验光学边界或湿度驱动张力。",
+      "basis": "文献事实是独立样品的 −OH/含氧环境与膜褶皱讨论、液滴和模型散射之间存在相关。物理类比来自 hBN 热力学较稳定、sp² 六方，并且 B–N 键电性区别于 C–C。结构上保持石墨烯层数与名义面内载流子体系，把单层 hBN 上下互换可约束一部分厚度和刚度变量。该设计无需引入 3d/4d/5d 磁矩或磁稀释。近邻层耦合、褶皱、干转移残留、表面电荷和空气老化仍可改变信号。恐有裂边、气泡、不完全封闭或界面水进入，不能假定只变一个化学参数。",
+      "difference": "石墨烯上覆 hBN 防湿已有专利。当前假设限于两种次序、同层数、同间隙的悬空湿度实验，要求同测滴径、覆盖和干膜形变，分别拟合光学和机械变量。",
+      "plan": [
+        "同一批商业 5 层膜分四组，裸膜、1L hBN 上覆与下覆、空腔。每张在小孔窗口干转移后先做 AFM 台阶和 Raman 线扫核膜完整性。",
+        "同腔长在干燥/稳定湿度对照区测条纹与膜共振，选张力和无孔面积可比的样品。记录 hBN 晶片来源、位向、多点覆盖与不确定度。",
+        "用单侧受控湿度、合格露点计和同步同一区光学成像采集升湿/降湿。对照膜的光谱移动和表面液滴直径、覆盖率，重复多腔。"
+      ],
+      "controls": [
+        "5 层母膜、两种同总厚度层序、空腔，增加支撑区及独立 hBN 润湿片。无湿度时空腔和两种层序分别标定干涉转移函数。"
+      ],
+      "falsifiers": [
+        "仅有不连续 hBN 或两层序的有效张力、温漂差超同批基准时暂停物理归因。",
+        "上表面切换未改变水滴径/密度，反射却明显变化，液滴主导假说不成立。若漂移全由腔长变化解释，停止将其作为湿润散射证据。"
+      ],
+      "feasibility": "先用显微干转移、AFM、Raman、湿度腔与现成光纤谱仪。ESEM 或受控转台只用于通过首轮完整性和重复性的样品。",
+      "risks": "低层数 hBN 转移损伤、湿气沿边进入、微腔太小无法同步成像、膜张力分散和转移污染。可制备性、稳定性和本设计的新颖性仍待验证。",
+      "nextStep": "先做同孔径上下覆层各三片，建立干膜形变和真实 RH 误差。如果层序不能独立于膜张力控制，先缩小比较到已知张力的成对薄膜。",
+      "queries": [
+        "2026-12-08｜suspended few-layer graphene hBN top bottom wetting condensation Fabry Perot reflectivity",
+        "2026-12-08｜graphene hBN suspended encapsulated water condensation wetting arXiv roughness",
+        "2026-12-08｜graphene hBN wettability optical humidity site:patents.google.com；Exploring the Wetting Property dissertation"
+      ],
+      "remainingChecks": [
+        "看过母文、近邻润湿和封装论文、学位仓储与公开专利。继续查正反层序、单侧湿度、腔层厚度的材料数据库与专利族。当前不作穷尽结论。"
+      ],
+      "priorArt": [
+        {
+          "title": "Non-wetting of condensation-induced droplets on smooth monolayer suspended graphene",
+          "url": "https://www.nature.com/articles/s43246-022-00294-8",
+          "overlap": "悬空单层与多层湿润均已有实测，缺少这里设定的同总层厚正反结构对照。",
+          "access": "公开正文 ESEM 与结果"
+        },
+        {
+          "title": "Suppression of intrinsic roughness in encapsulated graphene",
+          "url": "https://doi.org/10.1103/PhysRevB.96.014101",
+          "overlap": "悬空封装会改形貌，固定机械变量有必要。",
+          "access": "公开作者稿粗糙度比较"
+        },
+        {
+          "title": "Exploring the Wetting Property of Selected 2D Materials",
+          "url": "https://eprints-prod-01.library.pitt.edu/45445/",
+          "overlap": "石墨烯、hBN 的润湿与支撑效应已有学位研究。",
+          "access": "学位仓储摘要"
+        },
+        {
+          "title": "Optical sensor and method for manufacturing same",
+          "url": "https://patents.google.com/patent/US20220140163A1/en",
+          "overlap": "用 hBN 覆层保护光学石墨烯免受水吸附已有专利。",
+          "access": "公开专利结构说明"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "以加 hBN 作为全新的石墨烯防湿方案",
+      "url": "https://patents.google.com/patent/US20220140163A1/en",
+      "reason": "公开专利已明确 hBN 钝化以抑制石墨烯吸附空气水分。改为区分薄膜力学与液滴散射的层序对照。"
+    }
+  ]
+}
