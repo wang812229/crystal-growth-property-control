@@ -1,6 +1,86 @@
 // 从已审阅报告生成，研究设想不计入论文目录。
 export default [
   {
+    "date": "2026-12-09",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-09",
+    "scope": "已知 Ta₁₋ₓNbₓTe₂ 系列在保留 3×3 低温相时的超快光谱与结构响应，按组成、性质、预印本、学位和专利查近邻。",
+    "limitations": [
+      "已知材料系列。具体动力学判据等待进一步查新和实验验证。"
+    ],
+    "ideas": [
+      {
+        "id": "tate2-nb-trimer-hot-electron-decoupling",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "低量 Nb 替位能否缩小 TaTe₂ 电子失相干与晶格响应的时间差",
+        "material": "Ta₁₋ₓNbₓTe₂，Nb 进入 Ta 金属位，先选仍显 3×3 低温相的两个低 x。用 Te²⁻ 的形式计数对应金属位 4+、名义 d¹；真实价态、电荷转移与链内占位待测。",
+        "evidenceLevel": "本期 Wu 等公开接收稿图1–4、Methods、SI Notes 1–5。母体早期谷填充强，峰间距收缩较迟、较小。已有 CVT 固溶系列的静态转变被 Nb 抑制。",
+        "question": "保持低温 3×3 相，匹配初始有序程度和注入电子能量后，低量 Nb 是否让晶格超结构峰与能隙幅度更早衰减？",
+        "prediction": "假说是低量 Nb 削弱或打散一部分 Ta–Ta 局部键合。在同一吸收通量、实测电子温升和近似相同的平衡超结构归一口径下，随实测 x 上升，超结构峰面积与峰间距的下降更接近谷填充时刻，并呈更大的相对变化。若只有基线展宽增大，面积与峰间距的相对动力学保持，倾向无序散射解释。",
+        "basis": "同族 Nb 与 Ta 名义等价，保持 Te 配体、电子计数和框架，避免 W/Mo 等不同 d 计数把载流子变化混入。Nb 的 4d 更局域且自旋轨道作用通常弱于 Ta 5d，可能改局部杂化和键强。相同六配位四价半径近似，平均化学压力未必占主导；实际键角、层距、局部键长和金属位偏好要测，不能仅按原子序数排序。当前观察无须假定出现局域磁矩或磁稀释。两端元存在不同温区畸变，低量固溶还可能导致局域 3×1／3×3 混相、Te 缺陷和链位选择。",
+        "difference": "单做 Ta→Nb 固溶和静态转变早已发表，TaTe₂ 的超快结构淬火也有前作。此处检验的是保留母相的低 Nb 序列中，在匹配光吸收、平衡序和电子温升后，峰距与结构峰的响应是否更早追上谱谷填充。",
+        "plan": [
+          "按已报道固溶晶体路线做母体及至少两个低 Nb 批。先用 WDS／EDS 面扫与定点复测实际 x、Te 偏离和梯度，用单晶 XRD／低温衍射判定结构、第二相与孪晶。",
+          "用同一温度相对各自转变温度和同一实测 3×3 强度范围建立对照，校准厚度、热容近似和光吸收。低通量下测 tr-ARPES 谱谷、峰距以及独立时分辨衍射；先和母相对时对位。",
+          "对每个 x 保存至少两个位置，按实测成分重画谷填充、峰宽、峰间距、超结构峰面积/宽度/中心及响应函数卷积，比较延迟不确定度。"
+        ],
+        "controls": [
+          "母体 TaTe₂、低 Nb 两点、多点同批；NbTe₂ 端元仅作结构与光学参照。比较共同绝对温度和共同相对转变温度，检查热积累与非热效应。"
+        ],
+        "falsifiers": [
+          "在匹配吸收和有序程度下，若 x 增大而峰距与超结构的时序、幅度在误差内不变，假说受限。只有谷更快填充支持散射变量。",
+          "出现 3×1 与 3×3 混相、Te 偏离严重、成分不均或端元结构已替换母相时停止把趋势归给同相键合。"
+        ],
+        "feasibility": "已知静态 CVT 系列可作为样品基础，优先做成分、衍射、输运与光学吸收，只有同相和批次重现后预约超快 ARPES／衍射。",
+        "risks": "混相、Nb 偏析、随 x 同时改变吸收和电子热容、不同探针体积及大于效应的零时不确定度。公开结果不能确认拟议低 Nb 批在所选温区的稳定性或创新性。",
+        "nextStep": "先筛母体和两个实际低 Nb 点的 3×3 峰及 Te 计量，合格后在同吸收通量测峰面积、谱峰距和谷的时延。",
+        "queries": [
+          "2026-12-09｜Ta1-xNbxTe2 OR TaTe2 Nb substitution + 3x3 trARPES pump probe",
+          "2026-12-09｜TaTe2 Nb trimer gap filling time-resolved site:arxiv.org",
+          "2026-12-09｜TaTe2 Nb 3x3 ultrafast thesis；TaTe2 NbTe2 charge density wave site:patents.google.com"
+        ],
+        "remainingChecks": [
+          "已核公开论文题录、预印本、学位摘要和开放专利，等价公式、未索引论文及专利族仍需补查。仅以待进一步查新的物理假设发布。"
+        ],
+        "priorArt": [
+          {
+            "title": "Structural, electrical, and thermoelectric properties of distorted 1T-Ta1-xNbxTe2 single crystals",
+            "url": "https://doi.org/10.1209/0295-5075/109/17003",
+            "overlap": "直接报道了对应固溶系列的制备、结构与静态性质变化。",
+            "access": "公开题录和摘要"
+          },
+          {
+            "title": "Femtosecond trimer quench in the unconventional charge-density-wave material 1T′-TaTe₂",
+            "url": "https://doi.org/10.1103/PhysRevB.110.085155",
+            "overlap": "母相超快衍射，给结构测量的对照。",
+            "access": "机构公开稿"
+          },
+          {
+            "title": "Light-induced phase transition and femtoseconds electronic dynamics in TaTe2",
+            "url": "https://www.politesi.polimi.it/handle/10589/235536?mode=complete",
+            "overlap": "邻近母相飞秒 tr-ARPES 学位工作。",
+            "access": "机构学位题录和摘要"
+          },
+          {
+            "title": "Electrically conductive thin films and electronic devices including the same",
+            "url": "https://patents.google.com/patent/KR20150142372A/en",
+            "overlap": "覆盖单斜 TaTe₂／NbTe₂ 类导电薄层的专利，未据此认定超快量对照。",
+            "access": "公开专利正文"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把 TaTe₂ 的 Nb 固溶与静态转变抑制作为新材料结论",
+        "url": "https://doi.org/10.1209/0295-5075/109/17003",
+        "reason": "已有直接的组分系列和静态物性证据，当前只提出同一低温相中的结构与电子动力学对照。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "schemaVersion": 1,
     "reviewedAt": "2026-12-08",
