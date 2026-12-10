@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-10",
+  "issue": "105",
+  "headline": "锡卤纳米线的两段 CVD 给出可复现实验窗口。MoS₂ 中插入单层 hBN 后仍能驱动铁电畴，Cu₂TBA 的高面外电导和 FeCA 的三个磁温标值得并读。",
+  "hotspot": "锡卤纳米线的两段 CVD 给出可复现实验窗口。MoS₂ 中插入单层 hBN 后仍能驱动铁电畴，Cu₂TBA 的高面外电导和 FeCA 的三个磁温标值得并读。",
+  "searchWindow": "北京时间 2026-12-10 00:00–13:50。期刊采用出版社在线日期，预印本采用官方公告日，逐篇保留实际 v1 提交日期。已有高相关当日稿件，未启用三日回溯。",
+  "accessSummary": "8 篇、3 个板块。正式期刊 1 篇，独立 arXiv 7 篇。8 篇公开正文可访问，8 篇精读，0 篇仅摘要。浙大机构会话未验证。",
+  "papers": [
+    {
+      "titleZh": "用于近红外激射的无铅无机钙钛矿纳米线的气相生长",
+      "material": "CsSnI₃₋ₓBrₓ",
+      "institutions": "莱斯大学、雷恩大学及法国国家科学研究中心、雷恩国立应用科学学院",
+      "category": "晶体生长和物性调控",
+      "method": "两步常压 N₂ CVD 后做 SEM、AFM、HRTEM／EDX，比较三种非外延衬底的光谱与形貌。",
+      "conclusion": "先沉积 CsBr 再引入 SnI₂ 可在非外延表面长出富碘纳米线。银镜样品在 6.4 K 出现近 1.31 eV 窄峰与阈值，材料质量和光腔损耗的贡献尚未拆开。",
+      "tags": [
+        "arXiv",
+        "两步 CVD",
+        "锡卤钙钛矿",
+        "近红外激射"
+      ],
+      "access": "全文精读｜公开 v1 生长、Experimental Method、Cryogenic photoluminescence measurements、图1–4；正文所引独立 SI 图 S1–S5 待补。",
+      "sections": [
+        {
+          "title": "先看有没有可迁移的生长窗口",
+          "text": "锡卤体系的一步 CVD 面临两个前体的输运窗口错开。图2最直接的工艺证据来自先放下含 Cs 的沉积物，再引入 SnI₂，从而把供料和反应阶段拆开。一次混放前体的对照主要形成团聚物，分步法可在 SiO₂/Si、带 SiO₂ 覆层的保护银镜、DBR 镀层玻璃上得到纳米线。银镜的晶体 Ag 与线之间隔着约 100 nm SiO₂，因此这个对照支持无需与 Ag 直接外延。引入 DBR 是跨衬底路线的可行性验证，其表面化学与粗糙度没有作为受控单变量。"
+        },
+        {
+          "title": "把两段炉程分开核对",
+          "text": "正文 Experimental Method 给 CsBr 99.9%、SnI₂ 99+%，一英寸石英管、常压 N₂、样品面朝下紧邻其下方舟中前体。衬底约 1.5 × 1.25 cm²，丙酮和异丙醇清洗，N₂ 干燥。第一段约 5 mg CsBr，两段均从 650 sccm 吹扫 15 min 开始。第一段吹扫后改 150 sccm，100→530 °C 约 10 min、保温 1 min，风冷并保持 N₂。第二段换舟，650 sccm 下 100→250 °C 约 5 min、保温 1 min，降温改 150 sccm，无生长后退火。正文的讨论给代表性 SnI₂ 源量约 3.7 mg，Experimental Method 给约 3 mg，应保留成两档实际称量变量。舟面至衬底精确间隙、原位衬底温度、气体纯度与 O₂/H₂O 背景分压、面密度分布和批次收率均未报告。"
+        },
+        {
+          "title": "沿着时间序列判断成核模型",
+          "text": "图2以第二段时长 0、30、120 s 分别截取的形貌支持蒸气进入后发生重排并出现细长结构。作者用类似 Ostwald 熟化后伸长解释，属于机制提议，同一核的物质收支和前体物相尚无原位跟踪。气相卤素交换与迁移也可能造成 Br 较弱。复现实验宜把各时间点单独制成盲样，增加来自同一衬底位置的界面截面并同步获取元素地图。第一段时间与舟距先固定，通过同一炉升温曲线分开比较第二段时间和 SnI₂ 称量，才能把纳米线长宽比的变化归给实际变量。"
+        },
+        {
+          "title": "样品尺寸、成分与结构证据",
+          "text": "图1代表线长约 9.6 μm，AFM 的一条代表性高度约 200 nm，不能当作所有线的中位数。HRTEM 有规则晶格纹，EDX 共定位 Cs、Sn、I，Br 较弱，室温 PL 约 1.33 eV。正文判断属于富 I 的 CsSnI₃₋ₓBrₓ，正文未报告相同样品的可靠定量 x、Sn 价态、单畴取向、空间群精修、全批 XRD/Laue、WDS/ICP 或质量收率。图3在两衬底上看到约 0.21 与 0.24 nm 的间距，尚未标定对应晶面，不据此算应变。对富碘窄细纳米线，测成分梯度时需同步记录电子束剂量和重复测量前后形貌，避免把受束损后的卤素梯度当成原材料属性。"
+        },
+        {
+          "title": "把增益、光腔和材料质量拆开",
+          "text": "图4在约 6.4 K、10⁻⁴–10⁻⁵ torr，以 595 nm 皮秒脉冲、78 MHz、约 1.2 μm 光斑泵浦，给 10–2000 μJ/cm²。银镜上一条线出现约 1.31 eV 窄峰，在代表性的 790 μJ/cm² 时线宽约 3.2 meV。输出曲线两段斜率交点给该线约 460 μJ/cm²，摘要另报所测线最低约 444 μJ/cm²。正文报最高 Q≈408。偏振中自发光偏沿线，窄峰偏垂线，符合不同模式。SiO₂/Si 线在本次条件下主要蓝移、展宽，无对应窄峰。最强证据是同一条线上强度斜率改变、收窄和偏振改变共现。线宽及 Q 还受仪器分辨率、吸收、泵斑和受激区域长度影响。两衬底各线的体积、光损与缺陷水平未匹配，尚未证明银镜提高了晶体质量。"
+        },
+        {
+          "title": "下一炉的优先级",
+          "text": "首读图1–2和 Experimental Method，核对炉温口径、SnI₂ 加料量和各时间点。第二读图3–4，抄录每条纳米线的长度、厚度、照射位置与阈值拟合口径。背景综述可略读。优先同炉并排放相同顶层 SiO₂ 的银镜和非镜基片，记录上表面粗糙度。先统计跨位置密度与直径分布，再匹配线长和厚度测两衬底的低温 PL、时间分辨 PL及反射。若寿命接近而银镜的阈值显著较低，腔泄漏解释获得支持。若掺卤量、寿命或表面形貌同步变化，应保留材料质量通道。只有相组成与光路批间重现后再尝试放大衬底。"
+        },
+        {
+          "title": "同炉统计哪些数据才能决定是否换底",
+          "text": "对同一片，先画生长区域坐标和炉内受热方向，记录舟放置编号、衬底正反朝向、所测线与炉入口的相对位置。图1和图3的显微照片还不足以估计单位面积产率，放大量试验应在光学图上先登记每平方毫米线数、断线比例、线长和直径分布，再盲选进 TEM 或低温光谱。横截面可同时检查线体与玻璃覆盖层的界面。测量后归档未成线的团簇和时间序列，否则容易只保留能激射的长线从而高估工艺稳定性。当前正文未报告气流停机到空冷的温度轨迹，尤其第二段的快速冷却可能影响卤素扩散和锡氧化。建议取下样片时记录暴露时长，并做同炉同位置的短暂空气暴露对照，避免把发光随存放衰减误判为两类基片本征差异。"
+        },
+        {
+          "title": "用光谱阈值筛掉其他窄峰解释",
+          "text": "激射判断的强项是同一次功率扫描兼有窄峰、斜率改变、偏振与自发发光不同。对单根线而言还要看阈上谱峰在位置上是否跟随腔长，是否能在两个端部成像，以及光谱线宽是否达到仪器响应下限。建议把试样长度用 AFM 或光学图实测后代入腔模间距，仅据此设计端面收光和换泵斑复测。对 SiO₂/Si 上高激发下的线性转亚线性，建议同步测温变光谱和寿命来区分局部加热、态填充、何时需要纳入 Auger 模型。约 460 μJ/cm² 的阈值来自两段拟合外推的交点，文中另外给最低 444 μJ/cm² 与最高 Q，复现应保存每根线的整条输出曲线、光斑有效面积定义和误差，避免把两个极值自动配到同一线。改变光路和保留同一样品可帮助区分光腔条件和一炉内真实材料差异。"
+        },
+        {
+          "title": "可以暂停的条件",
+          "text": "如果同炉先导试验在多数视野生成颗粒而非线，先补舟距和实际表面温度，再去区分光学增益。若富 I 与弱 Br 仅因检测极限，优先加有成分标样的定量 EDX 或相关面扫；即使看见局部晶格条纹，也应等面外反射和至少两种方向的衍射标定后才讨论空间群或点缺陷。镜与非镜在同等泵浦与几何下出现差异时，要把近红外反射率独立量出来。若同材同线的受激峰对位置或光斑变化极敏感，应把它作为腔几何的线索记录，而不能据一条最好的线判断生长窗口对缺陷有单向作用。"
+        }
+      ],
+      "readingStatus": "full",
+      "rating": "A",
+      "readingGuide": {
+        "priority": "优先精读",
+        "first": "图1–2和 Experimental Method，再看图3–4。",
+        "focus": "每段炉程及 SnI₂ 称量口径，拉曼或衍射能否独立定相。",
+        "next": "同炉等表面 SiO₂ 的有镜／无镜对照，匹配线尺寸后测阈值与 PL 寿命。"
+      },
+      "id": "2612.13911",
+      "doi": "https://arxiv.org/abs/2612.13911v1",
+      "title": "Vapor Growth of Lead-Free Inorganic Perovskite Nanowires for near-infrared Optical Lasing",
+      "publishedAt": "2026-12-10",
+      "arxivId": "2612.13911",
+      "journal": "arXiv（凝聚态）",
+      "fullText": "https://arxiv.org/pdf/2612.13911v1",
+      "date": "2026-12-10 arXiv 公告",
+      "selectionStatus": "arxiv-new",
+      "versionNote": "官方 12 月 10 日新投批次；Atom v1 首次提交 2026-12-09 03:38（北京时间）。未查到同题正式期刊 DOI。arXiv ID 2612.13911v1。",
+      "authors": "Luyao Shi; Hao Zhang; Xinting Shuai; Maryam Amiri; Dian Pan; Rohith Narra; Yijun Zhou; Xiang Zhang; Robert Vajtai; Claudine Katan; Jacky Even; Aditya Mohite; Pulickel M. Ajayan"
+    },
+    {
+      "titleZh": "超润滑滑移铁电性的观测",
+      "material": "MoS₂/单层 hBN/MoS₂",
+      "institutions": "康奈尔大学、康奈尔卡弗利纳米科学研究所、南洋理工大学、日本物质材料研究机构、马克斯·普朗克物质结构与动力学研究所",
+      "category": "二维材料与量子器件",
+      "method": "同源 MoS₂ 对准叠层，局部插 1L hBN，以室温选区暗场 TEM、KPFM、输运和计算对应畴与极化。",
+      "conclusion": "插入单层 hBN 后表面势对比从 112 到 30 mV，保留电场可驱动畴转变。在特定器件中，按串联电容模型估算极化反转功低约一数量级。",
+      "tags": [
+        "arXiv",
+        "滑移铁电",
+        "范德华叠层",
+        "原位 TEM"
+      ],
+      "access": "全文精读｜公开 v1 图1–4、Methods、Extended Data 图1、6与表1。 PDF 大文件传输不完整，以官方 HTML 补读主文；独立 SI 的 Supplementary Notes 待补。",
+      "sections": [
+        {
+          "title": "为什么一层间隔层没有把极化抹掉",
+          "text": "对齐的双层 MoS₂ 中，AB、BA 畴对映并可随电场发生面积交换。加入一层与两侧 MoS₂ 不共格的 hBN，作者同时问两件事：位移势垒是否下降，和可逆极化是否仍在。样品把有与无间隔层的区域做在同一体系中。图1中的电势对比和畴结构给两条独立观测，随场的畴运动在图2。分清两个问题很重要，弱摩擦、弱壁钉扎、极化幅度和外部电路功耗各有独立的定义与测量。"
+        },
+        {
+          "title": "叠层、厚度、取向和样品质量",
+          "text": "Methods 用 SiO₂/Si 机械剥离，MoS₂、较厚 hBN 和石墨常用 280 nm 氧化层，1L hBN 用 90 nm 以提高光学对比。MoS₂ 单层用 AFM 切成两半，PC/PDMS 在 100–120 °C 拾取，使两层目标相对扭角为零。用二次谐波判晶轴。二次谐波常规强度测量不能分辨旋转 0°/180°，T3 将同片 hBN 一半显式旋转 180°再取，比较相对翻转。TEM 样品清除堆栈气泡后释放在 Si₃N₄ 膜，输运样品约 180 °C 释放。正文未报告源晶体的生长温区、纯度、退火、产率、详细批次、成分定量或整层位点取向精修。薄层质量在本稿主要由光学识别、空间成像与衍射选斑验证。"
+        },
+        {
+          "title": "用两种测量区分电势和畴几何",
+          "text": "室温、120 kV 暗场 TEM 只选 MoS₂ 一阶或二阶布拉格斑，一阶倾约 5°获得亮暗畴，二阶可视畴壁。亮暗绝对堆垛归属需额外对照。图1 KPFM 以石墨接地，Pt–Ir 探针、0.5 Hz 扫描，交流约 6 V、2 kHz，得到邻畴电势差 2ΔVₚ，双层 112 mV、含 hBN 30 mV，比例约 27%。电势差不是直接测出的偶极矩，作者的电容换算还用相对介电常数。图2 T1 随场弯曲且近可逆，T2 有滞回，零偏置的面积依赖先施 +0.8 或 −5.5 V 的历史。滞回形态随器件局域钉扎变化，复现应保存同一视野多轮扫回零场的图。"
+        },
+        {
+          "title": "对照保留、模型和尺度边界",
+          "text": "有效畴壁宽度用弹性能模型换算堆垛势垒，含间隔约低十倍。图2e 的矫顽尺度与图1 的 KPFM 差共同给极化反转电功估算约 0.2 与 0.02 fJ/μm²。这个量排除了外电路损耗、容性充电及漏电，实验对畴壁缺陷密度、局部薄层有效介电常数和两种样品不均一较敏感。T3 的特别之处是同一 MoS₂ 外层取向下，hBN 旋转 180°，对同一指定堆垛判定极化翻转，支持间隔层参与产生极化。输运读出与栅陷阱或接触变化可能共存，建议对称电极馈入、空白栅堆叠对照，避免将存储窗口本身直接归因给极化。"
+        },
+        {
+          "title": "读图顺序与最小下次试验",
+          "text": "先图1g–h的电势，接图2a–e 的同片畴动力学，再看 180° T3 与后述模型，器件应用论述可最后读。下一片把对称双层、平行 1L hBN、相对翻转的 1L hBN 做成相邻窗口，选相同包层厚度和接地。切片前后用二次谐波和衍射定位晶轴，并对同一个畴壁在不同扫速、视野、极化历史下重复成像。先做低剂量 TEM 重复和前后 KPFM，排查束致污染、充电或泡边应变。若同一区域的电势符号仅与接地或扫描顺序改变，先定位陷阱或接触。只有可重复的取向奇分量与畴位移相符，再把极化反转场与矫顽历史做统计。"
+        },
+        {
+          "title": "畴壁加宽是观察，势垒是估计",
+          "text": "图1e用多个二阶反射区分三类由 Burgers 矢量表征的壁。强度线剖面拟合得到插层后的壁宽约为参考的 3.4 倍。这是同型壁的空间信号，能量估计还需要两种堆叠的有效面内弹性接近以及壁宽误差传播。由 δ⁻² 得到约一个数量级的势垒下降，公式中若可形变的 hBN 或边缘钉扎修正有效刚度，反推势垒绝对值会变化。T3 中有参考 MM 在两个有间隔区中间，图3比较正电压下亮域或暗域扩展的相反方向。使用同一个选斑和同一倾角对比，可削弱跨设备成像条件不同的解释。试验前先用两个衍射方向确认各片的壁类型，逐类比较宽度分布和成像传递函数，再看有效刚度假设是否合理。"
+        },
+        {
+          "title": "低温电阻读出作为第四条证据",
+          "text": "图4的石墨烯探测层给中性点电阻双峰，P1 与 P2 推得的相邻域势差约 124.5 和 32.8 mV，接近室温 KPFM 的 112 和 30 mV。两者测不同器件，不能要求在单一误差棒内完全一致。输运在 1.5 K、四端 17.777 Hz 进行，P1/P2 分别用约 1/10 nA。P2 先后施加约 +0.7 或 −1.5 V 脉冲，再回零底栅读固定顶栅处的电阻，稿件给约 24 s 的脉冲间隔。这个保持窗口建立了读写证据，还需把读电流、界面陷阱、器件静态电容与宏观漏电拆开。用同样栅堆叠但没有极性层的片、固定两个待测电阻分支及交换读出接点，可估材料以外的电荷滞回。"
+        },
+        {
+          "title": "把已有理论和本次实验放在一条路线上",
+          "text": "Zihao Yang 与 Menghao Wu 在 2025 年已对相同类型 MoS₂ 间隔体系提出理论路线，DOI 为 10.1063/5.0265773。本期 Zhen Yang 等的新增信息是原位畴像、室温电势与对间隔层取向的直接依赖。简单把 hBN 只当作增大间距，按引用的指数衰减会给远比观测小的电势；论文用约 6.2 与 9.5 Å 的层距估算这个量级。读结果须记住它是在对照模型下比较，层距并非所有畴同一个实测值。研究路线所需的关键复现是同一预标晶轴的样片上分别改变视野、栅压和间隔层取向，并同时取得结构和局部电势。若看到亮暗扩展的相反方向却没有室温局域势对照，优先查相位标定和束照剂量。"
+        }
+      ],
+      "readingStatus": "full",
+      "rating": "A",
+      "readingGuide": {
+        "priority": "优先精读",
+        "first": "图1g–h、图2整片的畴演变和图3的旋转对照。",
+        "focus": "112 与 30 mV 的电势定义，极化反转电功估算中的电容、钉扎和接地。",
+        "next": "同片做对照层，核对 hBN 转向符号及低束剂量下的循环复现。"
+      },
+      "id": "2612.13844",
+      "doi": "https://arxiv.org/abs/2612.13844v1",
+      "title": "Observation of superlubric sliding ferroelectricity",
+      "publishedAt": "2026-12-10",
+      "arxivId": "2612.13844",
+      "journal": "arXiv（凝聚态）",
+      "fullText": "https://arxiv.org/html/2612.13844v1",
+      "date": "2026-12-10 arXiv 公告",
+      "selectionStatus": "arxiv-new",
+      "versionNote": "官方 12 月 10 日新投批次；Atom v1 首次提交 2026-12-09 03:00（北京时间）。未查到同题正式期刊 DOI。arXiv ID 2612.13844v1。",
+      "authors": "Zhen Yang; Lopa Bhatt; Lewis Holland; Jing Huang; Kihong Lee; Kenji Watanabe; Takashi Taniguchi; Kin Fai Mak; Jie Shan; Daniel Bennett; David A. Muller; Kenji Yasuda"
+    },
+    {
+      "titleZh": "金辅助剥离在 3R-MoS₂ 中形成大面积层间畴：迈向可扩展的莫尔工程",
+      "material": "双层／三层 3R-MoS₂ 与 Au",
+      "institutions": "马德里自治大学、穆尔西亚大学、西班牙国家研究委员会马德里材料科学研究所",
+      "category": "晶体生长和物性调控",
+      "method": "商购 3R 单晶金辅助剥离，AFM、同区 FM-KPFM／拉曼及去金重沉积对照。",
+      "conclusion": "金辅助剥离使大面积双层、三层呈现离散电势畴；去金后消失、重放金上未恢复。原子堆垛、滑移与莫尔重构尚待直接区分。",
+      "tags": [
+        "arXiv",
+        "3R-MoS₂",
+        "层间畴",
+        "金辅助剥离"
+      ],
+      "access": "全文精读｜公开 v1 图1–5，SI S1–S13 与 S6 Experimental section。",
+      "sections": [
+        {
+          "title": "大面积剥离也改变层间排列吗",
+          "text": "图1在新鲜多晶 Au 上机械剥离，无主动定角叠层。商购 HQ Graphene 3R-MoS₂ 晶体，Si/SiO₂ 上先 3 nm Ti 再 10 nm Au，金属电子束蒸镀或溅射。单层常达数百 μm，双层单片可逾 100 μm，AFM 厚度与连续形貌为层数依据。正文未报告源晶体生长气氛、温区、纯度、输运剂、退火、各批取向、Laue／XRD 成分精修或产率。金膜新鲜程度、压力和剥离剪切历史值得实际记录。"
+        },
+        {
+          "title": "势台阶、振动共定位与构型边界",
+          "text": "图2及 S2–S6给三角、长条和不规则势畴，双层通常两级、三层多级。KPFM 用 Pt/Ir，2.5 V 交流、7 kHz。图3在同区 532 nm、低于 0.3 mW、60 s 积分时跟踪 A₁ 模，区域边界与势图对应。势台阶和拉曼频移可共同响应电荷转移、应变或滑移，当前未用原子结构成像给各畴唯一的堆垛标签。"
+        },
+        {
+          "title": "为什么先看去金对照",
+          "text": "图5先保护后去金，电势对比消失，补充图 S11 的单层 PL 恢复说明衬底耦合确实改变；转到新金仍无原对比。这是对静态接触可充分产生图样的直接反证，拆层、转移应力或表面残留也可能使结构和探针感度改写。图4的单层振动参照有助比较金接触强度，分析可略读莫尔器件展望。"
+        },
+        {
+          "title": "下一批样片",
+          "text": "首读图5与 SI S5、S6。保留不去金的同片窗口、仅涂保护层的对照与原始 Au 膜 AFM。对比两种金膜工艺以及至少两种可重复剥离速率，先用同区低频剪切拉曼和 KPFM，再选两条长畴壁做方向敏感的衍射或原子分辨成像。若只变势差而结构对照不变，优先解释为金耦合和电荷重分布。"
+        }
+      ],
+      "readingStatus": "full",
+      "rating": "B",
+      "readingGuide": {
+        "priority": "按实验方向阅读",
+        "first": "图5加 SI S5–S6，回看图1–3的同区数据。",
+        "focus": "去金后失去的电势信号与重新定位的拉曼原始曲线。",
+        "next": "同片保留原金区域，低频拉曼与选区衍射对照不同剥离剪切。"
+      },
+      "id": "2612.14940",
+      "doi": "https://arxiv.org/abs/2612.14940v1",
+      "title": "Large-Area Interlayer Domain Formation in 3R-MoS₂ by Gold-Assisted Exfoliation: Towards Scalable Moiré Engineering",
+      "publishedAt": "2026-12-10",
+      "arxivId": "2612.14940",
+      "journal": "arXiv（凝聚态）",
+      "fullText": "https://arxiv.org/pdf/2612.14940v1",
+      "date": "2026-12-10 arXiv 公告",
+      "selectionStatus": "arxiv-new",
+      "versionNote": "官方 12 月 10 日新投批次；Atom v1 首次提交 2026-12-09 21:09（北京时间）。未查到同题正式期刊 DOI。arXiv ID 2612.14940v1。",
+      "authors": "Mariana M. Gomes; Aitor Zambudio; Andres Castellanos-Gomez; Carmen Munuera; Álvaro Rodríguez; Pablo Ares"
+    },
+    {
+      "titleZh": "扩展配体 π 共轭实现二维金属–有机框架的强层间电子耦合",
+      "material": "Cu₂TBA",
+      "institutions": "北京大学、南京大学、西湖大学、西湖高等研究院、香港中文大学（深圳）",
+      "category": "晶体生长和物性调控",
+      "method": "Cu²⁺ 与扩展多环 π 共轭配体水热组装，micro-ED、冷冻电镜与单晶垂直输运结合。",
+      "conclusion": "Cu₂TBA 晶体堆垛方向室温最高测得 295 S/cm，高温区呈类金属斜率；约 266 K 以下转向热激活。",
+      "tags": [
+        "arXiv",
+        "导电 MOF",
+        "水热生长",
+        "层间输运"
+      ],
+      "access": "全文精读｜公开 v1 Synthesis and characterization、Charge transport、图1–4；含试剂配方、微晶结构与电极数据的独立 SI 待补。",
+      "sections": [
+        {
+          "title": "设计假设和对照",
+          "text": "与 HHTP 比，扩展稠环 TBA 提高离域与可极化性。图1二聚体 DFT 对转移积分的比较给出配体选择的依据。Cu²⁺ 以 [CuO₄] 节点连接 TBA，使层内配位和层间 π 面堆垛可分别讨论。二聚体计算未覆盖真实晶体所有堆垛、价态或载流子浓度差，需要图2–4实际结构和电性佐证。"
+        },
+        {
+          "title": "晶体证据和复现信息",
+          "text": "作者称水热合成，TBA 难溶，以悬浊状态参与反应。观察到加 Cu²⁺ 后逐步变色。正文引 PXRD、SAED、micro-ED 及显微图。棒状晶体长超过 10 μm，micro-ED 给约 1.6 nm 菱形孔、层距 3.29 Å，相邻层沿 b 滑移 1.88 Å；图2晶格 FFT 约 3.3 Å 提供实空间检查。正文未给原料纯度、完整配比、装釜气氛、升温时长、精确收率、WDS/ICP 数据和本稿正文可直接核验的空间群参数，具体温区、结构精修、批间尺寸数据需取 SI。微晶衍射与单晶输运的对象未建立逐根对应。"
+        },
+        {
+          "title": "最高电导与转变的解释",
+          "text": "图4沿堆垛方向室温电导最高 295 S/cm。约 266 K 以上电导随升温下降，150–266 K 可按 Arrhenius 拟合，得 26.3 meV。前者属类金属温度趋势，后一数值是活化拟合，不能直接指定本征带隙。温变滑移导致耦合变弱是作者假设，缺少温变同尺度结构对照。正文引用 S18–S20 和表 S3，先补原始电路、接触几何、电流密度与尺寸误差再比较报道中的最高值。"
+        },
+        {
+          "title": "首读与下一炉",
+          "text": "先读图2的 micro-ED／cryogenic TEM，再看图4单晶温变曲线和几何，图1孤立配体推导第二轮看即可。建议同配体批次按温变输运分档，分别量棒长、截面积和电压探针间距，做温变衍射或变温振动拉曼。至少留同一根的升降温、替换端子的接触敏感性和不同长度四探针对照。只有结构变化或堆垛变化与转折在温度和热滞后上吻合，才推进耦合转变解释。"
+        },
+        {
+          "title": "接触、电导统计与可公开补件",
+          "text": "图4a正文报告室温两探针和四探针 I–V 近线性且相近，说明该器件接触项较小。图4c表示多个器件批次（S1–S7）的电导统计，295 S/cm 作为最高值引用。结构备查 CCDC 2608988，论文正文已列编号。可按拿到的 CIF 独立核对空间群、坐标和占位，分开报告几何尺寸误差、I–V 线性范围及随温度变化的接触电阻。图2方片投影中约 1.6 nm 的正交周期与棒件层距是不同测量几何；用前者的 FFT 不足以代替纵向输运晶体尺寸，也不应拿最优样品对其他材料的总体统计。"
+        }
+      ],
+      "readingStatus": "full",
+      "rating": "A",
+      "readingGuide": {
+        "priority": "优先精读",
+        "first": "图2微晶结构、图4跨层输运，再看图1配体设计。",
+        "focus": "把 295 S/cm 的最大单根值、温变 266 K 与模型活化能分开。",
+        "next": "拿齐补充材料，按不同棒尺寸和端子复测，同时加温变衍射。"
+      },
+      "id": "2612.14352",
+      "doi": "https://arxiv.org/abs/2612.14352v1",
+      "title": "Extended Ligand π-Conjugation Enables Strong Interlayer Electronic Coupling in Two-Dimensional Metal–Organic Frameworks",
+      "publishedAt": "2026-12-10",
+      "arxivId": "2612.14352",
+      "journal": "arXiv（凝聚态）",
+      "fullText": "https://arxiv.org/pdf/2612.14352v1",
+      "date": "2026-12-10 arXiv 公告",
+      "selectionStatus": "arxiv-new",
+      "versionNote": "官方 12 月 10 日新投批次；Atom v1 首次提交 2026-12-09 13:11（北京时间）。未查到同题正式期刊 DOI。arXiv ID 2612.14352v1。",
+      "authors": "Yunlong Fan; Haoyang Zhang; Zhenghan Zhang; Jinkun Guo; Haolin Zhong; Yingchao Wang; Tianyang Chen; Ze-Fan Yao; Lei Sun; Jian Li; Jin-Hu Dou"
+    },
+    {
+      "titleZh": "扭转辅助辨析二维反铁磁体 CrSBr 的不同磁构型",
+      "material": "CrSBr 正交单层—三层异质叠层",
+      "institutions": "瓦伦西亚大学分子科学研究所",
+      "category": "磁性、拓扑与自旋",
+      "method": "惰性条件剥离与干转移，低温、面内场、偏振分辨微区 PL，比较参考三层与扭转搭接区。",
+      "conclusion": "正交单层接触使三层的中间翻转态在 PL 中可区分，部分场循环揭示亚稳态；具体自旋排列用界面交换模型解释。",
+      "tags": [
+        "arXiv",
+        "CrSBr",
+        "交换耦合",
+        "偏振光致发光"
+      ],
+      "access": "全文精读｜公开 v1 正文、Methods、图1–4，引用的模型 Supporting Information DOC 待补。",
+      "sections": [
+        {
+          "title": "关键对照在同一片三层",
+          "text": "CrSBr 三层有多个中间层磁矩排列，净磁矩相同未必光谱可区分。将单层正交搭接到同样品的三层边上，让三层的 b 易轴对应单层中间轴。沿三层 b 加场，偏振选三层贡献，借界面交换改变相对能序。无搭接三层提供同材料光学与场史基线。"
+        },
+        {
+          "title": "样品和手段的边界",
+          "text": "手套箱机械剥离，用校准反射对比分辨单至三层，PC/PDMS 干转移，hBN 封装，基底为 Si。正文未报告原料纯度、块体配比、炉温、气氛条件数值、退火、产率、批次、定量 EDS 或取向衍射精修。Methods 的 μ-PL 使用 520 nm、光斑功率 0–100 μW，attoDRY1000 与超导磁体，单模光纤收集背散射。实际各图对应激光功率与局域温升需确认。"
+        },
+        {
+          "title": "最强信号是扫场历史下的区间分裂",
+          "text": "图3给同片参考三层的完整正反扫及只扫到约 +0.28 T 的中间态回线。搭接区和参考区的发光强度台阶及开环区间不同，支持单层参与解除光学上不可辨析的构型简并。PL 感知层间杂化及磁构型，本文对单层倾转、具体自旋排列和交换量的解释来自能量模型；应排查局域应变、气泡和界面激子电荷的 PL 偏置。"
+        },
+        {
+          "title": "下一次测量",
+          "text": "先图3的不同场史，再图4比较模型能级与自旋翻转序；器件展望可以略读。做相邻裸三层、正交界面及平行界面，跨多个部位记录光斑、偏振消光和升降场速率，用非共振磁光或局域磁测同步定位开环。若分裂只在特定光斑热负载或转移泡附近出现，暂缓构型结论。"
+        }
+      ],
+      "readingStatus": "full",
+      "rating": "B",
+      "readingGuide": {
+        "priority": "按实验方向阅读",
+        "first": "图3磁场回线与图4模型，最后看器件展望。",
+        "focus": "参考三层和扭转区的偏振筛分、部分循环与场史。",
+        "next": "同片正交、平行与无搭接对照，加一次独立局域磁测。"
+      },
+      "id": "2612.14913",
+      "doi": "https://arxiv.org/abs/2612.14913v1",
+      "title": "Twist-assisted optical resolution of magnetic polymorphs in 2D antiferromagnet CrSBr",
+      "publishedAt": "2026-12-10",
+      "arxivId": "2612.14913",
+      "journal": "arXiv（凝聚态）",
+      "fullText": "https://arxiv.org/pdf/2612.14913v1",
+      "date": "2026-12-10 arXiv 公告",
+      "selectionStatus": "arxiv-new",
+      "versionNote": "官方 12 月 10 日新投批次；Atom v1 首次提交 2026-12-09 20:52（北京时间）。未查到同题正式期刊 DOI。arXiv ID 2612.14913v1。",
+      "authors": "Varghese Alapatt; Andrey Rybakov; Francisco Marques-Moros; Clara Miranda-Perez; Carla Boix-Constant; Samuel Manas-Valero; Josep Canet-Ferrer; Eugenio Coronado"
+    },
+    {
+      "titleZh": "多尺度磁测揭示二维金属–有机框架单晶薄片中的亚铁磁性",
+      "material": "[N(CH₃)₄]₂[Fe₂CA₃]（FeCA）",
+      "institutions": "西湖大学、西湖高等研究院",
+      "category": "磁性、拓扑与自旋",
+      "method": "层状 FeCA 单晶剥片与 hBN 封装，定向晶体 SQUID、单片 RMCD 和扫描 NV 微磁测。",
+      "conclusion": "FeCA 的 c 轴易轴证据在定向晶体与单片中相互支持，NV 见局域翻转不均；约 52 K 与 70 K 使用不同操作判据。",
+      "tags": [
+        "arXiv",
+        "磁性 MOF",
+        "RMCD",
+        "NV 磁测"
+      ],
+      "access": "全文精读｜公开 v1 Synthesis and Thin-Flake Preparation、SQUID、RMCD、SNVM 与图1–4；独立 SI 待补。",
+      "sections": [
+        {
+          "title": "材料层次与磁矩假说",
+          "text": "晶体中 Fe 子晶格为蜂窝样，氯醌酸配体为 kagome 样排列，四甲基铵垫开阴离子层，层间约 9.98 Å。图1的高自旋 Fe³⁺ 与部分还原的配体自由基反向耦合、留下净矩是依据已知结构和模型形成的解释。配体电荷可离域，图中的形式价不能定位到固定某个配体。薄片从块材剥离并无氧无溶剂干转移、hBN 封装，约 5 μm 宽、58 nm 厚的 RMCD 片为多层。正文所引 SI PXRD、拉曼和 AFM 需核原始资料。正文未单列原料纯度、每炉配比、炉程完整时长、产率、绝对含溶剂量、薄片成分与批间离散。"
+        },
+        {
+          "title": "把三个磁温标放回测量",
+          "text": "图2的 SQUID 在 2 K 对比 c 轴、45° 与 ab，垂直场回线更方，转到面内在 1.5 T仍未饱和，定向集合依然会有角度分布。约 52 K 取 dM/dT 极值，粉末前作约 25 K 的口径取 χT 最大。图3用约 633 nm、横向分辨约 1 μm，2 K 在 ±0.8 T 显示回线，单片至约 70 K 未解析回线，这三个数不能直接当作同一个热力学转变。偏振本底、磁畴动力学、样品表面氧化和堆叠不同都可能使特征分开。"
+        },
+        {
+          "title": "空间证据和下一轮",
+          "text": "图4扫描 NV 观测杂散场的空间变化，反演局部翻转并提示边部矫顽更大。NV 高度、边缘几何尖锐度与光学边缘伪影同样影响读数，不能单凭离散图证明局域交换增强。优先图2d–f、图3c–d 的温标和图4的同区回线，应用展望可后读。下一次按厚度、封装与批次分组，交叉标记定向晶体、单片中央、边缘，记录 NV 高度和磁场轴，统一温漂、扫速与回线消失判据。若同判据的厚度趋势仍重现，再分测边缘化学、应变和氧化。"
+        },
+        {
+          "title": "薄片与体晶的额外温区判读",
+          "text": "图3d只在约 14–70 K 拟合经验的指数下降，2、6、10 K 三点保留显示并排除在拟合外。作者提出薄片表层的配体还原程度可能不同，但当前没有用同区化学谱和局部磁测验证。应另存电荷态参照、磁光激发功率、极化强度和上／下扫的不同采样点。可以先做同一块材剥离的厚度序列，定向磁测对比集合体和少量共线晶体，明确不同体系的温标是在信号、扫速和判据哪一环出差异，再讨论真正的有序温度改变。"
+        }
+      ],
+      "readingStatus": "full",
+      "rating": "A",
+      "readingGuide": {
+        "priority": "优先精读",
+        "first": "图2d–f、图3温变回线与图4 NV 空间反演。",
+        "focus": "52 K 与 70 K 的温标算法、扫速和 NV 高度。",
+        "next": "厚度分组，统一局部回线判据并复测中央、边缘。"
+      },
+      "id": "2612.15430",
+      "doi": "https://arxiv.org/abs/2612.15430v1",
+      "title": "Multiscale magnetometry reveals ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework",
+      "publishedAt": "2026-12-10",
+      "arxivId": "2612.15430",
+      "journal": "arXiv（凝聚态）",
+      "fullText": "https://arxiv.org/pdf/2612.15430v1",
+      "date": "2026-12-10 arXiv 公告",
+      "selectionStatus": "arxiv-new",
+      "versionNote": "官方 12 月 10 日新投批次；Atom v1 首次提交 2026-12-10 02:30（北京时间）。未查到同题正式期刊 DOI。arXiv ID 2612.15430v1。",
+      "authors": "Haozhou Sun; Cunquan Li; Naizhou Wang; Lei Sun"
+    },
+    {
+      "titleZh": "通过增强量子自旋霍尔绝缘体的边缘与体区稳健性推进高温运行",
+      "material": "InAs/Ga₀.₆₈In₀.₃₂Sb/InAs",
+      "institutions": "蒙彼利埃大学与法国国家科学研究中心、维尔茨堡大学、巴黎高等师范学校",
+      "category": "二维材料与量子器件",
+      "method": "两片 MBE 三层量子阱，多端 Hall bar 与独立 Corbino，跨栅介质和栅压循环比较。",
+      "conclusion": "HfO₂ 和栅训练改善边缘拟合长度，训练后 Corbino 体电阻增强保留至约 80 K。缺少该温度的量子化边缘输运证明。",
+      "tags": [
+        "arXiv",
+        "量子自旋霍尔",
+        "MBE",
+        "Corbino"
+      ],
+      "access": "全文精读｜公开 v1 图1–5、随文 SI S1–S4 样品、栅训与输运拟合。",
+      "sections": [
+        {
+          "title": "外延和几何控制",
+          "text": "在 (001) n-GaSb 上 MBE 生长。外延片 A 的阱 7.5/3.1/7.5 nm，B 为 8.5/2.8/8.5 nm，夹在两侧各 40 nm AlSb 间，顶盖 5 nm GaSb。A 同片两种 Hall bar 栅介质约 100 nm SiO₂/Si₃N₄ 或约 75 nm HfO₂。B 的 Corbino 内外直径 300/800 μm。计算反转隙给 A 约 30 meV、B 约 39 meV。SI S1 给缓冲层和阱厚；正文与已读 SI 未列 MBE 通量、确切基底温度、源纯度、批次总数或本批 XRD/TEM 质量误差。"
+        },
+        {
+          "title": "边缘和体区证据独立阅读",
+          "text": "图2用 A 宽 20 μm、纵向探针距 30 μm 的 Hall bar，4.2 K、100 nA，以局域与非局域电阻共同拟合散射长度。最佳训练后 SiO₂/Si₃N₄ 约 5.2 μm、HfO₂ 约 7.8 μm，拟合基线约 2.6 和 4.4 μm。两种介质的涨幅约 100% 和 77%，栅历史过深时滞回增强、改善回落。图3–4的 B Corbino 取 10 nA、10 Hz；4.2 K 体最高电阻约四倍于未训练基线，效果持续约 80 K。后者测试几何主要读体，不建立液氮温区螺旋边缘量子化。"
+        },
+        {
+          "title": "拟合与验证判据",
+          "text": "2–10 K 两类变程跳跃拟合皆可接受。Mott 特征温度约从 97 K 到 166 K 是所选训练点的拟合，不能推成唯一缺陷密度，本文估算的局域长度随模型。先看图2和 SI S3 的参数误差，再读图4–5。下一批在同一外延片上对每种介质都制备 Hall bar 和 Corbino，记录栅扫速、等待、漏电及冷却历史。用多器件多长度的非局域数据检查边缘模型，再对相同温区的纯体标尺。若只有峰值栅压漂移或升温后边缘长度无改善，把结论限于体电阻或陷阱重排。"
+        }
+      ],
+      "readingStatus": "full",
+      "rating": "B",
+      "readingGuide": {
+        "priority": "按实验方向阅读",
+        "first": "图2与 SI S1–S3，再对照图3–5。",
+        "focus": "两个外延批次、拟合不确定度和 Corbino 的边缘隔离。",
+        "next": "在同一外延片上为两种介质各做两种几何。"
+      },
+      "id": "2612.14952",
+      "doi": "https://arxiv.org/abs/2612.14952v1",
+      "title": "Engineering Edge and Bulk Robustness in Quantum Spin Hall Insulators toward Higher-Temperature Operation",
+      "publishedAt": "2026-12-10",
+      "arxivId": "2612.14952",
+      "journal": "arXiv（凝聚态）",
+      "fullText": "https://arxiv.org/pdf/2612.14952v1",
+      "date": "2026-12-10 arXiv 公告",
+      "selectionStatus": "arxiv-new",
+      "versionNote": "官方 12 月 10 日新投批次；Atom v1 首次提交 2026-12-09 21:18（北京时间）。未查到同题正式期刊 DOI。arXiv ID 2612.14952v1。",
+      "authors": "Guillaume Sigu; Jonas Baumbach; Sebastian Krüger; Sabrina Estevam; Gérald Bastard; Cédric Bray; Christophe Consejo; Sandra Ruffenach; Laurent Bonnet; Frédéric Teppe; Jean-Baptiste Rodriguez; Eric Tournié; Sven Höfling; Fabian Hartmann; Benoit Jouault; Manuel Meyer"
+    },
+    {
+      "titleZh": "有能隙二维真空中的人造原子轨道",
+      "material": "PTCDA 单层/Ag(111) 分子空位",
+      "institutions": "于利希研究中心 Peter Grünberg 研究所、于利希—亚琛研究联盟、亚琛工业大学、新加坡国立大学、科隆大学",
+      "category": "二维材料与量子器件",
+      "method": "分子束式蒸镀与 STM 移除单分子，6 K 扫描隧穿谱峰分布图与紧束缚、Newns–Anderson 模型比较。",
+      "conclusion": "能带底附近的分子空位有类 s、p 局域态。界面态在周期势中的部分能隙边缘还出现强方向性的束缚态。",
+      "tags": [
+        "正式期刊",
+        "扫描隧穿谱",
+        "人工量子态"
+      ],
+      "access": "全文精读｜出版社公开正文、Methods、图1–7，SI S1–S7及建模段；公开同行评审与 4 月 arXiv 版本对读。",
+      "sections": [
+        {
+          "title": "设计的是空位和它周围的能带",
+          "text": "PTCDA 单层吸附 Ag(111) 后形成具周期起伏的界面态。拿走单分子会同时改变局域势和散射，因此可以比较同一类空位在界面带底与部分禁带旁的束缚态。图1先确认两种分子位、空位图和界面态参照。图2的 s、p 类有限尺寸谱图给类原子态，图3–4再看同型空位成对时的杂化。对研究生的直接价值在于，固定化学种类也可通过吸附晶格的周期势改变局域态形状。"
+        },
+        {
+          "title": "表面制备与可复现 STS 条件",
+          "text": "Ag(111) 经超高真空 Ar⁺ 溅射、420 °C 退火循环，PTCDA 在约 298 °C Knudsen 源热蒸发至室温 Ag；沉积后短时闪退火至 200 °C，90 K 转入显微镜。基温 6 K，常规 STS 网格 255 × 255，视野 20×20 或 10×10 nm²，稳流点 −300 mV/100 pA，锁相约 20 mV、6333 Hz。一次网格约 38 小时，漂移与针尖突变需单独记日志。正文未报告整体衬底尺寸和纯度、蒸发通量绝对校准、退火精确时长、表面覆盖的批间产率或 EDS/ICP 等定量数据。分子位形、取向和缺陷由 STM 成像和局域谱确定，空位表观长宽受分子轨道隧穿权重影响。"
+        },
+        {
+          "title": "证据分辨率和对照",
+          "text": "图5–7的高能态在方向和节点结构上与低能类 s/p 型不同。作者用紧束缚计算，把 PTCDA 引起的周期势加到 Ag 界面体系，并将高能态解释为缺附近局域化的区边驻波。SI S1 对照固定偏压 dI/dV 图与追踪谱峰特征的图，S2–3给局域势参数和模型能带，S4–7比较成对空位、不同几何和高激发谱。谱峰位置及空间分布为实验信息，紧束缚势深、成键标签及驻波解释依赖模型。Newns–Anderson 计算还要区分与体 Bloch 态、二维连续谱的混成。不能从表观空位形状直接反演势阱，也不能把两个部分能隙说成全二维各方向的带隙。"
+        },
+        {
+          "title": "正式版与下一次测量",
+          "text": "4 月 arXiv 已报告同体系的空位、类 s/p 轨道和部分隙边各向异性，本期以 12 月 10 日正式上线计独立的一条，源论文的 s/p 结论沿用。正式发表包增加可定位的期刊 SI 和于利希开放数据入口。优先图1–2与 SI S1 做同一区域的已有数据复核，随后阅读图5–7的高能部分和谱峰提取 Methods。问每个方向的驻波谱在换针、减小调制、改变扫描方向、距畴界不同条件下是否仍重现。建议同台同片做 A/B 位孤立空位、相同位双空位不同间距及无缺陷区域对照，再用原始数据对比峰检测阈值的敏感性。"
+        }
+      ],
+      "readingStatus": "full",
+      "rating": "B",
+      "readingGuide": {
+        "priority": "按实验方向阅读",
+        "first": "图1–2与 SI S1，随后图5–7。",
+        "focus": "峰识别稳定性与各向不同的部分隙，按 A/B 空位分组。",
+        "next": "用开放数据复做固定偏压及谱峰特征映射，并换针检验。"
+      },
+      "id": "10.1038/s43246-026-01444-y",
+      "doi": "https://doi.org/10.1038/s43246-026-01444-y",
+      "title": "Orbitals of artificial atoms in a gapped two-dimensional vacuum",
+      "publishedAt": "2026-12-10",
+      "arxivId": "2604.14737",
+      "journal": "Communications Materials",
+      "fullText": "https://www.nature.com/articles/s43246-026-01444-y",
+      "date": "2026-12-10 正式在线",
+      "selectionStatus": "formal-publication",
+      "versionNote": "12 月 10 日正式在线。4 月预印本 2604.14737v1 为同一研究，正式版附可定位 SI、评审记录与开放数据 DOI 10.26165/JUELICH-DATA/CMTKG0；单计正式期刊。",
+      "authors": "Mong-Wen Gu; Aizhan Sabitova; Taner Esat; Christian Wagner; F. Stefan Tautz; Aleksandr Rodin; Ruslan Temirov"
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-10/mos2-hbn-domain-potentials.svg",
+      "title": "同一 KPFM 样品中的相邻畴电势差",
+      "source": "https://arxiv.org/abs/2612.13844v1",
+      "caption": "据 Yang 等 v1 图1g–h 和 Methods。石墨底层接地；纵轴为室温相邻畴表面电势差 2ΔVₚ。柱高为正文数值，原文未给这两点的独立误差棒。此图支持约 27% 的剩余电势比例，单独不测量实际位移势垒或电路功耗。使用公开稿的事实数值，原创绘制。根据论文信息重绘，并非论文原图。"
+    }
+  ],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 11,
+    "selectedAccessibleFullTexts": 8,
+    "fullReads": 8,
+    "publisherFullReads": 1,
+    "earlyManuscriptReads": 0,
+    "siOnly": 0,
+    "abstractOnly": 0,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "Vapor Growth of Lead-Free Inorganic Perovskite Nanowires for near-infrared Optical Lasing",
+        "reason": "正文所引独立 SI 图 S1–S5 待补。"
+      },
+      {
+        "title": "Observation of superlubric sliding ferroelectricity",
+        "reason": "独立 SI 的 Supplementary Notes 待补。"
+      },
+      {
+        "title": "Extended Ligand π-Conjugation Enables Strong Interlayer Electronic Coupling in Two-Dimensional Metal–Organic Frameworks",
+        "reason": "含试剂配方、微晶结构与电极数据的独立 SI 待补。"
+      },
+      {
+        "title": "Twist-assisted optical resolution of magnetic polymorphs in 2D antiferromagnet CrSBr",
+        "reason": "全文精读｜公开 v1 正文、Methods、图1–4，引用的模型 Supporting Information DOC 待补。"
+      },
+      {
+        "title": "Multiscale magnetometry reveals ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework",
+        "reason": "独立 SI 待补。"
+      }
+    ]
+  },
+  "sourceAudit": [],
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-10",
+    "scope": "单层 hBN 夹在取向可追踪的 MoS₂ 与 WS₂ 之间，检索旋转间隔层的面外电势、域切换和与直接接触基线的区别。",
+    "limitations": [
+      "已检索 c-MoS₂/WS₂ 的直接异质双层、极性 hBN 双层、hBN 支持外延三类近邻。可定向组装同位窗口的稳定性、稿件与专利族查新待确认。"
+    ],
+    "ideas": [
+      {
+        "id": "mos2-hbn-ws2-orientation-odd-polarization",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 2,
+        "title": "单层 hBN 翻转能否改变 MoS₂/WS₂ 夹层的电场驱动极化",
+        "material": "MoS₂/1L hBN/WS₂，平行 1H 外层，间隔层相对晶轴 0° 或 180°。拟以 W 替换一侧整层的 Mo，Mo⁴⁺ 与 W⁴⁺ 仅作名义层价和 d² 计数，界面电荷转移待测。",
+        "evidenceLevel": "本期 Yang 等 v1 图1–3、Methods 与 Extended Data。MoS₂ 两侧的母体中，hBN 定向改变堆垛相应电势符号，电偏压可驱动暗场 TEM 所见畴壁。",
+        "question": "两外层不同元素使结构产生固定极性时，原母体中随 hBN 扭转取向改变的分量能否保持、并在电压循环时跟随层间畴转变？",
+        "prediction": "在同一接地条件和匹配的外层位移下，取 0° 与 180° 窗口的邻畴电势差求半和、半差。杂化若使 hBN 取向主导的局部偶极保留，半差将非零且翻转符号。以原位畴壁测量相校，排除两个区域只有静态功函数基线差。非零半和可反映 TMD 不对称和界面电荷转移。",
+        "basis": "Mo 与 W 同族、均可用 1H 硫属层，采用整层替换保留硫配位、不依靠异价补偿。W 的 5d 与 Mo 4d 可能改变自旋轨道耦合和轨道杂化，但不以原子序数预言偶极方向或切换功。相同硫配位的晶格接近，真实层距及局部键畸变仍需测量。WS₂ 的引入削弱上下交换对称；hBN 面内 B/N 位置与两界面叠合、硫空位或水残留、应变和掺杂会改变信号。两层 TMD 未假定具有局域磁矩。路线靠干转移保留各自稳定母相，不涉及体固溶，仍需处理部分失配、气泡、局部起皱和间隔层滑动。",
+        "difference": "直接接触 MoS₂/WS₂ 的铁电、双层 hBN 作为有源层、以及在 hBN 衬底上生长 MoS₂/WS₂ 均有先例。这里测试的是两外层中间的单层 hBN 向上与向下相邻界面，及同片邻畴差中的取向奇分量。",
+        "plan": [
+          "剥离单层并记录 Raman／PL 层数、AFM 挠度与 SHG 晶轴，利用同片 hBN 切半旋转，对比共享同一 MoS₂、WS₂ 外层和石墨接地的两个窗口。",
+          "做室温同区 KPFM 和相同栅步阶的回零测试，保留偏压扫速、循环序列与温度。只有符号与域界位置匹配才准备 Si₃N₄ 支撑膜做暗场或扫描衍射定位。",
+          "用同取向、大垂直间隔和已有相对位移的简化模型计算两种 hBN 取向的宏观电势差，检查 Mo 与 W 的可能局部失配是否破坏用于对照的位移标签。"
+        ],
+        "controls": [
+          "同衬底直接 MoS₂/WS₂、MoS₂/1L hBN/MoS₂、WS₂/1L hBN/WS₂ 和 2L hBN 厚度对照。正反堆叠、固定片区逐栅测、至少两个独立母片。"
+        ],
+        "falsifiers": [
+          "如果外层取向、定位和噪声合格，两窗口只有功函数均值差，邻畴电势差与场驱动运动无取向关联，则此条件下的取向奇极化假说失效。",
+          "出现多层 hBN、明显气泡、滑移导致同片结构标签丢失，或对比随扫速和接地漂移时，停止提取材料本征反转功。"
+        ],
+        "feasibility": "干转移、SHG 与 KPFM 可做首轮。完成相对取向与同区电势才使用可偏压 TEM。可先以小视野高质量样品验证，无需大面积 CVD。",
+        "risks": "不匹配使无域或域密度变化，hBN 界面污染和错位，外层不同带边导致电子陷阱光电压，偶极太小。现有数据不能确认所设计结构的相稳定、制备良率和研究新颖性。",
+        "nextStep": "在同一对外层片中制备 0°/180° 两个单层 hBN 窗口，同接地下先测可复现的取向奇电势差。",
+        "queries": [
+          "2026-12-10｜MoS2 WS2 hBN 180 orientation sliding ferroelectricity superlubric polarization MoS2 hBN WS2 heterotrilayer",
+          "2026-12-10｜WS2 hBN MoS2 ferroelectric polarization rotated boron nitride site:arxiv.org OR site:edu",
+          "2026-12-10｜MoS2 WS2 boron nitride rotational ferroelectric polarization site:patents.google.com",
+          "2026-12-10｜MoS2 hBN WS2 rotational interlayer polarization thesis ferroelectric embedded monolayer hBN"
+        ],
+        "remainingChecks": [
+          "记录已打开的公开摘要、预印本、项目或答辩记录和开放专利。专利族、纯公式检索、会议全文及未索引学位库待补。"
+        ],
+        "priorArt": [
+          {
+            "title": "Ferroelectricity in untwisted heterobilayers of transition metal dichalcogenides",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35617404/",
+            "overlap": "直接接触的共格 MoS₂/WS₂ 中已观察面外铁电与压电。",
+            "access": "公开摘要及中科院半导体所收录 PDF"
+          },
+          {
+            "title": "Sliding-Ferroelectric hBN Bilayer Controlled Carrier Lifetimes in TMD Heterostructures",
+            "url": "https://doi.org/10.1002/smll.202600046",
+            "overlap": "模拟 MoSe₂/双层 hBN 和 WSe₂/双层 hBN 的极化—复合耦合。",
+            "access": "公开 PubMed 摘要"
+          },
+          {
+            "title": "Direct Growth Of 2D Semiconductors on Hexagonal Boron Nitride",
+            "url": "https://physics.sdsu.edu/direct-growth-of-2d-semiconductors-on-hexagonal-boron-nitride/",
+            "overlap": "报告在 hBN 上生长 MoS₂/WS₂ 等堆栈的学位工作，hBN 此处是衬底。",
+            "access": "机构公开学位摘要"
+          },
+          {
+            "title": "Semiconductor device",
+            "url": "https://patents.google.com/patent/US20140197459A1/en",
+            "overlap": "近邻专利说明 TMD 沟道、单层 hBN 介电和替换成铁电的应用；当前只查公开条文。",
+            "access": "公开专利"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "直接共格 MoS₂/WS₂ 双层的面外滑移极化",
+        "reason": "已有直接制备、极化和隧穿对照。",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35617404/"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-10/audit.json",
+  "searchTerms": [
+    "arXiv 官方 cond-mat/new 三次返回 12 月 10 日，88 篇新投、26 篇交叉、65 篇替换；recent 另核对新投加交叉共 114 条。按题名及摘要筛选。UTC 日期 Atom 查询在 12 月 9 日见 80 条，12 月 10 日暂见空结果；另用 ID 查询核验所选 v1，公告数量取官方列表。",
+    "按 DOI、arXiv ID、规范题名比历史。用 Crossref 同题核查 arXiv 入选稿。VO₂ 预印本 2612.14668 对照已于 12 月 4 日在线的期刊稿，计版本线索；MoS₂/hBN/MoS₂ 前作 10.1063/5.0265773 属独立理论，选择本期新实验。",
+    "Crossref 按 ISSN 与批量接口查当天在线题录。APS 全系列及 Accepted、AAAS、Wiley、ACS 和 Journal of Crystal Growth 的部分直站入口反复 403，Crossref 部分首轮 429 或 404，逐轨命中、排除及尚未核验的接受稿入口见审计。",
+    "出版社主文和 SI、公开 arXiv PDF 能覆盖所收录的 8 篇正文。没有经核实的浙大机构会话。正文引用但暂未取得的独立附件逐篇列进补读清单。"
+  ],
+  "arxivDailyConfirmed": true
+}

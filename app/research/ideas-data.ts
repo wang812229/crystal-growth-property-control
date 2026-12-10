@@ -1,6 +1,87 @@
 // 从已审阅报告生成，研究设想不计入论文目录。
 export default [
   {
+    "date": "2026-12-10",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-10",
+    "scope": "单层 hBN 夹在取向可追踪的 MoS₂ 与 WS₂ 之间，检索旋转间隔层的面外电势、域切换和与直接接触基线的区别。",
+    "limitations": [
+      "已检索 c-MoS₂/WS₂ 的直接异质双层、极性 hBN 双层、hBN 支持外延三类近邻。可定向组装同位窗口的稳定性、稿件与专利族查新待确认。"
+    ],
+    "ideas": [
+      {
+        "id": "mos2-hbn-ws2-orientation-odd-polarization",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 2,
+        "title": "单层 hBN 翻转能否改变 MoS₂/WS₂ 夹层的电场驱动极化",
+        "material": "MoS₂/1L hBN/WS₂，平行 1H 外层，间隔层相对晶轴 0° 或 180°。拟以 W 替换一侧整层的 Mo，Mo⁴⁺ 与 W⁴⁺ 仅作名义层价和 d² 计数，界面电荷转移待测。",
+        "evidenceLevel": "本期 Yang 等 v1 图1–3、Methods 与 Extended Data。MoS₂ 两侧的母体中，hBN 定向改变堆垛相应电势符号，电偏压可驱动暗场 TEM 所见畴壁。",
+        "question": "两外层不同元素使结构产生固定极性时，原母体中随 hBN 扭转取向改变的分量能否保持、并在电压循环时跟随层间畴转变？",
+        "prediction": "在同一接地条件和匹配的外层位移下，取 0° 与 180° 窗口的邻畴电势差求半和、半差。杂化若使 hBN 取向主导的局部偶极保留，半差将非零且翻转符号。以原位畴壁测量相校，排除两个区域只有静态功函数基线差。非零半和可反映 TMD 不对称和界面电荷转移。",
+        "basis": "Mo 与 W 同族、均可用 1H 硫属层，采用整层替换保留硫配位、不依靠异价补偿。W 的 5d 与 Mo 4d 可能改变自旋轨道耦合和轨道杂化，但不以原子序数预言偶极方向或切换功。相同硫配位的晶格接近，真实层距及局部键畸变仍需测量。WS₂ 的引入削弱上下交换对称；hBN 面内 B/N 位置与两界面叠合、硫空位或水残留、应变和掺杂会改变信号。两层 TMD 未假定具有局域磁矩。路线靠干转移保留各自稳定母相，不涉及体固溶，仍需处理部分失配、气泡、局部起皱和间隔层滑动。",
+        "difference": "直接接触 MoS₂/WS₂ 的铁电、双层 hBN 作为有源层、以及在 hBN 衬底上生长 MoS₂/WS₂ 均有先例。这里测试的是两外层中间的单层 hBN 向上与向下相邻界面，及同片邻畴差中的取向奇分量。",
+        "plan": [
+          "剥离单层并记录 Raman／PL 层数、AFM 挠度与 SHG 晶轴，利用同片 hBN 切半旋转，对比共享同一 MoS₂、WS₂ 外层和石墨接地的两个窗口。",
+          "做室温同区 KPFM 和相同栅步阶的回零测试，保留偏压扫速、循环序列与温度。只有符号与域界位置匹配才准备 Si₃N₄ 支撑膜做暗场或扫描衍射定位。",
+          "用同取向、大垂直间隔和已有相对位移的简化模型计算两种 hBN 取向的宏观电势差，检查 Mo 与 W 的可能局部失配是否破坏用于对照的位移标签。"
+        ],
+        "controls": [
+          "同衬底直接 MoS₂/WS₂、MoS₂/1L hBN/MoS₂、WS₂/1L hBN/WS₂ 和 2L hBN 厚度对照。正反堆叠、固定片区逐栅测、至少两个独立母片。"
+        ],
+        "falsifiers": [
+          "如果外层取向、定位和噪声合格，两窗口只有功函数均值差，邻畴电势差与场驱动运动无取向关联，则此条件下的取向奇极化假说失效。",
+          "出现多层 hBN、明显气泡、滑移导致同片结构标签丢失，或对比随扫速和接地漂移时，停止提取材料本征反转功。"
+        ],
+        "feasibility": "干转移、SHG 与 KPFM 可做首轮。完成相对取向与同区电势才使用可偏压 TEM。可先以小视野高质量样品验证，无需大面积 CVD。",
+        "risks": "不匹配使无域或域密度变化，hBN 界面污染和错位，外层不同带边导致电子陷阱光电压，偶极太小。现有数据不能确认所设计结构的相稳定、制备良率和研究新颖性。",
+        "nextStep": "在同一对外层片中制备 0°/180° 两个单层 hBN 窗口，同接地下先测可复现的取向奇电势差。",
+        "queries": [
+          "2026-12-10｜MoS2 WS2 hBN 180 orientation sliding ferroelectricity superlubric polarization MoS2 hBN WS2 heterotrilayer",
+          "2026-12-10｜WS2 hBN MoS2 ferroelectric polarization rotated boron nitride site:arxiv.org OR site:edu",
+          "2026-12-10｜MoS2 WS2 boron nitride rotational ferroelectric polarization site:patents.google.com",
+          "2026-12-10｜MoS2 hBN WS2 rotational interlayer polarization thesis ferroelectric embedded monolayer hBN"
+        ],
+        "remainingChecks": [
+          "记录已打开的公开摘要、预印本、项目或答辩记录和开放专利。专利族、纯公式检索、会议全文及未索引学位库待补。"
+        ],
+        "priorArt": [
+          {
+            "title": "Ferroelectricity in untwisted heterobilayers of transition metal dichalcogenides",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35617404/",
+            "overlap": "直接接触的共格 MoS₂/WS₂ 中已观察面外铁电与压电。",
+            "access": "公开摘要及中科院半导体所收录 PDF"
+          },
+          {
+            "title": "Sliding-Ferroelectric hBN Bilayer Controlled Carrier Lifetimes in TMD Heterostructures",
+            "url": "https://doi.org/10.1002/smll.202600046",
+            "overlap": "模拟 MoSe₂/双层 hBN 和 WSe₂/双层 hBN 的极化—复合耦合。",
+            "access": "公开 PubMed 摘要"
+          },
+          {
+            "title": "Direct Growth Of 2D Semiconductors on Hexagonal Boron Nitride",
+            "url": "https://physics.sdsu.edu/direct-growth-of-2d-semiconductors-on-hexagonal-boron-nitride/",
+            "overlap": "报告在 hBN 上生长 MoS₂/WS₂ 等堆栈的学位工作，hBN 此处是衬底。",
+            "access": "机构公开学位摘要"
+          },
+          {
+            "title": "Semiconductor device",
+            "url": "https://patents.google.com/patent/US20140197459A1/en",
+            "overlap": "近邻专利说明 TMD 沟道、单层 hBN 介电和替换成铁电的应用；当前只查公开条文。",
+            "access": "公开专利"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "直接共格 MoS₂/WS₂ 双层的面外滑移极化",
+        "reason": "已有直接制备、极化和隧穿对照。",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35617404/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "schemaVersion": 1,
     "reviewedAt": "2026-12-09",
