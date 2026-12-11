@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-11",
+  "issue": "106",
+  "headline": "BaTiO₃ 薄片的应变需要先排查弯曲。Bi-2212 的涡旋磁像与两段磁噪声给出不同时间尺度的信息。本期另有一则 CsPbBr₃ 喷涂厚膜的工艺摘要。",
+  "hotspot": "BaTiO₃ 薄片的应变需要先排查弯曲。Bi-2212 的涡旋磁像与两段磁噪声给出不同时间尺度的信息。本期另有一则 CsPbBr₃ 喷涂厚膜的工艺摘要。",
+  "searchWindow": "北京时间 2026-12-11 00:00–10:14。扫描 12 月 11 日期刊线上记录，并补读近三日可逐篇验证的稿件；2 篇 arXiv 预印本实际提交于 12 月 10 日，11 日总批次待核。",
+  "accessSummary": "3 篇、2 个板块。正式期刊 1 篇，独立 arXiv 2 篇（10 日提交，公告批次待核）。可读正文 2 篇、精读 2 篇，另 1 篇仅摘要。",
+  "papers": [
+    {
+      "id": "2612.16119",
+      "title": "Signatures of vortex dynamics in Bi₂Sr₂CaCu₂O₈₊ₓ revealed by multimodal quantum sensing",
+      "titleZh": "多模态量子传感揭示 Bi₂Sr₂CaCu₂O₈₊ₓ 中的涡旋动力学特征",
+      "material": "Bi₂Sr₂CaCu₂O₈₊ₓ / 金刚石 NV",
+      "institutions": "普林斯顿大学、日本产业技术综合研究所、布鲁克海文国家实验室、哈佛大学",
+      "category": "高温与非常规超导",
+      "tags": [
+        "arXiv",
+        "高温超导",
+        "磁通涡旋",
+        "NV 磁噪声"
+      ],
+      "rating": "A",
+      "readingStatus": "full",
+      "access": "全文精读｜官方公开 HTML 正文 I–VI、图1–5，Methods I–XIII 和 Extended Data 1–15。PDF 本地传输不完整，以官方 HTML 核对。",
+      "method": "约 500 nm 剥离 Bi-2212 与金刚石 NV 集合；宽场 ODMR 静态图、MHz 退相干、GHz 弛豫及联合拟合。",
+      "conclusion": "温升时看到磁通进入、涡旋重排与蠕动。磁噪声的场、温度和频率依赖支持多个通道，临近转变的峰可用超流弛豫解释，近零场附加通道仍不能唯一归因。",
+      "readingGuide": {
+        "priority": "优先精读",
+        "first": "图2场史与图3噪声，再读图4的远近区对照和 Methods V、X、XII–XIII。",
+        "focus": "区分真实成像、结构因子与 22 参数的拟合，核对两片样品转变温标。",
+        "next": "固定同一薄片和 NV 间距，做偏场、近零场、频率和退火前后的空间重复。"
+      },
+      "sections": [
+        {
+          "title": "把看见的涡旋与反推的运动放回各自时间尺度",
+          "text": "这个实验针对铜氧化物混合态里常同时出现的钉扎、蠕动、热扰动和接近超导转变的电流涨落。宏观输运将这些贡献平均，单次局部磁像又难覆盖快到 MHz 或 GHz 的过程。研究用同台宽场 NV 平台得到三组互补量。第一组从 ODMR 分裂给静态磁场与涡旋图。第二组从横向退相干得到 MHz 频带内的有效噪声。第三组由自旋去极化测 GHz 量级谱权重。分辨空间位置后，可以对比涡旋附近和远处的谱权重是否同步。论文的主要增量是把位置、场史、频带和温区一起用于判断，不能把某一条弛豫峰直接等价于对单条涡旋的高速录像。"
+        },
+        {
+          "title": "样品、界面和温标",
+          "text": "作者把约 500 nm 厚的 Bi-2212 薄片胶带剥离到经过减薄的金刚石上，从背面做宽场成像。Methods III 用 AFM 厚度库校准光学对比估计厚度。图1–2 的 NV 植入约 100 keV，对应探针深度约 120 nm。图3–4 换较浅探针配置，Methods IV 和 Extended Data 2–4 显示，紧贴浅 NV 会降低 NV⁻ 的稳定性，用约 10 nm 介电间隔可改善电荷读出但影响退相干本底。稿件明确为 Genda Gu 生长母晶，未给本批原料纯度、计量称量、晶体生长类型与炉温、气氛和后退火、实际氧计量 x、收率、完整样片尺寸与取向、Laue/XRD 或 WDS/EDS/ICP 定量。不能把同组其他晶体的浮区工艺代入。Methods V 用迈斯纳屏蔽中点定义的两片 Tc 为 86.4 K 与约 95.39 K，静态有序和噪声图来自不同片，比较时应各自用 Tc 和距样品的探针位置归一。"
+        },
+        {
+          "title": "静态图的可复现证据与参照",
+          "text": "图1先核磁场校准和独立涡旋轮廓。逐像素拟合 ODMR 分裂，作者用 NV 旋磁因子 2.8 MHz/G，需保持被选 NV 取向、背景与扫描漂移的口径。图2零场冷却先到 20 K，再上外场并每 5 K 升温成像。场冷从 Tc 上方在外场中降温。先移除长波磁场梯度，再由涡旋图的空间相关构造结构因子，计算 g(r)、g₆(r) 和相关长度。在零场冷却低温没有可区分的长程有序，升温磁通进入后谱图一度呈环形，形成局部取向序时有角向峰；位移相关长度约一个晶格间距，有限视野与边界不能由单个峰判成长程三角晶格。约 30 min 间隔的差图在 65 K 有局域变化，而 15 K 变化不可辨。这组同视野差图是热激活蠕动最直接的证据。差图只约束两帧间变化，放慢或加快图像获取会改变能检出的事件。可先固定照明功率、热沉和同一片点阵边缘，做时间序列与漂移参照，再比较随场温变化的涡旋位移分布。"
+        },
+        {
+          "title": "磁噪声峰、肩和截断来自哪些信息",
+          "text": "60 K、15 G 的空间噪声图有在涡旋晶格尺度变化的对比。40 G 场冷的主曲线中，Γ₂ 约 50 K 有峰且约 83 K 有突降，Γ₁ 约 88 K 有峰并带低温肩。扫场最高至 129 G。作者先用由热激活跃迁率产生的 Lorentz 谱比较低温磁通跳跃，再把与磁通固体或玻璃同步消失的通道按黏滞受阻的抖动描述。温度改变相关频率，NV 两套滤波函数的响应位置随之改变，频带的峰不等于材料新的热力学相界。图3的空间调制、噪声和静态图样同时消失是约束两种模型的实证。22 参数联合拟合给约化 χ² 1.18，拟合跳程 6.18±0.15 nm。这个长度接近某些缺陷的典型间距，但恰当的实验用语是模型估计，远小于实际像素和探针空间分辨，不能当作逐跳跟踪。Methods VI–X 可复核相关函数、恢复力、拟合权重以及跨场共享参数。"
+        },
+        {
+          "title": "近零场的残差与最小证伪测量",
+          "text": "图4将残余约 0.5 G 下稀疏的涡旋分为距核心 0.5 μm 以内和 1.6 μm 以外的窗口，近转变的离域峰在远处仍存在。有场数据扣除拟合跳跃和抖动，残差峰由低场至 129 G 约向下移动 10 K。作者解释为自由涡旋穿过导致超流相关消失，噪声拐角进入 NV GHz 带。补充中的模型比较指出，只有场诱导涡旋无法完整描述最低场数据。把热解缚项加入得到约 91.4±0.5 K 的拟合温度，另有临界涨落模型可拟合低场局部信息。自由涡旋的 BKT 归因不能只靠这一个峰。Extended Data 13 记录同一样片隔 10 个月后温标与噪声的变化，氧变化是解释线索，微小样品并未独立测得氧含量。复现宜先做残余垂直场实测、空白间隔层噪声、跨视野屏蔽分数，再对同批片固定厚度与 NV 深度比较频率及 0.5–129 G 的峰位。若低场峰跟随界面电荷跳变、探针谱线漂移或局部温升，应停止用其估 BKT 温度。最先读图2–4，历史综述可后读。"
+        },
+        {
+          "title": "先用磁通标尺核准涡旋，再讨论老化",
+          "text": "图1e把点状磁像按 Voronoi 单元分割积分，累积磁通对单元数斜率为 20.68±0.03 G·μm²，与磁通量子相符。再用不同场下的平均间距与 Abrikosov 点阵比较，两条标尺支持识别为涡旋。实际误差应记录边缘单元处理、NV 磁场投影、薄片有限厚度与磁场背景。Extended Data 13 另对同片隔 10 个月的场图做比较，非六近邻的涡旋比例从 27% 到 15%，屏蔽中点上移约 1.1 K。该片曾在液氮中保存约 7 个月。磁图、温标与有序变化可共同约束样品史，仍应独立记录氧含量和老化协议。在拟议的人工钉扎对照中，如未曝光窗口随时间也换挡，应按同一冷却周期重测并保留老化变量。\n\n若视野边缘无法保留足够完整的 Voronoi 单元，可先按场值求单位面积的涡旋数与总通量，再比较不同 NV 探针深度和视野边框的灵敏度。把同一块样品的磁场标定与温标一起保存，便于隔月对齐。"
+        }
+      ],
+      "doi": "https://arxiv.org/abs/2612.16119v1",
+      "arxivId": "2612.16119",
+      "journal": "arXiv",
+      "date": "2026-12-10 v1 提交 · 公告待核",
+      "versionNote": "官方独立条目与 Atom 均确认 v1，2026-12-10 12:50（北京时间）提交。按近三日补读入选，12 月 11 日 cond-mat 公告批次待核。arXiv:2612.16119v1。",
+      "authors": "Kai-Hung Cheng; Zeeshawn Kazi; Rhine Samajdar; Yifan F. Zhang; Hideyuki Watanabe; Genda Gu; David A. Huse; Sarang Gopalakrishnan; Philip Kim; Nathalie P. de Leon",
+      "selectionStatus": "arxiv-backfill",
+      "fullText": "https://arxiv.org/html/2612.16119v1"
+    },
+    {
+      "id": "2612.16008",
+      "title": "Large electrostrain ~ 1% in thin polycrystalline BaTiO₃ piezoceramic without defect dipoles",
+      "titleZh": "无缺陷偶极子的薄片多晶 BaTiO₃ 压电陶瓷中约 1% 的大电致应变",
+      "material": "BaTiO₃ 薄片多晶陶瓷",
+      "institutions": "印度科学学院班加罗尔、印度理工学院卡拉格普尔",
+      "category": "晶体生长和物性调控",
+      "tags": [
+        "arXiv",
+        "铁电畴",
+        "原位 XRD",
+        "氧空位"
+      ],
+      "rating": "A",
+      "readingStatus": "full",
+      "access": "全文精读｜公开 v1 PDF 正文图1–4、同卷 Supplemental Material Experimental Procedure、图 S1–S8。",
+      "method": "固相合成、四个烧结温区、同一圆片减薄；双极应变和两侧反射原位 XRD 对照。",
+      "conclusion": "1280 °C 批次减薄到约 0.15 mm 后，在 30 kV/cm 量到约 1.1% 且双极近对称的应变。较高温烧结薄片的单侧大位移受弯曲影响。",
+      "readingGuide": {
+        "priority": "优先精读",
+        "first": "图1b、1e、1f 与图 S5，接图3、4 的原位衍射。",
+        "focus": "同一片的厚度和缩径对照，XPS 对氧缺陷的证据及可能表面偏差。",
+        "next": "同烧结批分片做上下表面位移和曲率，独立核对氧计量、晶粒与畴分数。"
+      },
+      "sections": [
+        {
+          "title": "可重复的大位移如何判断是纵向伸长",
+          "text": "已有无铅陶瓷报道常把双极电场下的单侧大位移解释成定向缺陷偶极子辅助畴转动。Tina 等以不刻意掺杂的 BaTiO₃ 为参照，将两种效应拆开。减薄可改变多晶畴的机械夹持，也会让整片更容易弯曲。常见顶电极光纤测位移测到的是位移探头处的电极运动，除厚度伸长外还可能包括因样品曲率产生的升高。图1a–c给这种几何解释。最强的对照来自同一圆片逐渐减薄，以及在相近厚度和电场下改变圆片直径。讨论约 1% 时应始终带上处理温区、厚度、场幅、频率与几何，不能当成普适压电系数。"
+        },
+        {
+          "title": "粉体、烧结和质量检查",
+          "text": "Supplemental Experimental Procedure 报告 BaCO₃、TiO₂ 纯度各 99.8%，按 BaTiO₃ 化学计量称量。粉先 200 °C 干燥 2 h，丙酮介质球磨 12 h，再在有盖氧化铝坩埚空气 1100 °C 煅烧 6 h。再球磨 12 h，加 5% PVA，预压 1.3 mm 片，300 MPa 等静压。空气下分别 1250、1280、1300、1350 °C 烧结 6 h，分别标 BT1250 至 BT1350。双面磨薄到 0.7–0.15 mm。银浆电极测量片经过约 600 °C、1 h 退火去磨削残余应力，场下衍射样片用双面溅射金。SEM 图 S1 的平均粒径依次约 0.84、12、22、27 μm，各批相对密度大于 95%。图 S2粉末衍射呈四方峰形。稿件未提供这四系列的实际阳离子计量、ICP/WDS、氧绝对占位、空间群和残余应力定量精修、每炉独立片数、产率及详尽温度升降曲线。高温组同时粗化和改变缺陷，不能把四炉横比直接当成单一氧变量。"
+        },
+        {
+          "title": "位移、衍射和化学状态如何组合",
+          "text": "应变主要在未预极化、未时效样片上做，室温、3 kV/mm、约 1 Hz，硅油浴，光纤测顶部 3 mm 电极位移。BT1280 约 0.7 mm 厚时近 0.2%，约 0.15 mm 时近 1.1%，双极两半近对称。以 S/E 得约 3800 pm/V，为高场割线值。适用于器件的小信号 d₃₃ 需单独极化和测量。BT1300 的 0.15 mm 片缩径从 10 到 4 mm 后，其中一半从约 1.5% 到 0.6%，BT1280 对相似缩径约不变，见图 S5。图2 BT1280 单极在 0.1–10 Hz 应变由约 1.3% 到 1.1%，约 10⁵ 次后约 1.2%。温变写到近 120 °C，不能外推更长疲劳或环境湿度。需查原图对应测试片厚度与实际波形，不把双极与单极的约 1.1–1.3% 等价。"
+        },
+        {
+          "title": "从面选择的衍射看两类贡献",
+          "text": "原位反射用 Cu 靶分离 Kα₂，测近表面的伪立方 {h00} 与 {hhh}。第二次双极循环更能表征可逆成分，第一次包含初始极化。图3利用四方 (002)/(200) 相对强度反算畴转动比例，并查看中间新峰与 (111) 晶格应变。图3g 在相同 30 kV/cm 条件下，BT1280 变薄时畴转动指标和宏观伸长同向，支持畴活动增加。另出现的组分与正交相场诱导转变相符，需拟合重叠峰、织构与吸收再量体积分数。较高温组图4在两面同场幅经历不同的畴切换幅度，对应差异性横向收缩，能产生弯曲。XPS 化学环境差异支持氧空位参与不对称畴响应的解释。XPS 取样浅且含离子刻蚀流程，不能直接提供体氧空位浓度。未掺杂不等于杂质绝对零，作者标题的缺陷偶极子表述应放回未刻意造缺陷及厚度对照的语境。"
+        },
+        {
+          "title": "下一炉的试样布局和停止判据",
+          "text": "先复现 BT1250、1280 以及 1300 三档，优先用同批分片和同片双面逐级减薄。对每个厚度，保留直径不变的一组和缩径一组，记录磨料、平整度、抛光光程、残余应力、升降场速率与循环次序。在对称夹具下同时读双面中心和边缘，以同时拟合厚度变化和曲率。用第一与第二双极循环校正初始极化，给 XRD 峰面积与电极电压的误差区间。同批取 XPS 未刻蚀平面对比、氧扩散对照并留小片做独立体相氧计量或阻抗，排除样品初始化学状态不同。越薄时击穿、漏电和局域加热可能把位移曲线扭曲，应同步记录泄漏。若大位移随直径或压头接触位置显著变化，先量弯曲。若两面读数支持真实伸长但畴比例不随厚度改变，优先复核电场、正交相分数和测量面，而非继续扩大烧结温差。"
+        },
+        {
+          "title": "用同片材料把化学和几何拆成正交对照",
+          "text": "读图4c–h 的顺序可从未极化表面开始，再读正、负两侧与图4a、b 的层面对比。BT1300 的 O 1s 拟合中约 530 eV 主要指认晶格氧，约 532 eV 分量在负面增强、正面减弱。作者与带正有效电荷的空位向负极迁移、局部钉扎铁弹畴做关联。高结合能峰还可能包含表面吸附、羟基或离子刻蚀后价态改写。建议复核相同探测角与表面制备的 O 1s 及 Ti 核能级，先做空白刻蚀参照，报告拟合背景选择和约束误差，再判断是否有体氧浓度差。\n\n对 BT1250 的亚微米平均晶粒及 BT1280 的十微米级晶粒应分别按标称厚度与厚度方向跨过的平均晶粒数作图。晶粒统计必须记录分布和粗大尾部，曲率分析需保存试片椭圆度和平整度。此处同片减薄控制了成分和炉程，却仍可能改变近表层损伤层在厚度中的权重。建议用相同抛磨纸但厚度相差小的假处理组，确认退火不能同时改变氧状态的假设。若高温组只在表面 XPS 宽峰发生改变，可用不同进样时间的未偏压样片、对称 DC 锻炼以及短路恢复来区分可迁移缺陷与初始应力。相比把不同温区的最大单点应变排名，至少比较原始位移和两面平均后的应变、正反场回线面积与残余位移。电激励、XRD 与漫射照明应使用可追溯同一测量坐标，避免把表面交换后的域构型镜像当成内偏场。\n\n将源电压、按实际厚度计算的电场、位移点应变三条数据一同归档。"
+        }
+      ],
+      "doi": "https://arxiv.org/abs/2612.16008v1",
+      "arxivId": "2612.16008",
+      "journal": "arXiv",
+      "date": "2026-12-10 v1 提交 · 公告待核",
+      "versionNote": "官方独立条目与 Atom 均确认 v1，2026-12-10 10:21（北京时间）提交。按近三日补读入选，12 月 11 日 cond-mat 公告批次待核。arXiv:2612.16008v1。",
+      "authors": "Getaw Abebe Tina; Gobinda Das Adhikary; Rajeev Ranjan",
+      "selectionStatus": "arxiv-backfill",
+      "fullText": "https://arxiv.org/pdf/2612.16008v1"
+    },
+    {
+      "id": "10.1021/acsami.6c14711",
+      "title": "Investigation of the Thermal Effect on CsPbBr3 Perovskite X-ray Detectors Grown at the Atmospheric Environment Using the Spray-Coating Method",
+      "titleZh": "大气环境喷涂生长的 CsPbBr₃ 钙钛矿 X 射线探测器的热效应研究",
+      "material": "CsPbBr₃ 喷涂厚膜",
+      "category": "晶体生长和物性调控",
+      "tags": [
+        "正式期刊",
+        "常压喷涂",
+        "卤化物钙钛矿"
+      ],
+      "rating": "B",
+      "readingStatus": "abstract",
+      "access": "仅摘要｜Crossref 公开的期刊摘要；出版社正文、直链 PDF 与 SI 均返回 403，公开仓储与题名检索未取得可读正文。",
+      "method": "摘要给大气喷涂制膜，SEM/XRD 表征与不同沉积、退火条件的探测比较。",
+      "conclusion": "摘要中 120 °C 喷涂与 120 °C、30 min 退火组合表现最佳，样品的微观生长与测量细节待正文核验。",
+      "readingGuide": {
+        "priority": "摘要级工艺线索",
+        "first": "取得全文后先读厚膜生长 Methods 与 XRD、SEM 的温度矩阵。",
+        "focus": "核对喷液配方、底温定义、厚度与照射剂量校准。",
+        "next": "拿到正文先核对退火是否改变相成分和厚度，再对同厚度样品比较输运。"
+      },
+      "sections": [
+        {
+          "title": "摘要直接给出的工艺对照",
+          "text": "大气条件下喷涂生长 CsPbBr₃ 厚膜。摘要称在所试条件中，工艺温度 120 °C 对应较好的结晶性和较平滑表面，SEM 与 XRD 比较选择 120 °C、30 min 后退火。包含这一活性层的器件给最高 μτ 约 2.91×10⁻⁷ cm²/V。在 −5 V、剂量率 13.82 μGy/s 下摘要报灵敏度 2.2 C Gy⁻¹ cm⁻²，最低探测限 0.93 μGy/s。25 °C、相对湿度 50% 的 1000 h 存放后保留 76% 灵敏度。存放条件和工作寿命的定义要分别核对。"
+        },
+        {
+          "title": "待补原始证据",
+          "text": "膜厚与误差、晶粒尺寸和取向、空间群及竞争相、Cs/Pb/Br 实际组成、前驱体及纯度、喷嘴条件、溶剂和气氛湿度、膜料率、温度测点与升温曲线、退火前后膜厚、XRD 索引、器件电极面积及 μτ 的拟合模型均未知。补读先查完整温度对照与批次方差，再做等厚度、同基底的二因素实验。比较共变的析晶、膜孔隙及接触电阻，防止把器件最优点解释为唯一的材料机制。"
+        }
+      ],
+      "authors": "Ting-Chun Chang; Hung-Hsueh Chen; Yu-Shan Feng; Ching-Ting Lee; Peter Chen; Hsin-Ying Lee",
+      "institutions": "成功大学、元智大学",
+      "doi": "https://doi.org/10.1021/acsami.6c14711",
+      "journal": "ACS Applied Materials & Interfaces",
+      "fullText": "",
+      "date": "2026-12-11 正式在线",
+      "versionNote": "Crossref 已核线上日期、完整作者、DOI 与出版商摘要；公开许可登记为 CC BY 4.0。",
+      "selectionStatus": "formal-publication"
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-11/batio3-thickness-strain.svg",
+      "title": "BT1280 薄片减薄前后的应变",
+      "source": "https://arxiv.org/abs/2612.16008v1",
+      "caption": "据 Tina 等公开 v1 图1e 及正文。室温，最大场 30 kV/cm，1 Hz，1280 °C 烧结批。两柱使用文中近似点值，未加未报告的误差棒。该图支持同工艺条件下的厚度依赖；单靠位移数值无法区分弯曲与本征伸长。根据论文信息重绘，并非论文原图。"
+    }
+  ],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 2,
+    "selectedAccessibleFullTexts": 2,
+    "fullReads": 2,
+    "publisherFullReads": 0,
+    "earlyManuscriptReads": 0,
+    "siOnly": 0,
+    "abstractOnly": 1,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "Investigation of the Thermal Effect on CsPbBr3 Perovskite X-ray Detectors Grown at the Atmospheric Environment Using the Spray-Coating Method",
+        "reason": "ACS 出版商正文和 SI 实测 403；Crossref 公开摘要可读。补读工艺参数、XRD/SEM、样品批次及 μτ 拟合。"
+      }
+    ]
+  },
+  "sourceAudit": [],
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-11",
+    "scope": "在 Bi-2212 同一薄片上比较同缺陷密度的有序与位置打散点阵，查低场匹配、局域磁图、MHz/GHz 噪声与植入损伤的近邻工作。",
+    "limitations": [
+      "公开检索包含论文、预印本、机构学位库及公开专利；正式论文和国际专利族覆盖待补。缺陷案例只作可验证假设。"
+    ],
+    "ideas": [
+      {
+        "id": "bi2212-square-random-matched-vortex-noise",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "同密度有序与打散钉扎点阵能否在 Bi-2212 中分离涡旋噪声",
+        "material": "Bi₂Sr₂CaCu₂O₈₊ₓ 单相薄片。同一母片构建等点密度、等每点剂量的方阵与位置打散阵列。保留 CuO₂ 层配位为设计目标；点内氧缺位、离子占位和价态未知。",
+        "evidenceLevel": "本期 Cheng 等公开 v1 图2–5及 Methods II、VI–XIII，用 NV 区分静态涡旋位置、MHz 与 GHz 噪声。先前 2610.41827 已用 He 离子在 Bi-2212 制造约 100 nm 有序阵列并测到输运匹配。",
+        "question": "在固定板厚、平均损伤、氧状态平均值及 NV 间距时，磁通密度与点阵一一匹配能否只压低可定位于钉扎点之间的 MHz 谱权重？",
+        "prediction": "方阵局部涡旋占据与位置打散区域相比，会在第一匹配附近增强有序占据，并在相同传感带宽内减小与点阵位置相关的热跳跃贡献。匹配场由每元胞一个磁通量子 Bφ=Φ₀/a² 选量级；退到相同无量纲场偏离后差异应减弱。近 Tc 的远离涡旋的 GHz 峰在两区应比局部 MHz 变化更小。若越过匹配场也保持相同差异，或两频段连同局域 Tc 一起漂移，更支持损伤引起的背景/载流子变化。",
+        "basis": "保持 Bi、Sr、Ca、Cu 的母体组成，避免同族取代带来的层间压力、键角和电子计数共变。Sr/Ca 配位、Cu–O 电荷转移、层间耦合与平面应变可能被位移损伤改变。点内氧、Cu 的局域价态、重排与缺陷扩展未知；并不假设新增 4d/5d 自旋轨道作用或磁稀释。等点密度与总剂量用于约束缺陷扰动；稳定性和点损伤横向尺度须先测，Bi-2201 或非晶区等竞争相可能改变局域超导。已知 100 nm 间距示范匹配在较高场；面向 NV 视野可用 Bφ 反推微米级候选间距，实测空间分辨后再定标。",
+        "difference": "有序柱缺陷、Bi-2212 的磁通匹配与对单个涡旋的局域成像均有前例。这里比较同片、同点密度和总剂量的方阵与位置打散阵列，并要求占据重排与局部两频带噪声对应。",
+        "plan": [
+          "先从同一母片切配对片，表征厚度、基线 Tc、残余场和 c 轴取向。用小窗口做低损伤试样，扫几何预测的匹配场附近，留无曝光对照。",
+          "用局域成像或见证片截面核对标记位置、缺陷尺寸和深度，测 Raman/XRD 或微区衍射判相，用 EDS 对阳离子计量；氧和价态另行核对，不凭 EDS 给绝对氧比。",
+          "同一 NV 高度与冷却史下，比较静态占据、临近缺陷与远离缺陷的 MHz 及 GHz 谱、局域 Tc 与片电阻。"
+        ],
+        "controls": [
+          "未照射、等剂量过程空白、有序与位置打散三窗口；多色温、场冷和零场冷历史分别比较，保留近转变及远离转变的温区。"
+        ],
+        "falsifiers": [
+          "在相、膜厚、Tc、探针高度和剂量均匹配时，如果占据相关峰与局域 MHz 变化不随磁通匹配出现，则放弃此点阵机制。",
+          "若低剂量下无法在同片保存相与 Tc，或探针分辨率无法分开缺陷间距，停止把噪声差异解释成点阵有序。"
+        ],
+        "feasibility": "先以既有低温磁输运和 NV 方法定窗口，微区图案能力及薄片转运需共享设备。能够表征局域 Tc 后再做阵列扩展。",
+        "risks": "束损使局部非晶化，邻区氧扩散或点间损伤重叠，缺陷应变影响层间耦合，探针高度差伪造局域谱权重。未测拟议阵列的形成良率及性质。",
+        "nextStep": "在同一见证片上做方阵和等剂量打散阵列，先核尺寸与相，再检查第一匹配附近的涡旋占据。",
+        "queries": [
+          "2026-12-11｜Bi-2212 vortex artificial pinning focused ion beam NV magnetometry noise ordered randomized",
+          "2026-12-11｜Bi2212 vortex periodic random pinning matched density nitrogen vacancy relaxometry",
+          "2026-12-11｜dissertation superconducting vortices Bi2212 helium ion beam pinning periodic vortex matching repository",
+          "2026-12-11｜Bi2212 high temperature superconductor artificial pinning centers ion irradiation site:patents.google.com"
+        ],
+        "remainingChecks": [
+          "已打开公开摘要、机构学位记录和专利权利要求。待扩查具体点阵无序的学位全文、专利族与跨频段成像补件。"
+        ],
+        "priorArt": [
+          {
+            "title": "Creating functional nanostructures for vortex manipulation in superconducting Bi₂Sr₂CaCu₂O₈₊ₓ thin films via focused He ion beam irradiation",
+            "url": "https://arxiv.org/abs/2610.41827",
+            "overlap": "已发布 He-FIB 有序柱缺陷和磁输运匹配。",
+            "access": "公开预印本摘要及机构题录"
+          },
+          {
+            "title": "Observation of individual vortices trapped along columnar defects in high-temperature superconductors",
+            "url": "https://www.nature.com/articles/35088021",
+            "overlap": "已有 Bi-2212 柱缺陷的单涡旋实空间成像。",
+            "access": "出版社题录、摘要和图注"
+          },
+          {
+            "title": "Quantitative imaging of Abrikosov vortices by scanning quantum magnetometry",
+            "url": "https://arxiv.org/abs/2602.13060",
+            "overlap": "Bi-2212 和 YBCO 的低温扫描 NV 磁图。",
+            "access": "公开预印本摘要"
+          },
+          {
+            "title": "Focused Ion Beam Engineering of Superconductors for Vortex Control and Device Modification",
+            "url": "https://escholarship.org/uc/item/65x8f0sz",
+            "overlap": "FIB 涡旋调控的学位论文，包含 YBCO 器件实验。",
+            "access": "机构学位摘要"
+          },
+          {
+            "title": "Process for increasing the pinning force of superconducting Bi-Sr-Ca-Cu-O ceramic moldings",
+            "url": "https://patents.google.com/patent/US5716909A/en",
+            "overlap": "覆盖 Bi-2212 陶瓷析出次生相的钉扎路线。",
+            "access": "公开专利权利要求"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "单独制作 Bi-2212 方阵 He 离子缺陷并测输运匹配",
+        "url": "https://arxiv.org/abs/2610.41827",
+        "reason": "已有直接实验。保留同片等剂量有序、打散比较与空间分辨双频带噪声这一可检验差异。"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-11/audit.json",
+  "searchTerms": [
+    "arXiv cond-mat/new 四次直查均显示 12 月 10 日的 88 新投、26 交叉、65 替换。子类入口同样停在 10 日，export 主机显示 9 日。RSS 最新 10 日，尚未取得 11 日公告定版。上期已有逐题逐摘要审计，本期复核上一批与上期的 ID 一致，未经核实的当日数量保持待核。",
+    "Atom 日期接口 UTC 12 月 10 日回 12 条，UTC 12 月 11 日接口回空。两条精读稿由官网 abs 和 Atom ID v1 独立确认；日期接口空结果不用于判断当天新增。按 DOI、ID、规范化题名与历史简报去重。",
+    "APS 正式和 Accepted、ACS、Wiley、AAAS 及 Elsevier 多条直站入口返回 403。今天 Crossref 个别 ISSN 429 或 404；逐轨审计用空值表示仍待核的数量。喷涂厚膜因出版商摘要有直接制备、表征与物性数值纳入，全文与 SI 待补。",
+    "无已核实的浙大 aTrust/RVPN/WebVPN/CARSI 会话。Bi-2212 通过官方公开 HTML 精读，BaTiO₃ 通过官方公开 PDF 精读。两篇预印本精读不等于同行评议。"
+  ],
+  "arxivDailyConfirmed": false
+}

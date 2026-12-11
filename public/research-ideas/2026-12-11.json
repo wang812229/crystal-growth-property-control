@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-11",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-11",
+  "scope": "在 Bi-2212 同一薄片上比较同缺陷密度的有序与位置打散点阵，查低场匹配、局域磁图、MHz/GHz 噪声与植入损伤的近邻工作。",
+  "limitations": [
+    "公开检索包含论文、预印本、机构学位库及公开专利；正式论文和国际专利族覆盖待补。缺陷案例只作可验证假设。"
+  ],
+  "ideas": [
+    {
+      "id": "bi2212-square-random-matched-vortex-noise",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "title": "同密度有序与打散钉扎点阵能否在 Bi-2212 中分离涡旋噪声",
+      "material": "Bi₂Sr₂CaCu₂O₈₊ₓ 单相薄片。同一母片构建等点密度、等每点剂量的方阵与位置打散阵列。保留 CuO₂ 层配位为设计目标；点内氧缺位、离子占位和价态未知。",
+      "evidenceLevel": "本期 Cheng 等公开 v1 图2–5及 Methods II、VI–XIII，用 NV 区分静态涡旋位置、MHz 与 GHz 噪声。先前 2610.41827 已用 He 离子在 Bi-2212 制造约 100 nm 有序阵列并测到输运匹配。",
+      "question": "在固定板厚、平均损伤、氧状态平均值及 NV 间距时，磁通密度与点阵一一匹配能否只压低可定位于钉扎点之间的 MHz 谱权重？",
+      "prediction": "方阵局部涡旋占据与位置打散区域相比，会在第一匹配附近增强有序占据，并在相同传感带宽内减小与点阵位置相关的热跳跃贡献。匹配场由每元胞一个磁通量子 Bφ=Φ₀/a² 选量级；退到相同无量纲场偏离后差异应减弱。近 Tc 的远离涡旋的 GHz 峰在两区应比局部 MHz 变化更小。若越过匹配场也保持相同差异，或两频段连同局域 Tc 一起漂移，更支持损伤引起的背景/载流子变化。",
+      "basis": "保持 Bi、Sr、Ca、Cu 的母体组成，避免同族取代带来的层间压力、键角和电子计数共变。Sr/Ca 配位、Cu–O 电荷转移、层间耦合与平面应变可能被位移损伤改变。点内氧、Cu 的局域价态、重排与缺陷扩展未知；并不假设新增 4d/5d 自旋轨道作用或磁稀释。等点密度与总剂量用于约束缺陷扰动；稳定性和点损伤横向尺度须先测，Bi-2201 或非晶区等竞争相可能改变局域超导。已知 100 nm 间距示范匹配在较高场；面向 NV 视野可用 Bφ 反推微米级候选间距，实测空间分辨后再定标。",
+      "difference": "有序柱缺陷、Bi-2212 的磁通匹配与对单个涡旋的局域成像均有前例。这里比较同片、同点密度和总剂量的方阵与位置打散阵列，并要求占据重排与局部两频带噪声对应。",
+      "plan": [
+        "先从同一母片切配对片，表征厚度、基线 Tc、残余场和 c 轴取向。用小窗口做低损伤试样，扫几何预测的匹配场附近，留无曝光对照。",
+        "用局域成像或见证片截面核对标记位置、缺陷尺寸和深度，测 Raman/XRD 或微区衍射判相，用 EDS 对阳离子计量；氧和价态另行核对，不凭 EDS 给绝对氧比。",
+        "同一 NV 高度与冷却史下，比较静态占据、临近缺陷与远离缺陷的 MHz 及 GHz 谱、局域 Tc 与片电阻。"
+      ],
+      "controls": [
+        "未照射、等剂量过程空白、有序与位置打散三窗口；多色温、场冷和零场冷历史分别比较，保留近转变及远离转变的温区。"
+      ],
+      "falsifiers": [
+        "在相、膜厚、Tc、探针高度和剂量均匹配时，如果占据相关峰与局域 MHz 变化不随磁通匹配出现，则放弃此点阵机制。",
+        "若低剂量下无法在同片保存相与 Tc，或探针分辨率无法分开缺陷间距，停止把噪声差异解释成点阵有序。"
+      ],
+      "feasibility": "先以既有低温磁输运和 NV 方法定窗口，微区图案能力及薄片转运需共享设备。能够表征局域 Tc 后再做阵列扩展。",
+      "risks": "束损使局部非晶化，邻区氧扩散或点间损伤重叠，缺陷应变影响层间耦合，探针高度差伪造局域谱权重。未测拟议阵列的形成良率及性质。",
+      "nextStep": "在同一见证片上做方阵和等剂量打散阵列，先核尺寸与相，再检查第一匹配附近的涡旋占据。",
+      "queries": [
+        "2026-12-11｜Bi-2212 vortex artificial pinning focused ion beam NV magnetometry noise ordered randomized",
+        "2026-12-11｜Bi2212 vortex periodic random pinning matched density nitrogen vacancy relaxometry",
+        "2026-12-11｜dissertation superconducting vortices Bi2212 helium ion beam pinning periodic vortex matching repository",
+        "2026-12-11｜Bi2212 high temperature superconductor artificial pinning centers ion irradiation site:patents.google.com"
+      ],
+      "remainingChecks": [
+        "已打开公开摘要、机构学位记录和专利权利要求。待扩查具体点阵无序的学位全文、专利族与跨频段成像补件。"
+      ],
+      "priorArt": [
+        {
+          "title": "Creating functional nanostructures for vortex manipulation in superconducting Bi₂Sr₂CaCu₂O₈₊ₓ thin films via focused He ion beam irradiation",
+          "url": "https://arxiv.org/abs/2610.41827",
+          "overlap": "已发布 He-FIB 有序柱缺陷和磁输运匹配。",
+          "access": "公开预印本摘要及机构题录"
+        },
+        {
+          "title": "Observation of individual vortices trapped along columnar defects in high-temperature superconductors",
+          "url": "https://www.nature.com/articles/35088021",
+          "overlap": "已有 Bi-2212 柱缺陷的单涡旋实空间成像。",
+          "access": "出版社题录、摘要和图注"
+        },
+        {
+          "title": "Quantitative imaging of Abrikosov vortices by scanning quantum magnetometry",
+          "url": "https://arxiv.org/abs/2602.13060",
+          "overlap": "Bi-2212 和 YBCO 的低温扫描 NV 磁图。",
+          "access": "公开预印本摘要"
+        },
+        {
+          "title": "Focused Ion Beam Engineering of Superconductors for Vortex Control and Device Modification",
+          "url": "https://escholarship.org/uc/item/65x8f0sz",
+          "overlap": "FIB 涡旋调控的学位论文，包含 YBCO 器件实验。",
+          "access": "机构学位摘要"
+        },
+        {
+          "title": "Process for increasing the pinning force of superconducting Bi-Sr-Ca-Cu-O ceramic moldings",
+          "url": "https://patents.google.com/patent/US5716909A/en",
+          "overlap": "覆盖 Bi-2212 陶瓷析出次生相的钉扎路线。",
+          "access": "公开专利权利要求"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "单独制作 Bi-2212 方阵 He 离子缺陷并测输运匹配",
+      "url": "https://arxiv.org/abs/2610.41827",
+      "reason": "已有直接实验。保留同片等剂量有序、打散比较与空间分辨双频带噪声这一可检验差异。"
+    }
+  ]
+}
