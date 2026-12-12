@@ -1,6 +1,94 @@
 // 从已审阅报告生成，研究设想不计入论文目录。
 export default [
   {
+    "date": "2026-12-12",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-12",
+    "scope": "Fe–Mn–Cr 三元块体、α-Mn 型相与外延薄膜近邻。限定问题是固定 Fe/MgO(111) 时稀量 Cr 置换 Mn 是否保留 cI58，并改变同相膜的低温输运。",
+    "limitations": [
+      "公开检索覆盖预印本、论文、材料相图、公开专利和机构学位库。部分全文、国际专利同族、数据库相图区与外延取向记录待核。"
+    ],
+    "ideas": [
+      {
+        "id": "femn-cr-dilute-ci58-film",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "稀量 Cr 能否在 FeMn 外延膜中保留 cI58 相并改变低温输运",
+        "material": "Fe₀.₅₀Mn₀.₅₀₋ₓCrₓ 薄膜，以 x=0、0.01、0.03 为名义筛选点。Cr 名义上从 Mn 通量中扣除，真实晶格位点及占位偏好未知。采用金属合金电子计数模型，局部形式价态未知。",
+        "evidenceLevel": "Leng 等 arXiv:2612.16308v1，实际读正文及图1–5。约 20 nm FeMn 在 MgO(111) 与 LaSrAlO₄(001) 上有 cI58 的衍射与 STEM证据；未解析四类位点的元素占比及磁结构。早期块体相研究已有含 Cr 的 α-Mn 相关区域。",
+        "question": "固定 MgO(111) 与膜厚，以低量 Cr 换掉等原子量的 Mn 后，cI58 特征峰、主体取向和薄膜微结构是否仍可保存？同相条件下的低温散射是否随实测 Cr 含量增强？",
+        "prediction": "低 x 时如果 Cr 固溶且未破坏长周期堆垛，cI58 超结构反射和取向关系仍应可辨；随机 3d 替位引入势散射，预计同相、同厚且相近缺陷密度时残余电阻上升。若相和质量仍稳定而电阻不变或下降，简单无序散射假说不足，需查已有缺陷的补偿或电子结构变化。若信号只在相分离后出现，停止将它归因于 cI58 固溶响应。",
+        "basis": "Cr 与 Mn 同属 3d 过渡金属，邻族替换改变名义 d 计数，降低元素电子数，磁矩及交换可能变化。该候选没有意图加入 4d/5d 强 SOC。相对相近的常见金属尺寸只提供低浓度筛选理由，四类局域配位的实际键长、化学压力、杂化和位点优先级均待实测。Cr 与 Mn 电负性相近只能作化学启发，金属相的局域电荷转移不可由离子价态规则确定。MgO 取向约束面内配准，应变、厚松弛、位点有序与层间扩散均会改变超结构峰。含 Cr 块体文献说明 α-Mn、γ、α-Fe 等相可能竞争，也存在偏析、贫 Mn 和互溶上限。选择 Cr 是为小幅改 3d 占据并使用可得竞争相对照，Fe 替掉 Mn 会耦合母体 Fe/Mn 偏离，4d/5d 替代会再引入较大轨道径向和 SOC 变化。",
+        "difference": "早期块体已有 Fe–Mn–Cr 及 α-Mn 相区，另有高熵多元薄膜。这里测试固定 Fe 比、固定外延取向和温区的低量 Cr 置换梯度，并以双晶向 cI58 判相约束输运解释。",
+        "plan": [
+          "以母体论文 MgO(111) 方案先复现 1 nm 高温种层和 19 nm 上层。在同片见证区和相同名义总速率下设零、低、中 Cr 三点，记录原料、Cr/Mn 通量和温度。",
+          "先做高动态范围 XRD 倒空间图、方位扫描和截面 STEM；以薄膜敏感方法校 Cr 实量和横纵分布，并区分 cI58、γ、简单 bcc、硅酸盐和氧化物。需要时引入多能量异常衍射约束位点。",
+          "相与厚度合格后再做同几何四端 ρ(T) 与磁场扫、同片元素纯度及基底空白。磁散射的解释需附背景扣除及独立磁性测量。"
+        ],
+        "controls": [
+          "x=0 母膜、衬底/封帽工艺空白、两个独立炉次、无 Cr 的相近 Mn 欠量对照。测端参考 γ-FeMn 或 bcc Fe–Cr 样仅作杂相图谱标尺。"
+        ],
+        "falsifiers": [
+          "若 cI58 指纹、空间均匀性或零掺杂重复率不合格，停扩浓度并先修正种层与有序外延。",
+          "在同相且无明显相分离的多炉样上，如残余电阻无相关趋势，拒绝拟议的单调散射增强。"
+        ],
+        "feasibility": "兼容三源 MBE 或以少量 Cr 通量校准的共蒸发设备；少量 Cr 的计量及位点鉴别优先用共享 STEM/EELS 或同步辐射。先判相再扩展低温输运。",
+        "risks": "Cr 偏析、MgO 膜界面氧化、Mn 挥发、结构相竞争及衬底杂磁矩。未测合成、稳定性、真实位点、有序矩或定量输运。",
+        "nextStep": "先做母膜和 x=0.01 配对生长，校准 Cr 实量并测相同面内超结构反射。",
+        "queries": [
+          "2026-12-12｜Fe Mn Cr alpha manganese cI58 epitaxy Fe0.5Mn0.49Cr0.01",
+          "2026-12-12｜Fe–Mn–Cr alpha-Mn phase substitution manganese chromium thin film magnetism",
+          "2026-12-12｜FeMnCr alpha manganese dissertation phase diagram",
+          "2026-12-12｜Fe Mn Cr alpha manganese thin film epitaxy site:patents.google.com",
+          "2026-12-12｜arXiv alpha Mn cI58 chromium FeMn epitaxial alloy"
+        ],
+        "remainingChecks": [
+          "已读公开论文摘要、机构相图和学位库片段、专利公开实例。待查全组成图、沉积薄膜资料和区域专利同族。保持需查新。"
+        ],
+        "priorArt": [
+          {
+            "title": "Phase transformations in iron-chromium-manganese alloys",
+            "url": "https://doi.org/10.1520/STP17922S",
+            "overlap": "实测含 Cr 的块体 α-Mn、γ 等相与温变行为。",
+            "access": "ASTM 公开摘要"
+          },
+          {
+            "title": "Grain Boundary Oxidation in Iron-Based Alloys, investigated by enriched Water Vapour",
+            "url": "https://wrap.warwick.ac.uk/id/eprint/67315/",
+            "overlap": "关联 Fe–Mn–Cr 热平衡相图与氧化相。",
+            "access": "机构公开稿相关相图"
+          },
+          {
+            "title": "Combinatorial evaluation of phase formation and magnetic properties of FeMnCoCrAl high entropy alloy thin film library",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6536722/",
+            "overlap": "五元薄膜组成图与磁性，已有薄膜多元合金案例。",
+            "access": "公开全文段落"
+          },
+          {
+            "title": "Permanent magnetic Fe-Mn-Cr alloy containing nitrogen",
+            "url": "https://patents.google.com/patent/US3836406A/en",
+            "overlap": "含 N 的 Fe–Mn–Cr 热轧与加工诱导相转变。",
+            "access": "公开专利实施例"
+          },
+          {
+            "title": "核磁気共鳴による反強磁性アルファマンガン金属の研究",
+            "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/2602/02446_Dissertation.pdf",
+            "overlap": "α-Mn 四类位点及磁性的早期资料。",
+            "access": "机构学位论文导言"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "仅验证块体 Fe–Mn–Cr 有 α-Mn 型相",
+        "url": "https://doi.org/10.1520/STP17922S",
+        "reason": "已有块体相与热变换证据。候选保留固定取向和薄膜厚度、稀量 Cr 梯度及同相输运对照。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "schemaVersion": 1,
     "reviewedAt": "2026-12-11",
