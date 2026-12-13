@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-13",
+  "issue": "108",
+  "headline": "四个正交钙钛矿固溶体提供成分与炉程对照。TmFeO₃ 的反射式 X 射线二色性给出约 20 ps 的重取向时标，Bi-2212 的衬底比较提醒先区分名义失配与实际残余应变。",
+  "hotspot": "四个正交钙钛矿固溶体提供成分与炉程对照。TmFeO₃ 的反射式 X 射线二色性给出约 20 ps 的重取向时标，Bi-2212 的衬底比较提醒先区分名义失配与实际残余应变。",
+  "searchWindow": "北京时间 2026-12-13 00:00–14:06。当日尚未核实高相关期刊稿，回溯 12 月 11–13 日三个自然日。独立 arXiv 当日公告仍待核。",
+  "accessSummary": "6 篇，4 个板块，均为 11–12 日期刊回溯。正式期刊及在线先发 5 篇，录用稿 1 篇，独立 arXiv 收录 0 篇。可读正文及实际精读 3 篇，含 1 篇期刊工作的早期公开稿。仅摘要 3 篇。",
+  "papers": [
+    {
+      "title": "Curiosity-driven human-in-the-loop discovery of functional solid solutions",
+      "titleZh": "好奇心驱动的人工参与式功能固溶体发现",
+      "material": "Nd₀.₃Gd₀.₇CrO₃ 等四种钙钛矿固溶体",
+      "category": "晶体生长和物性调控",
+      "journal": "Communications Materials",
+      "published": "2026-12-12",
+      "institutions": "伦敦玛丽女王大学、QinetiQ、伦敦大学学院",
+      "access": "全文精读 · 公开 Article in Press。读筛选流程、图1–4、Methods，及 SI 图 S1、表 S1–S3。",
+      "fullText": "https://www.nature.com/articles/s43246-026-01437-x.pdf",
+      "versionNote": "12 月 12 日发表的 Article in Press，作为 13 日期刊回溯单列。检索时编校版待发布，补件由原文开放下载。",
+      "method": "固相法、粉末 XRD/Rietveld、截面 SEM，并对 La(Al,Cr)O₃ 样品测电化学响应。",
+      "conclusion": "有 4 个组成经过粉末衍射筛选呈正交钙钛矿。Nd₀.₃Gd₀.₇CrO₃ 的结构参数为下一轮磁稀释对照提供了母相基线。",
+      "sections": [
+        {
+          "title": "问题与样品",
+          "text": "如何在不同 A、B 位占位的钙钛矿固溶体中，兼顾实际能烧出来和有足够的组成差别？文章的实验价值在于同时报告成功与失败，提供粉末精修、断口形貌和可查的温区。作者从约 60 万个双离子占位候选中初筛到 4914 个，经元素及占位限制后余 202 个，随后由合成与组成差异的多目标图和实验判断挑选。在人工筛选的 13 个尝试中，作者据 XRD 判为单相的为 4 个。结果只适用于文中试验窗口。较相似的前驱体或端元可以给出起始炉程，分数本身尚未在未知配方上校准为合成成功概率。"
+        },
+        {
+          "title": "配方与工艺",
+          "text": "固相路线得到 (Ba₀.₄Sr₀.₆)CeO₃、(Ba₀.₈Sr₀.₂)CeO₃、La(Al₀.₈Cr₀.₂)O₃ 和 Nd₀.₃Gd₀.₇CrO₃。按标称计量用碳酸盐及氧化物配料。SrCO₃、CeO₂、La₂O₃、Nd₂O₃、Gd₂O₃ 标称纯度 99.9%，BaCO₃ 99.95%，Al₂O₃ 99.7%，Cr₂O₃ 99.97%。玛瑙乳钵乙醇湿磨后 80 °C 干燥，1000 °C 预反应 4 h。混 5 wt% PVA，100 MPa 压制为直径 13 mm、厚约 1.5 mm 的片，600 °C 排胶 2 h。SI 表 S1 给成功配方 1200–1400 °C / 3 h 的试验区间，除非单样炉次另有记录，不能把区间上限当作每个样品的唯一制备温度。各片降温斜率、炉内氧分压和实得质量产率未逐片报告。"
+        },
+        {
+          "title": "晶相与精修限度",
+          "text": "图3 的室温粉末 XRD 用 Cu Kα、波长 1.5418 Å，2θ=5–120°、步长 0.0334°，有效计数 50 s/步。GSAS 精修使用正交模型，SI 表 S3 将铈酸盐列为 Pnma、两个含 Cr 配方列为 Pbnm，均属同一空间群的不同轴设定。Nd₀.₃Gd₀.₇CrO₃ 报 a=5.3410(3)、b=5.5103(3)、c=7.6291(5) Å，V=224.53(3) Å³，Rwp=0.0368。不同设定间比较晶胞参数前要先转轴。粉末图谱支持主晶相及晶胞标度，微量竞争相、局部分相和离子位点核验仍需要组成与空间分辨数据。特别是 Nd/Gd 散射及吸收差异，靠拟合优度无法验证所有粒子都达到相同 A 位比例。表 S3 的密度为计算量，无实验孔隙校正。"
+        },
+        {
+          "title": "显微差异与替代解释",
+          "text": "断口 SEM 显示两种铈酸盐的晶粒约 3 μm、孔约 1 μm，另两种铬基样品的晶粒约 0.5 μm，更多沿晶界断裂。文章把差异联系到扩散及致密化，显微截面本身不能确定扩散系数或烧结速率。对比中应保留压坯密度、原粉粒度、炉内温度和研磨过程，特别是碳酸盐分解与各配方初始粒径可能共变。正文未给这种比较所需的跨粒径分布与独立批次误差。用于输运时需分别测总电阻与晶界响应、报告实际几何密度。用于磁性时需先扣除样品托背景，并用 EDS/WDS 及相分布排除少量含 Cr 杂相造成的磁信号。"
+        },
+        {
+          "title": "反例与计数口径",
+          "text": "La(Al₀.₂Cr₀.₈)O₃ 在所试条件未得到目标单相，实验人员据此试了 Al 富端的变体。全文把 4/13 归于整条实验流程，低风险、中风险和高风险组分别为 2/3、2/6 和 0/4。分母少，温度及前驱体选择也不完全一致，不应把组间差异外推为整个化学空间的成功率。若要检验评分能否迁移，保留同一套粉料、炉程和每组失败记录，增加一批未由模型选中的对照。在这一研究中 La(Al₀.₅Cr₀.₅)O₃ 是另一后续变体。图4 涉及其电化学表现，来源和工艺须独立于四个固相候选记账。不要将电池容量用作母体磁有序或带结构的替代证据。"
+        },
+        {
+          "title": "可复验的实验路线",
+          "text": "下一炉先做 Nd₀.₃Gd₀.₇CrO₃ 两批，并保留 NdCrO₃、GdCrO₃ 及原料空白。以相同批原料、湿磨时长、压坯质量密度和炉位相邻的方式对照，把峰位、线宽和实际 Nd:Gd:Cr 比列在同一表中。按同一对称设置比较晶胞，全谱拟合中加候选杂相。尝试在多粒和颗粒边缘做成分剖面，记录重复测量与背景，核是否有相同平均计量下的稀土偏析。若具备 SQUID，用母体及两个端元的同温磁化和交流磁化作基准，用比热或衍射辅助定位异常。这样的基线可将正文已经建立的结构信息推进到磁交换问题，并在出现未分辨杂相或盐余量时暂停磁序归因。"
+        },
+        {
+          "title": "从炉内单相推进到功能样品",
+          "text": "做材料筛选时，先给 XRD 检测极限、精修模型、图谱中可疑弱峰和具体抽样位置，再报告均一性。粉末中未检出杂相的同一批样品也可能有偏析，尤其是在断裂面与晶界上。宏观磁性或电学的对照按实际成分、粒度和密度配对，避免将压坯条件和称量偏差误判成材料设计的效果。重点比较尺寸相当的晶粒与断面区域，并保留每个批次失败与否的配方、炉次和证据。快速筛选可有意留出若干未经算法挑选的配方，且用相同表征步骤给出结果。这样可对照判断筛选方法是否真正节省了炉次。"
+        },
+        {
+          "title": "相选择与占位证据",
+          "text": "A 位混配的铈酸盐和混合稀土铬酸盐，以及 B 位混配的铬铝酸盐，提供了两类不同的固溶体对照。铈酸盐两组成同属 Pnma，较多 Sr 的试样精修胞体积为 326.41(4) Å³，较少 Sr 的为 336.02(1) Å³。变化可作为同族化学压力的可检测指标，不能由两点预设整个固溶区线性，也不能据此估价态或氧缺位。要找互溶限，先用同一试样制备与内标校准比较多个组成的晶胞演化和峰形，必要时从不同炉温取样，检验额外晶相、偏析和非平衡中间产物。对于含 Cr 的 La 系列，改变 Al 含量后得到单相说明名义端元和炉程限制值得分开比较。完整优化需要在温度和组成两个维度做少量正交配点。"
+        },
+        {
+          "title": "两套制备数据的使用边界",
+          "text": "快速烧结由自动设备改变温度及时间，SI 表 S1 将其与手工路线分列。没有将前驱体经预反应的小时级路线与分钟级自动炉程混写。若复做目标是铬酸盐磁性，选该母相标记为成功的手工炉程范围，先做成分和晶相基线。薄片厚度影响稳定的电化学接触，不能从粉末精修的晶胞密度替代电极截面工艺信息。"
+        }
+      ],
+      "authors": "Achintha Ihalage; Hangfeng Zhang; Mojan Omidvar; Cordelia Cavill; Charles J. M. Footer; Sajad Haq; Keith T. Butler; Yang Hao",
+      "readingGuide": {
+        "priority": "优先看合成与结构",
+        "first": "先看图3和表 S1、S3，然后对照图2 的各风险区实际尝试数。",
+        "focus": "核验单相判据、精修误差、实际成分与每次炉程，目标为磁测时可略读电池筛选算法。",
+        "next": "先重复制备 Nd₀.₃Gd₀.₇CrO₃ 母相。取得宽角度 XRD、粒间成分及磁化基线后，再进入 B 位稀释系列。"
+      },
+      "id": "10.1038/s43246-026-01437-x",
+      "doi": "https://doi.org/10.1038/s43246-026-01437-x",
+      "date": "2026-12-12 在线",
+      "selectionStatus": "formal-publication",
+      "readingStatus": "full",
+      "rating": "A",
+      "tags": [
+        "正式期刊",
+        "Nd₀.₃Gd₀.₇CrO₃ 等四种钙钛矿固溶体"
+      ]
+    },
+    {
+      "title": "X-Ray View of Ultrafast Néel Vector Dynamics: Direct Observation of Light-Induced Spin Reorientation in TmFeO₃",
+      "titleZh": "超快奈尔矢量动力学的 X 射线观测：直接观测 TmFeO₃ 中的光致自旋重取向",
+      "material": "浮区法 TmFeO₃ 单晶",
+      "category": "磁性、拓扑与自旋",
+      "journal": "Physical Review Letters",
+      "published": "2026-12-11",
+      "institutions": "马克斯·玻恩研究所、乌普萨拉大学、拉德堡德大学、柏林亥姆霍兹中心、苏黎世大学、柏林工业大学",
+      "access": "全文精读 · APS 开放 CC BY 4.0 正文。读实验方法、结果与讨论、图1–4、弛豫拟合。未取到独立 SI。",
+      "fullText": "https://journals.aps.org/prl/pdf/10.1103/1cbm-wc5p",
+      "versionNote": "12 月 11 日期刊正式发表，13 日回溯纳入。正文页脚和刊页标明 CC BY 4.0。",
+      "method": "浮区单晶、800 nm 泵浦、Fe L₃ 边掠入射反射式时间分辨 XMLD。",
+      "conclusion": "两组晶轴几何约束了近表层奈尔矢量的主要转动平面，约 20 ps 到达泵浦后平台。声子介导的各向异性变化是对时间轨迹的物理解读。",
+      "sections": [
+        {
+          "title": "材料问题与样品",
+          "text": "TmFeO₃ 是正交畸变钙钛矿，论文采用 Pbnm 轴约定。高自旋 Fe³⁺ 的 G 型反铁磁序在约 630 K 以下存在，热平衡通常在约 90–80 K 区间从高温 a 轴取向逐渐转至低温 c 轴。反射式软 X 射线 XMLD 对 Fe 边和奈尔矢量相对极化方向敏感，作者用它追踪光激发后的旋转路径。样品为浮区法 TmFeO₃ 单晶，沿 c 轴切取并抛光成约 5×4 mm²、厚 60 μm 的片。正文未报告原料纯度和投料偏差、气氛、晶棒转速/进给、温区、产率、退火和独立炉次。未报告独立 Laue、结构精修和 EDS 矩阵数据。复做浮区工艺时仍需以晶棒前后端的相和氧状态实测为准。"
+        },
+        {
+          "title": "反射几何怎样建立角度标尺",
+          "text": "BESSY II 在约 5° 掠入射测 Fe L₂,₃ 边信号，照明约 1.5×0.05 mm²。测量比较近平行与垂直两套线偏振反射率的归一化差。图2 的关键在于两条独立的静态参照：50 K 保持低温 c 轴取向而改 X 射线偏振，或固定偏振跨过重取向区比较 50 和 100 K。两套能谱的主差异一致，约 708.5 eV 处存在约 8.5% 静态不对称。作者对随时间形成的冷凝层作边前/边后归一化校正。建议核校正前后原谱，比较光斑在同一区域的重复性，因为微小轴向误差和局部反射率梯度也能出现小幅基线。"
+        },
+        {
+          "title": "泵浦和热量的两条时间线",
+          "text": "泵浦为 800 nm、约 50 fs，频率 3 kHz，探针 6 kHz，交替收受激与未受激信号。普通模式时间分辨约 70 ps，用于取能谱和判断泵浦通量阈值。切片模式用约百飞秒 X 射线脉冲跟踪快速变化。图3 的受激改变随基温和通量变动，未受激信号也出现慢偏移，说明样品在脉冲之间有积热。作者在约 30 K 底温、45 mJ/cm² 的条件下取时间曲线，在 170 ps 光谱对比处发现约 7% 的瞬态反射差，约为静态对比的 82%。据温度和角度标尺推得单个周期前的残余偏离约 21±4°，对应有效温度约 81.5±0.5 K。后两项由信号模型换算。底台温度、近表层有效温度和瞬态晶格温度在本实验中各有定义。"
+        },
+        {
+          "title": "直接观测与拟合",
+          "text": "图4a 在约 709 eV 处，保持 X 射线偏振，分别让 a 或 b 轴竖直。a 轴几何出现较大的反射变化，在约 20 ps 到达平台。b 轴几何在 60 ps 内变化约 1%，这组差异支持主要旋转位于 ac 面。有限的平面外分量和畴体积分数仍受信号灵敏度约束。a 轴几何的长延迟数据超过 2 ns 仍未见恢复。作者用指数和振荡项拟合，得到约 10 ps 的衰减时间及约 80 GHz 的振荡。声子影响 Tm 4f 能级占据与各向异性是提出的机制，Fe 线偏振谱未同步直接测 Tm 占据或完整声子分支。不同几何的绝对不对称受样品区域变化影响。"
+        },
+        {
+          "title": "反射深度与复验",
+          "text": "作者估软 X 射线在此掠角的探测深度为约 10 nm。故近完整的转角约束来自近表层，照明深度内可能有温度梯度。论文将与此前透射测得较小转角的差别解释为不同的深度平均。下一轮可在相同晶片标记 a、b、c 取向并换两个掠角，先用无泵浦升降温记录 T–XMLD、表面图、取向误差与探测器漂移。扫重复率时固定每脉冲面能量，以观察未受激基线是否恢复。随后再比较固定总功率时改变通量的结果。用失谐光子能量与正交偏振作非磁背景对照，增加多个斑点及独立晶片。若平台角或 80 GHz 分量随探测深度显著变化，要进一步测热梯度和各向异性分布。若 10 ps 过程在热基线恢复后仍保留，可用 Tm 边时域谱或声子探针约束其微观起源。"
+        },
+        {
+          "title": "先验证信号，再扩展光控条件",
+          "text": "优先核对原始受激和未受激数据组在泵浦刚开始和达到稳态后的变化。把 6 kHz 交替采集拆回两个时间序列，可区分真正的快差分与慢漂移。随后在接近相同有效温度的静态样品上重做能谱，检查 Fe 边特征位置和谱形是否相容。若不同区域的静态 XMLD 幅度不同，先逐点定标后再比较转角。宽场实验只覆盖局部反射概率及有限的偏振投影，进一步讨论畴动力学时需要空间分辨和独立轴向校准。对关注新炉次的读者，图2 比泵浦模型更适合先读，因为它给出了独立样片应如何验证重取向标尺。"
+        },
+        {
+          "title": "拟合时间与物理时间须逐项核对",
+          "text": "图4a 中从入射时刻至平台的约 20 ps 是观察窗口中的特征时间。指数与振荡联合拟合的约 10 ps 描述的是模型弛豫，振荡周期约 12.5 ps 对应约 80 GHz。三项不能互换。快分量也受光束重合、脉冲到时抖动及路径配准影响。慢恢复只有下限，因为图4b 的窗口约两个纳秒；不能直接得散热时间常数。可以在不同重复率下扩展延迟，用泵浦前基线和拍频信号之间的对应关系检查拟合。声子、Fe 有序矩幅度和各向异性可能含有多时间尺度，先复现两配置的稳健差异，再拟合增加项。"
+        },
+        {
+          "title": "样品质量和宏观磁读出的对应",
+          "text": "建议先做基温下无泵浦的正交晶轴判定和静态温扫，记录对称偏振与温场的几何。沿浮区晶棒切相邻短段，在同一取向用 Laue 给晶轴误差，粉末或单晶衍射查杂相，同时以面内两方向的低场磁化检查重取向窗口。相邻切片在独立抛光质量下复测，能够验证表面准备与反射信号之间的联系。Fe 磁线性二色性含二次方向依赖，正反畴的符号不一定可分；因此场历史、照明区畴分布与样品磁化比较时需要保留。若掠角或终止面改变后旋转轨迹仍一致，可再考虑将同一方法移至薄膜。"
+        }
+      ],
+      "authors": "Somnath Jana; Ronny Knut; Dmytro Afanasiev; Niko Pontius; Christian Schüßler-Langeheine; Christian Tzschaschel; Daniel Schick; Alexey V. Kimel; Olof Karis; Clemens von Korff Schmising; Stefan Eisebitt",
+      "readingGuide": {
+        "priority": "优先看极化与热对照",
+        "first": "先读图2 的两套静态定标，再看图3 的基温漂移与图4 的两种取向。",
+        "focus": "重点核反射深度、受激和未受激信号分开记录，以及 10 ps 和 80 GHz 的拟合范围。",
+        "next": "复做时在固定场几何下扫泵浦重复率及偏振，把单脉冲变化和泵浦间积热拆开。"
+      },
+      "id": "10.1103/1cbm-wc5p",
+      "doi": "https://doi.org/10.1103/1cbm-wc5p",
+      "date": "2026-12-11 在线",
+      "selectionStatus": "formal-publication",
+      "readingStatus": "full",
+      "rating": "A",
+      "tags": [
+        "正式期刊",
+        "浮区法 TmFeO₃ 单晶"
+      ]
+    },
+    {
+      "title": "Tailoring the Crystallinity of Epitaxial Bi2Sr2CaCu2O8+δ Thin Films via Substrate-Induced Lattice Mismatch",
+      "titleZh": "通过衬底诱导的晶格失配调控外延 Bi₂Sr₂CaCu₂O₈₊δ 薄膜的结晶质量",
+      "material": "Bi-2212 外延薄膜",
+      "category": "高温与非常规超导",
+      "journal": "Crystal Growth & Design",
+      "published": "2026-12-11",
+      "institutions": "沈阳大学、东北大学、滨州理工技术研究院、中国医科大学",
+      "access": "仅摘要 · 已读 Crossref 保存的出版社摘要。ACS 正文实测 403，SI DOI 入口 404，未取得可核公开作者稿。",
+      "versionNote": "12 月 11 日在线。LSAT 的 ΔTc 来自本工作摘要，生长细节与误差待补。",
+      "method": "摘要报告四种晶体衬底、倒易空间映射与超导输运。",
+      "conclusion": "Bi-2212 膜高度松弛，名义失配与残余应变差别大。LSAT 衬底在该批次给出最窄的转变宽度 8.2 K。",
+      "sections": [
+        {
+          "title": "摘要能确认什么",
+          "text": "SrTiO₃、LSAT 为名义拉伸，LaAlO₃、NdCaAlO₄ 为名义压缩。摘要报告各基底的生长各向异性不同，倒易空间图显示实际保留的应变仅为名义失配一小部分。LSAT 结果可作为同系列制样起点。摘要中的应变、缺陷密度与窄转变之间为相关性解释。"
+        },
+        {
+          "title": "待补工艺与判断边界",
+          "text": "制备方式和靶材规格未知，氧化学计量、基底轴向、膜厚、炉温时间和氧压未知。XRD 峰宽、摇摆曲线、面内衍射、成分与第二相证据未知。起始 Tc、零阻温度、ΔTc 定义、测量电流、温场及批次误差未知。下一次同厚同氧退火后用 RSM 查相内真实晶格，用同接触几何做多片 R(T)，再比较残余应变、缺陷与 ΔTc。"
+        }
+      ],
+      "authors": "Nan Wang; Yangshuo Hu; Guanghao Liu; Ruobing Feng; Tong Zhang; Wenbin Liu; Yang Qi; Bowen Zhang",
+      "readingGuide": {
+        "priority": "优先补正文",
+        "first": "先核四个基底的同晶向 RSM 与输运曲线。",
+        "focus": "核具体失配和保留应变、转变判据、沉积条件及跨批次一致性。",
+        "next": "补查第一组生长条件表与补图后再设单变量衬底对照。"
+      },
+      "id": "10.1021/acs.cgd.6c01344",
+      "doi": "https://doi.org/10.1021/acs.cgd.6c01344",
+      "date": "2026-12-11 在线",
+      "selectionStatus": "formal-publication",
+      "fullText": "",
+      "readingStatus": "abstract",
+      "rating": "A",
+      "tags": [
+        "正式期刊",
+        "Bi-2212 外延薄膜"
+      ]
+    },
+    {
+      "title": "Magnetic Field-Resilient Superconducting Platinum Iridium Germanosilicide for Proximitizing a Buried Germanium Quantum Well",
+      "titleZh": "用于在埋置锗量子阱中诱导邻近超导的耐磁场超导铂铱锗硅化物",
+      "material": "PtIrSiGe/Ge/SiGe",
+      "category": "二维材料与量子器件",
+      "journal": "Nano Letters",
+      "published": "2026-12-11",
+      "institutions": "代尔夫特理工大学、加泰罗尼亚纳米科学与纳米技术研究所、ICREA",
+      "access": "早期公开稿精读 · arXiv:2608.09611v1 的 Methods、图1–3、界面 HAADF/EDX 和预印本附录。正式版读到出版商摘要。",
+      "versionNote": "12 月 11 日正式在线，英文题名与公开预印本不同，作者与核心实验匹配。期刊摘要明确近邻效应在近零场测量。正式版正文和 SI 仍待核。",
+      "fullText": "https://arxiv.org/pdf/2608.09611v1",
+      "arxivId": "2608.09611",
+      "method": "Pt/Ir 蒸镀和快退火，四端磁输运、Ge 量子阱 Hall、截面 STEM/EDX 和 SQUID。",
+      "conclusion": "两批合金薄膜在不同低温下承受 1.7 和 1.9 T 的垂向场。量子阱仍有高迁移率，但接触截面显示扩散不均匀。",
+      "sections": [
+        {
+          "title": "结构与制备",
+          "text": "早期稿 Methods 的 Ge/Si₀.₂Ge₀.₈ 无掺杂积累型异质结构，压缩应变 Ge 阱位于介质界面下 25 nm。去除表面本征氧化层后依次电子束蒸镀 2 nm Pt、8 nm Ir，在氩气下以名义 500 °C 快退火 5 min，作者提示实际温度可能更低。以 20 nm ALD Al₂O₃ 绝缘及 Ti/Pd 栅极积累载流子。膜中分相、完整晶体空间群、独立炉次和绝对化学式未由正文确认。"
+        },
+        {
+          "title": "输运与接触的两种证据",
+          "text": "图1 两薄膜样品分别在 50 mK 与 84 mK 报 B⊥ 为 1.7 T 与 1.9 T，B 方向垂直。四端交流 1 nA、7.777 Hz。b 样品 Tc≈1.85 K。图2 平行制作的 Hall bar 有约 1.3×10⁶ cm²·V⁻¹·s⁻¹ 的空穴迁移率。量子阱迁移率受外延、温度和载流子密度影响，不能用不同衬底参考直接算退火损伤量。Pt/Ir 有区域穿到量子阱，另有区域隔着 SiGe，STEM/EDX 的非均匀性必须纳入接触模型。"
+        },
+        {
+          "title": "下一次测量",
+          "text": "先比图2 Pt/Ir 与早先仅 Ir 试片的空隙和元素剖面，再看图3 约瑟夫森结的门控和近零场 SQUID 调制。独立合金膜的 B⊥ 与量子阱近邻高场极限分开报。复验用同片未退火、仅 Pt、仅 Ir 和 Pt/Ir 的工艺分组，先用实际退火温标做截面和多点四端，再做近零场及变场结输运。"
+        }
+      ],
+      "authors": "Praveen Viswanathan; Erik Lemmens Sjöstrand; Davide Costa; Marinus Fischer; Athique Ahmed; Sara Martí-Sánchez; Lucas E. A. Stehouwer; Jordi Arbiol; Anasua Chatterjee; Giordano Scappucci; Karina L. Hudson",
+      "readingGuide": {
+        "priority": "优先看界面与扩散",
+        "first": "先读 Methods、图2d/e 与仅 Ir 对照。",
+        "focus": "核临界场提取条件及接触扩散深度的测量位置。",
+        "next": "用同片四组退火试样比较扩散和四端输运。"
+      },
+      "id": "10.1021/acs.nanolett.6c04077",
+      "doi": "https://doi.org/10.1021/acs.nanolett.6c04077",
+      "date": "2026-12-11 在线",
+      "selectionStatus": "formal-publication",
+      "readingStatus": "full",
+      "rating": "A",
+      "tags": [
+        "正式期刊",
+        "PtIrSiGe/Ge/SiGe"
+      ]
+    },
+    {
+      "title": "Hidden in-plane helical spin texture in 1T-ZrSe₂",
+      "titleZh": "1T-ZrSe₂ 中隐藏的面内螺旋自旋织构",
+      "material": "块体 1T-ZrSe₂",
+      "category": "磁性、拓扑与自旋",
+      "journal": "Physical Review B",
+      "published": "2026-12-11",
+      "institutions": "录用摘要未列单位，待正式正文核验",
+      "access": "仅摘要 · APS 录用页面公开。录用版 PDF 404，未取得可核公开作者稿。",
+      "versionNote": "12 月 11 日录用公告，尚待正式编校发表。",
+      "method": "摘要报告自旋分辨 ARPES 与第一性原理比较。",
+      "conclusion": "价带面内自旋信号以切向分量为主，跨 Γ 反号。上下 Se 亚层的反手性分配来自计算支持的解释。",
+      "sections": [
+        {
+          "title": "观察与归因",
+          "text": "摘要报告整体中心对称 1T 相中直接观察到面内螺旋自旋织构，径向分量弱。作者将之解释为局部反演不对称引起的 R-2 型效应。表面敏感 ARPES 中的上下亚层光电子权重与终止面影响需要看正文。"
+        },
+        {
+          "title": "待核样品与复测",
+          "text": "温区、晶体尺寸和批次、生长配比/输运剂、气氛退火与产率未知。XRD/Laue、显微成分、自旋极化误差、光偏振/光子能量及入射几何未知。先核同一样品对称动量的原始自旋计数与误差，再比较不同光子能量及等价表面，区分光发射选择规则与自旋结构。"
+        }
+      ],
+      "authors": "Xinyue Wang; Xingze Dai; Zhihao Li; Jiahua Lu; Liwei Deng; Yongkang Xu; Yao Li; Liang He; Rong Zhang; Jing Wu; Shan Qiao; Yongbing Xu; Xianyang Lu",
+      "readingGuide": {
+        "priority": "优先核自旋信号来源",
+        "first": "先看 Γ 两侧切向与径向的成对谱。",
+        "focus": "核样品终止面、计数误差、入射光子能量与几何。",
+        "next": "正式版到手后比相反动量和不同探测深度。"
+      },
+      "id": "10.1103/pyny-1f6d",
+      "doi": "https://doi.org/10.1103/pyny-1f6d",
+      "date": "2026-12-11 录用",
+      "selectionStatus": "accepted-article",
+      "fullText": "",
+      "readingStatus": "abstract",
+      "rating": "B",
+      "tags": [
+        "期刊已接受",
+        "块体 1T-ZrSe₂"
+      ]
+    },
+    {
+      "title": "Linearly Polarized Near-Infrared Lanthanide Photoluminescence from Monolayer-Thickness-Controlled Double Perovskite Nanoplatelets",
+      "titleZh": "单层厚度可控的双钙钛矿纳米片产生镧系离子线偏振近红外光致发光",
+      "material": "镧系离子掺杂的无铅双钙钛矿纳米片",
+      "category": "晶体生长和物性调控",
+      "journal": "ACS Nano",
+      "published": "2026-12-11",
+      "institutions": "郑州大学、中国科学院化学研究所、意大利理工学院",
+      "access": "仅摘要 · Crossref 保存的出版社摘要可读。ACS 正文 403，SI 入口未取得。",
+      "versionNote": "12 月 11 日正式在线。摘要有厚度控制、组装和偏振实测，基体及离子配方待正文。",
+      "method": "摘要报告双钙钛矿纳米片厚度控制、组装及线偏振近红外 PL。",
+      "conclusion": "有序纳米片超晶格的镧系发光线偏振度最高达 0.76。偏振可量化比较，单片本征贡献尚待逐图核。",
+      "sections": [
+        {
+          "title": "摘要证据与未知",
+          "text": "文中利用三价位点的等价镧系替换，再以厚度可控纳米片组装出有序超晶格。具体基体成分、替代元素/实量、粒径分布、合成路线、配体、温度与产率未知。单层厚度标定、结构空间群、TEM/XRD、光斑、偏振校正和误差未知。优先核样品发射谱随片取向和厚度的变化。"
+        },
+        {
+          "title": "补读后可执行对照",
+          "text": "优先核组装体与分散单片的同一发光跃迁、探测器消光、反复旋转样品的偏振轴和拟合误差。否则取向选择、光路双折射和吸收各向异性可能与发光本征面内成分混在一起。"
+        }
+      ],
+      "authors": "Qi Liang; Baowei Zhang; Xiaoyu Guo; Minghua Liu; Liberato Manna; Siyu Lu",
+      "readingGuide": {
+        "priority": "先补样品和光路信息",
+        "first": "先找厚度证据、超晶格衍射与偏振图。",
+        "focus": "核 0.76 的定义、波段和样本统计。",
+        "next": "先在同一套校准过的光路复测分散片与组装片。"
+      },
+      "id": "10.1021/acsnano.6c11412",
+      "doi": "https://doi.org/10.1021/acsnano.6c11412",
+      "date": "2026-12-11 在线",
+      "selectionStatus": "formal-publication",
+      "fullText": "",
+      "readingStatus": "abstract",
+      "rating": "B",
+      "tags": [
+        "正式期刊",
+        "镧系离子掺杂的无铅双钙钛矿纳米片"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-13/perovskite-screening-results.svg",
+      "title": "三类候选的实际合成结果",
+      "source": "https://doi.org/10.1038/s43246-026-01437-x",
+      "caption": "据 Ihalage 等开放 Article in Press 图2及 Results 的人工合成批次，整体 4/13。纵轴为各风险组按粉末 XRD 判为单相的比例，分数按作者组别计数。分母小，包含人工选择和工艺尝试，每组点数不能当作合成成功概率。根据论文信息重绘，并非论文原图。"
+    }
+  ],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 3,
+    "selectedAccessibleFullTexts": 3,
+    "fullReads": 3,
+    "publisherFullReads": 2,
+    "earlyManuscriptReads": 1,
+    "siOnly": 0,
+    "abstractOnly": 3,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "Tailoring the Crystallinity of Epitaxial Bi2Sr2CaCu2O8+δ Thin Films via Substrate-Induced Lattice Mismatch",
+        "reason": "仅摘要 · 已读 Crossref 保存的出版社摘要。ACS 正文实测 403，SI DOI 入口 404，未取得可核公开作者稿。",
+        "reading": "先核四个基底的同晶向 RSM 与输运曲线。"
+      },
+      {
+        "title": "Hidden in-plane helical spin texture in 1T-ZrSe₂",
+        "reason": "仅摘要 · APS 录用页面公开。录用版 PDF 404，未取得可核公开作者稿。",
+        "reading": "先看 Γ 两侧切向与径向的成对谱。"
+      },
+      {
+        "title": "Linearly Polarized Near-Infrared Lanthanide Photoluminescence from Monolayer-Thickness-Controlled Double Perovskite Nanoplatelets",
+        "reason": "仅摘要 · Crossref 保存的出版社摘要可读。ACS 正文 403，SI 入口未取得。",
+        "reading": "先找厚度证据、超晶格衍射与偏振图。"
+      }
+    ]
+  },
+  "sourceAudit": [],
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-13",
+    "scope": "限定查询 Nd₀.₃Gd₀.₇CrO₃ 中低量 B 位 Ga 置换及 Cr 反铁磁转变的实验先例。检查稀土正铬酸盐的邻近组成、论文、预印本、学位库与公开专利。",
+    "limitations": [
+      "已查公开检索和下列原文/摘要，组成数据库与专利同族、引证链及部分论文全文待补。"
+    ],
+    "ideas": [
+      {
+        "id": "ndgd-chromite-ga-dilution",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "在混合稀土正铬酸盐中独立检验 Cr 磁网络稀释",
+        "material": "(Nd₀.₃Gd₀.₇)(Cr₁₋ₓGaₓ)O₃，名义 x=0、0.025、0.05、0.10 为筛选点。拟议 Ga³⁺替代六配位 Cr³⁺，实占位、氧含量与固溶上限未知。",
+        "evidenceLevel": "12 月 12 日 Ihalage 等开放正文图3、Methods、SI 表 S1、S3 给母体正交 Pbnm 拟合与固相试验窗口。母相磁序未在该文测定。Sm、Dy 近邻体系有 Ga 稀释改变磁响应的报道。",
+        "question": "固定 Nd:Gd=3:7 及合成、氧化条件，低浓度 Ga 能否保留 Pbnm 主相，并逐步削弱 Cr 子晶格的反铁磁有序温度？",
+        "prediction": "Ga³⁺近等尺寸且无局域 3d 磁矩，若均匀取代且平均键角改变小，Cr–O–Cr 连通数下降，应出现母体 Cr 有序温度随实际 Ga 量下降或异常展宽。若同相同氧样品的 Cr 转变升高或稳定，单靠稀释不足，须考虑键角、各向异性、团簇或稀土耦合。低温重取向是否变化列为次级观测，先建立母体基线。",
+        "basis": "Cr³⁺名义 3d³，Ga³⁺为闭壳层。相同六配位与 +3 价下半径相近，可把 Ga 作为优先的磁稀释试探；Al³⁺更小、会放大化学压力，Fe³⁺有磁矩、会引入交换路径。Ga/Cr 键共价性与电负性不同，Cr–O–Cr 键角、Cr–O 键长和氧缺陷仍需实测；等价替换不要求形式电荷补偿，实际缺氧或混合价可能出现。维持 A 位 Nd/Gd 名义比，稀土 4f 与 Cr 3d 的交换和晶场可继续影响各向异性；未加入 4d/5d 元素。正交三维网络的轴向各异，多个方向可能受不同程度的应变和稀释。Ga 进入稀土位、稀土镓氧化物、Ga₂O₃ 或未反应 Cr₂O₃ 及颗粒偏析均可能削弱解释。",
+        "difference": "已有 Gd 位 Ga 取代、Sm/Y 或 Dy 铬酸盐的 B 位 Ga 磁稀释。不将磁稀释本身当作新概念。本候选固定 Nd/Gd 混合 A 位，并要求比较同批端元对照及 Cr 转变与稀土低温响应是否能分开。",
+        "plan": [
+          "先复做 x=0 和 x=0.05 两个同炉小样，使用母文固相预烧、压片和烧结窗口。原料和氧历程同批，做独立炉次后再扩梯度。",
+          "以全谱精修和多粒 WDS/EDS 对照 Nd、Gd、Cr、Ga 实量和第二相。低量元素占位用合适的吸收谱或高质量衍射辅助。结合称重或适当氧/价态测量检查电荷补偿。",
+          "同场同速测零场冷却和场冷磁化、交流磁化。以比热查体相 Cr 转变，重点记录低温稀土背景并在必要时做衍射。"
+        ],
+        "controls": [
+          "同炉 x=0 母相、NdCrO₃ 和 GdCrO₃ 端元、实际成分梯度和两个独立炉次。若条件允许，加 x=0.05 的 Al 等价替换，衡量不同化学压力影响。"
+        ],
+        "falsifiers": [
+          "若成分与键角分散足够小且 Cr 转变明显上移，拒绝单调磁稀释解释。",
+          "若有 Ga 富第二相、实际 Ga 不入主相、母相磁转变无法复现或不同批氧差大，暂停扩大 x 并先核相。"
+        ],
+        "feasibility": "常规陶瓷炉、粉末衍射和 PPMS/SQUID 可完成首轮。Ga 的实际占位可能需要共享同步辐射或谱学。先做两个组成检查批间可重复性。",
+        "risks": "Ga 固溶能力、氧偏离、晶界偏析、位点交叉和 Nd/Gd 背景掩蔽磁转变。候选的可合成性、新颖性和稳定性待确认。",
+        "nextStep": "在同炉复做母体和 x=0.05，先通过相纯度与实量判定，再测磁化和比热。",
+        "queries": [
+          "2026-12-13｜(Nd0.3Gd0.7)(Cr1−xGax)O3 OR Nd0.3Gd0.7CrO3 gallium",
+          "2026-12-13｜NdCr1-xGaxO3 OR GdCr1-xGaxO3 magnetic spin reorientation",
+          "2026-12-13｜Nd Gd chromite Ga B-site magnetic dilution arXiv",
+          "2026-12-13｜NdCrO3 Ga chromite dissertation OR thesis",
+          "2026-12-13｜Nd Gd chromite gallium perovskite site:patents.google.com"
+        ],
+        "remainingChecks": [
+          "已读 RSC 近邻全文相关段、Gd 铬酸盐摘要和机构学位库节选，检索 arXiv 与公开专利。继续查无机材料数据库的位点异名、两端磁相图、未全文读取的论文和专利族。"
+        ],
+        "priorArt": [
+          {
+            "title": "The tunable spin reorientation, temperature induced magnetization reversal, and spontaneous exchange bias effect of Sm0.7Y0.3Cr1−xGaxO3",
+            "url": "https://pubs.rsc.org/en/content/articlehtml/2018/ra/c8ra05720f",
+            "overlap": "稀土混占正铬酸盐中已做 Cr 位 Ga 稀释，近邻配方。",
+            "access": "RSC 公开正文"
+          },
+          {
+            "title": "Structural, magnetic and dielectric properties of Ga3+ substituted GdCrO3",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S030488532300999X",
+            "overlap": "摘要给 Gd₁₋ₓGaₓCrO₃ 的稀土位取代与磁性，涉及近邻组成和替代位点。",
+            "access": "出版社摘要"
+          },
+          {
+            "title": "Investigation of magnetic and structural properties of rare earth substituted NdCrO3",
+            "url": "https://gyan.iitg.ac.in/server/api/core/bitstreams/26a69fa7-3a59-47a4-a77a-9adf19294e99/content",
+            "overlap": "NdCrO₃ 的稀土位替换与重取向作为母相背景。",
+            "access": "机构学位库节选"
+          },
+          {
+            "title": "Local inversion symmetry breaking and spin-phonon coupling in perovskite GdCrO3",
+            "url": "https://arxiv.org/abs/1706.05547",
+            "overlap": "GdCrO₃ 端元的自旋晶格耦合背景。",
+            "access": "公开预印本题录与摘要"
+          },
+          {
+            "title": "Coloured sintered part",
+            "url": "https://patents.google.com/patent/WO2012085875A2/en",
+            "overlap": "稀土/Cr 钙钛矿烧结的宽泛专利例，未在所读片段找到该双位配方的磁对照。",
+            "access": "公开专利条款片段"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把 Sm/Y 铬酸盐 Ga 稀释与交换偏置作为新路线",
+        "url": "https://doi.org/10.1039/C8RA05720F",
+        "reason": "已有直接组成序列和磁性报道。保留 Nd/Gd 比例固定的选择及 Cr 转变判别。"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-13/audit.json",
+  "searchTerms": [
+    "复核 arXiv 官方 cond-mat/new 主入口、参数变体、export 镜像及 RSS；latest 公告仍是 12 月 11 日。95 新投、35 交叉、75 替换共 205 条，同第 107 期逐题逐摘要记录的 ID 和顺序一致，本期按上一期决定去重。12 和 13 日公告数量留待核验。",
+    "按 UTC 12 日及 13 日查 Atom 提交日期返回空。独立 ID 校核包括 PtIrSiGe 的 2608.09611v1，按作者、主题和实验对照对应到 Nano Letters。Crossref 同题与 DOI 交叉检索已记录，接口空结果不作为当日零新增的依据。",
+    "APS/Physical Review 全系列 recent 和 Accepted 检索去重约 171 条回溯窗口内题录。Nature 系列逐站直查并核独立文献页。Science/AAAS、Wiley、ACS 与 Elsevier 多处直站 403，改用 Crossref 逐轨和分组请求，部分访问限流。命中未确认保留空值。",
+    "实际可读的两份出版社正文与一份早期预印本均来自公开入口。TmFeO₃ 期刊正文为 CC BY 4.0；有独立 SI 的固溶体论文已补主文和 SI。未确认可用的浙大机构会话。ACS 部分入口实测 403，ZrSe₂ 录用 PDF 404，逐篇记录待补正文。"
+  ],
+  "arxivDailyConfirmed": false
+}

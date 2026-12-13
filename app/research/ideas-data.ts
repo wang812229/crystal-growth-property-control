@@ -1,6 +1,94 @@
 // 从已审阅报告生成，研究设想不计入论文目录。
 export default [
   {
+    "date": "2026-12-13",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-13",
+    "scope": "限定查询 Nd₀.₃Gd₀.₇CrO₃ 中低量 B 位 Ga 置换及 Cr 反铁磁转变的实验先例。检查稀土正铬酸盐的邻近组成、论文、预印本、学位库与公开专利。",
+    "limitations": [
+      "已查公开检索和下列原文/摘要，组成数据库与专利同族、引证链及部分论文全文待补。"
+    ],
+    "ideas": [
+      {
+        "id": "ndgd-chromite-ga-dilution",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "在混合稀土正铬酸盐中独立检验 Cr 磁网络稀释",
+        "material": "(Nd₀.₃Gd₀.₇)(Cr₁₋ₓGaₓ)O₃，名义 x=0、0.025、0.05、0.10 为筛选点。拟议 Ga³⁺替代六配位 Cr³⁺，实占位、氧含量与固溶上限未知。",
+        "evidenceLevel": "12 月 12 日 Ihalage 等开放正文图3、Methods、SI 表 S1、S3 给母体正交 Pbnm 拟合与固相试验窗口。母相磁序未在该文测定。Sm、Dy 近邻体系有 Ga 稀释改变磁响应的报道。",
+        "question": "固定 Nd:Gd=3:7 及合成、氧化条件，低浓度 Ga 能否保留 Pbnm 主相，并逐步削弱 Cr 子晶格的反铁磁有序温度？",
+        "prediction": "Ga³⁺近等尺寸且无局域 3d 磁矩，若均匀取代且平均键角改变小，Cr–O–Cr 连通数下降，应出现母体 Cr 有序温度随实际 Ga 量下降或异常展宽。若同相同氧样品的 Cr 转变升高或稳定，单靠稀释不足，须考虑键角、各向异性、团簇或稀土耦合。低温重取向是否变化列为次级观测，先建立母体基线。",
+        "basis": "Cr³⁺名义 3d³，Ga³⁺为闭壳层。相同六配位与 +3 价下半径相近，可把 Ga 作为优先的磁稀释试探；Al³⁺更小、会放大化学压力，Fe³⁺有磁矩、会引入交换路径。Ga/Cr 键共价性与电负性不同，Cr–O–Cr 键角、Cr–O 键长和氧缺陷仍需实测；等价替换不要求形式电荷补偿，实际缺氧或混合价可能出现。维持 A 位 Nd/Gd 名义比，稀土 4f 与 Cr 3d 的交换和晶场可继续影响各向异性；未加入 4d/5d 元素。正交三维网络的轴向各异，多个方向可能受不同程度的应变和稀释。Ga 进入稀土位、稀土镓氧化物、Ga₂O₃ 或未反应 Cr₂O₃ 及颗粒偏析均可能削弱解释。",
+        "difference": "已有 Gd 位 Ga 取代、Sm/Y 或 Dy 铬酸盐的 B 位 Ga 磁稀释。不将磁稀释本身当作新概念。本候选固定 Nd/Gd 混合 A 位，并要求比较同批端元对照及 Cr 转变与稀土低温响应是否能分开。",
+        "plan": [
+          "先复做 x=0 和 x=0.05 两个同炉小样，使用母文固相预烧、压片和烧结窗口。原料和氧历程同批，做独立炉次后再扩梯度。",
+          "以全谱精修和多粒 WDS/EDS 对照 Nd、Gd、Cr、Ga 实量和第二相。低量元素占位用合适的吸收谱或高质量衍射辅助。结合称重或适当氧/价态测量检查电荷补偿。",
+          "同场同速测零场冷却和场冷磁化、交流磁化。以比热查体相 Cr 转变，重点记录低温稀土背景并在必要时做衍射。"
+        ],
+        "controls": [
+          "同炉 x=0 母相、NdCrO₃ 和 GdCrO₃ 端元、实际成分梯度和两个独立炉次。若条件允许，加 x=0.05 的 Al 等价替换，衡量不同化学压力影响。"
+        ],
+        "falsifiers": [
+          "若成分与键角分散足够小且 Cr 转变明显上移，拒绝单调磁稀释解释。",
+          "若有 Ga 富第二相、实际 Ga 不入主相、母相磁转变无法复现或不同批氧差大，暂停扩大 x 并先核相。"
+        ],
+        "feasibility": "常规陶瓷炉、粉末衍射和 PPMS/SQUID 可完成首轮。Ga 的实际占位可能需要共享同步辐射或谱学。先做两个组成检查批间可重复性。",
+        "risks": "Ga 固溶能力、氧偏离、晶界偏析、位点交叉和 Nd/Gd 背景掩蔽磁转变。候选的可合成性、新颖性和稳定性待确认。",
+        "nextStep": "在同炉复做母体和 x=0.05，先通过相纯度与实量判定，再测磁化和比热。",
+        "queries": [
+          "2026-12-13｜(Nd0.3Gd0.7)(Cr1−xGax)O3 OR Nd0.3Gd0.7CrO3 gallium",
+          "2026-12-13｜NdCr1-xGaxO3 OR GdCr1-xGaxO3 magnetic spin reorientation",
+          "2026-12-13｜Nd Gd chromite Ga B-site magnetic dilution arXiv",
+          "2026-12-13｜NdCrO3 Ga chromite dissertation OR thesis",
+          "2026-12-13｜Nd Gd chromite gallium perovskite site:patents.google.com"
+        ],
+        "remainingChecks": [
+          "已读 RSC 近邻全文相关段、Gd 铬酸盐摘要和机构学位库节选，检索 arXiv 与公开专利。继续查无机材料数据库的位点异名、两端磁相图、未全文读取的论文和专利族。"
+        ],
+        "priorArt": [
+          {
+            "title": "The tunable spin reorientation, temperature induced magnetization reversal, and spontaneous exchange bias effect of Sm0.7Y0.3Cr1−xGaxO3",
+            "url": "https://pubs.rsc.org/en/content/articlehtml/2018/ra/c8ra05720f",
+            "overlap": "稀土混占正铬酸盐中已做 Cr 位 Ga 稀释，近邻配方。",
+            "access": "RSC 公开正文"
+          },
+          {
+            "title": "Structural, magnetic and dielectric properties of Ga3+ substituted GdCrO3",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S030488532300999X",
+            "overlap": "摘要给 Gd₁₋ₓGaₓCrO₃ 的稀土位取代与磁性，涉及近邻组成和替代位点。",
+            "access": "出版社摘要"
+          },
+          {
+            "title": "Investigation of magnetic and structural properties of rare earth substituted NdCrO3",
+            "url": "https://gyan.iitg.ac.in/server/api/core/bitstreams/26a69fa7-3a59-47a4-a77a-9adf19294e99/content",
+            "overlap": "NdCrO₃ 的稀土位替换与重取向作为母相背景。",
+            "access": "机构学位库节选"
+          },
+          {
+            "title": "Local inversion symmetry breaking and spin-phonon coupling in perovskite GdCrO3",
+            "url": "https://arxiv.org/abs/1706.05547",
+            "overlap": "GdCrO₃ 端元的自旋晶格耦合背景。",
+            "access": "公开预印本题录与摘要"
+          },
+          {
+            "title": "Coloured sintered part",
+            "url": "https://patents.google.com/patent/WO2012085875A2/en",
+            "overlap": "稀土/Cr 钙钛矿烧结的宽泛专利例，未在所读片段找到该双位配方的磁对照。",
+            "access": "公开专利条款片段"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把 Sm/Y 铬酸盐 Ga 稀释与交换偏置作为新路线",
+        "url": "https://doi.org/10.1039/C8RA05720F",
+        "reason": "已有直接组成序列和磁性报道。保留 Nd/Gd 比例固定的选择及 Cr 转变判别。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "schemaVersion": 1,
     "reviewedAt": "2026-12-12",
