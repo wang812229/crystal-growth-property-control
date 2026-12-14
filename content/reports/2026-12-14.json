@@ -1,0 +1,840 @@
+{
+  "date": "2026-12-14",
+  "issue": "109",
+  "headline": "尖顶 CrTe₅ 单元连接出完整红宝石层，相关两相的中子磁峰支持调制有序。局部种层可在同名义成分内选出铁电与亚铁磁相。Mn 掺杂 CoSn 给出可复做的助熔剂与物性对照。",
+  "hotspot": "尖顶 CrTe₅ 单元连接出完整红宝石层，相关两相的中子磁峰支持调制有序。局部种层可在同名义成分内选出铁电与亚铁磁相。Mn 掺杂 CoSn 给出可复做的助熔剂与物性对照。",
+  "searchWindow": "北京时间 2026-12-14 00:00–14:37。期刊取 14 日在线稿与录用入口，arXiv 取 14 日官方公告。回查 12–13 日用于版本对照及去重。",
+  "accessSummary": "17 篇，5 个板块。期刊在线先发 3 篇，独立 arXiv 14 篇。入选全文可访问与精读均 17 篇。仅摘要 0 篇。",
+  "papers": [
+    {
+      "id": "2612.18180",
+      "title": "A ruby-lattice chromium telluride: Cr²⁺ square pyramids and modulated magnetic order in Cs₂Cr₆Te₇ and A₄Cr₇Te₁₀ (A = Rb, Cs)",
+      "titleZh": "红宝石晶格铬碲化物：Cs₂Cr₆Te₇ 和 A₄Cr₇Te₁₀（A = Rb、Cs）中的 Cr²⁺ 四方锥配位与调制磁序",
+      "material": "Cs₂Cr₆Te₇、Cs₄Cr₇Te₁₀、Rb₄Cr₇Te₁₀",
+      "category": "晶体生长和物性调控",
+      "institutions": "日内瓦大学、保罗谢勒研究所、冈山大学、日内瓦量子中心",
+      "authors": "Kai D. Röseler; Felix Eder; Vladimir Pomjakushin; Samuel Moody; Harald O. Jeschke; Fabian O. von Rohr",
+      "access": "全文精读 · Experimental、结构精修表1–2，图2–6，粉末中子衍射和交换模型。预印本引用的独立 SI 待补。",
+      "method": "预反应碱金属–Te 前驱体固相法，单晶/粉末 XRD、SEM-EDS、VSM 和中子粉末衍射。",
+      "conclusion": "降低 Te 相对含量可得到 CrTe₅ 四方锥主导的新连接。中子衍射确认两种 A₄Cr₇Te₁₀ 的周期调制。",
+      "rating": "A",
+      "readingStatus": "full",
+      "tags": [
+        "arXiv",
+        "Cs₂Cr₆Te₇、Cs₄Cr₇Te₁₀、Rb₄Cr₇Te₁₀"
+      ],
+      "sections": [
+        {
+          "title": "选相问题与三个样品",
+          "text": "晶体化学问题是能否让 Cr 从常见的 Te 八面体层进入四方锥，再让局域配位扩展成完整红宝石网络。完整红宝石点阵在每个顶点依次接三角形、四边形、六边形和四边形，写作 (3.4.6.4)。每个 Cr 有四个近邻，只属于一个三角形。结构中的成键环境让三角边和另一组连接并非同一交换常数。论文比较 Cs₂Cr₆Te₇ 型黑色板晶与两个 A₄Cr₇Te₁₀ 型样品，后者含有八面体 Cr 桥接，红宝石连接被分割。三个样品提供了同族化学、局部配位和晶格连通性的对照。对 Rb₂Cr₆Te₇ 的制备尝试未取得适合解结构的晶体。"
+        },
+        {
+          "title": "前驱体、温区与失败记录",
+          "text": "完整网对应实测近似式 Cs₂₊ₓCr₆₋₄ₓTe₇₋₂ₓ，x≈0.18。作者按 Cs:Cr:Te=2.18:5.24:6.64 投料，Cs、Cr、Te 标称纯度分别为 99.98%、99.95%、99.999%。在 Ar 手套箱先制 Cs–Te 混合前驱体，然后与 Cr 分装入带盖氧化铝坩埚，石英管封入 300 mbar Ar。炉程最高约 900 °C、有多段重复加热降温，逐段保温需查独立 SI。Cs₄Cr₇Te₁₀ 使用 4:7:10，作者报告 900 °C 的简化热程出现额外粉末反射和 EDS 不均匀。Rb₄Cr₇Te₁₀ 前驱体由 Rb:Te=4:10 在 500 °C 保温 24 h 制得，再依 Cs₄Cr₇Te₁₀ 路线。样品全程惰性处理，单晶浸油挑选。单晶尺寸分布、独立炉次产率正文未报告。"
+        },
+        {
+          "title": "结构的直接证据",
+          "text": "100 K Mo Kα 单晶衍射给 Cs 相六方 P6₃/mmc，a=7.72250(10) Å、c=17.1003(2) Å。沿 c 轴交替堆叠的 Cr₆Te₇ 层由 Cs 分隔。图2 与表1–2 先核短 Cr–Cr 距离约 2.72–2.88 Å、各 Te 配位和四方锥连通。精修提示部分 Cr/Te 空位和层内 Cs，计量关系与占位模型要连起来看。粉末 Mo Kα 图样使用 TOPAS 比较含层错模型，择优取向、弱弥散散射和占位共变需要另行排查。Cr²⁺ 名义 d⁴ 与四方锥及键长相容，但价态分布需独立谱学约束。两种 A₄Cr₇Te₁₀ 属 C2/m，桥接改变拓扑与交换路径。"
+        },
+        {
+          "title": "磁测与中子证据的覆盖范围",
+          "text": "PPMS 振动样品磁测 1.8–300 K，扫温 5 K/min，场 0.01、1、5 T。等温场扫至 ±9 T。三个样品的低场陡变约为 114 K（Cs₂Cr₆Te₇ 型）、113 K（Cs₄Cr₇Te₁₀）、128 K（Rb₄Cr₇Te₁₀）。这些温度由磁化导数提取。两种 A₄Cr₇Te₁₀ 在低温出现核结构禁戒位置的额外中子反射，均可索引 k=(0,2/3,2/3)。比较 1.5 或 2 K 与 150 K 数据时要同时看背景、峰宽和强度，核峰倍化和杂相也要列入排查。有限的弱磁峰仍允许不止一个磁对称模型。完整红宝石相本文缺少同等的磁结构精修，不能沿用 A₄ 相的传播矢量。"
+        },
+        {
+          "title": "从结构到交换的推断",
+          "text": "GGA+U 以 100 K 精修结构为起点。对 Cs₂Cr₆Te₇ 型选用无缺陷的理想占位模型，并把有限组可收敛自旋构型映射到 Heisenberg 交换。论文提出约 60° 连接以直接 d–d 反铁磁交换为主，四方形对角约 94° 的 Te 桥有铁磁贡献，部分长路径亦可为反铁磁。交换符号为模型判断，非中子色散直接定值。真实样品的空位、层错和局部价态可能让二次磁相或未补偿磁矩影响磁滞。近邻两端的个别磁性数据也见与先前单晶报告不一致，复做时要比较样品真实计量、测场取向和起始场历史。"
+        },
+        {
+          "title": "复现优先级",
+          "text": "下一炉先重做母相和两个已知 A₄ 对照，以相同惰性转运、粉末毛细管和低温单晶质量判定。先绘单晶层间方向的弥散图及粉末实测与拟合的残差，对多个晶粒实测 Cs、Cr、Te 比，对照偏析和缺陷限度。磁测以同批板晶晶面内外做场角对照，另加样品托空白与少量候选杂相的参考谱。若磁化转变可复现，再收低温中子，优先核禁戒峰是否随温度连续消失。没有中子条件时先用比热判断异常是否为体相，记录解理、放置时间与磁化归一质量。只需做生长的读者先读图2、表1–2和合成段，交换能映射可在成分和磁结构确认后再读。"
+        },
+        {
+          "title": "如何在晶棒中区分层错与成分漂移",
+          "text": "完整网的层内几何和沿 c 方向的堆垛完整性应独立报告。取同一板晶上相隔的若干点，并分别测面内衍射、面外峰形和能量色散成分。单晶挑样易偏好外观好的晶粒，研磨粉末的全局相比例更适合估产品结构分布。层错模型若改善某些不对称峰，也可能与晶体尺寸、各向异性微应变相关，应在同一仪器分辨函数下比较无层错、层错及杂相模型。用空坩埚和旧前驱体的粉末图核候选峰，再判断少量 Cr 富余或 Te 缺失是否来自副产物。复做时应保留同炉粉末、板晶和边角料的配对编号，便于在磁性异常出现时追溯称量和裂解。"
+        },
+        {
+          "title": "磁化与磁结构不能用同一强度标尺",
+          "text": "表3 的自发磁矩由 1.8 K 时 6–9 T 近线性区外推到零场。其值约为每 Cr 0.26、0.16 和 0.36 μB，分别对应完整 Cs 网、Cs₄ 相和 Rb₄ 相。它受高场段定义、粉末取向和每 Cr 的实际计量影响。反射强度反演得到的有序矩描述的是每个磁位点参与特定传播矢量的幅度，两种量可能相差很大。近乎零净磁化可由转角或相消产生，低场有限净磁化也可由缺位引起的未补偿在粉末平均后留下。下一批先用不同高场区间与背景扣除检验零场截距稳定性，再比较每晶粒的占位及两种 A₄ 样品磁峰调制。可优先复查 Cs₂ 型是否也有长周期磁峰，测量时记录峰的灵敏度、样品质量与几何。"
+        },
+        {
+          "title": "化学计量与模型的可移植性",
+          "text": "作者用名义价态帮助解释 Te 少时 Cr 四方锥的成键偏好。层内 Cs 占位及 Cr/Te 空位由散射精修共同约束，较重元素的吸收修正和多域拟合会改变不确定度。将母相电子结构计算移到新配方时，应保留无缺陷参考及包含实测缺陷的对照超胞，并比较不同局域自旋初值是否得到一致趋势。现有结果没有给足以确定占位随组成变化的相图。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "优先读生长与主证据",
+        "first": "Experimental、结构精修表1–2，图2–6，粉末中子衍射和交换模型。预印本引用的独立 SI 待补。",
+        "focus": "降低 Te 相对含量可得到 CrTe₅ 四方锥主导的新连接。中子衍射确认两种 A₄Cr₇Te₁₀ 的周期调制。",
+        "next": "现有结果没有给足以确定占位随组成变化的相图。"
+      },
+      "doi": "https://arxiv.org/abs/2612.18180v1",
+      "fullText": "https://arxiv.org/pdf/2612.18180v1",
+      "date": "2026-12-14 新投公告",
+      "journal": "arXiv",
+      "versionNote": "arXiv:2612.18180v1。原站初投日期 2026-12-11，北京时间 12 月 14 日官方新投批次。",
+      "published": "2026-12-14",
+      "selectionStatus": "arxiv-new",
+      "arxivId": "2612.18180"
+    },
+    {
+      "id": "10.1038/s41467-026-80282-5",
+      "title": "Laterally differentiated polymorphs: a route to multifunctional nanostructures",
+      "titleZh": "横向分区的同质多晶型：制备多功能纳米结构的一条路径",
+      "material": "Bi–Y–Fe–O 石榴石/钙钛矿多晶型薄膜",
+      "category": "晶体生长和物性调控",
+      "institutions": "麻省理工学院、名古屋大学、日本物质材料研究机构、藤仓、布尔诺理工大学",
+      "authors": "Pete E. Lauer; Kensuke Hayashi; Yuichiro Kunai; Ondřej Wojewoda; Jan Klíma; Ekaterina Pribytova; Michal Urbánek; Aubrey N. Penn; Takayuki Kikuchi; Renzhi Ma; Takayoshi Sasaki; Takaaki Taniguchi; Caroline A. Ross",
+      "access": "全文精读 · 公开 Article in Press，Results 图1–6、Methods，SI 图 S1–S2、S8、S12–S13 与 Note 8。",
+      "method": "用图案化种层或 Ca₂Nb₃O₁₀ 纳米片导引 PLD 外延，在相邻区域选择石榴石与钙钛矿。",
+      "conclusion": "同一名义成分横向稳定两种结构，拼接铁电和亚铁磁响应。电场调磁振子提供了界面功能证据。",
+      "rating": "A",
+      "readingStatus": "full",
+      "tags": [
+        "正式期刊",
+        "Bi–Y–Fe–O 石榴石/钙钛矿多晶型薄膜"
+      ],
+      "sections": [
+        {
+          "title": "同成分异结构的检验",
+          "text": "通过在石榴石衬底上局部铺设钙钛矿模板，作者在同一炉次、同一靶材沉积中横向稳定两种结构。用同成分的两区可约束成分差异，但应对局部富 Fe、轻元素和应变再核。图2 在约 382 nm 的 Y₃Fe₅O₁₂ 候选截面以 STEM 看周边石榴石与中间钙钛矿，EDS 在图示区域支持两相成分相近。原子列成像给出局部晶格类型，是否在全片复制还要查相域统计、岛边上的过渡区和局部应力。图3 的无图案 GGG 同炉对照是排除单靠全局沉积参数即可生成钙钛矿的重要比较。"
+        },
+        {
+          "title": "两种模板与具体工艺",
+          "text": "方法一是在抗蚀剂定义的局部区域室温用 248 nm KrF PLD 沉积无定形 STO 或 La₀.₇Sr₀.₃MnO₃。基压约 10⁻⁵ Torr，10 Hz，分别 300 和 350 mJ，剥离后在 1 sccm O₂ 下 750 °C 快速退火 5 min。第二条路线将 Ca₂Nb₃O₁₀ 剥离纳米片分散，与氧化石墨烯共同旋涂在 (111) GGG 上，再用氧等离子体去掉伴随物，暴露部分 GGG。SEM 估覆盖约 50–60%。两条路线有不同模板粗糙度与相域尺寸，不能把覆盖率用作铁电体积分数直接代替。"
+        },
+        {
+          "title": "主层沉积和相结构",
+          "text": "Y–Fe 和 Bi–Fe 氧化物 PLD 为 10 mTorr O₂、10 Hz，衬底距靶 85 mm，加热器设点分别 900 与 650 °C。Bi–Y–Fe–O 用 50 mTorr O₂、2 Hz、加热器设点 900 °C。作者估计实际衬底温度较设点低约 150 °C，复做应实测样品温度。名义 Y₃Fe₅O₁₂、Y₄Fe₄O₁₂、Bi₂.₂₅Y₀.₇₅Fe₅O₁₂ 与 Bi₃Fe₅O₁₂ 用相应单靶，居中配比可交替打靶。正文未报告靶料纯度的逐批分布、整个晶圆的可用良率和每片实际氧含量。图3 的钙钛矿出现四方与菱方响应，并显示随厚度出平面参数松弛，说明模板影响随厚度演化。"
+        },
+        {
+          "title": "铁电证据与磁电读出",
+          "text": "图4 的 42 nm Bi₂.₂₅Y₀.₇₅Fe₅O₁₂ 属于含 LSMO 种层的样品。GIXRD 菱方信号索引 R3c。PUND 的变化极化在接近 10 V 饱和，局域 PFM 振幅与相位比较观察到写入后保持的信息。PUND 与 PFM 对照可降低漏电、静电及接触误判风险，仍要在同一电极区依赖频率和扫描周期验漏。图5 给石榴石区的磁性及波导可传播磁振子。图6 约 2.5 µm 宽石榴石波导，邻接钙钛矿侧电压由 0 到 10 V 时磁振子峰频约移动 250 MHz。另一个 122 nm Bi₃Fe₅O₁₂ 多晶型样品在 100 kV/cm 的小回线面积下降超过 30%，同成分单相石榴石对照无明显变化。两组是独立样品，不宜合并作单位应变灵敏度。"
+        },
+        {
+          "title": "应变机制与模型偏差",
+          "text": "作者用钙钛矿压电响应在垂直接口附近传递应变，再经磁弹各向异性移动模频来解释。PFM 位移量级约 200 pm，而模型产生 250 MHz 位移差需要约 400 pm。差别给出下一轮要核的边界。可把相宽、弹性边界、表面夹紧、电极几何与频率拟合固定，兼测局部电流、热漂、表面位移与模频。峰频在同偏置下持续移动仍需排除加热或局部电荷变化。电场移除后的动态和应变符号翻转能帮助区别可逆压电调谐与畴状态改变。"
+        },
+        {
+          "title": "下一炉与最小磁测",
+          "text": "同片做裸 GGG、全覆盖模板及有限模板宽度 3 组，维持主层实际成分、厚度和气氛。先以 XRD/RSM 查全片相比例，与 STEM 横断及相边 EDS 的面内梯度对应。对同图案至少两条波导和多个取向重复 PUND 与磁谱，记录天线距离和探测波矢。改变模板宽度前先复现图2–3 的纵向相界，再核电场关断后的峰形和背景。若同批石榴石单相也有相似可逆漂移，应先修正测试背景。原始相选择与电压偏移是两个独立复现目标，阅读上先图2–3、Methods 和 SI 工艺，再读图4–6 的物性。"
+        },
+        {
+          "title": "相界位置与可测的误差",
+          "text": "模板剥离、再结晶以及主层高温沉积可能改变边界粗糙度，使相域宽度偏离曝光或纳米片的标称尺寸。实际读出体积由截面采样、拐角和天线覆盖共同决定。建议在沉积前对种层做 AFM 和轮廓标记，沉积后做对应坐标的截面和横面相图。对同一卡口区报告多视野统计，区分相混合梯度、界面粗糙与投影叠加。矩与极化的归一面积应分别说明，使用总图案面积换算前应核有效电极区域与真正的磁相体积分数。若材料随厚度松弛，先比较薄层与厚层的晶胞参数分布及畴壁附近的应变，再讨论临界厚度。"
+        },
+        {
+          "title": "把磁振子峰与电学背景分开",
+          "text": "电压扫描建议固定外场、天线间距、探针接地和样品温度，以正负电压往返重复 S 参数的相位和幅度。用相同电路的裸衬底、去掉电压的同图案对照和同名义厚度的单相石榴石建立背景。对于偏压下的小回线，保持测光斑位置和磁场扫幅，判断峰频、线宽、信号强度是否一起变化。若只有幅度移动应先核模式重叠及传输损耗。对 PFM 位移先核仪器灵敏度、斜率和写入后保持，再与磁弹模型联拟合。更直接的检查是在施加相同电场时用晶格衍射或局域应变探针测出主层沿轴变形，给模型一个独立输入。"
+        },
+        {
+          "title": "炉程对照应包含开窗及清洁过程",
+          "text": "种层有 LSMO、STO 和 CNO 路线，附图的工艺和相分配不能跨样品借用。复做时记录种层原始厚度和实际覆膜比例，另做经过相同抗蚀剂、去胶和氧清洁处理的无种层空白。组分靶的实际飞溅转移仍需校准，局部富 Bi 或 Fe 时应优先查成分与价态。只有在实测成分误差和种层形貌范围内，才能比较材料结构改变对磁弹耦合的贡献。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "优先读生长与主证据",
+        "first": "公开 Article in Press，Results 图1–6、Methods，SI 图 S1–S2、S8、S12–S13 与 Note 8。",
+        "focus": "同一名义成分横向稳定两种结构，拼接铁电和亚铁磁响应。电场调磁振子提供了界面功能证据。",
+        "next": "只有在实测成分误差和种层形貌范围内，才能比较材料结构改变对磁弹耦合的贡献。"
+      },
+      "doi": "https://doi.org/10.1038/s41467-026-80282-5",
+      "fullText": "https://www.nature.com/articles/s41467-026-80282-5.pdf",
+      "date": "2026-12-14 在线先发",
+      "journal": "Nature Communications",
+      "versionNote": "出版社日期为 12 月 14 日，已核公开 Article in Press。",
+      "published": "2026-12-14",
+      "selectionStatus": "formal-publication"
+    },
+    {
+      "id": "2612.18398",
+      "title": "Impact of Mn doping on the structural, transport, and electronic properties of CoSn Kagome semimetal",
+      "titleZh": "Mn 掺杂对 CoSn 笼目半金属结构、输运与电子性质的影响",
+      "material": "Co₁₋ₓMnₓSn",
+      "category": "晶体生长和物性调控",
+      "institutions": "拉贾·拉曼纳先进技术中心、霍米·巴巴国家研究所、戈勒克布尔大学",
+      "authors": "Rajesh Kumar Sahu; Sanskar Mishra; Palash Kumar Dey; Amrendra Kumar; Pabitra Sahu; M. N. Singh; Archna Sagdeo; Rashmi Singh; Prashant Shahi; C. Kamal; Soma Banik",
+      "access": "全文精读 · Experimental Methods、结构温扫、价带/共振谱及输运",
+      "method": "Sn 自助熔剂单晶、同步辐射 XRD、输运、价带与吸收光谱",
+      "conclusion": "可复验的 Sn 助熔剂成分序列给出了非单调热电响应与近费米能谱的关联。",
+      "rating": "A",
+      "readingStatus": "full",
+      "tags": [
+        "arXiv",
+        "Co₁₋ₓMnₓSn"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "99.999% 元素，以 Co:Mn:Sn=7.92:0.08:92、7.6:0.4:92、7.36:0.64:92 配制。约 1.6×10⁻⁶ mbar 封管，1130 °C 24 h。6 °C/h 降至 900 °C 保温 1 h，再 1 °C/h 至 618 °C 离心。17 keV 粉末 XRD 在 100–300 K 冷却扫。标称 x=.05 的功率因子在 300 K 约 7 mW·m⁻¹·K⁻²，谱中平带仍在约 −0.14 eV。近费米能价态权重与响应的关系是证据链中的推断。下炉同时保留 x=0、x=.05 的同批参考，先做跨片 WDS 与 Sn 夹杂量，再统一面内电流和热梯度。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "优先读生长与主证据",
+        "first": "Experimental Methods、结构温扫、价带/共振谱及输运",
+        "focus": "可复验的 Sn 助熔剂成分序列给出了非单调热电响应与近费米能谱的关联。",
+        "next": "下炉同时保留 x=0、x=.05 的同批参考，先做跨片 WDS 与 Sn 夹杂量，再统一面内电流和热梯度。"
+      },
+      "doi": "https://arxiv.org/abs/2612.18398v1",
+      "fullText": "https://arxiv.org/pdf/2612.18398v1",
+      "date": "2026-12-14 新投公告",
+      "journal": "arXiv",
+      "versionNote": "arXiv:2612.18398v1。原站初投日期 2026-12-11，北京时间 12 月 14 日官方新投批次。",
+      "published": "2026-12-14",
+      "selectionStatus": "arxiv-new",
+      "arxivId": "2612.18398"
+    },
+    {
+      "id": "10.1038/s43246-026-01456-8",
+      "title": "Opportunities for enhancing rhombohedral stacking in exfoliated multilayer graphene",
+      "titleZh": "增强剥离多层石墨烯菱方堆垛的途径",
+      "material": "剥离多层石墨烯",
+      "category": "二维材料与量子器件",
+      "institutions": "艾克斯–马赛大学、法国国家科研中心、Centrale Méditerranée、波尔多大学等",
+      "authors": "Andrea Campos; Lucie Dewyspelaere; Romain Parret; Khalid Dinar; Ilan Boulet; Igor Ozerov; Sylvain Clair; Sandrine Bernardini; Olivier Chuzel; David Talaga; Sebastien Bonhommeau; Yuhan Huang; Thomas Neisius; Martianne Cabie; Celine Martin; Gregory Giacometti; Virgile Hubaille; Wafa Alimi; Jean-Marc Layet; Marco Minissale; Cedric Pardanaud",
+      "access": "全文精读 · 图1–6、Methods、SI 的转移和 Raman 对照",
+      "method": "机械剥离、633 nm Raman 面扫及 AFM 形貌",
+      "conclusion": "转移胶和热接触改变菱方或改性区域的覆盖，电子 Raman 进一步区分贯穿厚度的 ABC 堆垛与局部短程信号。",
+      "rating": "B",
+      "readingStatus": "full",
+      "tags": [
+        "正式期刊",
+        "剥离多层石墨烯"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "约六次折叠剥离天然石墨或 HOPG，再转移至裸硅或带 90 nm SiO₂ 的 Si。胶带比较含丙烯酸系、PDMS 和聚丙烯背衬办公胶，一批后者接触 105 °C、2 min。74 张 Raman 图共约 1760 h。PDMS 组改性覆盖平均约 40%、个别最高约 84%，加热办公胶组平均接近 60%。2D 带看到面内堆垛改性，不能单独确认全厚度 ABC，需结合电子 Raman、AFM 厚度和必要的结构断面。复验从同一来源石墨随机分配到三种胶，固定温度历史与轴向剪切，按厚度分层统计逐片和逐面积比值。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "按实验相关性选读",
+        "first": "图1–6、Methods、SI 的转移和 Raman 对照",
+        "focus": "转移胶和热接触改变菱方或改性区域的覆盖，电子 Raman 进一步区分贯穿厚度的 ABC 堆垛与局部短程信号。",
+        "next": "复验从同一来源石墨随机分配到三种胶，固定温度历史与轴向剪切，按厚度分层统计逐片和逐面积比值。"
+      },
+      "doi": "https://doi.org/10.1038/s43246-026-01456-8",
+      "fullText": "https://www.nature.com/articles/s43246-026-01456-8.pdf",
+      "date": "2026-12-14 在线先发",
+      "journal": "Communications Materials",
+      "versionNote": "出版社日期为 12 月 14 日，已核公开 Article in Press。",
+      "published": "2026-12-14",
+      "selectionStatus": "formal-publication"
+    },
+    {
+      "id": "10.1038/s41467-026-80842-9",
+      "title": "Wafer-scale complementary integrated LiNbO3/Bi2Se3 heterostructures for intelligent optoelectronics",
+      "titleZh": "晶圆级互补集成 LiNbO₃/Bi₂Se₃ 异质结构用于智能光电子",
+      "material": "X 切 LiNbO₃ / Bi₂Se₃",
+      "category": "晶体生长和物性调控",
+      "institutions": "暨南大学、中国科学院上海技术物理研究所",
+      "authors": "Tiefeng Yang; Manyan Xie; Heyuan Guan; Ziliang Fang; Fang Zhong; Hanrong Xie; Rui Rong; Ziyi Huang; Haoran Guo; Chui Pian; Zhenyang Luo; Tiange Zhao; Shikun Duan; Xu Ouyang; Yuming Wei; Zhen Wang; Weida Hu; Huihui Lu",
+      "access": "全文精读 · 公开 Article in Press 正文图1–3、Methods，正文引用 SI；下载的补件正文抽取异常，待逐图核",
+      "method": "双温区 CVD、Ar/O₂ 等离子预处理，截面 AC-TEM、XPS、零偏光电及位置扫描",
+      "conclusion": "晶圆规模碲族层状薄膜可在铌酸锂上直接成核。不同位置的光响应揭示热释电与光热电的耦合。",
+      "rating": "B",
+      "readingStatus": "full",
+      "tags": [
+        "正式期刊",
+        "X 切 LiNbO₃ / Bi₂Se₃"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "Bi₂O₃ 0.3 g（99.995%）与 Se 2 g（99.999%），源区分别约 700 和 300 °C。放在 Bi₂O₃ 下游 5 cm 的 X 切衬底约 500 °C，200 sccm Ar 和 15 sccm H₂，生长 15 min。方法明确称大面积膜为多晶，另用单晶片做机理。图1e 与补图5 的局部截面结合 XPS 核键态，400 器件零偏统计需与整片晶界和厚度地图对应。图3c 中心照射约 92.63 nA、为裸衬底对照的 242.9 倍。光斑移至两边引出反号热电分量。增强机制基于横向测量和模型推断，正文未测拓扑表面输运的独立贡献。下一炉同条件设无等离子预处理、裸 LiNbO₃ 和非极性基底三对照，先测晶圆粒径及厚度，再校准相同吸收和真实温升下的瞬态电流。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "按实验相关性选读",
+        "first": "公开 Article in Press 正文图1–3、Methods，正文引用 SI；下载的补件正文抽取异常，待逐图核",
+        "focus": "晶圆规模碲族层状薄膜可在铌酸锂上直接成核。不同位置的光响应揭示热释电与光热电的耦合。",
+        "next": "下一炉同条件设无等离子预处理、裸 LiNbO₃ 和非极性基底三对照，先测晶圆粒径及厚度，再校准相同吸收和真实温升下的瞬态电流。"
+      },
+      "doi": "https://doi.org/10.1038/s41467-026-80842-9",
+      "fullText": "https://www.nature.com/articles/s41467-026-80842-9.pdf",
+      "date": "2026-12-14 在线先发",
+      "journal": "Nature Communications",
+      "versionNote": "出版社日期为 12 月 14 日，已核公开 Article in Press。",
+      "published": "2026-12-14",
+      "selectionStatus": "formal-publication"
+    },
+    {
+      "id": "2612.17712",
+      "title": "Mixed-metal rhenates with a layered structure",
+      "titleZh": "具有层状结构的混合金属高铼酸盐",
+      "material": "LiCr(ReO₄)₄、LiSc(ReO₄)₄ 等",
+      "category": "晶体生长和物性调控",
+      "institutions": "普林斯顿大学",
+      "authors": "Danrui Ni; Ruyi Ke; R. J. Cava",
+      "access": "全文精读 · 正文 Experimental、晶体结构精修和磁测",
+      "method": "低温固相法、单晶衍射与磁性表征",
+      "conclusion": "P-3m1 层状框架中八面体混占为结构与磁性关联提供了组成对照。",
+      "rating": "B",
+      "readingStatus": "full",
+      "tags": [
+        "arXiv",
+        "LiCr(ReO₄)₄、LiSc(ReO₄)₄ 等"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "空气中约 350–450 °C 两天后转惰性环境冷却以控制吸湿。第一组先读结构精修汇总，三角八面体层与非磁 Re(VII)O₄ 四面体层交替。Li 与过渡金属在晶位的无序可能限制远程磁序，平均精修难以定出短程占位相关。复做要以多个晶体和湿度空白确认主要晶相、计量及缺陷，Fe 系另测价态和磁化随组成变化。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "按实验相关性选读",
+        "first": "正文 Experimental、晶体结构精修和磁测",
+        "focus": "P-3m1 层状框架中八面体混占为结构与磁性关联提供了组成对照。",
+        "next": "复做要以多个晶体和湿度空白确认主要晶相、计量及缺陷，Fe 系另测价态和磁化随组成变化。"
+      },
+      "doi": "https://arxiv.org/abs/2612.17712v1",
+      "fullText": "https://arxiv.org/pdf/2612.17712v1",
+      "date": "2026-12-14 新投公告",
+      "journal": "arXiv",
+      "versionNote": "arXiv:2612.17712v1。原站初投日期 2026-12-10，北京时间 12 月 14 日官方新投批次。",
+      "published": "2026-12-14",
+      "selectionStatus": "arxiv-new",
+      "arxivId": "2612.17712"
+    },
+    {
+      "id": "2612.17551",
+      "title": "Electronic landscape beyond the layer polarized flat band in rhombohedral graphene",
+      "titleZh": "菱方石墨烯中超越层极化平带的电子结构",
+      "material": "菱方七层石墨烯",
+      "category": "二维材料与量子器件",
+      "institutions": "加州大学伯克利分校、莱斯大学、得州大学达拉斯分校、劳伦斯伯克利国家实验室、法国 SOLEIL、日本物质材料研究机构等",
+      "authors": "Shuting Peng; Yufei Du; Jiangxu Li; Yucheng Guo; Wenkai Zhao; Zihan Wang; Ningxu Zhu; Tieqiong Zhang; Yuxuan Yao; Chris Jozwiak; Aaron Bostwick; Eli Rotenberg; Ding Pei; Pavel Dudin; Jose Avila; Kenji Watanabe; Takashi Taniguchi; Junichiro Kono; Fan Zhang; Robert J. Birgeneau; Yonglong Xie; Ming Yi",
+      "access": "全文精读 · 正文纳米 ARPES、Methods 与 Extended Data 的制样和标定",
+      "method": "在 hBN 上设石墨栅与接触，滑移构建七层堆垛，原位表面掺杂和 nano-ARPES",
+      "conclusion": "电子掺杂条件下观察到 W 型导带及低能谱重压低。更强位移场下出现近乎平坦的三带谱。",
+      "rating": "B",
+      "readingStatus": "full",
+      "tags": [
+        "arXiv",
+        "菱方七层石墨烯"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "以共接触的 Bernal 七层区作堆垛对照。原位表面掺杂对载流子数和垂直势同时有效，文中参考栅极扫描及计算标定等效位移场。先看双堆垛谱与 W 型极小值，再核多带重构和相干谱重。低谱重与相互作用相容，仍需分开占据、矩阵元和畴平均。下次同器件栅压独立调 n、D，并测不同光偏振下的谱重稳健性。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "按实验相关性选读",
+        "first": "正文纳米 ARPES、Methods 与 Extended Data 的制样和标定",
+        "focus": "电子掺杂条件下观察到 W 型导带及低能谱重压低。更强位移场下出现近乎平坦的三带谱。",
+        "next": "下次同器件栅压独立调 n、D，并测不同光偏振下的谱重稳健性。"
+      },
+      "doi": "https://arxiv.org/abs/2612.17551v1",
+      "fullText": "https://arxiv.org/pdf/2612.17551v1",
+      "date": "2026-12-14 新投公告",
+      "journal": "arXiv",
+      "versionNote": "arXiv:2612.17551v1。原站初投日期 2026-12-10，北京时间 12 月 14 日官方新投批次。",
+      "published": "2026-12-14",
+      "selectionStatus": "arxiv-new",
+      "arxivId": "2612.17551"
+    },
+    {
+      "id": "2612.18110",
+      "title": "Revisiting the Low-Temperature State of the Non-Kramers Triangular Magnet PrMgAl₁₁O₁₉",
+      "titleZh": "重访非克拉默斯三角晶格磁体 PrMgAl₁₁O₁₉ 的低温态",
+      "material": "PrMgAl₁₁O₁₉",
+      "category": "磁性、拓扑与自旋",
+      "institutions": "于利希研究中心、捷克科学院核物理研究所、保罗谢勒研究所、亚琛工业大学",
+      "authors": "Sheetal Devi; Junda Song; Deepak Garg; Denis Sheptyakov; Toni Shiroka; Shibabrata Nandi; Yixi Su",
+      "access": "全文精读 · Experimental Details、中子精修、比热、μSR 和 INS 图",
+      "method": "多晶固相合成，高分辨中子、比热、μSR 与非弹中子",
+      "conclusion": "平均六方结构与低温持续涨落相容，约 1.2 meV 的宽异常可与局部晶场能级联系。",
+      "rating": "B",
+      "readingStatus": "full",
+      "tags": [
+        "arXiv",
+        "PrMgAl₁₁O₁₉"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "99.99% 原料先 900 °C 干燥，按计量混合压片后 1550 °C 煅烧 5 天并间歇研磨。中子到 1.8 K 未见磁布拉格，μSR 到 0.27 K 未见体相静态电子序。低能 INS 宽峰约 1.2 meV、拟合本征宽约 2 meV，晶场解释与无序分裂需同动量、温度背景核。优先并看比热 4.5 K 宽峰及低温行为。下一次固定同批母相，比较 Pr 占位/杂相检测限、不同场下比热与 μSR，分离局部分裂和样品无序。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "按实验相关性选读",
+        "first": "Experimental Details、中子精修、比热、μSR 和 INS 图",
+        "focus": "平均六方结构与低温持续涨落相容，约 1.2 meV 的宽异常可与局部晶场能级联系。",
+        "next": "下一次固定同批母相，比较 Pr 占位/杂相检测限、不同场下比热与 μSR，分离局部分裂和样品无序。"
+      },
+      "doi": "https://arxiv.org/abs/2612.18110v1",
+      "fullText": "https://arxiv.org/pdf/2612.18110v1",
+      "date": "2026-12-14 新投公告",
+      "journal": "arXiv",
+      "versionNote": "arXiv:2612.18110v1。原站初投日期 2026-12-11，北京时间 12 月 14 日官方新投批次。",
+      "published": "2026-12-14",
+      "selectionStatus": "arxiv-new",
+      "arxivId": "2612.18110"
+    },
+    {
+      "id": "2612.18380",
+      "title": "Complex Structural Evolution and Compressibility of β-Cu₂V₂O₇ under Pressure",
+      "titleZh": "β-Cu₂V₂O₇ 在压力下的复杂结构演化与压缩性",
+      "material": "β-Cu₂V₂O₇",
+      "category": "晶体生长和物性调控",
+      "institutions": "瓦伦西亚大学、欧洲同步辐射装置、拉古纳大学",
+      "authors": "Benedito Donizeti Botan-Neto; Gaston Garbarino; Joao Elias Figueiredo Soares Rodrigues; Robin Turnbull; Alfonso Munoz; Daniel Errandonea",
+      "access": "全文精读 · PDF 无版本路径重试，读 Experimental details、图3–4、状态方程及相变讨论",
+      "method": "摘要报告氦传压、12.6 GPa 同步辐射单晶 XRD 与 DFT",
+      "conclusion": "氦传压单晶衍射对比到 12.6 GPa，确认 C2/c、C2/m 与两个三斜相的结构序列。",
+      "rating": "B",
+      "readingStatus": "full",
+      "tags": [
+        "arXiv",
+        "β-Cu₂V₂O₇"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "氦传压下报告约 0.3、3.3、8.4 GPa 三个变化，体模量从约 54 到约 103 GPa。压力点来自作者结构分析，模量为状态方程拟合，误差与压标、样品尺寸及产率待核。与既往醇传压结果原因未定。下一步核同一母晶在两传压介质下的加载与卸载衍射、压标和应力指标，再检验是否重现实验分歧。。ESRF ID15B 波长 0.4097 Å，焦斑约 1.5×1.5 μm²。约 20 μm 厚晶片切自旧实验同一母晶，两枚晶片在各压力点结果一致，红宝石压标准确度约 0.05 GPa。逐压点先核 C2/c 禁戒反射的出现。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "按实验相关性选读",
+        "first": "PDF 无版本路径重试，读 Experimental details、图3–4、状态方程及相变讨论",
+        "focus": "氦传压单晶衍射对比到 12.6 GPa，确认 C2/c、C2/m 与两个三斜相的结构序列。",
+        "next": "逐压点先核 C2/c 禁戒反射的出现。"
+      },
+      "doi": "https://arxiv.org/abs/2612.18380v1",
+      "fullText": "https://arxiv.org/pdf/2612.18380",
+      "date": "2026-12-14 新投公告",
+      "journal": "arXiv",
+      "versionNote": "arXiv:2612.18380v1。原站初投日期 2026-12-11，北京时间 12 月 14 日官方新投批次。",
+      "published": "2026-12-14",
+      "selectionStatus": "arxiv-new",
+      "arxivId": "2612.18380"
+    },
+    {
+      "id": "2612.18262",
+      "title": "Controlled Nucleation and Growth of Buried Ferroelectric Domains Using Silicon-Compatible Technology",
+      "titleZh": "用硅工艺兼容技术控制埋藏铁电畴的成核与生长",
+      "material": "42°RY LiTaO₃",
+      "category": "晶体生长和物性调控",
+      "institutions": "图尔大学 GREMAN、法国国家科研中心、Soitec、里昂国立应用科学学院及 INL 等",
+      "authors": "Joachim Montouss{é}; Micka Bah; Kevin Alhada-Lahbabi; Kevin Nadaud; Silvana Mercone; Alexis Drouin; Brice Gautier; Didier Landru; Guillaume F Nataf",
+      "access": "全文精读 · Methods、截面 PFM、SIMS 和相场对照",
+      "method": "CZ 钽酸锂基底、轻离子注入及退火、截面畴成像",
+      "conclusion": "埋藏界面附近可形成反向铁电畴，成核深度与退火及离子再分布相关。",
+      "rating": "B",
+      "readingStatus": "full",
+      "tags": [
+        "arXiv",
+        "42°RY LiTaO₃"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "以 42°RY 切同成分 LiTaO₃ 单晶比较注入及后退火，SIMS 约束氢与锂的深度变化，PFM 界定畴几何。400 °C 1 h 后畴壁前沿向表面移动约 180 nm。空位内建场机制由实验趋势和相场推断。先看深度剖面、PFM 的翻转对照与高度粗糙度。复做保留无注入但同退火的晶片，并用不同探针载荷和面向对照排查截面制样伪影。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "按实验相关性选读",
+        "first": "Methods、截面 PFM、SIMS 和相场对照",
+        "focus": "埋藏界面附近可形成反向铁电畴，成核深度与退火及离子再分布相关。",
+        "next": "复做保留无注入但同退火的晶片，并用不同探针载荷和面向对照排查截面制样伪影。"
+      },
+      "doi": "https://arxiv.org/abs/2612.18262v1",
+      "fullText": "https://arxiv.org/pdf/2612.18262v1",
+      "date": "2026-12-14 新投公告",
+      "journal": "arXiv",
+      "versionNote": "arXiv:2612.18262v1。原站初投日期 2026-12-11，北京时间 12 月 14 日官方新投批次。",
+      "published": "2026-12-14",
+      "selectionStatus": "arxiv-new",
+      "arxivId": "2612.18262"
+    },
+    {
+      "id": "2612.18677",
+      "title": "Sulfur Adsorption on Ir(111) and Intercalation at the Graphene/Ir(111) Interface",
+      "titleZh": "Ir(111) 上的硫吸附及石墨烯/Ir(111) 界面的硫插层",
+      "material": "S/Ir(111) 与石墨烯/S/Ir(111)",
+      "category": "晶体生长和物性调控",
+      "institutions": "锡根大学",
+      "authors": "Alice Bremerich; Paulus Aleksa; Robin Ohmann; Carsten Busse",
+      "access": "全文精读 · Methods、吸附覆盖标定、LEED 超结构与插层对照",
+      "method": "超高真空原位制备，LEED 与 AES 联测",
+      "conclusion": "裸 Ir 的覆盖度-超结构标尺可用于识别石墨烯下相同界面相，后者需要远大于裸表面的硫暴露。",
+      "rating": "B",
+      "readingStatus": "full",
+      "tags": [
+        "arXiv",
+        "S/Ir(111) 与石墨烯/S/Ir(111)"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "超高真空基压低于 10⁻¹⁰ mbar。覆盖变化出现 (√3×√3)R30°、畴壁相和 c(4×2)。AES 校准与 LEED 相图先读，石墨烯下约需高四个数量级暴露。缺陷入口密度和扩散可能同时影响差异，不能由暴露比直接取扩散势垒。下一轮保留裸 Ir 和石墨烯覆盖梯度，同步测有意改变的畴边密度与覆盖动力学。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "按实验相关性选读",
+        "first": "Methods、吸附覆盖标定、LEED 超结构与插层对照",
+        "focus": "裸 Ir 的覆盖度-超结构标尺可用于识别石墨烯下相同界面相，后者需要远大于裸表面的硫暴露。",
+        "next": "下一轮保留裸 Ir 和石墨烯覆盖梯度，同步测有意改变的畴边密度与覆盖动力学。"
+      },
+      "doi": "https://arxiv.org/abs/2612.18677v1",
+      "fullText": "https://arxiv.org/pdf/2612.18677v1",
+      "date": "2026-12-14 新投公告",
+      "journal": "arXiv",
+      "versionNote": "arXiv:2612.18677v1。原站初投日期 2026-12-11，北京时间 12 月 14 日官方新投批次。",
+      "published": "2026-12-14",
+      "selectionStatus": "arxiv-new",
+      "arxivId": "2612.18677"
+    },
+    {
+      "id": "2612.17906",
+      "title": "Designing cryo-compatible ferroelectric hafnia devices through electrode and interface control",
+      "titleZh": "通过电极和界面控制设计低温兼容的铁电氧化铪器件",
+      "material": "Pt/HZO/TiN 与 Pt/HZO/Pt",
+      "category": "晶体生长和物性调控",
+      "institutions": "高丽大学、首尔科学技术大学、韩国生产技术研究院、亚洲大学",
+      "authors": "Chaehyeong Ha; Jeongmin Han; Jeong Hwan Han; Hye Ryeong Lee; Taehwan Moon; Yoon Jang Chung",
+      "access": "全文精读 · Experimental Methods、PUND/温扫和 XPS 界面分析",
+      "method": "300 °C ALD 10 nm HZO、快退火、多温电滞及 XPS",
+      "conclusion": "不对称 TiN 电极样低温回线退化更强。Pt 对称堆栈在更低温仍可测翻转。",
+      "rating": "B",
+      "readingStatus": "full",
+      "tags": [
+        "arXiv",
+        "Pt/HZO/TiN 与 Pt/HZO/Pt"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "两类底电极分别为约 20 nm TiN 和 Ti/Pt（20/30 nm），均在约 300 °C 沉积 10 nm HZO 并经 500 °C Ar 快退火 1 min。先看绕过泄漏的 PUND 和温度变化，TiN 组约 −125 °C 以下明显退化，Pt 组至 −175 °C 仍保留切换。XPS 支持 TiOₓNᵧ，低温载流子冻结为作者解释。复验以同厚同面积的界面层阻抗和频率依赖核电压分配，另测相比例或应力的电极共变。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "按实验相关性选读",
+        "first": "Experimental Methods、PUND/温扫和 XPS 界面分析",
+        "focus": "不对称 TiN 电极样低温回线退化更强。Pt 对称堆栈在更低温仍可测翻转。",
+        "next": "复验以同厚同面积的界面层阻抗和频率依赖核电压分配，另测相比例或应力的电极共变。"
+      },
+      "doi": "https://arxiv.org/abs/2612.17906v1",
+      "fullText": "https://arxiv.org/pdf/2612.17906v1",
+      "date": "2026-12-14 新投公告",
+      "journal": "arXiv",
+      "versionNote": "arXiv:2612.17906v1。原站初投日期 2026-12-11，北京时间 12 月 14 日官方新投批次。",
+      "published": "2026-12-14",
+      "selectionStatus": "arxiv-new",
+      "arxivId": "2612.17906"
+    },
+    {
+      "id": "2612.18296",
+      "title": "Moiré valence band replicas extending over the entire Brillouin zone of WSe₂/WS₂",
+      "titleZh": "延伸至整个布里渊区的 WSe₂/WS₂ 莫尔价带复制带",
+      "material": "WSe₂/WS₂ 异质双层",
+      "category": "二维材料与量子器件",
+      "institutions": "日内瓦大学、莱顿大学、Diamond 光源、保罗谢勒研究所",
+      "authors": "Gianmarco Gatti; Dario Rossi; Julia Issing; Michael Straub; Salony Mandloi; Yann Alexanian; Peter Neu; Sense Jan van der Molen; Timur K. Kim; Matthew D. Watson; Cephise Cacho; Ignacio Gutiérrez-Lezama; Alberto Morpurgo; Anna Tamai; Louk Rademaker; Felix Baumberger",
+      "access": "全文精读 · 正文微区 LEED、ARPES 数据、连续模型与图1–4",
+      "method": "1.8° 和 2.8° 扭角异质双层，μ-LEED 与 μ-ARPES",
+      "conclusion": "Γ 与 K 谷的谱带复制矢量可由实测莫尔晶格取向约束。",
+      "rating": "B",
+      "readingStatus": "full",
+      "tags": [
+        "arXiv",
+        "WSe₂/WS₂ 异质双层"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "先用独立 μ-LEED 约束结构周期和方向，再读 Γ 谷层间杂化与 K 谷 WSe₂ 来源的复制谱。约 10 meV 是连续模型拟合的 Γ 谷莫尔势。判断内部折叠与光电子衍射影响需要偏振和能量对照。下一轮同涨落尺度下扫多个相近扭角和光斑区域，确认谱带折叠与相域尺寸的关系。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "按实验相关性选读",
+        "first": "正文微区 LEED、ARPES 数据、连续模型与图1–4",
+        "focus": "Γ 与 K 谷的谱带复制矢量可由实测莫尔晶格取向约束。",
+        "next": "下一轮同涨落尺度下扫多个相近扭角和光斑区域，确认谱带折叠与相域尺寸的关系。"
+      },
+      "doi": "https://arxiv.org/abs/2612.18296v1",
+      "fullText": "https://arxiv.org/pdf/2612.18296v1",
+      "date": "2026-12-14 新投公告",
+      "journal": "arXiv",
+      "versionNote": "arXiv:2612.18296v1。原站初投日期 2026-12-11，北京时间 12 月 14 日官方新投批次。",
+      "published": "2026-12-14",
+      "selectionStatus": "arxiv-new",
+      "arxivId": "2612.18296"
+    },
+    {
+      "id": "2612.18344",
+      "title": "Impact of gate stacks on 2D electron transport and electrostatic stability in Si/SiGe heterostructures",
+      "titleZh": "栅堆栈对 Si/SiGe 异质结构中二维电子输运和静电稳定性的影响",
+      "material": "Si/SiGe 量子阱",
+      "category": "二维材料与量子器件",
+      "institutions": "IHP 莱布尼茨高性能微电子研究所、罗马第三大学、比萨大学、雷根斯堡大学",
+      "authors": "Alberto Mistroni; Yi-Xian Wu; Yuji Yamamoto; Henriette Tetzner; Oksana Fursenko; Costanza L. Manganelli; Marvin H. Zoellner; Giovanni Capellini; Michele Virgilio; Damiano Marian; Dominique Bougeard; Marco Lisker; Felix Reichmann",
+      "access": "全文精读 · 正文制备、Methods 与栅扫、Hall 分析",
+      "method": "HDP SiO₂、ALD SiO₂ 和 ALD Al₂O₃，磁输运及并行通道检查",
+      "conclusion": "剩余结晶 Si 帽层主要关联高栅压并行导电和更强迟滞，低温迁移率更受介质堆栈影响。",
+      "rating": "B",
+      "readingStatus": "full",
+      "tags": [
+        "arXiv",
+        "Si/SiGe 量子阱"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "约 2–5 nm 残留帽层对 1.5 K 的埋层迁移率未见可分变化，完全耗尽帽层样品未观察到可分辨的并行通道。比较 1.5 K/300 mK 时两种 ALD 介质的迁移率和阈值。远程库仑散射由分析判别，请核估计与实际密度历史。下一轮同片分区，固定衬底外延与介质厚度，独立测帽层和栅介质，正逆扫和停留时间成对记录。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "按实验相关性选读",
+        "first": "正文制备、Methods 与栅扫、Hall 分析",
+        "focus": "剩余结晶 Si 帽层主要关联高栅压并行导电和更强迟滞，低温迁移率更受介质堆栈影响。",
+        "next": "下一轮同片分区，固定衬底外延与介质厚度，独立测帽层和栅介质，正逆扫和停留时间成对记录。"
+      },
+      "doi": "https://arxiv.org/abs/2612.18344v1",
+      "fullText": "https://arxiv.org/pdf/2612.18344v1",
+      "date": "2026-12-14 新投公告",
+      "journal": "arXiv",
+      "versionNote": "arXiv:2612.18344v1。原站初投日期 2026-12-11，北京时间 12 月 14 日官方新投批次。",
+      "published": "2026-12-14",
+      "selectionStatus": "arxiv-new",
+      "arxivId": "2612.18344"
+    },
+    {
+      "id": "2612.18446",
+      "title": "Field-dependent magnetic states in dipole-coupled halves within Fe₃O₄@SiO₂ nanoellipsoids",
+      "titleZh": "Fe₃O₄@SiO₂ 纳米椭球中偶极耦合双半体的场依赖磁态",
+      "material": "Fe₃O₄@SiO₂ 纳米椭球",
+      "category": "磁性、拓扑与自旋",
+      "institutions": "杜伊斯堡–埃森大学、于利希研究中心、维戈大学、海德堡大学、意大利理工学院",
+      "authors": "Tatiana Smoliarova; Patrick Steinkraus; András Kovács; Marina Spasova; Ecem Tiryaki; Verónica Salgueiriño; Rafal E. Dunin-Borkowski; Michael Farle",
+      "access": "全文精读 · 正文断层成像、离轴电子全息与微磁模型",
+      "method": "同批包覆粒子跨场扫描与三维形貌重建",
+      "conclusion": "真实纳米形貌缩窄模拟的反平行窗口，并由单粒子电子全息辨认两类磁态。",
+      "rating": "B",
+      "readingStatus": "full",
+      "tags": [
+        "arXiv",
+        "Fe₃O₄@SiO₂ 纳米椭球"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "β-FeOOH 向反尖晶石 Fe₃O₄ 的拓扑转变形成两半体，本文使用与旧工作同批样品并引入三维断层模型。相反磁态已成像，临界场区间和局部形貌影响来自模型与有限点约束。先对照相同粒子的像、场历史和信号背景。下一次在多个形貌分档和重复回线下查同一趋势，保留连续核和相邻颗粒的对照。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "按实验相关性选读",
+        "first": "正文断层成像、离轴电子全息与微磁模型",
+        "focus": "真实纳米形貌缩窄模拟的反平行窗口，并由单粒子电子全息辨认两类磁态。",
+        "next": "下一次在多个形貌分档和重复回线下查同一趋势，保留连续核和相邻颗粒的对照。"
+      },
+      "doi": "https://arxiv.org/abs/2612.18446v1",
+      "fullText": "https://arxiv.org/pdf/2612.18446v1",
+      "date": "2026-12-14 新投公告",
+      "journal": "arXiv",
+      "versionNote": "arXiv:2612.18446v1。原站初投日期 2026-12-11，北京时间 12 月 14 日官方新投批次。",
+      "published": "2026-12-14",
+      "selectionStatus": "arxiv-new",
+      "arxivId": "2612.18446"
+    },
+    {
+      "id": "2612.18907",
+      "title": "Soft point-contact spectroscopy of the superconducting gap in WBe₂",
+      "titleZh": "WBe₂ 超导能隙的软点接触谱学",
+      "material": "WBe₂",
+      "category": "超导与低温材料",
+      "institutions": "佛罗里达大学、美国国家强磁场实验室、汉诺威学院",
+      "authors": "J. M. Wilegoda Mudalige; C. C. Davis; R. Gazizulin; C. Huan; Dominique Laroche; J. S. Kim; G. R. Stewart; Sangyun Lee",
+      "access": "全文精读 · 公开 arXiv HTML 正文实验、图1–3、BTK 拟合和 independent junction 对照",
+      "method": "软点接触 Andreev 反射，BTK 拟合与温扫",
+      "conclusion": "拟合能隙量级约 0.14 meV，为早先输运和热力学超导证据增加谱学约束。",
+      "rating": "B",
+      "readingStatus": "full",
+      "tags": [
+        "arXiv",
+        "WBe₂"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "先看实际谱和温度的线形对照，能隙、展宽及势垒高度相互关联。单隙拟合与弱耦合 BCS 相容，更多晶粒、取向和结的低能分辨仍需检查。已有母样为弧熔途径，本文样品细节从补读全文核验前不沿用旧工艺。下一次在同批不小于两结比较温度、驱动电流和正常态归一，排查热效应和接触稳定。。图2 主结在 0.33 K 给实测微分电导与单隙拟合，软触点用 Ag 浆连接 Pt 线。图1 的电阻起始及零阻温度约 1.07 与 0.86 K 来自前文，而当前实测给超导态零偏电导温变。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "按实验相关性选读",
+        "first": "公开 arXiv HTML 正文实验、图1–3、BTK 拟合和 independent junction 对照",
+        "focus": "拟合能隙量级约 0.14 meV，为早先输运和热力学超导证据增加谱学约束。",
+        "next": "图1 的电阻起始及零阻温度约 1.07 与 0.86 K 来自前文，而当前实测给超导态零偏电导温变。"
+      },
+      "doi": "https://arxiv.org/abs/2612.18907v1",
+      "fullText": "https://arxiv.org/html/2612.18907",
+      "date": "2026-12-14 新投公告",
+      "journal": "arXiv",
+      "versionNote": "arXiv:2612.18907v1。原站初投日期 2026-12-11，北京时间 12 月 14 日官方新投批次。",
+      "published": "2026-12-14",
+      "selectionStatus": "arxiv-new",
+      "arxivId": "2612.18907"
+    },
+    {
+      "id": "2612.18941",
+      "title": "Homogeneity of the mixed-state microwave surface impedance and vortex physics in REBCO coated conductors",
+      "titleZh": "REBCO 涂层导体混合态微波表面阻抗的均匀性与涡旋物理",
+      "material": "REBCO 涂层导体",
+      "category": "高温与非常规超导",
+      "institutions": "罗马第三大学、INFN、西班牙 ICMAB-CSIC、欧洲核子研究中心、奥维耶多大学",
+      "authors": "Alessandro Magalotti; Andrea Alimenti; Irfan Ahmed; Sergio Calatroni; Joffre Gutierrez; Teresa Puig; Enrico Silva; Kostiantyn Torokhtii; Pablo Vidal García; Nicola Pompeo",
+      "access": "全文精读 · 正文试样层结构、谐振器测量、涡旋反演和不确定度",
+      "method": "同带材三试片，16/26 GHz 谐振、74–85 K 和最高 1.3 T",
+      "conclusion": "去保护层后，同母带材的微波混合态响应在三个取样位置相近。",
+      "rating": "B",
+      "readingStatus": "full",
+      "tags": [
+        "arXiv",
+        "REBCO 涂层导体"
+      ],
+      "sections": [
+        {
+          "title": "样品、测量与复验",
+          "text": "同商用带材的超导层经 MOCVD 制备，保护层去除后测 Zs。优先看三组实测阻抗散布，再看拟合的涡旋黏度与蠕变因子及其不确定度。跨文献的钉扎对比受温区、场向、厚度和缺陷谱影响。下一次增加带材长度跨度与去层前后重复，固定贴合位置和面外场，区分工艺一致性及母带本征变异。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "按实验相关性选读",
+        "first": "正文试样层结构、谐振器测量、涡旋反演和不确定度",
+        "focus": "去保护层后，同母带材的微波混合态响应在三个取样位置相近。",
+        "next": "下一次增加带材长度跨度与去层前后重复，固定贴合位置和面外场，区分工艺一致性及母带本征变异。"
+      },
+      "doi": "https://arxiv.org/abs/2612.18941v1",
+      "fullText": "https://arxiv.org/pdf/2612.18941v1",
+      "date": "2026-12-14 新投公告",
+      "journal": "arXiv",
+      "versionNote": "arXiv:2612.18941v1。原站初投日期 2026-12-11，北京时间 12 月 14 日官方新投批次。",
+      "published": "2026-12-14",
+      "selectionStatus": "arxiv-new",
+      "arxivId": "2612.18941"
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-14/ruby-lattice-ordering-temperatures.svg",
+      "title": "三种铬碲化物的磁化异常温度",
+      "source": "https://arxiv.org/abs/2612.18180v1",
+      "caption": "据 Röseler 等公开 arXiv v1 图4c 和表3；多晶，场冷 0.01 T，取 dM/dT 最小值。数值为磁化特征温度，未加未报告的误差棒。调制传播矢量由两种 A₄ 相的中子衍射另测。根据论文信息重绘，并非论文原图。"
+    }
+  ],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 17,
+    "selectedAccessibleFullTexts": 17,
+    "fullReads": 17,
+    "publisherFullReads": 3,
+    "earlyManuscriptReads": 0,
+    "siOnly": 0,
+    "abstractOnly": 0,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "A ruby-lattice chromium telluride: Cr²⁺ square pyramids and modulated magnetic order in Cs₂Cr₆Te₇ and A₄Cr₇Te₁₀ (A = Rb, Cs)",
+        "reason": "独立 SI 的逐段炉程和磁对称备选模型待核。"
+      },
+      {
+        "title": "Wafer-scale complementary integrated LiNbO3/Bi2Se3 heterostructures for intelligent optoelectronics",
+        "reason": "主文完整，SI PDF 响应成功但提取不可用，待逐图查附图和控温。"
+      }
+    ]
+  },
+  "sourceAudit": [],
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-14",
+    "scope": "限定查询完整红宝石 CrTe₅ 网络的 Cs/Rb 低量同族替换、层间距与磁性的实验先例。包括 Cr–Te 竞争相、公开论文、arXiv、专利与学位目录。",
+    "limitations": [
+      "本次结果覆盖公开搜索及下列论文和专利片段。数据库晶体结构别名、早期俄文相图和专利族待补。"
+    ],
+    "ideas": [
+      {
+        "id": "cs-rb-chromium-telluride-ruby",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "少量 Rb 替换 Cs 后，完整红宝石层能否保留并缩短层间距",
+        "material": "(Cs₁₋ᵧRbᵧ)₂₊ₓCr₆₋₄ₓTe₇₋₂ₓ。先做名义 y=0、0.025、0.05、0.10，x 以母相初始计量设计和实测收敛。拟置换层间 Cs⁺，Rb 的实际位置与缺陷耦合未知。",
+        "evidenceLevel": "Röseler 等 arXiv:2612.18180v1 的合成与图2–5。Cs 相为 P6₃/mmc 且有 Cr/Te 缺位，两个 A₄ 端成员 C2/m；Rb₂ 配比试验未取得可用于结构测定的晶体。",
+        "question": "在低替换量、相同 Cr/Te 实际计量下，能否保留完全由 CrTe₅ 四方锥构成的层网络，使 c 轴比 a 轴更显著缩短？",
+        "prediction": "若 Rb 多在层间 Cs 位且 x 和堆垛统计变化小，预计随着真实 Rb 含量增加，层间距收缩优先出现在 c 轴，层内 Cr 连通仍与母相相同。若 c 轴不变或随 x 或相分数而变化，单一层间化学压力解释不足。磁性用母体 114 K 附近的异常作跟踪，不预设转变温度和传播矢量的方向。",
+        "basis": "Cs 和 Rb 同族且假定均为 +1，比较相同配位下 Rb⁺半径较小。K⁺替换会给更大的尺寸差并提高其他层状竞争相可能性。价电子计数在理想 A 位等价替换下近似维持，真实样品的 Cr–Te 共价性、层内占位和空位分数受化学势影响。若 x 或 Cr 价态变化，等价替换近似失效。Cr 3d 替换未引入磁稀释，Te 自旋轨道环境总体保留，Cr–Te–Cr 键角及层间耦合仍可能改变。A₄ 与 pseudo-hollandite 的存在及端点合成失败提示低溶解度、相分离和不同配位的竞争。",
+        "difference": "同论文已有纯 Rb₂ 尝试与 Rb₄ 相表征。这里测试富 Cs 端的有限替换量，比较控制了实际 Cr/Te 空位后的结构响应。",
+        "plan": [
+          "从同一批已通过精修的 Cs 母相开始，在具备惰性转运与合格封管的实验室做母体和 Rb 低量的配对试烧。保持前驱体总碱量、Cr/Te 和热程一致。",
+          "用粉末 XRD 区分六方相、A₄ 单斜和 hollandite 竞争相，单晶 100 K 精修轴长、堆垛、位点。以多粒 WDS/EDS 检验实际 Cs/Rb/Cr/Te 比和分相；可用 XAS 辅助检查 Cr 的平均价态变化。",
+          "同一批成分通过后再测场冷/零场冷磁化和比热，分别记录片面内外取向与实际组成。若可用中子装置，以母相及稀量样对照核传播矢量。"
+        ],
+        "controls": [
+          "y=0 同炉母相、相邻炉位重复组、已知 Cs₄Cr₇Te₁₀ 与 Rb₄Cr₇Te₁₀ 竞争相，以及同炉 Rb 空白和实际 Cr/Te 计量相匹配的样品。"
+        ],
+        "falsifiers": [
+          "若均一单相中 Rb 实量增加而 c/a 不呈预期变化，保持层间尺寸驱动假说为未获支持，核层内占位和相同缺陷含量。",
+          "出现 Rb 富相、Rb 被拒入、堆垛严重变化或 Cr/Te 组成偏离母相时先停物性比较，回到成分与相平衡判定。"
+        ],
+        "feasibility": "现有手套箱、合格封管炉、惰性装样和粉末/单晶衍射可筛首轮，位点及价态需要共享高分辨衍射与谱学。质量门槛由母相复现和同区成分给出。",
+        "risks": "活性碱金属和空气敏感相需要合格实验条件。Rb 的主相互溶、实占位、材料稳定性及新颖性均待确认。",
+        "nextStep": "先重做两炉母体及 y=0.05 对照，以实测相组成和 c/a 的不确定度决定是否扩展梯度。",
+        "queries": [
+          "2026-12-14｜Cs2Cr6Te7 Rb2Cr6Te7 mixed alkali ruby lattice telluride",
+          "2026-12-14｜Cs2Cr6Te7 Rb4Cr7Te10 chromium telluride solid solution arXiv",
+          "2026-12-14｜Cs Rb chromium telluride hollandite thesis dissertation phase diagram",
+          "2026-12-14｜Cs Rb chromium telluride site:patents.google.com"
+        ],
+        "remainingChecks": [
+          "已查近邻相、母体正文及宽泛碱金属碲化物专利，待查结构数据库异名、引证链和专利族。母文独立 SI 的完整循环炉程仍待取得。"
+        ],
+        "priorArt": [
+          {
+            "title": "A ruby-lattice chromium telluride: Cr²⁺ square pyramids and modulated magnetic order",
+            "url": "https://arxiv.org/abs/2612.18180",
+            "overlap": "母文给纯 Cs 完整网络及 Rb₂ 合成尝试、两个 A₄ 磁结构。",
+            "access": "公开正文"
+          },
+          {
+            "title": "Ladder-Like Structural Architecture of Layered Magnetic A₂.₄Cr₈Te₁₄ (A = Rb, Cs) Compounds by Self-Flux Synthesis",
+            "url": "https://archive-ouverte.unige.ch/unige:196564",
+            "overlap": "Rb/Cs 已知梯状结构竞争相及碱金属碲助熔剂相选择。",
+            "access": "日内瓦大学开放正式稿"
+          },
+          {
+            "title": "Synthesis and Crystal Structure of the Pseudo-Hollandite Rb0.62Cr5Te8 and Analysis of the Electronic Band Structures of the RbxCr5Te8 Phases",
+            "url": "https://www.academia.edu/82019980/Synthesis_and_Crystal_Structure_of_the_Pseudo_Hollandite_Rb0_62Cr5Te8and_Analysis_of_the_Electronic_Band_Structures_of_the_RbxCr5Te8Phases",
+            "overlap": "Rb 铬碲化物近邻的非同构竞争相。",
+            "access": "公开题录与稿件片段"
+          },
+          {
+            "title": "Bi-alkali telluride photocathode",
+            "url": "https://patents.google.com/patent/US4196257",
+            "overlap": "涉及两种碱金属碲化物及光阴极，应用与主要晶相不同。",
+            "access": "公开专利片段"
+          },
+          {
+            "title": "Thermochemistry of metal-rich chromium telluride and its role in fuel-clad chemical interactions",
+            "url": "https://www.academia.edu/21082248/Thermochemistry_of_metal_rich_chromium_telluride_and_its_role_in_fuel_clad_chemical_interactions",
+            "overlap": "背景有二元 Cr–Te 相区及学位文献线索，未给所提三/四元主相。",
+            "access": "公开摘要与参考文献片段"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "直接重做纯 Rb₂Cr₆Te₇ 作为新设计",
+        "url": "https://arxiv.org/abs/2612.18180",
+        "reason": "母文已尝试纯 Rb₂ 配方但未获合格单晶，改为富 Cs 端低替换量及位点对照。"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-14/audit.json",
+  "searchTerms": [
+    "官方 cond-mat/new 三次抓取一致。12 月 14 日 97 篇新投、32 篇交叉、57 篇替换，共 186 条含摘要。按公告组分别筛选。上周末的状态更新为 14 日新一期公告，提交日期与公告日期分别保存。",
+    "Atom 日期查询及 ID 查询的超时、空结果与有效回包分开保留。单篇官网摘要、版本时间和 Crossref 题名复核见审计。按 DOI、arXiv ID 和规范化题名与历史去重，旧 ID 替换稿需先核具体新增证据。",
+    "APS 全系列 recent 和 Accepted 入口已直查，12–14 日可见条目去重 15 条。Nature Portfolio 逐刊核对文章日期。ACS、Wiley、AAAS 及 Elsevier 多个入口受限或 Crossref 限流，逐轨保留未知命中数与具体异常。",
+    "期刊正文和 arXiv 正文来自合法公开入口，未确认有效浙大机构会话。钙钛矿多晶型和剥离石墨烯补件可读。铬碲化物独立 SI、LiNbO₃/Bi₂Se₃ 的补图与个别文献的额外材料仍待补。"
+  ],
+  "arxivDailyConfirmed": true
+}

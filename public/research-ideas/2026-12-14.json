@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-14",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-14",
+  "scope": "限定查询完整红宝石 CrTe₅ 网络的 Cs/Rb 低量同族替换、层间距与磁性的实验先例。包括 Cr–Te 竞争相、公开论文、arXiv、专利与学位目录。",
+  "limitations": [
+    "本次结果覆盖公开搜索及下列论文和专利片段。数据库晶体结构别名、早期俄文相图和专利族待补。"
+  ],
+  "ideas": [
+    {
+      "id": "cs-rb-chromium-telluride-ruby",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "title": "少量 Rb 替换 Cs 后，完整红宝石层能否保留并缩短层间距",
+      "material": "(Cs₁₋ᵧRbᵧ)₂₊ₓCr₆₋₄ₓTe₇₋₂ₓ。先做名义 y=0、0.025、0.05、0.10，x 以母相初始计量设计和实测收敛。拟置换层间 Cs⁺，Rb 的实际位置与缺陷耦合未知。",
+      "evidenceLevel": "Röseler 等 arXiv:2612.18180v1 的合成与图2–5。Cs 相为 P6₃/mmc 且有 Cr/Te 缺位，两个 A₄ 端成员 C2/m；Rb₂ 配比试验未取得可用于结构测定的晶体。",
+      "question": "在低替换量、相同 Cr/Te 实际计量下，能否保留完全由 CrTe₅ 四方锥构成的层网络，使 c 轴比 a 轴更显著缩短？",
+      "prediction": "若 Rb 多在层间 Cs 位且 x 和堆垛统计变化小，预计随着真实 Rb 含量增加，层间距收缩优先出现在 c 轴，层内 Cr 连通仍与母相相同。若 c 轴不变或随 x 或相分数而变化，单一层间化学压力解释不足。磁性用母体 114 K 附近的异常作跟踪，不预设转变温度和传播矢量的方向。",
+      "basis": "Cs 和 Rb 同族且假定均为 +1，比较相同配位下 Rb⁺半径较小。K⁺替换会给更大的尺寸差并提高其他层状竞争相可能性。价电子计数在理想 A 位等价替换下近似维持，真实样品的 Cr–Te 共价性、层内占位和空位分数受化学势影响。若 x 或 Cr 价态变化，等价替换近似失效。Cr 3d 替换未引入磁稀释，Te 自旋轨道环境总体保留，Cr–Te–Cr 键角及层间耦合仍可能改变。A₄ 与 pseudo-hollandite 的存在及端点合成失败提示低溶解度、相分离和不同配位的竞争。",
+      "difference": "同论文已有纯 Rb₂ 尝试与 Rb₄ 相表征。这里测试富 Cs 端的有限替换量，比较控制了实际 Cr/Te 空位后的结构响应。",
+      "plan": [
+        "从同一批已通过精修的 Cs 母相开始，在具备惰性转运与合格封管的实验室做母体和 Rb 低量的配对试烧。保持前驱体总碱量、Cr/Te 和热程一致。",
+        "用粉末 XRD 区分六方相、A₄ 单斜和 hollandite 竞争相，单晶 100 K 精修轴长、堆垛、位点。以多粒 WDS/EDS 检验实际 Cs/Rb/Cr/Te 比和分相；可用 XAS 辅助检查 Cr 的平均价态变化。",
+        "同一批成分通过后再测场冷/零场冷磁化和比热，分别记录片面内外取向与实际组成。若可用中子装置，以母相及稀量样对照核传播矢量。"
+      ],
+      "controls": [
+        "y=0 同炉母相、相邻炉位重复组、已知 Cs₄Cr₇Te₁₀ 与 Rb₄Cr₇Te₁₀ 竞争相，以及同炉 Rb 空白和实际 Cr/Te 计量相匹配的样品。"
+      ],
+      "falsifiers": [
+        "若均一单相中 Rb 实量增加而 c/a 不呈预期变化，保持层间尺寸驱动假说为未获支持，核层内占位和相同缺陷含量。",
+        "出现 Rb 富相、Rb 被拒入、堆垛严重变化或 Cr/Te 组成偏离母相时先停物性比较，回到成分与相平衡判定。"
+      ],
+      "feasibility": "现有手套箱、合格封管炉、惰性装样和粉末/单晶衍射可筛首轮，位点及价态需要共享高分辨衍射与谱学。质量门槛由母相复现和同区成分给出。",
+      "risks": "活性碱金属和空气敏感相需要合格实验条件。Rb 的主相互溶、实占位、材料稳定性及新颖性均待确认。",
+      "nextStep": "先重做两炉母体及 y=0.05 对照，以实测相组成和 c/a 的不确定度决定是否扩展梯度。",
+      "queries": [
+        "2026-12-14｜Cs2Cr6Te7 Rb2Cr6Te7 mixed alkali ruby lattice telluride",
+        "2026-12-14｜Cs2Cr6Te7 Rb4Cr7Te10 chromium telluride solid solution arXiv",
+        "2026-12-14｜Cs Rb chromium telluride hollandite thesis dissertation phase diagram",
+        "2026-12-14｜Cs Rb chromium telluride site:patents.google.com"
+      ],
+      "remainingChecks": [
+        "已查近邻相、母体正文及宽泛碱金属碲化物专利，待查结构数据库异名、引证链和专利族。母文独立 SI 的完整循环炉程仍待取得。"
+      ],
+      "priorArt": [
+        {
+          "title": "A ruby-lattice chromium telluride: Cr²⁺ square pyramids and modulated magnetic order",
+          "url": "https://arxiv.org/abs/2612.18180",
+          "overlap": "母文给纯 Cs 完整网络及 Rb₂ 合成尝试、两个 A₄ 磁结构。",
+          "access": "公开正文"
+        },
+        {
+          "title": "Ladder-Like Structural Architecture of Layered Magnetic A₂.₄Cr₈Te₁₄ (A = Rb, Cs) Compounds by Self-Flux Synthesis",
+          "url": "https://archive-ouverte.unige.ch/unige:196564",
+          "overlap": "Rb/Cs 已知梯状结构竞争相及碱金属碲助熔剂相选择。",
+          "access": "日内瓦大学开放正式稿"
+        },
+        {
+          "title": "Synthesis and Crystal Structure of the Pseudo-Hollandite Rb0.62Cr5Te8 and Analysis of the Electronic Band Structures of the RbxCr5Te8 Phases",
+          "url": "https://www.academia.edu/82019980/Synthesis_and_Crystal_Structure_of_the_Pseudo_Hollandite_Rb0_62Cr5Te8and_Analysis_of_the_Electronic_Band_Structures_of_the_RbxCr5Te8Phases",
+          "overlap": "Rb 铬碲化物近邻的非同构竞争相。",
+          "access": "公开题录与稿件片段"
+        },
+        {
+          "title": "Bi-alkali telluride photocathode",
+          "url": "https://patents.google.com/patent/US4196257",
+          "overlap": "涉及两种碱金属碲化物及光阴极，应用与主要晶相不同。",
+          "access": "公开专利片段"
+        },
+        {
+          "title": "Thermochemistry of metal-rich chromium telluride and its role in fuel-clad chemical interactions",
+          "url": "https://www.academia.edu/21082248/Thermochemistry_of_metal_rich_chromium_telluride_and_its_role_in_fuel_clad_chemical_interactions",
+          "overlap": "背景有二元 Cr–Te 相区及学位文献线索，未给所提三/四元主相。",
+          "access": "公开摘要与参考文献片段"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "直接重做纯 Rb₂Cr₆Te₇ 作为新设计",
+      "url": "https://arxiv.org/abs/2612.18180",
+      "reason": "母文已尝试纯 Rb₂ 配方但未获合格单晶，改为富 Cs 端低替换量及位点对照。"
+    }
+  ]
+}
