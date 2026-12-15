@@ -1,6 +1,87 @@
 // 从已审阅报告生成，研究设想不计入论文目录。
 export default [
   {
+    "date": "2026-12-15",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-15",
+    "scope": "限定检索 WS₂ 同质多层的非等角堆叠，重点核对周期交替同向扭角、相同平均扭角对照及厚区 E/I 激子测量。覆盖公开论文、预印本、专利和学位仓储。",
+    "limitations": [
+      "浏览了下列公开证据。专利族、近邻文献的完整引证链、各层扭角绝对值和同号交替序列的翻译异名仍待查。当前可制造性与新颖性待确认。"
+    ],
+    "ideas": [
+      {
+        "id": "ws2-two-step-twist-repeat",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "交替两种同向扭角的 WS₂ 多层能否改变厚区激子谱线",
+        "material": "WS₂ 同质层序。相邻层同向旋转，令角增量交替为 6°−δ 与 6°+δ，使每跨两界面累计转角为 12°。δ=0 为控制，δ=2° 是第一组名义筛选角。",
+        "evidenceLevel": "Dong 等期刊于 12 月 15 日上线，实读公开作者稿 arXiv:2506.21978v1 图1–4、Methods 和补图S3–S6。图2的约 6° 厚区出现 E/I 组且温变相反，补图S5有邻近未扭转对照，图4的单粒子模型关联面内与螺旋方向带边。",
+        "question": "在平均扭角、总层数和整体手性相同的 WS₂ 多层中，角增量交替是否让 E 发光相对 A 变弱、分裂或展宽，并改变 I 组对层间振动的响应？",
+        "prediction": "同向 4°/8° 周期相对于同向 6°/6° 单步堆叠，局部界面配准与剪切环境分成两类。若 E 依赖贯穿多层的同配准耦合，先检验归一到 A 的 E 光谱权重是否降低，再看差分反射的能量或线宽是否随 δ 系统变化。若仅有两组局域独立发光，交替结构光谱应由匹配厚度的 4° 和 8° 参考样混合近似解释。",
+        "basis": "结构设计保留 W、S 位点、名义 W⁴⁺/S²⁻ 和电子计数，不引入异价补偿或磁性稀释。无须用离子半径推断相稳定。对比 Mo 或 Se 替换，这一轮保持 5d 自旋轨道背景和化学组成，集中改层间配准。界面调制仍可能经剪切/呼吸、层间距、局部键角或重构影响能带。W:S 缺陷、极化、滞留污染及应变需要实测。失去单层旋转重复后可在理想模型用二层螺旋基元。有限样品存在台阶、滑移与层错，可能失去这种对称。",
+        "difference": "母文比较逐层恒角和普通螺旋。这个试验保持相同每两层累计转角，单独比较有序角序列，加入与之界面角直方图相同、排列次序打乱的对照来识别序列影响。",
+        "plan": [
+          "先在母文公开紧束缚框架上以两个不同的层间 hopping 矩阵代替单一接口，使用二层重复，和恒定 6° 模型比较带边 LDOS 重叠及模拟区间。输出趋势，保留对参数、层数和边界的敏感性。",
+          "以干转移从同批 WS₂ 单层制作少层检验片，逐层用边缘形貌和偏振 SHG 记录取向。完成后用 AFM 探测厚度、气泡和残胶，Raman 查看应变和低频层间模。共享设备可补微区择区衍射和截面 STEM 检查真实层序，做 EDS/EELS 查偏析和异常缺陷信号。",
+          "在相同衬底、收光、厚度和激发功率下测温变 PL 与差分反射，报告 E/A、I/A 与峰宽。若少层恒角控制尚无 E 或 I，先做厚度梯度和可辨性的试验。"
+        ],
+        "controls": [
+          "同炉螺旋母体以及用同一转移工艺制得的 6°/6°、4°/4°、8°/8°；在层数允许时加 4°与8°界面数相同但顺序打乱的结构。相同基底、包封、层数及探测温度。"
+        ],
+        "falsifiers": [
+          "可确认结构和厚度、重复达到误差阈值后，若交替与等角 E/A、共振和 I 组重复一致，当前角振幅下的序列调制假说未获支持。",
+          "若交替结果能由 4°与8°参考谱叠加解释，局部界面解释领先。若差异只随 Raman 应变或 PL 饱和变化，暂缓将差异归因于螺旋周期。"
+        ],
+        "feasibility": "有二维材料干法转移、低温显微 PL、Raman 与偏振 SHG 即可做少层筛选。多至母体厚度的确定性层序难度高，未验证厚层 CVD 交替控制。",
+        "risks": "角度偏差、扭角松弛、hBN/基底屏蔽和样品污染可能掩盖增量效应。稳定性和可制造性未确认。若角误差累计接近两类界面的差异、存在明显夹层或恒角控制无可测峰，停止主假设验证，先限于几何和厚度校准。",
+        "nextStep": "先用同样机械转移做 6°/6° 与 4°/8° 的同层数最小配对，各记录逐层取向及一种低频 Raman，满足几何和质量条件后再进低温光谱。",
+        "queries": [
+          "2026-12-15｜WS2 alternating twist three dimensional spiral excitons repeated twist alternating angle 4 8",
+          "2026-12-15｜WS2 twist-angle modulation AB 3D moire period-two WS2 multilayer excitons arXiv",
+          "2026-12-15｜WS2 spiral nonuniform angle exciton thesis dissertation",
+          "2026-12-15｜site:patents.google.com supertwisted spiral WS2 screw dislocation dichalcogenide tunable twist growth"
+        ],
+        "remainingChecks": [
+          "补查 CN118441261A 的同族、完整权利要求与说明书中的层序范围，核对不同角度双莫尔异质结、局部晶格重构和光学报告的引证链。比较正式 WS₂ 论文及补件与 v1 的版本变化。"
+        ],
+        "priorArt": [
+          {
+            "title": "Deep Moiré Potential and Absence of Layer Polarization in Twisted Trilayer WS2",
+            "url": "https://doi.org/10.1021/acs.nanolett.5c00259",
+            "overlap": "已经制备 3.35° 和 0.35° 两种界面角的 WS₂ 三层，测了 STM/STS。两种角本身有先例，当前筛查目标为跨多层周期序列和同平均角光学对照。",
+            "access": "公开摘要和补件目录"
+          },
+          {
+            "title": "一种具有逐层扭曲角度的螺旋WS₂层状二维纳米材料及其制备方法",
+            "url": "https://patents.google.com/patent/CN118441261A/zh",
+            "overlap": "在螺旋 WS₂ 逐层取向生长方面有直接先例。当前构想针对同向二层角度基元、匹配平均角的对照及 E/I 谱线。专利覆盖待进一步核查。",
+            "access": "公开专利题名、摘要和在线权利要求入口"
+          },
+          {
+            "title": "Moiré physics in the semiconductor MoSe₂/WS₂ heterostructure",
+            "url": "https://edoc.ub.uni-muenchen.de/33709/",
+            "overlap": "角控异质双层与激发态理论的学位工作，提供层间耦合近邻线索。",
+            "access": "公开学位题录与摘要"
+          },
+          {
+            "title": "Localization-enhanced moiré exciton in twisted transition metal dichalcogenide heterotrilayer superlattices",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10182042/",
+            "overlap": "有异质三层与莫尔发光的结构和光谱对照，提醒排除仅由单界面产生的相似 PL 行为。",
+            "access": "开放全文"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把任意不等扭角 WS₂ 三层作为新结构",
+        "url": "https://doi.org/10.1021/acs.nanolett.5c00259",
+        "reason": "已有两种不等角的 WS₂ 三层及 STM/STS 实测。保留多次交替、同平均角和光学检验的窄假设。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "schemaVersion": 1,
     "reviewedAt": "2026-12-14",

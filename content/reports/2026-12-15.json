@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-15",
+  "issue": "110",
+  "headline": "两种层序变化对应两种可测的各向异性。WS₂ 螺旋厚区的两组发光具有相反温变。WO₃ 薄膜的退火缺陷通道与面内输运方向性相关，制备细节待补。",
+  "hotspot": "两种层序变化对应两种可测的各向异性。WS₂ 螺旋厚区的两组发光具有相反温变。WO₃ 薄膜的退火缺陷通道与面内输运方向性相关，制备细节待补。",
+  "searchWindow": "北京时间 2026-12-15 00:00–14:16。以出版社在线日期和 APS Recent/Accepted 明示日期为准。官方 arXiv 列表仍显示 12 月 14 日，回查该批和近三日记录用于去重与访问核验。",
+  "accessSummary": "入选 2 篇，覆盖 2 个板块，均为正式期刊在线先发。可访问全文、实际精读均 1 篇，为公开作者稿。仅摘要 1 篇。独立 arXiv 收录 0 篇，当日公告状态待核。",
+  "papers": [
+    {
+      "id": "10.1021/acs.nanolett.6c04406",
+      "title": "Flat-Band Excitons in a Three-Dimensional Supertwisted Spiral Transition-Metal Dichalcogenide",
+      "titleZh": "三维超扭转螺旋过渡金属二硫族化物中的平带激子",
+      "material": "WS₂",
+      "category": "二维材料与量子器件",
+      "authors": "Yinan Dong; Yuzhou Zhao; Lennart Klebl; Taketo Handa; Yiliu Li; Ding Xu; Chiara Trovatello; Victoria Quirós-Cordero; Chennan He; Dihao Sun; Matthew Fu; Thomas P. Darlington; Kevin W. C. Kwock; Jakhangirkhodja A. Tulyagankhodjaev; Yusong Bai; Yinming Shao; Cheng Chen; Raquel Queiroz; Milan Delor; P. James Schuck; Xiaoyang Zhu; Tim O. Wehling; Song Jin; Eugene J. Mele; Dmitri N. Basov",
+      "institutions": "哥伦比亚大学、威斯康星大学麦迪逊分校、维尔茨堡大学、汉堡大学、宾夕法尼亚州立大学、劳伦斯伯克利国家实验室、宾夕法尼亚大学",
+      "access": "早期公开稿 · 全文精读 · 公开作者稿 arXiv:2506.21978v1 正文图1–4、Methods、同文件补充图S2–S7及实空间模型",
+      "method": "螺位错生长的 WS₂ 螺旋样品，AFM、近场散射与二次谐波检查形貌和扭角，低温微区及宽场偏振 PL，配合广义 Bloch 和实空间紧束缚。",
+      "conclusion": "约 6° 超扭转螺旋在厚区新增约 740 nm 与 820 nm 发光，对照与温变支持超扭转关联。直接、间接激子与平带归属由光谱和模型共同支持。",
+      "rating": "A",
+      "readingStatus": "full",
+      "tags": [
+        "正式期刊",
+        "WS₂"
+      ],
+      "sections": [
+        {
+          "title": "真正要区分的是两类厚区发光",
+          "text": "通常的扭转双层只有一个界面角。这里每跨一个层间界面都转一次，且层数增加时总转角继续累积。实验的核心是判断这种层序是否产生了可与普通 WS₂ 薄层发光分开的谱线。图2选取同一约 6° 螺旋从中心到边缘的六个点，同时改变局部厚度和位置，再在中心追温度。先把位置、温度和同炉对照三组证据连起来看，再用计算解释峰归属。仅凭比 A 峰更低能的发光，缺陷、局部应变、声子辅助跃迁或光学干涉都可能给出候选解释。"
+        },
+        {
+          "title": "样品、制备与质量",
+          "text": "公开稿将样品描述为 CVD 生长的 WS₂，中心螺位错伴随逐层旋转，上层的横向尺寸递减，形成螺旋台阶。图1对照普通螺旋与超扭转螺旋。图2主样品中心厚约 40 nm，位置1–4为约 10–40 nm，最外两点低于 10 nm，这些厚度来自 AFM。逐层重复旋转的理想结构具有螺旋对称，常规 2H、3R 是参照结构。实样的三维空间群和逐层完整取向序列在所读公开稿中未报告。作者用 AFM 与 745 nm 扫描近场散射筛选形貌和扭角，近场条纹与波导极化激元相符。补图S2用偏振二次谐波检查旋转对称及能量依赖，S3用近边缘到中央的 Raman 线扫检查振动变化。AFM和 SHG 对台阶和取向敏感，对平均化学计量、贯穿厚度的 W/S 空位分布及埋藏界面畸变的分辨有限。公开稿正文未逐项列出原料纯度、配比、载气分压、炉内温区和时间、退火、产率、批次统计与整片绝对尺寸。未见针对主测样品的 W:S 定量、XRD/Laue 或截面原子分辨成分核验，复验前应单列这些缺口。"
+        },
+        {
+          "title": "测量与直接观察",
+          "text": "点谱用连续 532 nm 激发，通常 250 μW，100倍物镜与闭循环氦低温系统，同物镜回收信号。光谱经长通滤光和单色仪后分别用 CCD 或 InGaAs 阵列采集。图2a比较 10 K 六点。A 组在约 610 nm，细峰在约 602、609、616 nm，电性归属来自作者与既有能序的比较。厚区同时出现约 740 nm 的 E 组及约 820 nm 的 I 组。图2b中心追温表明随降温 E 增强、I 减弱，区别于只有一个强度随厚度放大的解释。图3用宽场、四分之一波片及 Stokes 反演观察发光的空间和偏振，E、I集中在厚区，A在薄外缘依然明显。补图S5的邻近同炉未扭转螺旋中心无相同厚区双峰，未扭转边缘在 A 组亮度接近时仍无相同峰。两种探测器均辨认到 I 组的细结构，可以降低 CCD 条纹伪影的可能。主比较来自局部光学照射，无外加磁场、压力或偏置的扫描轴。报告主特征的近似波长，所读图文未给跨批峰位置信区间、空间均匀性误差预算或绝对量子效率。"
+        },
+        {
+          "title": "偏振反演和仪器复核",
+          "text": "图3单独提供偏振的复核入口。宽场每个谱带采十八帧，四分之一波片由 0° 到 170° 每 10° 一帧，逐像素反演 Stokes 四个分量。I 组比 E 组更明显地呈现线偏振及圆偏振成分，作者提出偶极矩空间分布及声子散射可能参与。当前偏振图未给能谷占据的定量标定。Methods 所列波片和分析器标称波段与约 610 nm 的 A 组不同，做不同谱带的偏振度比较时应先用已知偏振光标定三段仪器矩阵。近场部分图1记 745 nm，Methods 写仪器为 720 nm 连续激光，样品或图间是否对应不同激发条件需核正式稿或实验日志。形成基准流程时将激光波长和滤片通带写入逐图元数据，不从仪器名或标称波长倒推。"
+        },
+        {
+          "title": "模型解释、竞争机制与证据强度",
+          "text": "作者由 E 与 I 的相反温变，将 E 指向直接跃迁，将 I 指向需声子帮助的动量间接跃迁。补图S6在能量轴上对 I 组细峰求 Fourier 成分，若干尺度与层间剪切和呼吸模式相当，跨温度仍能辨认。这个比较支持声子级联解释，谱线等间距本身无法唯一确定散射路径。E 组的细峰成因仍待解释。图2d用广义 Bloch 模型计算面内与螺旋方向的准动量结构，图4再用实空间紧束缚计算多个角度的 DOS/LDOS，约 6° 下电子、空穴带边的热点重叠为较亮直接发光提供依据。两套模型支持带边变平和 2D/3D 态并存，光致发光只直接测到复合光子。当前归属缺少在同一位置直接测得的动量分辨带宽、束缚能和独立振子强度。较厚处光吸收体积、出光效率和干涉也会变化，谱强单独无法确定激子耦合。邻近同炉对照能限制普遍残余前驱体或普通螺位错的解释，局域只随超扭转出现的应变与缺陷仍值得通过同位置 Raman 和空间复验检验。"
+        },
+        {
+          "title": "下一次复验",
+          "text": "优先读图2a、2b及同炉补图S5，随后对照图1的 AFM 和补图S3、S6。先按台阶、厚度和局部扭角登记多个螺旋，再测相同厚度的扭转与未扭转位置，顺序随机化，记录激光实测功率与停留时间。做同点差分反射、低功率线性区扫功率与温变 Raman，再比较 E 组是否有相应吸收、I 组细峰间距是否与层间振动一起变化，并用 Si 背景或已知发光标样校验光学系统。对光谱做未平滑与基线校正两套拟合，保存峰位、宽度及拟合残差。若吸收共振只跟局部应变图移动，优先修正堆叠归属。若只有厚度相关强度而没有重复的能量或偏振差异，先做薄膜光学模型，再决定是否做截面结构。器件愿景可略读。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "先定位关键对照",
+        "first": "公开 v1 图2a、2b 与补图S5",
+        "focus": "约 6° 超扭转螺旋在厚区新增约 740 nm 与 820 nm 发光，对照与温变支持超扭转关联。直接、间接激子与平带归属由光谱和模型共同支持。",
+        "next": "同厚度区域测低功率 PL 与差分反射，并核局部应变。"
+      },
+      "doi": "https://doi.org/10.1021/acs.nanolett.6c04406",
+      "fullText": "https://arxiv.org/pdf/2506.21978",
+      "date": "2026-12-15 在线先发",
+      "journal": "Nano Letters",
+      "versionNote": "依据出版社向 Crossref 登记的在线日期收录正式论文。公开 v1 是 2025-06-27 的旧稿，此次正式题录新增 Yiliu Li、Victoria Quirós-Cordero、Cheng Chen；正式摘要明确给出厚度、温度及扭角依赖，具体新增图和数据仍待与正式全文对照。预印本与期刊在本期合并。",
+      "published": "2026-12-15",
+      "selectionStatus": "formal-publication",
+      "arxivId": "2506.21978"
+    },
+    {
+      "id": "10.1021/acs.nanolett.6c05102",
+      "title": "Ultrahigh-Density One-Dimensional Conductive Channels in Tungsten Oxide Films",
+      "titleZh": "氧化钨薄膜中的超高密度一维导电通道",
+      "material": "WO₃",
+      "category": "晶体生长与物性调控",
+      "authors": "Hao Wang; Ziyi Sun; Daheng Liu; Xiaodong Hao; Yixiao Jiang; Neng He; Xuexi Yan; Tingting Yao; Jingping Cui; Zhiqing Yang; Hengqiang Ye; Chunlin Chen",
+      "institutions": "中国科学院金属研究所、中国科学技术大学、季华实验室",
+      "access": "仅摘要 · Crossref 收录的出版社摘要和逐作者单位。ACS 正文、PDF、补件被拦截，未取得公开作者稿。",
+      "method": "仅摘要。比较 WO₃ 薄膜在 700 与 900 °C 的退火缺陷形貌，测量沿通道和平行于膜面且垂直于通道方向的电阻率。",
+      "conclusion": "摘要报告 900 °C 样品出现约 0.58 nm⁻² 的六边形原子隧道，横向电阻率比轴向高约一量级，25–300 K 的电阻率温度系数异号。",
+      "rating": "B",
+      "readingStatus": "abstract",
+      "tags": [
+        "正式期刊",
+        "WO₃"
+      ],
+      "sections": [
+        {
+          "title": "问题与样品",
+          "text": "研究用名义 WO₃ 薄膜追问退火能否改变原子缺陷几何并造成方向依赖的输运。摘要报告 700 °C 时低密度五边形原子隧道与多种缺陷共存，900 °C 时出现由五边形柱单元隔开的有序六边形原子隧道，后者面密度约 0.58 nm⁻²。摘要未核实空间群、实际 W:O 比、膜厚、基底、取向指数、样品数和批次。"
+        },
+        {
+          "title": "制备、表征和测量的已知边界",
+          "text": "制膜方法、前驱体纯度和配比、气氛及氧分压、升降温速率、保温时间、退火炉位置、产率均未知。摘要未给衍射条件、原子成像采样与通道计数误差、EDS/WDS/EELS 或体平均氧含量；不能由摘要判断 HAT 的三维连续长度。论文摘要报告 25–300 K 面内输运，垂直 HAT 轴的电阻率约比平行方向高一量级，轴向呈金属样、横向呈半导体样温变。电流密度、接触布局、样品尺寸、应力与外场、置信区间未知。"
+        },
+        {
+          "title": "证据和复验",
+          "text": "退火条件、通道密度与电阻率各向异性在摘要中属于作者报告的表征和测量结果。更连续的 W–O–W 路径与更高载流子浓度属于作者基于计算的解释，具体模型和拟合参数尚待查。仅凭摘要难以排除退火导致的氧空位平均浓度变化、定向微裂纹、织构或几何效应。补读优先定位通道成像图、通道密度统计、平行和垂直电极几何图及退火补件。复验在同一膜片定义正交四探针，另取同厚度的退火对照联测面内晶轴、隧道走向、氧化态与薄膜连续性；先验证各向异性与同片缺陷方向共变，再鉴别通道形貌与平均还原程度的作用。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "先补主文和补件",
+        "first": "主文中的退火缺陷原子图和方向输运几何",
+        "focus": "摘要报告 900 °C 样品出现约 0.58 nm⁻² 的六边形原子隧道，横向电阻率比轴向高约一量级，25–300 K 的电阻率温度系数异号。",
+        "next": "同膜片沿两轴做正交四探针，联测隧道取向和氧化态。"
+      },
+      "doi": "https://doi.org/10.1021/acs.nanolett.6c05102",
+      "fullText": "",
+      "date": "2026-12-15 在线先发",
+      "journal": "Nano Letters",
+      "versionNote": "出版社向 Crossref 登记 2026-12-15 在线。仅摘要。正文、Methods 与 SI 暂未取得。",
+      "published": "2026-12-15",
+      "selectionStatus": "formal-publication"
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-15/ws2-emission-groups.svg",
+      "title": "超扭转 WS₂ 的三组代表性发光波长",
+      "source": "https://arxiv.org/pdf/2506.21978",
+      "caption": "据 Dong 等公开作者稿图2a及正文，约 6° 层间扭角、10 K、约 10–40 nm 厚区。用近似中心波长标示三类谱带，柱高为波长，无强度、拟合线形、误差或带宽信息。低能发光的归属还需结合温变、对照、模型。根据论文信息重绘，并非论文原图。"
+    }
+  ],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 1,
+    "selectedAccessibleFullTexts": 1,
+    "fullReads": 1,
+    "publisherFullReads": 0,
+    "earlyManuscriptReads": 1,
+    "siOnly": 0,
+    "abstractOnly": 1,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "Flat-Band Excitons in a Three-Dimensional Supertwisted Spiral Transition-Metal Dichalcogenide",
+        "reason": "作者稿正文及补图已读，仍待正式稿与正式 SI，优先核作者变化后新增数据及 CVD 完整热程。"
+      },
+      {
+        "title": "Ultrahigh-Density One-Dimensional Conductive Channels in Tungsten Oxide Films",
+        "reason": "ACS 正文、PDF 及补件拒绝访问，DataCite 未找到对应补件。待核制膜工艺、原子分辨图、通道统计、四电极取向和氧配比。"
+      }
+    ]
+  },
+  "sourceAudit": [],
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-15",
+    "scope": "限定检索 WS₂ 同质多层的非等角堆叠，重点核对周期交替同向扭角、相同平均扭角对照及厚区 E/I 激子测量。覆盖公开论文、预印本、专利和学位仓储。",
+    "limitations": [
+      "浏览了下列公开证据。专利族、近邻文献的完整引证链、各层扭角绝对值和同号交替序列的翻译异名仍待查。当前可制造性与新颖性待确认。"
+    ],
+    "ideas": [
+      {
+        "id": "ws2-two-step-twist-repeat",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "交替两种同向扭角的 WS₂ 多层能否改变厚区激子谱线",
+        "material": "WS₂ 同质层序。相邻层同向旋转，令角增量交替为 6°−δ 与 6°+δ，使每跨两界面累计转角为 12°。δ=0 为控制，δ=2° 是第一组名义筛选角。",
+        "evidenceLevel": "Dong 等期刊于 12 月 15 日上线，实读公开作者稿 arXiv:2506.21978v1 图1–4、Methods 和补图S3–S6。图2的约 6° 厚区出现 E/I 组且温变相反，补图S5有邻近未扭转对照，图4的单粒子模型关联面内与螺旋方向带边。",
+        "question": "在平均扭角、总层数和整体手性相同的 WS₂ 多层中，角增量交替是否让 E 发光相对 A 变弱、分裂或展宽，并改变 I 组对层间振动的响应？",
+        "prediction": "同向 4°/8° 周期相对于同向 6°/6° 单步堆叠，局部界面配准与剪切环境分成两类。若 E 依赖贯穿多层的同配准耦合，先检验归一到 A 的 E 光谱权重是否降低，再看差分反射的能量或线宽是否随 δ 系统变化。若仅有两组局域独立发光，交替结构光谱应由匹配厚度的 4° 和 8° 参考样混合近似解释。",
+        "basis": "结构设计保留 W、S 位点、名义 W⁴⁺/S²⁻ 和电子计数，不引入异价补偿或磁性稀释。无须用离子半径推断相稳定。对比 Mo 或 Se 替换，这一轮保持 5d 自旋轨道背景和化学组成，集中改层间配准。界面调制仍可能经剪切/呼吸、层间距、局部键角或重构影响能带。W:S 缺陷、极化、滞留污染及应变需要实测。失去单层旋转重复后可在理想模型用二层螺旋基元。有限样品存在台阶、滑移与层错，可能失去这种对称。",
+        "difference": "母文比较逐层恒角和普通螺旋。这个试验保持相同每两层累计转角，单独比较有序角序列，加入与之界面角直方图相同、排列次序打乱的对照来识别序列影响。",
+        "plan": [
+          "先在母文公开紧束缚框架上以两个不同的层间 hopping 矩阵代替单一接口，使用二层重复，和恒定 6° 模型比较带边 LDOS 重叠及模拟区间。输出趋势，保留对参数、层数和边界的敏感性。",
+          "以干转移从同批 WS₂ 单层制作少层检验片，逐层用边缘形貌和偏振 SHG 记录取向。完成后用 AFM 探测厚度、气泡和残胶，Raman 查看应变和低频层间模。共享设备可补微区择区衍射和截面 STEM 检查真实层序，做 EDS/EELS 查偏析和异常缺陷信号。",
+          "在相同衬底、收光、厚度和激发功率下测温变 PL 与差分反射，报告 E/A、I/A 与峰宽。若少层恒角控制尚无 E 或 I，先做厚度梯度和可辨性的试验。"
+        ],
+        "controls": [
+          "同炉螺旋母体以及用同一转移工艺制得的 6°/6°、4°/4°、8°/8°；在层数允许时加 4°与8°界面数相同但顺序打乱的结构。相同基底、包封、层数及探测温度。"
+        ],
+        "falsifiers": [
+          "可确认结构和厚度、重复达到误差阈值后，若交替与等角 E/A、共振和 I 组重复一致，当前角振幅下的序列调制假说未获支持。",
+          "若交替结果能由 4°与8°参考谱叠加解释，局部界面解释领先。若差异只随 Raman 应变或 PL 饱和变化，暂缓将差异归因于螺旋周期。"
+        ],
+        "feasibility": "有二维材料干法转移、低温显微 PL、Raman 与偏振 SHG 即可做少层筛选。多至母体厚度的确定性层序难度高，未验证厚层 CVD 交替控制。",
+        "risks": "角度偏差、扭角松弛、hBN/基底屏蔽和样品污染可能掩盖增量效应。稳定性和可制造性未确认。若角误差累计接近两类界面的差异、存在明显夹层或恒角控制无可测峰，停止主假设验证，先限于几何和厚度校准。",
+        "nextStep": "先用同样机械转移做 6°/6° 与 4°/8° 的同层数最小配对，各记录逐层取向及一种低频 Raman，满足几何和质量条件后再进低温光谱。",
+        "queries": [
+          "2026-12-15｜WS2 alternating twist three dimensional spiral excitons repeated twist alternating angle 4 8",
+          "2026-12-15｜WS2 twist-angle modulation AB 3D moire period-two WS2 multilayer excitons arXiv",
+          "2026-12-15｜WS2 spiral nonuniform angle exciton thesis dissertation",
+          "2026-12-15｜site:patents.google.com supertwisted spiral WS2 screw dislocation dichalcogenide tunable twist growth"
+        ],
+        "remainingChecks": [
+          "补查 CN118441261A 的同族、完整权利要求与说明书中的层序范围，核对不同角度双莫尔异质结、局部晶格重构和光学报告的引证链。比较正式 WS₂ 论文及补件与 v1 的版本变化。"
+        ],
+        "priorArt": [
+          {
+            "title": "Deep Moiré Potential and Absence of Layer Polarization in Twisted Trilayer WS2",
+            "url": "https://doi.org/10.1021/acs.nanolett.5c00259",
+            "overlap": "已经制备 3.35° 和 0.35° 两种界面角的 WS₂ 三层，测了 STM/STS。两种角本身有先例，当前筛查目标为跨多层周期序列和同平均角光学对照。",
+            "access": "公开摘要和补件目录"
+          },
+          {
+            "title": "一种具有逐层扭曲角度的螺旋WS₂层状二维纳米材料及其制备方法",
+            "url": "https://patents.google.com/patent/CN118441261A/zh",
+            "overlap": "在螺旋 WS₂ 逐层取向生长方面有直接先例。当前构想针对同向二层角度基元、匹配平均角的对照及 E/I 谱线。专利覆盖待进一步核查。",
+            "access": "公开专利题名、摘要和在线权利要求入口"
+          },
+          {
+            "title": "Moiré physics in the semiconductor MoSe₂/WS₂ heterostructure",
+            "url": "https://edoc.ub.uni-muenchen.de/33709/",
+            "overlap": "角控异质双层与激发态理论的学位工作，提供层间耦合近邻线索。",
+            "access": "公开学位题录与摘要"
+          },
+          {
+            "title": "Localization-enhanced moiré exciton in twisted transition metal dichalcogenide heterotrilayer superlattices",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10182042/",
+            "overlap": "有异质三层与莫尔发光的结构和光谱对照，提醒排除仅由单界面产生的相似 PL 行为。",
+            "access": "开放全文"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把任意不等扭角 WS₂ 三层作为新结构",
+        "url": "https://doi.org/10.1021/acs.nanolett.5c00259",
+        "reason": "已有两种不等角的 WS₂ 三层及 STM/STS 实测。保留多次交替、同平均角和光学检验的窄假设。"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-15/audit.json",
+  "searchTerms": [
+    "同一时间窗直查 arXiv cond-mat/new 三个入口并复查 recent 与 RSS。当前可逐题逐摘要核对的最新公告仍标 12 月 14 日，97 新投、32 交叉、57 替换，共 186 条，三次抓取与昨日筛选序列一致。沿用逐条筛选记录并把昨日已入选项记为重复。12 月 15 日新投、交叉和替换计数待核。",
+    "Atom 12 月 14 日 UTC 初投查询有效 62 条，12 月 15 日查询为空。初投与公告按不同时间和口径统计。WS₂ 的明确 ID 查询与官网版本记录核实为 2025 年初投稿，期刊 DOI 和预印本本期合并。当天非零期刊筛选与待核 arXiv 并列记录。",
+    "APS 全系列 Recent 与 Accepted 已直查，最近可见 198 条去重记录，含 12 月 13–14 日版本。Nature Portfolio 逐刊核对文章入口。针对 ACS、Wiley、AAAS 和 Elsevier 的直达访问异常和 Crossref 限流，保留逐轨状态和待核数。Nano Letters 的 TiSe₂ 候选仅有模拟证据，记入排除。",
+    "Nano Letters 两篇均核对 Crossref 的出版社在线日期、正式题名、作者及 DOI。ACS 文、PDF 和附录入口返回 403。WS₂ 通过公开作者稿阅读，WO₃ 未查得合规公开正文或 SI，保留摘要和补读清单。未使用浙大机构会话。"
+  ],
+  "arxivDailyConfirmed": false
+}
