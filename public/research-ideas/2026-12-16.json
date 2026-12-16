@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-16",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-16",
+  "scope": "查询近零扭角的双层 Mo–W–Se 合金、受控晶格失配和滑移极化。查论文、预印本、公开专利及学位仓储。",
+  "limitations": [
+    "仅核公开可见结果，具体结构的新颖性、实际稳定性、互溶性与可合成性待确认。"
+  ],
+  "ideas": [
+    {
+      "id": "common-composition-wmose2",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "title": "固定晶格失配后改变两层 W 含量，检验硒化物莫尔畴的极化对比",
+      "material": "近零扭角 [WₓMo₁₋ₓSe₂]/[WᵧMo₁₋ᵧSe₂]。两层均以 W 替代 Mo 金属位，名义 W⁴⁺/Mo⁴⁺ 和 Se²⁻，以实测晶格差匹配组合。",
+      "evidenceLevel": "实读本期 Zhang 等 Nature Communications 早期出版社正文及 SI。图2e见硫化物合金层的成分定量，图3e/f结构失配和层别验证，图4、补图25关联畴与偏压。硒化物双合金层是待测构型。",
+      "question": "两组双层具有匹配的实际失配和角度时，提高两层平均 W 比例，能否保持畴周期但改变畴间电势差与偏压响应？",
+      "prediction": "若周期由实测几何决定、两种堆垛的层间杂化又对共同成分敏感，匹配失配、角度与应变后预计主周期重合，局部极化电势差或有可复测改变量。先验暂不指定电势差的符号。无趋势或只随应变、载流子密度变化，都限制该假设。",
+      "basis": "Mo/W 同族，通常保留金属位价电子计数，Se 取代母文 S 的配位尺寸、金属—硫族键共价性和层间距离会共同变化，采用同配位的键长和实测晶格比较。W 的 5d 与 Mo 的 4d 杂化和自旋轨道背景不同，可能改变同类局域堆垛的电荷转移。两层同类非磁性价态，磁稀释和交换不作为主变量。实际阴离子缺位可能带来电荷补偿。双合金 layer 可能有成分团簇、局部 1T 类相、残余应变和价态漂移，不能预设均匀或稳定。",
+      "difference": "已有单侧 Mo₁₋ₓWₓSe₂/MoSe₂ 异质结及纯端元 3R 滑移铁电。目标是双合金层对照，使两层平均成分和真实失配近似独立，在同几何下量铁电畴对比。",
+      "plan": [
+        "先筛若干近零扭角转移搭接。名义 (x,y)=(0.10,0.25) 和 (0.30,0.45) 只作初始制样矩阵，用实测晶格差重新配对。",
+        "在转移前核单层金属位 W 比、AFM 厚度和 Raman/PL，转移后用 SHG 定方位并在重叠区用定标电子衍射和局部 TEM 验证角度、应变、相和畴周期。用 STEM-EDS 或等效定量找两层 W 分数和偏析。",
+        "先做零偏 KPFM 与写入后延时，匹配背栅屏蔽及载流子条件。再做偏压相反的 PFM 读回和小面积脉冲电荷；以同区静电背景和泄漏校正作为物性判据。"
+      ],
+      "controls": [
+        "同批等成分 (x=y) 对照，纯 MoSe₂ 与 WSe₂ 同质端元，已有单侧合金型对照，及相同角度/实测失配的双合金配对。固定衬底和封装、标定分区残余应变。"
+      ],
+      "falsifiers": [
+        "若几何匹配后两组周期有超误差差异，先检验重构、应变或角度，简单几何假说需修订。",
+        "若确认结构一致且电荷校验通过，双配对的畴电势与写入响应均不随平均 W 变化，则在该组成和条件下未见组成调制。只有写入瞬间电势差且快速消失时先检验陷阱。"
+      ],
+      "feasibility": "先用有经验的单层合金生长或已验成分的单层来源，加干法转移、SHG、AFM/KPFM。匹配接近零角且失配很小时需要局域衍射共享设备。",
+      "risks": "两层的实际组成、取向与应变难以同时匹配。若出现共存多相、到处有污染泡、成分梯度大于设计差、端元对照无可逆电荷证据，暂停极化归因。",
+      "nextStep": "先做等成分、单侧合金和两套双合金对照。在获取主周期之前，先验两层的配准和实测 W 比。",
+      "queries": [
+        "2026-12-16｜untwisted moire ferroelectric WxMo1-xSe2 MoSe2 alloy sliding ferroelectric",
+        "2026-12-16｜two alloy layers Mo1-xWxSe2 Mo1-yWySe2 moire ferroelectric aligned composition",
+        "2026-12-16｜site:patents.google.com tungsten molybdenum diselenide bilayer sliding ferroelectric",
+        "2026-12-16｜tungsten molybdenum diselenide alloy bilayer lattice mismatch dissertation arXiv"
+      ],
+      "remainingChecks": [
+        "待查不同记号的近邻样品、近零角的双合金器件、完整专利族和引文。对组合的相纯度和极化仍无实验证据。"
+      ],
+      "priorArt": [
+        {
+          "title": "Persistent photoconductivity in two-dimensional Mo1−xWxSe2–MoSe2 van der Waals heterojunctions",
+          "url": "https://www.cambridge.org/core/journals/journal-of-materials-research/article/persistent-photoconductivity-in-twodimensional-mo1x-w-x-se2mose2-van-der-waals-heterojunctions/F5A5A72BEB0798DAFC4A41DDADE02676",
+          "overlap": "已有单侧合金硒化物的二维垂直结与结构、光电证据。",
+          "access": "公开题录与正文片段"
+        },
+        {
+          "title": "Piezoelectric networks and ferroelectric domains in twistronic superlattices in WS₂/MoS₂ and WSe₂/MoSe₂ bilayers",
+          "url": "https://doi.org/10.1088/2053-1583/abdd92",
+          "overlap": "纯端元近对齐的晶格松弛与极化理论对照。",
+          "access": "公开正文片段"
+        },
+        {
+          "title": "Cumulative polarization coexisting with conductivity at interfacial ferroelectrics",
+          "url": "https://patents.google.com/patent/WO2023248225A1/en",
+          "overlap": "平行 TMD 堆垛及滑移极化已有公开专利。",
+          "access": "公开说明书及权利要求"
+        },
+        {
+          "title": "Optical investigation of many-body interactions in transition metal dichalcogenide heterostructures",
+          "url": "https://www.ros.hw.ac.uk/items/052dd515-cba8-4b43-b8c6-c7079720c4ab/full",
+          "overlap": "MoSe₂/WSe₂ 莫尔非均匀性及角度标定的学位先例。",
+          "access": "公开仓储摘要"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "单侧 WₓMo₁₋ₓSe₂/MoSe₂ 作为新的材料组合",
+      "url": "https://www.cambridge.org/core/journals/journal-of-materials-research/article/persistent-photoconductivity-in-twodimensional-mo1x-w-x-se2mose2-van-der-waals-heterojunctions/F5A5A72BEB0798DAFC4A41DDADE02676",
+      "reason": "已有该异质结生长及光电表征，作为邻近对照保留。"
+    }
+  ]
+}
