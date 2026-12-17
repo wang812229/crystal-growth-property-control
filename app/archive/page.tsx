@@ -2,6 +2,7 @@
 import type { Metadata } from 'next';
 export const metadata:Metadata={title:'往期归档｜每日文献简报',description:'按日期浏览每日文献简报。'};
 const issues=[
+["2026-12-17", "2026.12.17", "第 112 期 · 1 篇 · 1 正文", "CrSBr 的双栅实验把面外电位移场与磁阻变号联系起来，期刊补件可复核电容换算与模型参数。亚 5 nm HZO 的摘要报告夹缩回线可经印记重新出现。", "CrSBr"],
 ["2026-12-16", "2026.12.16", "第 111 期 · 12 篇 · 12 正文", "降温过程中形成的 W–Mo 合金底层让非扭转双层出现可写入的莫尔畴。双层镍酸盐的静磁与输运异常在压力下分离。钾插层 Chevrel 相的高临界场数值取决于外推准则。", "WₓMo₁₋ₓS₂/MoS₂"],
 ["2026-12-15", "2026.12.15", "第 110 期 · 2 篇 · 1 正文", "两种层序变化对应两种可测的各向异性。WS₂ 螺旋厚区的两组发光具有相反温变。WO₃ 薄膜的退火缺陷通道与面内输运方向性相关，制备细节待补。", "WS₂ / WO₃"],
 ["2026-12-14", "2026.12.14", "第 109 期 · 17 篇 · 17 正文", "尖顶 CrTe₅ 单元连接出完整红宝石层，相关两相的中子磁峰支持调制有序。局部种层可在同名义成分内选出铁电与亚铁磁相。Mn 掺杂 CoSn 给出可复做的助熔剂与物性对照。", "Cs₂Cr₆Te₇、Cs₄Cr₇Te₁₀、Rb₄Cr₇Te₁₀"],
@@ -115,7 +116,7 @@ const issues=[
  ['2026-08-29','2026.08.29','第 004 期 · 3 篇 · 全部全文','缺陷、光生相变与器件可靠性','KTN 晶体 · NiPS₃ · Si/SiGe'],
  ['2026-08-28','2026.08.28','第 003 期 · 4 篇','以 CrSb 和 g 因子为线索','CVT · Flux · 反铁磁 · 超导 · 半导体']];
 const months=[...new Set(issues.map(issue=>issue[0].slice(0,7)))].sort().reverse();
-export default function Archive(){return <main className="archive-page"><header className="site-header"><a className="brand" href="/"><span className="brand-mark">文</span><span>每日文献简报</span></a><nav aria-label="主导航"><a href="/reports/2026-12-16">今日简报</a><a href="/materials">材料时间线</a><a href="/search">智能检索</a><a href="/weekly">本周趋势</a><a href="/ideas">研究设想</a><a href="/workspace">我的研究</a><a className="active" href="/archive">归档</a></nav><div className="live-chip"><span/> 核验后更新</div></header><div className="archive-editions">
+export default function Archive(){return <main className="archive-page"><header className="site-header"><a className="brand" href="/"><span className="brand-mark">文</span><span>每日文献简报</span></a><nav aria-label="主导航"><a href="/reports/2026-12-17">今日简报</a><a href="/materials">材料时间线</a><a href="/search">智能检索</a><a href="/weekly">本周趋势</a><a href="/ideas">研究设想</a><a href="/workspace">我的研究</a><a className="active" href="/archive">归档</a></nav><div className="live-chip"><span/> 核验后更新</div></header><div className="archive-editions">
    <section className="edition-intro"><h1>简报归档</h1><p>按日期查阅各期的论文、物性证据和实验建议。</p>
     <nav className="archive-month-nav" aria-label="按月份跳转">{months.map(month=><a href={'#month-'+month} key={month}>{month}</a>)}</nav>
    </section>

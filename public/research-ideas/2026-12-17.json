@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-17",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-17",
+  "scope": "查 CrSBr 低氯同位替换的固溶先例、双栅磁输运、磁振子场标，以及卤素替换论文、预印本、专利和学位资料。",
+  "limitations": [
+    "低 Cl 固溶已有先例。当前需要查清同厚度、同密度双栅磁阻符号边界和独立磁谱联测的直接报道，尚未确认该试验组合的新颖性。"
+  ],
+  "ideas": [
+    {
+      "id": "crsbrcl-gate-sign-boundary",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "title": "少量 Cl 替代 Br 后，用双栅磁阻相图分开交换和散射变化",
+      "material": "CrSBr₁₋ₓClₓ，假定 Cl⁻ 在 Br⁻ 位，Cr³⁺/S²⁻ 名义计数不变。实际 x 以衍射与定量成分为准。可从 x≈0、0.1 及相邻低含量试样起步。",
+      "evidenceLevel": "今日 Soliman 等期刊正文图1–6及 SI 的 SQUID、D/n 变换和电路表已读。Telford 等在 Cl 固溶中实测结构及磁性。近期合金磁光论文和 LNCMI 报告给出低氯到高氯的磁场、激子先例。",
+      "question": "低 Cl、A 型反铁磁结构仍在时，硬轴场下沿 a 轴的磁阻零线如何随 x 变化？同片磁谱和易轴翻转场能否将层间交换改变与层内磁振子散射改变分开？",
+      "prediction": "先检验低量 Cl 使易轴对齐所需场降低这一有条件趋势。若独立磁化证实层间对齐场下移，则层间分量主导的负磁阻起始也应在相同厚度、固定 n 与 D 时移向更低场。把硬轴比较移到相同磁化分数后，若 a 轴零磁阻 D 仍随 x 漂移且跟随磁振子谱变化，则支持额外的层内贡献。D 漂移符号保持开放。",
+      "basis": "同价替换不直接稀释 Cr 3d 磁矩，但 Cl 在同配位下较小、相对更具电负性，降低部分 Cr–配体键的共价程度，并改变 Cr–X–Cr 与 Cr–S–Cr 的角度。Pmmn 合金已有报道，层间堆叠和易轴仍需低 x 独立确认。Cl 的较弱配体 SOC、较小尺寸、不同杂化和无序会共同影响层间耦合与磁振子谱，不能用离子半径单独预判效应。S 位、Cr 计量和卤素空位要分别量，避免电荷补偿假象。I 的 SOC 更强，但同类 CVT 合成有失败报告，10% I 只在会议线索见到，首轮优先可复现的 Cl 母体系。",
+      "difference": "合金生长、磁化、磁光以及纯 CrSBr 双栅磁振子都已有先例。这里测试两晶轴、定 n 扫 D、定磁化分数比较，并把磁阻零线与同批磁谱对齐。",
+      "plan": [
+        "以本组现有母相及文献已验证的低氯合金路线准备至少两炉。量大晶粒 WDS/EDS 及单晶衍射，检查晶体中 Cl/Br 的实际值、卤素亏缺和位置。",
+        "在相同封装、晶轴、厚度区间和接触面制样。AFM/偏振 Raman 核厚和方向，三轴磁化先确认保留 A 型反铁磁信号，再做三个磁场方向及 I∥a/b 的正反扫。",
+        "用双栅电荷校验和独立磁谱交叉比较 D 零线及易轴翻转场。盲法重复至少在 x=0 的两个厚度样和低氯独立批次各找可对应曲线。"
+      ],
+      "controls": [
+        "母体 x=0、实测接近 x=0.1 的单相低氯及邻近低含量。已有较高氯相只作磁结构变化比较，避免跨相硬拟合。同厚度母体可加小压力作为几何参照。"
+      ],
+      "falsifiers": [
+        "若独立磁化表明翻转场明显下移但负磁阻起始不动，层间交换决定起始的位置这一假说未获支持。",
+        "若原始零线漂移随电容、接触方向或漏电变化且定磁化分数后消失，优先归于注入、密度或陷阱。若固溶相已经丢失 A 型反铁磁结构，暂停与母相同机制比较。"
+      ],
+      "feasibility": "首轮需要可控单晶来源、衍射成分表征、现有低温三轴磁输运与双栅制样能力。磁谱可共享低频 Raman 或磁共振，先在尺寸可行的片上做配对。",
+      "risks": "Cl 实际比例常低于名义比例。竞争相、相分离或局部位点偏析会使输运权重变化。若两炉不能复现相纯和实测成分，或母体没有重现符号翻转，先停 D 相图机制拟合。",
+      "nextStep": "先以纯母体和一项已验证低氯量各做两片同厚度器件，检查易轴翻转场与沿 a 轴的定 n 栅图映射。",
+      "queries": [
+        "2026-12-17｜CrSBr1-xClx chlorine alloy dual gate magnetoresistance displacement field magnon spin filtering",
+        "2026-12-17｜CrSBrCl dual-gate device magnetoresistance displacement field arxiv thesis",
+        "2026-12-17｜site:patents.google.com CrSBr CrSBrCl chlorine bromine magnetoresistance dual gate",
+        "2026-12-17｜CrSBr1-xIx chromium sulfohalide iodine substitution alloy"
+      ],
+      "remainingChecks": [
+        "专利族、低氯 FET 会议后续稿、完整学位论文及厂刊参考引证待逐一复核。"
+      ],
+      "priorArt": [
+        {
+          "title": "Designing Magnetic Properties in CrSBr through Hydrostatic Pressure and Ligand Substitution",
+          "url": "https://doi.org/10.1002/apxr.202300036",
+          "overlap": "Cl 取代 Br 的合成、磁化与结构已有先例，并报告高比例成相边界。",
+          "access": "公开正文"
+        },
+        {
+          "title": "Tunable Magneto-Excitonic Coupling in an Alloyed van der Waals Antiferromagnet",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13859088/",
+          "overlap": "氯合金的强场磁光与模型，提供激子和磁场标度近邻。",
+          "access": "公开全文"
+        },
+        {
+          "title": "Tunable magnons in a dual-gated 2D antiferromagnet",
+          "url": "https://doi.org/10.1038/s41467-026-74067-z",
+          "overlap": "纯 CrSBr 的双栅磁振子及光谱电容验证，需与本期母文的输运对照合用。",
+          "access": "公开正文片段"
+        },
+        {
+          "title": "Defektinduzierter magnetischer Phasenübergang in CrSBr",
+          "url": "https://tud.qucosa.de/en/landing-page/https%3A%2F%2Ftud.qucosa.de%2Fapi%2Fqucosa%253A104632%2Fmets/",
+          "overlap": "离子辐照缺陷改变层间磁性，提示合金无序控制。",
+          "access": "公开学位论文摘要和目录"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "把 CrSBr₁₋ₓClₓ 固溶本身作为新材料",
+      "url": "https://doi.org/10.1002/apxr.202300036",
+      "reason": "已有固溶合成与磁性，转为低氯样品的双栅联测假设。"
+    },
+    {
+      "title": "把稀量 I 替换直接视为可用的单相材料",
+      "url": "https://jaszowiec.edu.pl/abs/MoPA25.pdf",
+      "reason": "已有会议 I 样品磁光线索，另有 CVT 失败报告。方法与位点有待核验。"
+    }
+  ]
+}

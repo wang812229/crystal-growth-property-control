@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-17",
+  "issue": "112",
+  "headline": "CrSBr 的双栅实验把面外电位移场与磁阻变号联系起来，期刊补件可复核电容换算与模型参数。亚 5 nm HZO 的摘要报告夹缩回线可经印记重新出现。",
+  "hotspot": "CrSBr 的双栅实验把面外电位移场与磁阻变号联系起来，期刊补件可复核电容换算与模型参数。亚 5 nm HZO 的摘要报告夹缩回线可经印记重新出现。",
+  "searchWindow": "北京时间 2026-12-17 00:00–10:27。期刊采用首次在线日期，核对 APS Recent 与录用页。arXiv 官网仍显示 12 月 16 日批次。回查 15–16 日作版本和重复核验。",
+  "accessSummary": "入选 2 篇，覆盖 2 个板块，均为正式期刊在线。可访问正文与实际精读均 1 篇，仅摘要 1 篇。独立 arXiv 未收录，17 日批次待核。",
+  "papers": [
+    {
+      "id": "10.1038/s41467-026-80134-2",
+      "title": "Electric field control of anisotropic spin traffic between spin-filtering and magnon-scattering in a layered antiferromagnet",
+      "titleZh": "电场调控层状反铁磁体中自旋过滤与磁振子散射之间的各向异性自旋输运",
+      "material": "CrSBr",
+      "category": "磁性、拓扑与自旋",
+      "authors": "Mohamed Soliman; Jaime Garrido Aldea; Davy Borowski; Dorye L. Esteras; Neeraj. K. Rajak; Niels Chapuis; Abdelkarim Ouerghi; Arnaud Gloppe; Jérôme Robert; Bernard Doudin; Takashi Taniguchi; Kenji Watanabe; José H. García; Stephan Roche; Jean-François Dayen",
+      "institutions": "斯特拉斯堡大学与法国国家科研中心、加泰罗尼亚纳米科学与纳米技术研究所、巴塞罗那自治大学、Apeiron Intelligence、巴黎萨克雷大学纳米科学与纳米技术中心、日本物质材料研究机构",
+      "access": "全文精读 · 公开 Nature Communications Article in Press 正文、Results 图1–6、Methods；SI 器件 AFM、SQUID/Raman、双栅电容、磁振子计算及等效电路章节。评审文件待核。",
+      "method": "同一 CrSBr 片沿 a/b 轴接触，石墨顶栅和 Si 背栅。三轴磁输运、AFM、SQUID、偏振 Raman，并结合含 SOC 的 DFT+U 与电路模型。",
+      "conclusion": "沿低迁移率 a 轴，双栅改变面外电位移场可翻转磁阻符号。沿高迁移率 b 轴，电位移场的影响弱。自旋过滤与磁振子散射的贡献来自模型和多项对照。",
+      "rating": "A",
+      "readingStatus": "full",
+      "tags": [
+        "正式期刊",
+        "CrSBr"
+      ],
+      "sections": [
+        {
+          "title": "期刊版新增核验",
+          "text": "预印本和期刊版的核心图1–6及主结论一致。本期核到此前缺失的公开 SI：图 S1 量主器件厚度，S2–S4 支持磁性和定轴。D/n 章节给出了 AFM 等效顶栅质心取薄片底部，以及场致共线态下质心靠近顶部的两套换算，补图 S8 检验改变密度定义后的主要趋势。电路表 S4–S6 列出固定项和各栅场拟合项，式(S.10)–(S.12)区分磁振子项和经验负磁阻支路。SI 对单层的两种负磁阻与磁振子数量模型给出可追查边界。未发现因此新增一组独立样品。"
+        },
+        {
+          "title": "同一个器件为何会从正磁阻转为负磁阻",
+          "text": "CrSBr 相邻层反铁磁耦合，单层内自旋趋向铁磁排列，面内 b 是易轴。问题是面外双栅电场能否经层间电势和载流子分布改变面内磁阻，以及磁场抑制或增强的两种输运通道能否分辨。这里最有力的实验对照来自同一薄片上的 a、b 两个电流方向、三种磁场方向和两组栅压的组合。图1确定了方向差异，图3和图4给出了可检验的翻转条件。若只看某一栅极或一个晶轴，净载流子密度、接触和层间势差会随栅压同时变化，难以确定主控参量。"
+        },
+        {
+          "title": "样品与加工信息",
+          "text": "主器件由约 30 nm CrSBr、约 8 nm hBN 顶栅介质、石墨顶栅及 285 nm SiO₂/Si 底栅组成。CrSBr 取正交母相的 a、b、c 方向讨论。已知块晶结构为 Pmmn，本文的 AFM、偏振 Raman 和磁化是器件与母体的交叉检查，已读正文及 SI 未给本器件对应的晶体结构精修。Methods 记载在 Ar 手套箱中剥离和组装，O₂/H₂O 均低于 1 ppm，Si/SiO₂ 上电子束曝光预制电极，材料先在 PDMS 上剥离，再用 PC 逐层捡拾、转移至下接触电极并用 hBN 封装。母晶合成原料纯度、称量配比、生长气相和温区、时间、退火、产率与批次分布正文未报告。所读段落也未给该片 WDS/EDS/ICP、Laue、TEM 或化学计量误差。不能由器件制作条件倒推母晶生长流程。"
+        },
+        {
+          "title": "怎样确认晶轴、磁序与测量边界",
+          "text": "补图 S1 用 AFM 量厚并给器件光学图。补图 S2 的 0.1 T 三轴磁化在约 130 K 处有异常，补图 S3 核不同场和温度。10 K 时沿 b 轴约 0.3 T 后磁化突增，沿 a 轴是连续变化，约 1 T 前趋饱和，c 轴到 7 T 仍未完全饱和。a、b 方向 SQUID 用毫米级晶簇，c 轴用 PDMS 上微米晶片，绝对磁化幅值的跨轴比较有不同取样条件。补图 S4 在双层石墨烯基底上的偏振 Raman，样片长边常对应 a，短边常对应 b，约 115、246、344 cm⁻¹ 模式的相对强度随偏振转动变化。定向时应以偏振而非只用外形。输运用 PPMS DynaCool，装置范围 2–300 K、最高 9 T。图1和图3主要看 10 K，图3的饱和侧取 −3 T。正文给两个方向的典型磁阻噪声约 0.1% 和 0.2%，并提示两组电极宽度不等。主图逐曲线的测试电流数值和接触电阻的独立不确定度在所读段落未报告。"
+        },
+        {
+          "title": "实测、坐标变换与两种机制",
+          "text": "图1以零场 R₀ 归一。I 沿 a 时，电位移场变化可在硬轴磁场下显著翻转磁阻。图4a在最大 +D 的条件下，H 沿 a 的正磁阻约 +60%，H 沿 c 约 +35%；在最负 D 的条件下，三种 H 方向接近 −60%。H 沿 b 时未见同类正分量。图3分别扫顶栅和底栅，在 −3 T 处的零交叉约为顶栅 +0.5 V 与底栅 −55 V。这两个电压不具有相同电容尺度。SI 的电容模型包含电荷质心在薄片内的位置，0 T 和 −3 T 用不同密度转换。图4b、c 的 n 和 D 沿模型坐标提取，支持 D 更能解释翻转趋势，但 n 不是在每条扫描上独立 Hall 实测。低温硬轴 H 关闭磁振子能隙、增加散射，是作者对正磁阻的解释。约 40 K 后净磁阻转负，不能仅凭变号断定另有新磁相，热占据和负分量竞争也可产生该行为。"
+        },
+        {
+          "title": "模型展示了什么，缺少什么",
+          "text": "DFT+U 的六层模型取 U=4 eV、J=1 eV，含 SOC 与范德华修正。在主模型里，面外势差令分层能带形成阶梯，低带宽 Γ–X 路径更容易受注入侧势垒限制，而较宽的 Γ–Y 路径保留较多可用态。图5讨论的是模型层数和名义场，与 30 nm 实物不能逐层等同。图6是另一个可调参的十层等效电路。层间近完全自旋过滤、层电流的份额以及单层正负电阻分量从拟合推得。图2的能隙和磁振子数来自磁性哈密顿量和输运计算。净磁阻与温场方向的实测优先级高于两模型的数值分解。替代机制包括电荷陷阱导致的栅滞后、接触选择性和缺陷钉扎对层间翻转的影响。源漏在同一侧的几何是论文结论的重要边界。反转注入面后 D 奇分量是否反号，可检验势阶梯与接触选择性的解释。"
+        },
+        {
+          "title": "下一次测量的最小对照",
+          "text": "先读图1a 的接触和晶轴、图3a–d 的原始栅坐标，再读图4及 SI 的 D/n 变换，最后用图5、6讨论机制。按同一薄片用角分辨 Raman 定轴，测交换电流引线后的同向电阻，另测四探针和双探针的差，以及栅漏电和往返滞后。取同一温度、扫速和磁场方向，做一组名义定 n 扫 D 与一组名义定 D 扫 n，记录各自的电容不确定度。优先在不同厚度的母体片上验证符号翻转及其离散，再考虑通过低频 Raman、磁共振或其他磁谱独立检验磁振子场标。若双栅电荷积分或 Hall 标定与模型 n 显著偏离，应先校正坐标。若改变接触面后趋势跟随接触而磁谱不变，就把层间注入权重和磁振子本征变化分别量化。数据不用于合成不存在的 CrSBr 变体，器件展望可后读。"
+        },
+        {
+          "title": "把场致翻转和归一化误差分开",
+          "text": "同一接触组应保存处理前后的 R(H) 和 R₀，再作比值。尤其在栅压令 R₀ 小幅漂移时，百分比的变化可能放大零点和样品间差异。用定温复测后的本底、热稳定日志和升降场差异判断再现性。若需要从电路拟合预言新的接触几何，应先用不同起始参数检验同一磁阻曲线能否得到相近的层间电阻。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "先读栅压原图及补件",
+        "first": "图3、图4和 SI 的双栅电容章节",
+        "focus": "沿低迁移率 a 轴，双栅改变面外电位移场可翻转磁阻符号。沿高迁移率 b 轴，电位移场的影响弱。自旋过滤与磁振子散射的贡献来自模型和多项对照。",
+        "next": "复验两轴电流、定 n 扫 D，并记录接触和漏电。"
+      },
+      "doi": "https://doi.org/10.1038/s41467-026-80134-2",
+      "fullText": "https://www.nature.com/articles/s41467-026-80134-2.pdf",
+      "date": "2026-12-17 Article in Press",
+      "journal": "Nature Communications",
+      "versionNote": "2026-12-17 正式期刊早期版。10 月 30 日曾收录 arXiv:2610.40423v1，沿用同一工作。此次增加当时未取得的出版社 SI 核验，涵盖 AFM、三轴磁化、两套栅坐标、拟合参数和局限。按 DOI 归并搜索条目。",
+      "published": "2026-12-17",
+      "selectionStatus": "formal-publication",
+      "arxivId": "2610.40423"
+    },
+    {
+      "id": "10.1021/acsaelm.6c01922",
+      "title": "Unified Mechanism of Imprint, Wake-Up, and Pinched Hysteresis Loops in Sub-5 nm Ferroelectric Hf₀.₅Zr₀.₅O₂ Capacitors: Role of Local Imprint and Its Recovery",
+      "titleZh": "亚 5 nm 铁电 Hf₀.₅Zr₀.₅O₂ 电容的印记、唤醒与夹缩迟滞回线的统一机制：局部印记及其恢复的作用",
+      "material": "Hf₀.₅Zr₀.₅O₂",
+      "category": "晶体生长和物性调控",
+      "authors": "Zhenhong Liu; Mitsuru Takenaka; Shinichi Takagi; Kasidit Toprasertpong",
+      "institutions": "东京大学、帝京大学",
+      "access": "仅摘要。Crossref 的出版社摘要与元数据可读，ACS 正文、PDF 和 SI 入口返回访问拒绝。未取得合法公开作者稿。",
+      "method": "摘要证实亚 5 nm 薄膜铁电电容的电循环与印记处理，给出回线及 J–E 峰的变化。制程和测量程序待核。",
+      "conclusion": "作者报告净极化约为零的样品可经印记从唤醒态重新变为夹缩回线，J–E 峰分裂，支持局部反向印记解释。",
+      "rating": "B",
+      "readingStatus": "abstract",
+      "tags": [
+        "正式期刊",
+        "Hf₀.₅Zr₀.₅O₂"
+      ],
+      "sections": [
+        {
+          "title": "为何回线可逆对机制有约束",
+          "text": "摘要给出对已唤醒薄膜重新施加印记处理、使夹缩回线与分裂电流峰恢复的实验。研究问题是不同初始极化方向的局部偏置相反时，面积平均后的回线如何夹缩，以及循环唤醒能否解释为这些局部偏置减弱。观察到的是摘要所载的宏观电响应。界面高陷阱密度、界面死层和畴内偏置的识别，是作者提出的机制。仅凭摘要无法区分氧空位、电子陷阱、不同相分数和界面势垒，须补独立结构和电荷证据。"
+        },
+        {
+          "title": "样品和方法待核",
+          "text": "摘要给名义组成 Hf₀.₅Zr₀.₅O₂ 和厚度区间低于 5 nm。各组实际厚度、结构空间群、取向与晶粒大小、膜质、电极及衬底、原料纯度、沉积方法、气氛、速率、热程和产率均未知。XRD、TEM、化学计量和误差未知。电压波形、扫描频率、偏压建立时间、温区及电荷扣除方式未知。"
+        },
+        {
+          "title": "补读与复验路径",
+          "text": "先取得制备和局部印记实验序列，核样品的活化历史、不同厚度脉冲、漏电与寄生扣除、净零极化的判定及分峰拟合误差。可对等厚片用同工艺、相反写入和等时等待的对照，测 J–E 并以 PUND 分离可切换电荷，另用合适的结构表征鉴别相分数在处理前后是否变化。仍只有摘要的情况下按假设待核记录，不用此项补写生长工艺。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "只读摘要，优先补结构与测试",
+        "first": "正反向印记程序、J–E 分峰及定量相结构",
+        "focus": "作者报告净极化约为零的样品可经印记从唤醒态重新变为夹缩回线，J–E 峰分裂，支持局部反向印记解释。",
+        "next": "同样片做相反极化写入与等时老化后 PUND。"
+      },
+      "doi": "https://doi.org/10.1021/acsaelm.6c01922",
+      "fullText": "",
+      "date": "2026-12-17 在线先发",
+      "journal": "ACS Applied Electronic Materials",
+      "versionNote": "2026-12-17 出版社向 Crossref 登记在线，期刊摘要访问可核。正文和补件尚未取得。",
+      "published": "2026-12-17",
+      "selectionStatus": "formal-publication"
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-17/crsbr-magnetoresistance-sign.svg",
+      "title": "同一电流方向的磁阻变号",
+      "source": "https://doi.org/10.1038/s41467-026-80134-2",
+      "caption": "来源为 Soliman 等开放 Article in Press 图4a及正文，CC BY 4.0；I∥a、H∥a、约 10 K，两种最外侧可达的位移场条件，磁阻幅值是正文近似数。横轴为相对零场电阻变化。支持该器件磁阻翻转，层电流路径来自模型。根据论文信息重绘，并非论文原图。"
+    }
+  ],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 1,
+    "selectedAccessibleFullTexts": 1,
+    "fullReads": 1,
+    "publisherFullReads": 1,
+    "earlyManuscriptReads": 0,
+    "siOnly": 0,
+    "abstractOnly": 1,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "Electric field control of anisotropic spin traffic between spin-filtering and magnon-scattering in a layered antiferromagnet",
+        "reason": "期刊预出版稿和补件已读，透明评审文件未读。母晶完整生长履历、测量电流及批次统计待核。"
+      },
+      {
+        "title": "Unified Mechanism of Imprint, Wake-Up, and Pinched Hysteresis Loops in Sub-5 nm Ferroelectric Hf₀.₅Zr₀.₅O₂ Capacitors: Role of Local Imprint and Its Recovery",
+        "reason": "ACS 正文、PDF 及 SI 访问受限，公开作者稿检索未取得。待补制备方法、膜厚、相结构、印记写入与 PUND 条件。"
+      }
+    ]
+  },
+  "sourceAudit": [],
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-17",
+    "scope": "查 CrSBr 低氯同位替换的固溶先例、双栅磁输运、磁振子场标，以及卤素替换论文、预印本、专利和学位资料。",
+    "limitations": [
+      "低 Cl 固溶已有先例。当前需要查清同厚度、同密度双栅磁阻符号边界和独立磁谱联测的直接报道，尚未确认该试验组合的新颖性。"
+    ],
+    "ideas": [
+      {
+        "id": "crsbrcl-gate-sign-boundary",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "少量 Cl 替代 Br 后，用双栅磁阻相图分开交换和散射变化",
+        "material": "CrSBr₁₋ₓClₓ，假定 Cl⁻ 在 Br⁻ 位，Cr³⁺/S²⁻ 名义计数不变。实际 x 以衍射与定量成分为准。可从 x≈0、0.1 及相邻低含量试样起步。",
+        "evidenceLevel": "今日 Soliman 等期刊正文图1–6及 SI 的 SQUID、D/n 变换和电路表已读。Telford 等在 Cl 固溶中实测结构及磁性。近期合金磁光论文和 LNCMI 报告给出低氯到高氯的磁场、激子先例。",
+        "question": "低 Cl、A 型反铁磁结构仍在时，硬轴场下沿 a 轴的磁阻零线如何随 x 变化？同片磁谱和易轴翻转场能否将层间交换改变与层内磁振子散射改变分开？",
+        "prediction": "先检验低量 Cl 使易轴对齐所需场降低这一有条件趋势。若独立磁化证实层间对齐场下移，则层间分量主导的负磁阻起始也应在相同厚度、固定 n 与 D 时移向更低场。把硬轴比较移到相同磁化分数后，若 a 轴零磁阻 D 仍随 x 漂移且跟随磁振子谱变化，则支持额外的层内贡献。D 漂移符号保持开放。",
+        "basis": "同价替换不直接稀释 Cr 3d 磁矩，但 Cl 在同配位下较小、相对更具电负性，降低部分 Cr–配体键的共价程度，并改变 Cr–X–Cr 与 Cr–S–Cr 的角度。Pmmn 合金已有报道，层间堆叠和易轴仍需低 x 独立确认。Cl 的较弱配体 SOC、较小尺寸、不同杂化和无序会共同影响层间耦合与磁振子谱，不能用离子半径单独预判效应。S 位、Cr 计量和卤素空位要分别量，避免电荷补偿假象。I 的 SOC 更强，但同类 CVT 合成有失败报告，10% I 只在会议线索见到，首轮优先可复现的 Cl 母体系。",
+        "difference": "合金生长、磁化、磁光以及纯 CrSBr 双栅磁振子都已有先例。这里测试两晶轴、定 n 扫 D、定磁化分数比较，并把磁阻零线与同批磁谱对齐。",
+        "plan": [
+          "以本组现有母相及文献已验证的低氯合金路线准备至少两炉。量大晶粒 WDS/EDS 及单晶衍射，检查晶体中 Cl/Br 的实际值、卤素亏缺和位置。",
+          "在相同封装、晶轴、厚度区间和接触面制样。AFM/偏振 Raman 核厚和方向，三轴磁化先确认保留 A 型反铁磁信号，再做三个磁场方向及 I∥a/b 的正反扫。",
+          "用双栅电荷校验和独立磁谱交叉比较 D 零线及易轴翻转场。盲法重复至少在 x=0 的两个厚度样和低氯独立批次各找可对应曲线。"
+        ],
+        "controls": [
+          "母体 x=0、实测接近 x=0.1 的单相低氯及邻近低含量。已有较高氯相只作磁结构变化比较，避免跨相硬拟合。同厚度母体可加小压力作为几何参照。"
+        ],
+        "falsifiers": [
+          "若独立磁化表明翻转场明显下移但负磁阻起始不动，层间交换决定起始的位置这一假说未获支持。",
+          "若原始零线漂移随电容、接触方向或漏电变化且定磁化分数后消失，优先归于注入、密度或陷阱。若固溶相已经丢失 A 型反铁磁结构，暂停与母相同机制比较。"
+        ],
+        "feasibility": "首轮需要可控单晶来源、衍射成分表征、现有低温三轴磁输运与双栅制样能力。磁谱可共享低频 Raman 或磁共振，先在尺寸可行的片上做配对。",
+        "risks": "Cl 实际比例常低于名义比例。竞争相、相分离或局部位点偏析会使输运权重变化。若两炉不能复现相纯和实测成分，或母体没有重现符号翻转，先停 D 相图机制拟合。",
+        "nextStep": "先以纯母体和一项已验证低氯量各做两片同厚度器件，检查易轴翻转场与沿 a 轴的定 n 栅图映射。",
+        "queries": [
+          "2026-12-17｜CrSBr1-xClx chlorine alloy dual gate magnetoresistance displacement field magnon spin filtering",
+          "2026-12-17｜CrSBrCl dual-gate device magnetoresistance displacement field arxiv thesis",
+          "2026-12-17｜site:patents.google.com CrSBr CrSBrCl chlorine bromine magnetoresistance dual gate",
+          "2026-12-17｜CrSBr1-xIx chromium sulfohalide iodine substitution alloy"
+        ],
+        "remainingChecks": [
+          "专利族、低氯 FET 会议后续稿、完整学位论文及厂刊参考引证待逐一复核。"
+        ],
+        "priorArt": [
+          {
+            "title": "Designing Magnetic Properties in CrSBr through Hydrostatic Pressure and Ligand Substitution",
+            "url": "https://doi.org/10.1002/apxr.202300036",
+            "overlap": "Cl 取代 Br 的合成、磁化与结构已有先例，并报告高比例成相边界。",
+            "access": "公开正文"
+          },
+          {
+            "title": "Tunable Magneto-Excitonic Coupling in an Alloyed van der Waals Antiferromagnet",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13859088/",
+            "overlap": "氯合金的强场磁光与模型，提供激子和磁场标度近邻。",
+            "access": "公开全文"
+          },
+          {
+            "title": "Tunable magnons in a dual-gated 2D antiferromagnet",
+            "url": "https://doi.org/10.1038/s41467-026-74067-z",
+            "overlap": "纯 CrSBr 的双栅磁振子及光谱电容验证，需与本期母文的输运对照合用。",
+            "access": "公开正文片段"
+          },
+          {
+            "title": "Defektinduzierter magnetischer Phasenübergang in CrSBr",
+            "url": "https://tud.qucosa.de/en/landing-page/https%3A%2F%2Ftud.qucosa.de%2Fapi%2Fqucosa%253A104632%2Fmets/",
+            "overlap": "离子辐照缺陷改变层间磁性，提示合金无序控制。",
+            "access": "公开学位论文摘要和目录"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把 CrSBr₁₋ₓClₓ 固溶本身作为新材料",
+        "url": "https://doi.org/10.1002/apxr.202300036",
+        "reason": "已有固溶合成与磁性，转为低氯样品的双栅联测假设。"
+      },
+      {
+        "title": "把稀量 I 替换直接视为可用的单相材料",
+        "url": "https://jaszowiec.edu.pl/abs/MoPA25.pdf",
+        "reason": "已有会议 I 样品磁光线索，另有 CVT 失败报告。方法与位点有待核验。"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-17/audit.json",
+  "searchTerms": [
+    "arXiv cond-mat/new 常规及重试三个入口显示 12 月 16 日 104 新投、38 交叉、82 替换，共 224 条，摘要行序与 16 日已筛快照一致。保留逐题逐摘要筛选记录，已收录条目标为重复。recent 及 RSS 未提供可确认的 17 日完整公告，新投、交叉、替换计数待核。",
+    "Atom UTC 初投日 16 日检索到 18 条、17 日空。初投日查询与官方公告独立，不能用当前回包断言 17 日无新增。CrSBr 的 arXiv ID 与 Crossref 题名/DOI 对应，按今日正式期刊版本归并。",
+    "APS 系列 Recent 和 Accepted 可见近期去重 175 条，追加三刊重试。Nature 17 日号含 16 日在线论文，二者分开计。部分 ACS、Wiley、AAAS 与 Elsevier 入口拒绝访问，Crossref 的限流和待核目标保留在逐轨日志。",
+    "CrSBr 已读公开期刊早期稿及 SI。HZO 已核实际在线日期和摘要，出版社正文、SI 及公开作者稿仍不可得。未使用浙大机构访问。"
+  ],
+  "arxivDailyConfirmed": false
+}
