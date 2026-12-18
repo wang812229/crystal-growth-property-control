@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-18",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-18",
+  "scope": "以 VOCl、VOBr、vanadium oxychloride/oxybromide 及取代系列检索论文、预印本、专利网页和学位机构仓储。查 Raman 偏振切换与电子共振的近邻材料。",
+  "limitations": [
+    "目前读到了公开学术元数据和部分正文、预印本、专利信息与论文摘要。全文引文链、异名专利族和无机相数据库仍需核对。候选的新颖性、稳定性与可合成性尚未确认。"
+  ],
+  "ideas": [
+    {
+      "id": "vocl-br-raman-resonance",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 7,
+      "title": "用低量 Br 替换 VOCl 中的 Cl，检验两条声子的偏振切换是否同步移动",
+      "material": "VOCl₁₋ₓBrₓ。名义 V³⁺/O²⁻、Cl⁻/Br⁻ 等价替换，首轮以母体和两档低含量为筛选点。Br 实际位点、成分均匀性和溶解度都待量。",
+      "evidenceLevel": "母文 2612.28527v1 图1–4、Experimental 与 SI 可读。两种 A_g 模在不同激发区间改变主偏振，A₂g 主方向保持。混合卤代钒氧化物的分子与理论文献是近邻，层状混卤相待确定。",
+      "question": "在同属 VOCl 母相、实际 Br 含量不同的样品中，两种 A_g 模的偏振等强点是否随偏振吸收特征一起移动？",
+      "prediction": "若 Br 进入母相卤位并且卤素 p 与 V 3d 杂化使关键光学共振红移，则与该共振耦合的一条或两条模式的偏振等强点应移向较低能量。若只有声子频率下移且等强能量和吸收肩峰不动，质量与局部力常数更可能主导。两条模式各自的响应强度与漂移大小均开放。",
+      "basis": "同族等价替换保留名义 V³⁺ 的 3d² 计数。相同配位下 Br⁻ 较大且更可极化，场景是 VO₄X₂ 八面体中的轴向配体变化，可能改 V–X 键长、层间距和 V–O–V 几何。Br 较弱的电负性与较扩展 4p 轨道可改变跃迁矩阵元，配体 SOC 也可能更强，应结合吸收和磁各向异性验证。母体室温 Pmmn、低温 P2/n。V 位保留意味着无直接磁稀释，但交换、局部卤素空位与氧补偿仍可改变转变。Br 作为相对于 F 的可极化扩展、相对于 I 的较温和配体变化，适合低比例筛选。该类比无法确认端元层状 VOBr，需注意 V 价态、卤氧化物竞争和分相。",
+      "difference": "母相已报道离散激发能下的模式选择性偏振切换。本提案在实测低量 Br、偏振吸收与连续光子能量扫之间做同片配对，并用未切换的 A₂g 控制偏振标定。",
+      "plan": [
+        "先用同一母相路线分炉做纯 VOCl 和两档名义低 Br。沿运输方向分区留样。PXRD 和单晶衍射核母结构，WDS 沿面内与截面检查 Cl/Br，必要时以 XAS 或 XPS 对照 V 价态、氧缺陷与竞争相。",
+        "按相同晶向、厚度和激光功率做多能偏振 Raman 及反射/透射吸收。用 A₂g 与基准晶体校准能量改变时的偏振器件。先测顺磁态，再测相同低温，并在两独立批次检验 A₁g/A₃g 的等强能量。"
+      ],
+      "controls": [
+        "母体 x=0、两档独立实测低 x、同炉不同取样位置。端元 VOBr 只有确认层状结构与计量后才进入结构对照。另以纯母体同温小应变对照分开化学压力与局部键变化。"
+      ],
+      "falsifiers": [
+        "如果吸收峰稳健红移，而已分辨两个偏振等强点始终在误差内不动，红移带动 Raman 偏振切换的假说未获支持。",
+        "若新峰伴随卤素偏析或相变，停止同相合金的机制比较。若切换信号跟随入射校准误差，先重做偏振对照。"
+      ],
+      "feasibility": "首轮依赖本组具备的可控晶体生长、XRD、WDS 和多激发 Raman。优先筛选确认单相和实际含量的薄片，能量连续扫描需要可调谐光源，先用已验证的离散激发线夹定等强区间。",
+      "risks": "可能出现挥发物损失、元素位点偏离、亚表面富 Br、随机无序展宽和竞争卤氧相。两批均无单相或实际 Br 低于可定量范围时，暂停增加掺量与光谱机理拟合。",
+      "nextStep": "先复现纯 VOCl 在三个激发能区间的两次切换。完成一批低 Br 样品的相和定量成分筛选后，对同片做吸收和偏振 Raman。",
+      "queries": [
+        "2026-12-18｜VOCl VOBr VOCl1-xBrx vanadium oxyhalide bromine substitution solid solution Raman thesis",
+        "2026-12-18｜vanadium oxychloride vanadium oxybromide VOCl VOBr layered crystal patent",
+        "2026-12-18｜VOCl thickness polarization Raman optical anisotropy x Br mixed halide arXiv",
+        "2026-12-18｜VOCl vanadium oxychloride Raman thesis van der Waals magnet spectroscopy"
+      ],
+      "remainingChecks": [
+        "核专利异名与同族权利项、ICSD/COD 结构和 VOBr 端元活性、论文全文的引文及化学输运混卤条件。"
+      ],
+      "priorArt": [
+        {
+          "title": "In-plane optical anisotropy of two-dimensional VOCl single crystal with weak interlayer interaction",
+          "url": "https://doi.org/10.1088/1674-1056/ac7555",
+          "overlap": "VOCl 母体的偏振和温厚依赖对照。",
+          "access": "期刊公开摘要"
+        },
+        {
+          "title": "Structure and Vibrational Properties of Oxohalides of Vanadium",
+          "url": "https://doi.org/10.1021/ic8022562",
+          "overlap": "计算讨论 VOBr 和混卤氧钒分子，提供配体与振动的近邻。",
+          "access": "出版社摘要与可见行"
+        },
+        {
+          "title": "The Raman spectra of the vanadium oxytrihalides in the vapour, dissolved, and solid states, and of the mixed oxytrihalides",
+          "url": "https://doi.org/10.1039/DT9720002429",
+          "overlap": "混卤 VOCl₂Br、VOClBr₂ 在液体体系已有 Raman 归属。",
+          "access": "期刊公开摘要"
+        },
+        {
+          "title": "Layer by Layer: Exploring the Potential of Two-Dimensional Vanadium-Doped Chromium Oxychloride for Chemical Exfoliation",
+          "url": "https://theses-dissertations.princeton.edu/items/b0ba7b10-3974-46c6-a04a-ca25e92c3bfa",
+          "overlap": "层状氧卤物的金属位掺杂学位论文，提供实际计量与结构核验近邻。",
+          "access": "机构仓储摘要"
+        },
+        {
+          "title": "Manufacture of vanadium oxychloride",
+          "url": "https://patents.google.com/patent/JPS5520210A/en",
+          "overlap": "检索中的氧氯化钒工艺异名，需依化学计量确认权利项。",
+          "access": "公开专利记录"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "将混卤氧三卤化钒的 Raman 本身当作研究设想",
+      "url": "https://doi.org/10.1039/DT9720002429",
+      "reason": "两种混卤分子的 Raman 已有实测归属。当前设想限定于层状 V³⁺ 氧单卤母相及激发能切换。"
+    }
+  ]
+}
