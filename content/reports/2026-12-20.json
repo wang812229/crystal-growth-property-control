@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-20",
+  "issue": "114",
+  "headline": "Cr₂O₃ 的同行评议先发稿表明，顺磁态的电场处理会影响撤场后的反铁磁畴选择。Fe₃GaTe₂ 的局域加热和能斯特读出已核到期刊摘要。",
+  "hotspot": "Cr₂O₃ 的同行评议先发稿表明，顺磁态的电场处理会影响撤场后的反铁磁畴选择。Fe₃GaTe₂ 的局域加热和能斯特读出已核到期刊摘要。",
+  "searchWindow": "北京时间 2026-12-20 00:00–23:59，12 月 21 日 17:17 补核。期刊按在线日期。",
+  "accessSummary": "入选 2 篇，覆盖 1 个板块。正式期刊 2 篇，独立 arXiv 0 篇。入选全文可访问及精读均 1 篇，仅摘要 1 篇。",
+  "papers": [
+    {
+      "id": "10.1038/s41535-026-00972-7",
+      "title": "Hidden memory above the Néel temperature programs antiferromagnetic order in Cr₂O₃",
+      "titleZh": "尼尔温度以上的隐藏记忆设定 Cr₂O₃ 的反铁磁有序",
+      "material": "Cr₂O₃",
+      "category": "磁性、拓扑与自旋",
+      "institutions": "加州大学河滨分校等，以出版社单位表为准",
+      "authors": "Josiah Keagy; Sumukh Mahesh; Wei-Cheng Liao; Jing Shi",
+      "access": "全文精读 · 出版社 Article in Press Methods、图1–4，SI 图 S1–S5",
+      "method": "商购 (0001) 晶体，330 K 加电场写入，电极短接后磁冷，交流逆磁电读出",
+      "conclusion": "先在顺磁态写入，撤场短接后仍可用磁冷选出相反的 αzz 分支；有效偏置来自场图推断。",
+      "rating": "A",
+      "readingStatus": "full",
+      "tags": [
+        "正式期刊",
+        "Cr₂O₃"
+      ],
+      "sections": [
+        {
+          "title": "问题与版本",
+          "text": "这项工作刻意把写入和形成反铁磁有序分在两个温度阶段。在 330 K 施加电场时，Cr₂O₃ 高于约 307 K 的尼尔温度。冷过转变时外加电场已经撤去，作者只保留直流磁场。于是实验直接询问的是样品或电极附近是否能保存先前加电的符号。期刊 Article in Press 是 11 月 10 日简报中预印本 arXiv:2611.10173 的同行评议版本。主线和关键图对应，本期按期刊在线状态更新，并重新核对厂刊补图与方法。"
+        },
+        {
+          "title": "样品、制备和测量",
+          "text": "商购 SurfaceNet 两块体单晶，大面 (0001)，晶体 1 约 2.5×2.0×0.25 mm³，晶体 2 约 5×5×0.25 mm³。晶体 1 在氧气中 500 °C 退火 3 h，晶体 2 原样使用。两块均用伸出样品边缘的 Cu 电极夹持。原始长晶方法、原料纯度、配比、炉温、产率正文未报告。正文未给同批 XRD 摇摆、Laue 误差、EDS/WDS/ICP、局部缺陷与电极接触形貌的定量结果。Cr₂O₃ 采用刚玉结构母相，面法向与磁易轴 c 同轴；本文把晶向作为布置条件。顺磁态电写、直流磁冷与交流读出均取 c 方向。读出是在无直流电磁场的升温过程中施加约 440 Oe、3–7 Hz 的交流磁场，以前置放大器与锁相测上下电极感生交流电压。Fig. 1b 265 K 的线性磁电标定用于比较分支。SI 图 S1 对两单畴支取平均观察背景，减弱温度依赖的电路感应贡献。"
+        },
+        {
+          "title": "两个场的先后顺序",
+          "text": "图1做传统磁电场冷，330 K 至约 80 K，同时施加 |E|=1.6 MV/m 和 |H|=3.4 kOe。四种符号组合按 EH 的符号收成两支。图2把写入移到 330 K，通常施 30 min 电场，随后撤场并短接两电极，再在 ±3.4 kOe 下冷却。作者观察同样饱和量级的两个反号电压分支，但对给定磁场，先前写场与传统同时施场时选中的方向相反。这说明历史影响延续到冷过有序转变。文中所谓单畴由响应达到传统两支的标定幅度来判定，实际空间畴形需要独立成像。补图 S2 在特定历史下用约 100 Oe 的磁冷改变所选支，阈值随协议而定。可先把每次短接开始温度、停留时长、磁场实际残余与接线极性记录齐，再比较不同装置。"
+        },
+        {
+          "title": "写入、弛豫与解释边界",
+          "text": "图3a 从单畴参照出发，在 330 K 用相反写场改变保持时间，低温信号先经过中间值，再在约 30 min 接近另一端。图3b 两种写入的记忆在 330 K 无外场停留数日逐渐收敛，并存在剩余偏向。图4取 +1.6 MV/m 写入后再做多组磁电冷却，外电场分界偏向约 +0.6 MV/m，作者将其等效为约 −0.6 MV/m 的内部偏置。这个数来自分界拟合与符号关系，可对比厚度、材料和接触，不能当作已直接测量局部电场。文中表面亚稳极性构型是解释，空间电荷、氧缺陷、 Cu 接触的电化学作用、样品边缘场仍需用独立信号约束。声音最大的证据是短接和反号极性连同可擦写、随时间消退两组对照。最弱的是电场存储深度和电荷身份的直接判定。"
+        },
+        {
+          "title": "复现实验与停点",
+          "text": "优先图1b、图2的两套符号，图3的保持时间、图4的小磁场相界，加读补图 S1/S2。先用两块同源晶片对照退火和接触材料，并采用盲法给同一台仪器重复写、短接、仅磁冷和无写入对照，统一短接等待与读出温区。记录漏电积分、电极开短路历史和温度漂移，不能用 αzz 幅度本身判断是否有漏电。随后加无磁冷、两种磁冷极性与两档厚度，再把 265 K 归一化信号与表面二次谐波或直接畴分布相互对应。如果周期再现却随电极更换消失，界面贡献优先。若预写改变响应同时改变传统 MEFC 饱和参照，需先确认大体有序分数和表面损伤。首轮可略过表面极性构型的模型推导，将偏置场、写入时间、等待时间和漏电作为四个独立测量输出。"
+        },
+        {
+          "title": "复读补充材料",
+          "text": "补图 S3 在转变温度以下讨论等候或热循环后的磁电读出，S4 比较谐波以检查非线性项，S5 把两个样品对外写场的响应放在同一实验视角。样品 1 退火、样品 2 未退火，面积同时改变，不能将差异只归给一个加工条件。用交叉设计补齐同尺寸退火对照，再把两种电极接触都安排有退火和未退火子样。记录外电场消失后短接电流随时间和极性的变化，并与固定温度 αzz 的归一化分支配对。若电荷衰减快且磁记忆留存，需分别说明电流检出限和表面态可能的响应量；只有在控制电极恢复和量程后才可排除某类电荷解释。"
+        },
+        {
+          "title": "区分注入与表面结构",
+          "text": "一种信号来自撤场之后的电极与界面，另一种可由有序形成时的内部电位或局部结构改变维持，两者在宏观 αzz 上可给相同极性。应在切换磁场前量短接电流和等温等待，用带护环电极降低边缘漏电，并在不同表面处理下追踪等效偏置的温度依赖。以相同晶向的两批晶体复现实验时，电路连接的地端、锁相参考相位以及正负场号要在盲比之前锁定。进一步可对同材料较厚和较薄片用相同内场而不同电压，检查等效偏置与厚度及写入积分电荷的关系。若现象受电极接触强烈支配，再做单侧接触材料替换以检验表面贡献。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "先核制备与对照",
+        "first": "出版社 Article in Press Methods、图1–4，SI 图 S1–S5",
+        "focus": "先在顺磁态写入，撤场短接后仍可用磁冷选出相反的 αzz 分支；有效偏置来自场图推断。",
+        "next": "若现象受电极接触强烈支配，再做单侧接触材料替换以检验表面贡献。"
+      },
+      "doi": "https://doi.org/10.1038/s41535-026-00972-7",
+      "fullText": "https://www.nature.com/articles/s41535-026-00972-7.pdf",
+      "date": "2026-12-20 在线发表",
+      "journal": "npj Quantum Materials",
+      "versionNote": "Article in Press。与 11 月 10 日所收 arXiv:2611.10173v1 同一工作。图1–4 与 S1–S5 的证据链延续。新版明确方法、校准与正式 DOI，未核到新的独立样品或实验，因此标为期刊版本更新。",
+      "published": "2026-12-20",
+      "selectionStatus": "formal-publication",
+      "relatedPreprint": "https://arxiv.org/abs/2611.10173v1"
+    },
+    {
+      "id": "10.1002/adma.76183",
+      "title": "On‐Chip Thermal Reconfiguration and Nernst Readout of Skyrmion States in a Room‐Temperature van der Waals Magnet",
+      "titleZh": "室温范德华磁体中斯格明子态的片上热重构与能斯特读出",
+      "material": "Fe₃GaTe₂",
+      "category": "磁性、拓扑与自旋",
+      "institutions": "Department of Materials Science and Engineering Korea National University of Transportation  Chungju Republic of Korea / Center for X‐ray Optics Lawrence Berkeley National Laboratory  Berkeley California USA / Department of Materials Science and Engineering Ulsan National Institute of Science and Technology (UNIST)  Ulsan Republic of Korea / Department of Physics Korea Advanced Institute of Science and Technology (KAIST)  Daejeon Republic of Korea / Center for Systems Biology Massachusetts General Hospital Research Institute  Boston Massachusetts USA / Department of Mechanical Engineering Ulsan National Institute of Science and Technology  Ulsan Republic of Korea / Center of Physical Properties Instrumentation Korea Basic Science Institute Daejeon Republic of Korea / Department of Physics University of California at Berkeley  Berkeley California USA / Department of Physics Kyungpook National University  Daegu Republic of Korea",
+      "authors": "Jieun Lee; Jinwon Gu; Myeonghwan Kang; Yubin Ji; Geon‐Woo Baek; Dae‐Han Jung; Jisung Lee; Seung‐Young Park; Yong Jin Jeong; Ji‐Eun Lee; Weilun Chao; Kab‐Jin Kim; Ziqiang Qiu; Mi‐Young Im; Hee‐Sung Han",
+      "access": "仅摘要 · 仅摘要与 Crossref 题录，Wiley 正文与 PDF 返回 403，未取得公开作者稿",
+      "method": "摘要报告局部焦耳加热、温变磁化、热模拟与异常能斯特电压",
+      "conclusion": "作者报告可通过加热器位置和脉宽写入、擦除或重分布斯格明子，能斯特电压随平均垂直磁化变化。",
+      "rating": "B",
+      "readingStatus": "abstract",
+      "tags": [
+        "正式期刊",
+        "Fe₃GaTe₂"
+      ],
+      "sections": [
+        {
+          "title": "证据链与复验",
+          "text": "当前可证实为 12 月 20 日正式在线，读到出版社提交的 Crossref 摘要。晶体长法、原料纯度、成分实测、膜厚和取向、芯片尺寸、温场标定、磁畴成像条件、脉宽和电流、误差、补件均待正文核实。摘要内有限元温度和磁化对应是作者解释。待补读生长与器件 Methods、原始磁图、热模型的边界条件和同样平均磁化下能斯特是否还可区分织构群。实验优先选择同一热区做成像与电压配对。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "待补读正文",
+        "first": "仅摘要与 Crossref 题录，Wiley 正文与 PDF 返回 403，未取得公开作者稿",
+        "focus": "作者报告可通过加热器位置和脉宽写入、擦除或重分布斯格明子，能斯特电压随平均垂直磁化变化。",
+        "next": "实验优先选择同一热区做成像与电压配对。"
+      },
+      "doi": "https://doi.org/10.1002/adma.76183",
+      "fullText": "https://doi.org/10.1002/adma.76183",
+      "date": "2026-12-20 在线发表",
+      "journal": "Advanced Materials",
+      "versionNote": "Crossref published-online 为 2026-12-20。仅读到摘要与元数据，出版社正文、PDF 重试 403，没有已登录订阅会话。",
+      "published": "2026-12-20",
+      "selectionStatus": "formal-publication"
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-20/chromia-writing-and-bias.svg",
+      "title": "330 K 写场和相界推出的等效偏置",
+      "source": "https://doi.org/10.1038/s41535-026-00972-7",
+      "caption": "按 Keagy 等公开正文图2、图4重绘。等效场方向与写场相反，数值来自场冷相界推断。根据论文信息重绘，并非论文原图。"
+    }
+  ],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 1,
+    "selectedAccessibleFullTexts": 1,
+    "fullReads": 1,
+    "publisherFullReads": 1,
+    "earlyManuscriptReads": 0,
+    "siOnly": 0,
+    "abstractOnly": 1,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "On‐Chip Thermal Reconfiguration and Nernst Readout of Skyrmion States in a Room‐Temperature van der Waals Magnet",
+        "reason": "Wiley 三入口均 403，Crossref 摘要可查。待补生长、器件 Methods、热校准、磁图和补件。"
+      }
+    ]
+  },
+  "sourceAudit": [],
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-21",
+    "scope": "2026-12-21｜Cr2O3 Ga doping Cr2-xGaxO3 magnetoelectric electric field memories paramagnetic。2026-12-21｜chromia gallium antiferromagnetic surface domain memory patent thesis arxiv。2026-12-21｜Ga doped Cr2O3 magnetoelectric corundum Ga delta layer",
+    "limitations": [
+      "Ga 掺杂已有报道，高温分步写入、等剂量深度对照和权利项仍待核。"
+    ],
+    "ideas": [
+      {
+        "id": "chromia-ga-layer-depth",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "把稀 Ga 层放在 Cr₂O₃ 界面或内部，检验顺磁态写入的电偏置来自哪里",
+        "material": "沿 [0001] 的 Cr₂O₃／(Cr₁₋ₓGaₓ)₂O₃ 同结构叠层。假定 Ga³⁺ 位于 Cr³⁺ 八面体位。实际分布和占位待核。",
+        "evidenceLevel": "已读 12 月 20 日期刊正文图1–4、Methods 与 SI S1–S5，并与 arXiv v1 对照。体单晶中预写电场后短接仍能改变随后的磁冷状态。Ga 掺杂刚玉型样品已有公开报道。",
+        "question": "在总 Ga 剂量相同的外延片上，稀 Ga 层紧贴电极或埋入膜中，是否会不同地改变写场偏置与等待弛豫？",
+        "prediction": "若偏置主要由母体靠近电极的可逆极性结构产生，改变界面层应更显著地改变相界偏移和短接后的衰减曲线。若在匹配低温有序度与泄漏后埋层效应相当，则需把体陷阱或跨膜应力纳入模型。",
+        "basis": "Ga³⁺ 与 Cr³⁺ 同价。六配位尺寸相近，Ga³⁺ 闭壳层、可保留名义电荷中性并稀释磁交换。与较小 Al³⁺ 相比，可设计成减小平均化学压力变化的实验变量，局部 Ga–O 键和界面偶极仍可变。Cr 3d 自旋位减小之后会改变磁关联，Ga 自身不引入未充满磁性 d 壳。两层刚玉外延中应变、氧缺陷、电极注入及开关位点偏好均需核实。均匀低掺杂在本题只作对照，母体相应尽可能保留。",
+        "difference": "已有 Ga 掺杂 α-Cr₂O₃ 的结构、磁性和非线性 I–V。这里操纵等剂量 Ga 的深度分布，并复查高温写电、短接、磁冷读出的相界与弛豫。",
+        "plan": [
+          "同衬底同炉沉积未掺杂参考、靠电极稀 Ga 层和埋在膜中的等剂量 Ga 层，统一总厚度、氧条件和接触。用 XRD/RSM、截面 STEM-EELS 或 SIMS 查相、应变、实际 Ga 梯度。",
+          "以各样品实测 TN 设同一相对写入温度，短接后扫等待时间，用 ±E 写入与仅磁冷读出。测漏电、电荷释放、磁电饱和参照和小场补偿点。"
+        ],
+        "controls": [
+          "母相、等 Ga 总剂量的两种深度、均匀稀 Ga 片。保持同电极并另作一组接触金属对照。Ga₂O₃ 端元只作为结构和相析出参考。"
+        ],
+        "falsifiers": [
+          "界面层和埋层偏置变化在重复实验中相同，且与漏电同步，表面局部结构主导的预测未获支持。",
+          "若 Ga 深度不可分或相纯与磁电读出不能配对，暂停位置归因。"
+        ],
+        "feasibility": "先在已有氧化物 PLD 或 MBE 平台验证同厚度母膜的双支读出。掺杂源、SIMS 和低漏电高温夹具是前期条件。",
+        "risks": "Ga 扩散可能抹平深度差，磁稀释与氧空位均可改变 TN。若两轮不能配对厚度、实际成分和饱和读出，停止拟合位置效应。",
+        "nextStep": "先做一对母相薄膜量 TN、漏电和传统磁电冷却分支，再做靠近界面与埋层的等剂量样品。",
+        "queries": [
+          "2026-12-21｜Cr2O3 Ga doping Cr2-xGaxO3 magnetoelectric electric field memories paramagnetic",
+          "2026-12-21｜chromia gallium antiferromagnetic surface domain memory patent thesis arxiv",
+          "2026-12-21｜Ga doped Cr2O3 magnetoelectric corundum Ga delta layer"
+        ],
+        "remainingChecks": [
+          "逐条查专利族及权利项，补查 Ga 深度剖面和高温电写同一流程的引文链。"
+        ],
+        "priorArt": [
+          {
+            "title": "Doping of Ga in antiferromagnetic semiconductor α-Cr2O3 and its effects on magnetic and electronic properties",
+            "url": "https://doi.org/10.1016/j.jmmm.2017.01.075",
+            "overlap": "已有 Ga 固溶、磁稀释和电学双稳性。",
+            "access": "出版社公开摘要"
+          },
+          {
+            "title": "Voltage-Controlled Magnetization in Chromia-Based Magnetic Heterostructures",
+            "url": "https://digitalcommons.unl.edu/dissertations/AAI28713372/",
+            "overlap": "Cr₂O₃ 边界磁化及电控反铁磁畴。",
+            "access": "公开学位论文摘要"
+          },
+          {
+            "title": "On the sign of the linear magnetoelectric coefficient in Cr₂O₃",
+            "url": "https://arxiv.org/abs/2309.02095",
+            "overlap": "磁电系数的符号标定与畴方向。",
+            "access": "公开预印本摘要"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把 Ga 掺杂刚玉 Cr₂O₃ 本身作为新材料",
+        "url": "https://doi.org/10.1016/j.jmmm.2017.01.075",
+        "reason": "直接工作已有发表，改为受控、可证伪的比较。"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-20/audit.json",
+  "searchTerms": [
+    "核 arXiv 公告规则和官方 recent 全列表。18 日和 21 日相邻，12 月 20 日北京自然日没有公告批次。多次直查 cond-mat/new 回 21 日公告。Atom 两个提交日回包为空，仅是提交轴。",
+    "Cr₂O₃ 与 11 月 10 日收录的 arXiv:2611.10173 同一篇。以同行评议 Article in Press 更新，标明沿用的证据和新的正式 DOI。Fe₃GaTe₂ 的 Wiley 正文多入口 403，Crossref 的公开摘要可读。",
+    "APS 全系列 recent 和 accepted 的可见记录去重 65 条，部分页面滞后。Nature Portfolio、AAAS、Wiley、ACS、Elsevier 和其他期刊逐轨查直达及 Crossref。页面 403、接口 429、截断和未确认命中数列入审计。",
+    "本期未用浙大机构登录。全文状态依据实际合法读到的正文，独立补件缺项见阅读状态。"
+  ],
+  "arxivDailyConfirmed": true
+}

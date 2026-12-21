@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-21",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-21",
+  "scope": "2026-12-21｜ZrTe3-xSx ZrTe2.985S0.015 sulfur substitution tritelluride charge density wave thesis。2026-12-21｜ZrTe3 ZrS3 sulfur doping superconductivity patent arXiv。2026-12-21｜zirconium trichalcogenide selenium sulfur ZrTe3 alloy CDW superconductivity thermal transport",
+  "limitations": [
+    "Se 取代已有充分先例，稀 S 位点、单相生长和新颖性均待核。"
+  ],
+  "ideas": [
+    {
+      "id": "zrte3-dilute-s-chain",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "title": "用 ZrTe₃ 的稀 S 系列区分跨链连通与电荷密度波整体减弱",
+      "material": "ZrTe₃₋ᵧSᵧ，S 名义替代 Te 位，位点 Te1/Te2/Te3 及局部电荷转移均待确认。以两档低名义 y 作为筛选。",
+      "evidenceLevel": "已读 arXiv:2612.30730v1 图1–5及 Experimental Section。同片屏蔽和超快反射同时保留 CDW 振幅模，Se 链位依 STM 与计算支持。",
+      "question": "实际含量相近的稀 S、稀 Se 取代样中，低场屏蔽增强是否出现在 CDW 相关长度和热容跃迁改变之前？",
+      "prediction": "若局部链间连通性先增强，稀 S 的屏蔽可能在相同热容起始、近似保持 CDW 波矢时先增强。若 S 引入更强散射导致 CDW 卫星峰展宽且屏蔽下降，则所用幅度的化学扰动破坏连通。",
+      "basis": "名义等价的硫族替换大体保持电子计数。与 Se 相比 S 更小、较具电负性且 3p 比 Te 5p 更局域，可能较明显地改变链键长、Te2–Te3 的键角、化学压力、层间重叠和配体 SOC。Zr 为 4d 元素，非磁性替换不引入磁性 3d 稀释。混合价态与缺硫/缺碲的电荷补偿仍须测。S 是否优先进入链面、聚集或形成 ZrSₓ 有待检验。S 用于加大配体差异，Se 保持阳性参照，Hf 只作为金属位几何近邻。",
+      "difference": "Se 取代已发表，本期预印本也已测试稀 Se。此处用 S／Se 实际含量配对，以同批的 CDW 相关长度、元素占位、屏蔽和热容检验连通假设。",
+      "plan": [
+        "根据母相 CVT 可用路线制母相、Se 参照与两档稀 S。先量粉末/单晶衍射、WDS 截面实际 S 与缺陷和杂相，低浓度加局域谱。",
+        "用同片或同一有坐标的晶片段做低场磁化、热容及衍射 CDW 卫星峰。再量面内两方向输运和拉曼。先无参数比较起始顺序，再做相干模型。"
+      ],
+      "controls": [
+        "ZrTe₃、实测稀 Se 约同原子分数、两炉稀 S、成分一致时的厚度与退磁对照。ZrS₃ 只作竞争相/端元参考。"
+      ],
+      "falsifiers": [
+        "屏蔽、热容和光谱隙一同提高且没有连通与热容起始的可重复分离，则本次数据不支持连通变化先发生。",
+        "若两炉实际 S 不可量、相分离或位点主在顶部而非链，暂停链位类比。"
+      ],
+      "feasibility": "先依赖 CVT、WDS、XRD、低温热容与磁化。只有能确认低含量单相才安排低温同步辐射与原子分辨谱。",
+      "risks": "源挥发率与输运行为不同，可能析出 Zr 硫化物、产生空位或出现富 S 尾端。不要按名义浓度画物性相图。",
+      "nextStep": "先做母体与一档文献 Se 对照，把热容和磁化归一化。并行制一炉低 S 做面扫和截面相纯筛选。",
+      "queries": [
+        "2026-12-21｜ZrTe3-xSx ZrTe2.985S0.015 sulfur substitution tritelluride charge density wave thesis",
+        "2026-12-21｜ZrTe3 ZrS3 sulfur doping superconductivity patent arXiv",
+        "2026-12-21｜zirconium trichalcogenide selenium sulfur ZrTe3 alloy CDW superconductivity thermal transport"
+      ],
+      "remainingChecks": [
+        "补查专利族、相图数据库、S 低固溶的异名论文、近邻晶体合成及完整学位资料。"
+      ],
+      "priorArt": [
+        {
+          "title": "Superconductivity and Charge Density Wave in ZrTe₃₋ₓSeₓ",
+          "url": "https://doi.org/10.1038/srep26974",
+          "overlap": "已实测 Se 组成系列、CDW 与超导。",
+          "access": "公开期刊正文"
+        },
+        {
+          "title": "Thermal transport and mixed valence in ZrTe₃ doped with Hf and Se",
+          "url": "https://arxiv.org/abs/2202.13438",
+          "overlap": "金属位 Hf 与配体位 Se 的不同效应及混合价线索。",
+          "access": "公开摘要与 PDF 摘录"
+        },
+        {
+          "title": "Femtosecond electron and lattice dynamics in the quasi-1D transition metal trichalcogenide ZrTe3",
+          "url": "https://www.politesi.polimi.it/handle/10589/201354",
+          "overlap": "母体超快电子及晶格动力学的学位工作。",
+          "access": "公开学位元数据与摘要"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "把 Se 取代 ZrTe₃ 本身作为新方向",
+      "url": "https://doi.org/10.1038/srep26974",
+      "reason": "直接工作已有发表，改为受控、可证伪的比较。"
+    }
+  ]
+}

@@ -1,6 +1,152 @@
 // 从已审阅报告生成，研究设想不计入论文目录。
 export default [
   {
+    "date": "2026-12-21",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-21",
+    "scope": "2026-12-21｜ZrTe3-xSx ZrTe2.985S0.015 sulfur substitution tritelluride charge density wave thesis。2026-12-21｜ZrTe3 ZrS3 sulfur doping superconductivity patent arXiv。2026-12-21｜zirconium trichalcogenide selenium sulfur ZrTe3 alloy CDW superconductivity thermal transport",
+    "limitations": [
+      "Se 取代已有充分先例，稀 S 位点、单相生长和新颖性均待核。"
+    ],
+    "ideas": [
+      {
+        "id": "zrte3-dilute-s-chain",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "用 ZrTe₃ 的稀 S 系列区分跨链连通与电荷密度波整体减弱",
+        "material": "ZrTe₃₋ᵧSᵧ，S 名义替代 Te 位，位点 Te1/Te2/Te3 及局部电荷转移均待确认。以两档低名义 y 作为筛选。",
+        "evidenceLevel": "已读 arXiv:2612.30730v1 图1–5及 Experimental Section。同片屏蔽和超快反射同时保留 CDW 振幅模，Se 链位依 STM 与计算支持。",
+        "question": "实际含量相近的稀 S、稀 Se 取代样中，低场屏蔽增强是否出现在 CDW 相关长度和热容跃迁改变之前？",
+        "prediction": "若局部链间连通性先增强，稀 S 的屏蔽可能在相同热容起始、近似保持 CDW 波矢时先增强。若 S 引入更强散射导致 CDW 卫星峰展宽且屏蔽下降，则所用幅度的化学扰动破坏连通。",
+        "basis": "名义等价的硫族替换大体保持电子计数。与 Se 相比 S 更小、较具电负性且 3p 比 Te 5p 更局域，可能较明显地改变链键长、Te2–Te3 的键角、化学压力、层间重叠和配体 SOC。Zr 为 4d 元素，非磁性替换不引入磁性 3d 稀释。混合价态与缺硫/缺碲的电荷补偿仍须测。S 是否优先进入链面、聚集或形成 ZrSₓ 有待检验。S 用于加大配体差异，Se 保持阳性参照，Hf 只作为金属位几何近邻。",
+        "difference": "Se 取代已发表，本期预印本也已测试稀 Se。此处用 S／Se 实际含量配对，以同批的 CDW 相关长度、元素占位、屏蔽和热容检验连通假设。",
+        "plan": [
+          "根据母相 CVT 可用路线制母相、Se 参照与两档稀 S。先量粉末/单晶衍射、WDS 截面实际 S 与缺陷和杂相，低浓度加局域谱。",
+          "用同片或同一有坐标的晶片段做低场磁化、热容及衍射 CDW 卫星峰。再量面内两方向输运和拉曼。先无参数比较起始顺序，再做相干模型。"
+        ],
+        "controls": [
+          "ZrTe₃、实测稀 Se 约同原子分数、两炉稀 S、成分一致时的厚度与退磁对照。ZrS₃ 只作竞争相/端元参考。"
+        ],
+        "falsifiers": [
+          "屏蔽、热容和光谱隙一同提高且没有连通与热容起始的可重复分离，则本次数据不支持连通变化先发生。",
+          "若两炉实际 S 不可量、相分离或位点主在顶部而非链，暂停链位类比。"
+        ],
+        "feasibility": "先依赖 CVT、WDS、XRD、低温热容与磁化。只有能确认低含量单相才安排低温同步辐射与原子分辨谱。",
+        "risks": "源挥发率与输运行为不同，可能析出 Zr 硫化物、产生空位或出现富 S 尾端。不要按名义浓度画物性相图。",
+        "nextStep": "先做母体与一档文献 Se 对照，把热容和磁化归一化。并行制一炉低 S 做面扫和截面相纯筛选。",
+        "queries": [
+          "2026-12-21｜ZrTe3-xSx ZrTe2.985S0.015 sulfur substitution tritelluride charge density wave thesis",
+          "2026-12-21｜ZrTe3 ZrS3 sulfur doping superconductivity patent arXiv",
+          "2026-12-21｜zirconium trichalcogenide selenium sulfur ZrTe3 alloy CDW superconductivity thermal transport"
+        ],
+        "remainingChecks": [
+          "补查专利族、相图数据库、S 低固溶的异名论文、近邻晶体合成及完整学位资料。"
+        ],
+        "priorArt": [
+          {
+            "title": "Superconductivity and Charge Density Wave in ZrTe₃₋ₓSeₓ",
+            "url": "https://doi.org/10.1038/srep26974",
+            "overlap": "已实测 Se 组成系列、CDW 与超导。",
+            "access": "公开期刊正文"
+          },
+          {
+            "title": "Thermal transport and mixed valence in ZrTe₃ doped with Hf and Se",
+            "url": "https://arxiv.org/abs/2202.13438",
+            "overlap": "金属位 Hf 与配体位 Se 的不同效应及混合价线索。",
+            "access": "公开摘要与 PDF 摘录"
+          },
+          {
+            "title": "Femtosecond electron and lattice dynamics in the quasi-1D transition metal trichalcogenide ZrTe3",
+            "url": "https://www.politesi.polimi.it/handle/10589/201354",
+            "overlap": "母体超快电子及晶格动力学的学位工作。",
+            "access": "公开学位元数据与摘要"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把 Se 取代 ZrTe₃ 本身作为新方向",
+        "url": "https://doi.org/10.1038/srep26974",
+        "reason": "直接工作已有发表，改为受控、可证伪的比较。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-21",
+    "scope": "2026-12-21｜Cr2O3 Ga doping Cr2-xGaxO3 magnetoelectric electric field memories paramagnetic。2026-12-21｜chromia gallium antiferromagnetic surface domain memory patent thesis arxiv。2026-12-21｜Ga doped Cr2O3 magnetoelectric corundum Ga delta layer",
+    "limitations": [
+      "Ga 掺杂已有报道，高温分步写入、等剂量深度对照和权利项仍待核。"
+    ],
+    "ideas": [
+      {
+        "id": "chromia-ga-layer-depth",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "把稀 Ga 层放在 Cr₂O₃ 界面或内部，检验顺磁态写入的电偏置来自哪里",
+        "material": "沿 [0001] 的 Cr₂O₃／(Cr₁₋ₓGaₓ)₂O₃ 同结构叠层。假定 Ga³⁺ 位于 Cr³⁺ 八面体位。实际分布和占位待核。",
+        "evidenceLevel": "已读 12 月 20 日期刊正文图1–4、Methods 与 SI S1–S5，并与 arXiv v1 对照。体单晶中预写电场后短接仍能改变随后的磁冷状态。Ga 掺杂刚玉型样品已有公开报道。",
+        "question": "在总 Ga 剂量相同的外延片上，稀 Ga 层紧贴电极或埋入膜中，是否会不同地改变写场偏置与等待弛豫？",
+        "prediction": "若偏置主要由母体靠近电极的可逆极性结构产生，改变界面层应更显著地改变相界偏移和短接后的衰减曲线。若在匹配低温有序度与泄漏后埋层效应相当，则需把体陷阱或跨膜应力纳入模型。",
+        "basis": "Ga³⁺ 与 Cr³⁺ 同价。六配位尺寸相近，Ga³⁺ 闭壳层、可保留名义电荷中性并稀释磁交换。与较小 Al³⁺ 相比，可设计成减小平均化学压力变化的实验变量，局部 Ga–O 键和界面偶极仍可变。Cr 3d 自旋位减小之后会改变磁关联，Ga 自身不引入未充满磁性 d 壳。两层刚玉外延中应变、氧缺陷、电极注入及开关位点偏好均需核实。均匀低掺杂在本题只作对照，母体相应尽可能保留。",
+        "difference": "已有 Ga 掺杂 α-Cr₂O₃ 的结构、磁性和非线性 I–V。这里操纵等剂量 Ga 的深度分布，并复查高温写电、短接、磁冷读出的相界与弛豫。",
+        "plan": [
+          "同衬底同炉沉积未掺杂参考、靠电极稀 Ga 层和埋在膜中的等剂量 Ga 层，统一总厚度、氧条件和接触。用 XRD/RSM、截面 STEM-EELS 或 SIMS 查相、应变、实际 Ga 梯度。",
+          "以各样品实测 TN 设同一相对写入温度，短接后扫等待时间，用 ±E 写入与仅磁冷读出。测漏电、电荷释放、磁电饱和参照和小场补偿点。"
+        ],
+        "controls": [
+          "母相、等 Ga 总剂量的两种深度、均匀稀 Ga 片。保持同电极并另作一组接触金属对照。Ga₂O₃ 端元只作为结构和相析出参考。"
+        ],
+        "falsifiers": [
+          "界面层和埋层偏置变化在重复实验中相同，且与漏电同步，表面局部结构主导的预测未获支持。",
+          "若 Ga 深度不可分或相纯与磁电读出不能配对，暂停位置归因。"
+        ],
+        "feasibility": "先在已有氧化物 PLD 或 MBE 平台验证同厚度母膜的双支读出。掺杂源、SIMS 和低漏电高温夹具是前期条件。",
+        "risks": "Ga 扩散可能抹平深度差，磁稀释与氧空位均可改变 TN。若两轮不能配对厚度、实际成分和饱和读出，停止拟合位置效应。",
+        "nextStep": "先做一对母相薄膜量 TN、漏电和传统磁电冷却分支，再做靠近界面与埋层的等剂量样品。",
+        "queries": [
+          "2026-12-21｜Cr2O3 Ga doping Cr2-xGaxO3 magnetoelectric electric field memories paramagnetic",
+          "2026-12-21｜chromia gallium antiferromagnetic surface domain memory patent thesis arxiv",
+          "2026-12-21｜Ga doped Cr2O3 magnetoelectric corundum Ga delta layer"
+        ],
+        "remainingChecks": [
+          "逐条查专利族及权利项，补查 Ga 深度剖面和高温电写同一流程的引文链。"
+        ],
+        "priorArt": [
+          {
+            "title": "Doping of Ga in antiferromagnetic semiconductor α-Cr2O3 and its effects on magnetic and electronic properties",
+            "url": "https://doi.org/10.1016/j.jmmm.2017.01.075",
+            "overlap": "已有 Ga 固溶、磁稀释和电学双稳性。",
+            "access": "出版社公开摘要"
+          },
+          {
+            "title": "Voltage-Controlled Magnetization in Chromia-Based Magnetic Heterostructures",
+            "url": "https://digitalcommons.unl.edu/dissertations/AAI28713372/",
+            "overlap": "Cr₂O₃ 边界磁化及电控反铁磁畴。",
+            "access": "公开学位论文摘要"
+          },
+          {
+            "title": "On the sign of the linear magnetoelectric coefficient in Cr₂O₃",
+            "url": "https://arxiv.org/abs/2309.02095",
+            "overlap": "磁电系数的符号标定与畴方向。",
+            "access": "公开预印本摘要"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把 Ga 掺杂刚玉 Cr₂O₃ 本身作为新材料",
+        "url": "https://doi.org/10.1016/j.jmmm.2017.01.075",
+        "reason": "直接工作已有发表，改为受控、可证伪的比较。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "schemaVersion": 1,
     "reviewedAt": "2026-12-18",
