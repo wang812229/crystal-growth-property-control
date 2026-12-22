@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-22",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-22",
+  "scope": "检索日刊母体、低掺 S/Se 合金、周缘富集、1T′→2H 动力学。查论文、预印本、专利说明书和学位记录。",
+  "limitations": [
+    "均匀合金明确已有工作。沿边等剂量对照、权项与引文链待补。候选结构的制备、稳定性和新颖性待确认。"
+  ],
+  "ideas": [
+    {
+      "id": "mosse-rim-1t-prime-retention",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "title": "用硒富集边缘的 1T′-MoS₂₋ₓSeₓ 圆片检验回相起点",
+      "material": "整体低 Se 的 1T′-MoS₂₋ₓSeₓ 纳米片。中心硫富集，周缘具有可定量 Se 梯度，假定 Se²⁻ 占 S²⁻ 位。面内位置、层间偏置及空位待测。",
+      "evidenceLevel": "本期 Zhang 等 10.1021/acsami.6c21385 只读摘要，报告圆盘、3–4 nm 与 1T′。历史旁证为 Nature Materials 公开正文图2及 Methods，其中常规化学剥片部分近边缘有 2H 特征。",
+      "question": "匹配总 Se、初始相比例和片厚后，周缘富 Se 片是否比均匀低 Se 更明显地延后边缘 2H 形核或相界内移？",
+      "prediction": "若边缘回相经局域滑移形核且该组成提高其动力学代价，富边组会先改变边缘转变时间和位置，再改变全片初期相分数。若相变位置与缺陷和氧分布关联更强，或均匀样有相同延迟，应纳入平均键环境和表面化学效应。",
+      "basis": "S/Se 同族等价置换大体保持名义 Mo⁴⁺ 4d² 计数；同配位下 Se 更大、更易极化，4p 较扩展，可能改变 Mo–X 键与局部应变、层间滑移和配体 SOC。该设计不稀释 Mo 位且不假设新增磁矩。与 Te 相比 Se 的尺寸和轨道改变相对温和。空位、原有添加剂残留、重堆叠会改变配位和电子数。需核 Janus 垂直偏置、2H、MoSe₂ 析出及富 Se 相分离。",
+      "difference": "混合硫属和边缘相关稳定化已有先例。此处用相同全片 Se 总量的均匀与富边样，在同片追踪相变首个空间位置和时间。",
+      "plan": [
+        "制纯母体、均匀低 Se 与周缘低量硒化的筛选片。用位置掩膜或边缘优先处理做小样。母文具体温程待核。用 AFM、纳米 XRF 或 STEM-EDS 定量实际总 Se 和面内分布，再用衍射确认起始相。",
+        "固定厚度与表面环境，定时低功率拉曼定位同片相区，并用独立低剂量电子衍射片校验。统一温度与氧湿度、保留惰性环境和探针空白。随后关联片电阻与同面积界面阻抗。"
+      ],
+      "controls": [
+        "纯母体、周缘富 Se、等量均匀 Se、无 Se 的同热历史样品。MoSe₂ 和 2H-MoS₂ 用作相和化学参考。"
+      ],
+      "falsifiers": [
+        "在起始比例、厚度和实际总 Se 匹配时，富边组与均匀组的形核分布和时间相同于误差内，则延迟假说未获支持。",
+        "若 Se 富集来自附着颗粒或垂直 Janus 层，停止归因于面内硫属梯度。"
+      ],
+      "feasibility": "先用 AFM、低功率 Raman 和电子衍射确定纯片的可重复成核位置。边缘窄于光斑时需共享纳米化学和局域衍射装置。",
+      "risks": "电子束和激光都可能诱导回相，周缘处理还可能引入额外空位。若两轮无法得到等总量且初始相可配对的样品，暂缓解释物性。",
+      "nextStep": "复现纯母片的边缘与片内成核统计。并行用一组掩膜小样验证能否做出可分辨的实际硒梯度。",
+      "queries": [
+        "2026-12-22｜1T prime MoS2-xSex MoSSe selenium enriched edge rim lateral gradient 2H nucleation Raman",
+        "2026-12-22｜MoS2 Se edge 1T phase retention uniform alloy thesis patent",
+        "2026-12-22｜1T MoSSe hydrothermal ambient phase stability arXiv dibenzyl disulfide"
+      ],
+      "remainingChecks": [
+        "补 WO2026237626A1 的权项和家族、2021 合金全文中的侧向定量数据、ACS 母文与 SI。核是否已有同总量的边缘/均匀成核对照。"
+      ],
+      "priorArt": [
+        {
+          "title": "Scalable manufacture of nearly pure-phase metallic MoS2 nanosheets",
+          "url": "https://publications.diamond.ac.uk/pubman/downloadpublicationdocument?publicationDocumentId=14537",
+          "overlap": "图2比较两类剥片的拉曼相区，常规剥片的部分边缘及内部可见 2H 特征。",
+          "access": "机构公开 PDF 图2、Methods"
+        },
+        {
+          "title": "High Stability of 1T-Phase MoS2xSe2(1–x) Monolayers Under Ambient Conditions",
+          "url": "https://doi.org/10.1021/acs.jpcc.1c00212",
+          "overlap": "均匀 S/Se 合金的相稳定性已测。",
+          "access": "公开摘要"
+        },
+        {
+          "title": "Phase selective hydrothermal synthesis of 1T MoS2 and Janus 1T MoSSe for the hydrogen evolution reaction",
+          "url": "https://doi.org/10.1039/D5MA00395D",
+          "overlap": "水热 1T 硫化物及垂直 Janus 硫硒化物已有先例。",
+          "access": "公开摘要与正文片段"
+        },
+        {
+          "title": "High-purity metastable 1T′-phase nanosheets for sustainable noble metal recovery and catalytic composite synthesis",
+          "url": "https://eureka.patsnap.com/patent/WO2026237626A1",
+          "overlap": "公开了边缘、缺陷稳定 1T′ 及混合硫属的部分实施方式。",
+          "access": "公开专利说明书片段"
+        },
+        {
+          "title": "Investigation on 1T to 2H Phase Transition of Molybdenum Disulfied Nanosheets",
+          "url": "https://digitalcommons.memphis.edu/etd/1629/",
+          "overlap": "空气和真空的热回相均有实验，支持严格配对氧环境。",
+          "access": "学位题录和摘要"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "把均匀 S/Se 合金提高 1T 稳定性本身当作本站预测",
+      "url": "https://doi.org/10.1021/acs.jpcc.1c00212",
+      "reason": "组成和相稳定性已实测，改为固定总量的空间分布对照。"
+    }
+  ]
+}
