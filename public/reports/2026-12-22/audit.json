@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "window": "北京时间 2026-12-22 00:00–12:40。期刊按在线日期，arXiv 当日公告未核齐。",
+  "window": "北京时间 2026-12-22 00:00–12:47。期刊按在线日期，arXiv 当日公告未核齐。",
   "coverageComplete": false,
   "counts": {
     "total": 2,
@@ -2099,8 +2099,17 @@
         ]
       ],
       "hits": null,
-      "rows": [],
-      "included": 0,
+      "rows": [
+        {
+          "doi": "10.1021/acsami.6c21385",
+          "title": "Morphology-Programmable One-Step Synthesis of 1T′-MoS2 for High-Performance Electrochemical Gating in Organic Transistors",
+          "date": "2026-12-22",
+          "decision": "include",
+          "reason": "选入本期在线先发，版本和实读部分见逐篇。",
+          "source": "https://doi.org/10.1021/acsami.6c21385"
+        }
+      ],
+      "included": 1,
       "verifiedCrossrefDates": [],
       "retries": [
         {
@@ -4038,42 +4047,6 @@
           ]
         }
       ],
-      "additionalRequests": []
-    },
-    {
-      "source": "ACS Applied Materials &amp; Interfaces",
-      "url": "https://doi.org/10.1021/acsami.6c21385",
-      "hits": null,
-      "included": 1,
-      "rows": [
-        {
-          "doi": "10.1021/acsami.6c21385",
-          "title": "Morphology-Programmable One-Step Synthesis of 1T′-MoS2 for High-Performance Electrochemical Gating in Organic Transistors",
-          "date": "2026-12-22",
-          "decision": "include",
-          "reason": "选入本期在线先发，版本和实读部分见逐篇。",
-          "source": "https://doi.org/10.1021/acsami.6c21385"
-        }
-      ],
-      "verifiedCrossrefDates": [],
-      "additionalRequests": []
-    },
-    {
-      "source": "Journal of the American\nChemical Society",
-      "url": "https://doi.org/10.1021/jacs.6c17607",
-      "hits": null,
-      "included": 1,
-      "rows": [
-        {
-          "doi": "10.1021/jacs.6c17607",
-          "title": "Diboride-Derived Boron Templates for Borophene: Metal-Tunable Interfaces and Precursor Response to Metal Extraction",
-          "date": "2026-12-22",
-          "decision": "include",
-          "reason": "选入本期在线先发，版本和实读部分见逐篇。",
-          "source": "https://doi.org/10.1021/jacs.6c17607"
-        }
-      ],
-      "verifiedCrossrefDates": [],
       "additionalRequests": []
     }
   ],
