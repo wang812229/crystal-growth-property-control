@@ -2,7 +2,8 @@
 import type { Metadata } from 'next';
 export const metadata:Metadata={title:'往期归档｜每日文献简报',description:'按日期浏览每日文献简报。'};
 const issues=[
-["2026-12-22", "2026.12.22", "第 116 期 · 2 篇 · arXiv 待核", "1T′-MoS₂ 的相与片形可同时调节，值得核实同批相鉴定。二硼化物的金属抽取对照给出 MgB₂ 优先去金属的证据，产物的长程有序仍待验证。", "1T′-MoS₂"],
+["2026-12-23", "2026.12.23", "第 117 期 · 12 篇 · arXiv 回溯补读", "两篇镍酸盐预印本把高压电阻起始与零阻明确分列。c-BAs 的五周六管复验提供毫米级生长窗口，Cr₅Te₈ 的卫星峰为同片磁阻对照提供直接靶标。", "镍酸盐 / c-BAs / Cr₅Te₈"],
+["2026-12-22", "2026.12.22", "第 116 期 · 2 篇 · arXiv 补核见 23 日", "1T′-MoS₂ 的相与片形可同时调节，值得核实同批相鉴定。二硼化物的金属抽取对照给出 MgB₂ 优先去金属的证据，产物的长程有序仍待验证。", "1T′-MoS₂"],
 ["2026-12-21", "2026.12.21", "第 115 期 · 11 篇 · 11 正文", "稀 Se 改变 ZrTe₃ 的超导屏蔽，仍可追踪 CDW 振幅模。MnTe₂ 自助熔剂的质量对照把弱磁记忆推到可复验水平。EuB₆ 的公开录用稿提供电流调畴的同区对照。", "ZrTe₂.₉₈₅Se₀.₀₁₅"],
 ["2026-12-20", "2026.12.20", "第 114 期 · 2 篇 · 1 正文", "Cr₂O₃ 的同行评议先发稿表明，顺磁态的电场处理会影响撤场后的反铁磁畴选择。Fe₃GaTe₂ 的局域加热和能斯特读出已核到期刊摘要。", "Cr₂O₃"],
 ["2026-12-18", "2026.12.18", "第 113 期 · 13 篇 · 13 正文", "122 型钡铬钴砷化物的自助熔剂生长带来毫米片与明显的炉内 Co 分散。锰修饰 KNN 的反相界限制畴推进。铜氧化物压致超导变化和 VOCl 偏振切换分别提供压力和光谱标定的实验入口。", "Ba(Cr₁₋ₓCoₓ)₂As₂"],
@@ -120,7 +121,7 @@ const issues=[
  ['2026-08-29','2026.08.29','第 004 期 · 3 篇 · 全部全文','缺陷、光生相变与器件可靠性','KTN 晶体 · NiPS₃ · Si/SiGe'],
  ['2026-08-28','2026.08.28','第 003 期 · 4 篇','以 CrSb 和 g 因子为线索','CVT · Flux · 反铁磁 · 超导 · 半导体']];
 const months=[...new Set(issues.map(issue=>issue[0].slice(0,7)))].sort().reverse();
-export default function Archive(){return <main className="archive-page"><header className="site-header"><a className="brand" href="/"><span className="brand-mark">文</span><span>每日文献简报</span></a><nav aria-label="主导航"><a href="/reports/2026-12-22">今日简报</a><a href="/materials">材料时间线</a><a href="/search">智能检索</a><a href="/weekly">本周趋势</a><a href="/ideas">研究设想</a><a href="/workspace">我的研究</a><a className="active" href="/archive">归档</a></nav><div className="live-chip"><span/> 核验后更新</div></header><div className="archive-editions">
+export default function Archive(){return <main className="archive-page"><header className="site-header"><a className="brand" href="/"><span className="brand-mark">文</span><span>每日文献简报</span></a><nav aria-label="主导航"><a href="/reports/2026-12-23">今日简报</a><a href="/materials">材料时间线</a><a href="/search">智能检索</a><a href="/weekly">本周趋势</a><a href="/ideas">研究设想</a><a href="/workspace">我的研究</a><a className="active" href="/archive">归档</a></nav><div className="live-chip"><span/> 核验后更新</div></header><div className="archive-editions">
    <section className="edition-intro"><h1>简报归档</h1><p>按日期查阅各期的论文、物性证据和实验建议。</p>
     <nav className="archive-month-nav" aria-label="按月份跳转">{months.map(month=><a href={'#month-'+month} key={month}>{month}</a>)}</nav>
    </section>

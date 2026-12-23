@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-23",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-23",
+  "scope": "核母体 Cr₅Te₈、硒取代系列、单斜多型、倾斜调制与磁阻。区分已制备的硒碲合金和本期提出的同片、同占位检验。",
+  "limitations": [
+    "已核先前合金和结构。没有完成组合物专利权项、学位论文完整参考链与全部数据库检索。新颖性、低浓度单斜稳定性和可合成性均待核。"
+  ],
+  "ideas": [
+    {
+      "id": "cr5te8-se-site-locked-mr",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 4,
+      "title": "在单斜 Cr₅(Te₁₋ₓSeₓ)₈ 中固定插层 Cr 占位，检验倾斜调制与磁阻是否同步",
+      "material": "名义 Cr₅(Te₁₋ₓSeₓ)₈，设置 x=0、0.01、0.03 的初始筛选点。以衍射核保留 C2/m 和匹配的 Cr4/Cr7 占位。假定 Se²⁻ 替代 Te²⁻，不同 Te 位点的占比未知。",
+      "evidenceLevel": "Vaninger 等 arXiv:2612.33566v1 已读正文图 1–4 及内嵌 SI。170 K 的磁性卫星峰、80 K 基线和拟三方索引来自中子实测，Cr4/Cr7 占位来自考虑孪晶的精修，比较用的磁阻轨迹来自已发表前文。",
+      "question": "在 Cr 占位、厚度和同一载流方向匹配后，Se 微量取代能否系统改变消除倾斜卫星所需磁场，并使负磁阻随之移动？",
+      "prediction": "若缩短部分间层键程有利于共线交换，扣除背景的 (2 0 ±1/3) 卫星峰应随实际 x 更早被场抑制，同片负磁阻峰值场随之降低。若 SOC、键角或杂质散射主导，趋势可反向或磁阻与卫星解耦。",
+      "basis": "Te 与 Se 同族，在匹配配位、名义二价阴离子的比较下 Se 的尺度更小、4p 更局域且 SOC 一般弱于 Te 5p，局域 Cr–X 键、键角及层距因而可变。选 Se 以保留 Cr 3d 磁性网络和名义电子计数。S 的配位跨度和失配更强，Cr 位掺杂则会直接稀释或改变 3d/4d/5d 磁交换。Cr–Cr 直接交换、Cr–X–Cr 路径、位点优先、Cr 迁移、化学无序、磁矩变化和实际电荷转移均需独立测量。竞争相包括三方 Cr₅Te₈、Cr–Se 相及层间混相。",
+      "difference": "已知 Cr₅Te₈₋ₓSeₓ 制备及多型演化从候选原创内容中排除。拟检验的是在单斜相并固定插层占位和近似载流条件时，倾斜峰与磁阻是否在同一样品、同一场历史下共同漂移。",
+      "plan": [
+        "用同一原料批次制备母体和两个低 Se 名义浓度。预先筛选同相切片。定量实际 Se、Te、Cr 和成分分布，用孪晶解析单晶 XRD 与 WDS 联合排查相分离和不同 Cr 占位。",
+        "先做常规磁化、同几何四探针和热史配对，再在有足够体积的样品上申请同载荷中子衍射。记录卫星峰积分强度与主峰归一，比较上下扫和多温度。压力或位错导致的键长变化用不掺杂温和弹性应变对照。"
+      ],
+      "controls": [
+        "母相 x=0 的不同批、低 Se 两点、零掺杂同热史和同厚度；用已知三方多型及硒富相衍射图谱作为相鉴别参考，不预设高硒端元同构。"
+      ],
+      "falsifiers": [
+        "若在统计误差外只有磁阻改变而卫星场响应不动，交换调制同步假说不成立。",
+        "若卫星变化完全随 Cr7 补占或三方比例变动，应停止把它归因于 Se 的局域配位。"
+      ],
+      "feasibility": "已有单晶衍射、WDS 和低温磁输运可做第一轮。只有在母体及低 Se 相的晶量、Cr 占位和磁阻均通过匹配后进入中子机时。",
+      "risks": "该组成可能在相关温程下只形成三方多型或分相，实际位点和占比可受热史支配。两轮未能获得可配对的单斜相，暂停进行机制归因。",
+      "nextStep": "先复测母体同片磁阻窗口和低场回线，再筛查实际 Se 水平与 C2/m 占位，决定是否需要高分辨中子。",
+      "queries": [
+        "2026-12-23｜Cr5Te8 Cr5Te8-xSex solid solution monoclinic neutron canting magnetoresistance Bensch Part II",
+        "2026-12-23｜Cr5Te8 selenium magnetoresistance patent thesis chromium telluride",
+        "2026-12-23｜Cr(Te,Se) layered chromium vacancy anisotropy magnetoresistance arxiv"
+      ],
+      "remainingChecks": [
+        "补硒含量与磁性全组成图、相应专利数据库同义命名和权项，以及是否已有在同片同步记录卫星和电输运的工作。"
+      ],
+      "priorArt": [
+        {
+          "title": "Substitution of selenium into chromium telluride series, part I",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022459604002762",
+          "overlap": "考察硒碲富集与三方竞争相，需查全组成及实验报告。",
+          "access": "出版社题录和摘要"
+        },
+        {
+          "title": "Magnetic properties and low temperature X-ray studies of the weak ferromagnetic monoclinic and trigonal chromium tellurides Cr5Te8",
+          "url": "https://doi.org/10.1016/j.jssc.2003.09.041",
+          "overlap": "母体单斜/三方和 Cr 成分敏感性已有磁性与衍射实验。",
+          "access": "出版社正文片段及摘要"
+        },
+        {
+          "title": "Diana Benea 学位论文",
+          "url": "https://edoc.ub.uni-muenchen.de/4453/1/Benea_Diana.pdf",
+          "overlap": "公开第 134、139 页线索确认硒合金路线与占位、多型风险。",
+          "access": "机构公开学位论文"
+        },
+        {
+          "title": "Peculiar magnetic and magneto-transport properties in a non-centrosymmetric self-intercalated van der Waals ferromagnet Cr5Te8",
+          "url": "https://arxiv.org/abs/2404.03391",
+          "overlap": "是三方分支的磁输运比较，可用于筛除结构混淆。",
+          "access": "arXiv 摘要"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "把硒取代 Cr₅Te₈ 或存在 Cr–Te–Se 合金作为原创候选",
+      "url": "https://edoc.ub.uni-muenchen.de/4453/1/Benea_Diana.pdf",
+      "reason": "文献已经直接披露硒取代系列制备，改为在占位约束下检验耦合关系。"
+    }
+  ]
+}

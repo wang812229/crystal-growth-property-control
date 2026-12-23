@@ -1,0 +1,718 @@
+{
+  "date": "2026-12-23",
+  "issue": "117",
+  "headline": "两篇镍酸盐预印本把高压电阻起始与零阻明确分列。c-BAs 的五周六管复验提供毫米级生长窗口，Cr₅Te₈ 的卫星峰为同片磁阻对照提供直接靶标。",
+  "hotspot": "两篇镍酸盐预印本把高压电阻起始与零阻明确分列。c-BAs 的五周六管复验提供毫米级生长窗口，Cr₅Te₈ 的卫星峰为同片磁阻对照提供直接靶标。",
+  "searchWindow": "北京时间 2026-12-23 00:00–11:26。在线期刊按日期核验，arXiv 回溯至 12 月 22 日公告。",
+  "accessSummary": "12 篇均为 12 月 22 日 arXiv 批次的新投或交叉回溯，覆盖 4 个板块。正式期刊独立收录 0，入选全文可访问及精读均 12，仅摘要 0。12 月 23 日 arXiv 批次待核。",
+  "papers": [
+    {
+      "id": "2612.33008",
+      "title": "Signatures of superconductivity above 116 K in a pyramid nickelate under high pressure",
+      "titleZh": "高压下金字塔配位镍酸盐中 116 K 以上的超导迹象",
+      "arxivId": "2612.33008",
+      "material": "La₄Ni₃O₈₋δ",
+      "category": "高温与非常规超导",
+      "institutions": "山东大学、高压科学与技术先进研究中心、上海极端环境材料前沿研究实验室、浙江大学、青岛科技大学等，完整署名单位见 v1 首页",
+      "authors": "Lingzhen Wang; Di Peng; Yunong Wang; Tao Luo; Yuxin Liu; Donghan Jia; Jiyong Liu; Feiyu Li; Jiaxin Yan; Jiaqi Chen; Zhenfang Xing; Na Du; Fujun Lan; Yilan Yu; Fei Zhang; Yuzhu Wang; Hongbo Lou; Zhidan Zeng; Xinyu Wang; Yehua Huang; Joao Elias F. S. Rodrigues; M. Mezouar; Huiyang Gou; Qiaoshi Zeng; Xutang Tao; Junjie Zhang",
+      "journal": "arXiv",
+      "date": "2026-12-22 新投公告",
+      "published": "2026-12-23",
+      "doi": "https://arxiv.org/abs/2612.33008v1",
+      "fullText": "https://arxiv.org/pdf/2612.33008v1",
+      "access": "全文精读 · 正文、Methods、图 1–5、Extended Data 1–5。独立补件与可下载原始数据未核",
+      "readingStatus": "full",
+      "method": "助熔剂单晶、拓扑还原、静水与非静水输运、同步辐射粉末和单晶衍射。",
+      "conclusion": "#6 的高温电阻下降起始 116.5 K，零阻端约 3.1 K。室温衍射在约 21.6 GPa 出现结构转换线索，不能单凭它为高温电阻起始指定唯一微观机制。",
+      "rating": "A",
+      "versionNote": "arXiv:2612.33008v1，首次提交 2026-12-20。12 月 22 日官方新投，12 月 23 日回溯补读。",
+      "tags": [
+        "arXiv",
+        "回溯补读",
+        "La₄Ni₃O₈₋δ"
+      ],
+      "sections": [
+        {
+          "title": "问题与对照",
+          "text": "低压 T′ 型三层 La₄Ni₃O₈ 有方平面 Ni 配位及既有的电荷和自旋条纹线索。先前高压粉末衍射提出 T* 模型，早期多晶输运在加压后仍呈绝缘。此稿把问题转为用可定向的还原单晶同步建立两个证据链。其一是压致氧配位重排是否可由不止一种衍射方法看到，其二是在可重复的镍酸盐样品中能否测到随压力演化且受外场抑制的电阻下降。这两条证据来自不同样品或加载，因果归属尚需同一样品闭合。"
+        },
+        {
+          "title": "前驱体与还原",
+          "text": "图 1 和 Methods 先用空气中 NaCl/KCl 助熔剂制备 La₄Ni₃O₁₀₋δ。La₂O₃、NiO 各标 99.99%，预烘 1000 °C 24 h。文中 Methods 写 La:Ni=2:3，同时把配方母相写成 La₄Ni₃O₁₀，熔剂质量比列为 1:14:16。这两处的化学计量表述存在差异，重复制备应核对实际称量表及母相分析。作者给出高温保温 1025 °C 24 h，再到 945 °C 保温 192 h。取约 0.1 g 晶体与 0.25 g 97% LiAlH₄ 在坩埚内物理隔离，约 10⁻⁵ Pa 下按约 1.4 °C/min 升温到 280 °C，考察 10–30 h。优先核 25 h、15 h、30 h 三组的衍射和输运，实际 δ、还原气氛分压、反应物到样品的距离及成相产率正文未报告。作者把 30 h 样品的输运缺失解释成过还原，直接定量氧含量仍待。"
+        },
+        {
+          "title": "结构、质量与尺寸",
+          "text": "图 1c 粉末 Rietveld 用低压相模型得 a=3.9687(6) Å、c=26.1061(5) Å，Rwp=4.47%、Rp=3.37%、GOF=1.56，图 1d 显示表面定向反射 (00l)。图 2a,b 的 SEM 可见微裂纹。图 2c 的 EDS 对两片若干点给出近 4:3 的 La:Ni，图 2d 五片 Raman 峰位相近。该组合支持阳离子组成和常压结构的一致性。氧缺陷的绝对量、晶片内部的缺陷梯度及还原诱导微裂纹的连续性仍无独立成像或氧分析。单晶尺寸 0.114×0.097×0.097 mm³，296(2) K 采集 2255 帧，重构 (hk0)、(h0l) 见清晰反射并满足 I4/mmm 消光。常压输运约 105 K 见金属至绝缘异常，热容和磁化率的同温区特征见扩展数据；既有条纹归属来自先前衍射工作。"
+        },
+        {
+          "title": "四探针与压力链",
+          "text": "图 3a,b 跟踪氦介质 DAC 中 #6 自 6 至 68.2 GPa。正文报告 6 GPa 后约 105 K 异常已受抑，28.8 GPa 出现约 70 K 和 20 K 两段下降。高温段随压升高而低温段约维持 20 K。最高压附近高温段 116.5 K 是起始，低温插图的零电阻约 3.1 K，要求分列。Methods 给四根 Au 引线、200 μm 砧面、室温红宝石压力读数，涉及 2–300 K 和至 7 T。图 3c 图注的场扫标签为 67.1 GPa，正文按 68.2 GPa 描述，应核原始加载表及温度校准。图 3d,e 的 #7 在 71 GPa 见约 110 K 起始，扩展图 4 列其他晶体的压下曲线。横纵场方向误差、各晶片真实电流密度、绝对零阻检测限及局域低温压力分布正文未报告。"
+        },
+        {
+          "title": "相变证据与微观结论",
+          "text": "图 4a–c 在室温、约 21.6 GPa 的 T′(110)、(200) 附近出现肩峰；两轮粉末实验吻合，约 2.3 Å⁻¹ 一带可分出三峰。两相共存支持一阶转换解释。图 4d,e 的 Le Bail 提出面内收缩、c 轴伸长、体积变小。独立高压单晶衍射最高 41.2 GPa，1.4 GPa 的体心四方 I4/mmm 与常压相符，22.8 GPa 的 (206)/(204) 强度关系变动。40 GPa 单晶模型给中层方平面与外层 NiO₅ 金字塔，La–O–La 块重排，晶氧转移是结构拟合和化学推断。40.5 GPa 同步辐射粉末用该模型得 Rwp=5.96%、GOF=1.99。两种衍射一致是相变最强证据。200 μm DAC 中的压力梯度、两相区和 δ 可能改变导电通路，室温获得的平均结构未逐点映射到 116.5 K 附近每个输运晶粒。"
+        },
+        {
+          "title": "仪器、基准和不可互换的压力轴",
+          "text": "输运和两类衍射使用不同的压力标尺与几何。输运用样品旁红宝石 R1 线的室温位置，高温压标和标定下的镜面对称性仍要靠原始上机记录。两轮粉末同步辐射分别在 SSRF BL17UM（0.6209 Å，180 μm 砧面）和 HEPS ID31（0.2952 Å，100 μm），氦介质与 Au 内标，气膜原位调压，先做二维衍射图再用 Dioptas 方位积分，以 GSAS-II 做轮廓和结构精修。独立单晶使用约 20 μm 碎片、300 μm 砧、铼垫片，氦介质同装 Au 和红宝石。把粉末曲线中的肩宽和单晶 Bragg 强度相比较之前，应要求实测采集的温度和压标方法。尤其在两相区，粉末弱反射的权重可能受微区相分数、择优取向及非静液应力共同影响。"
+        },
+        {
+          "title": "把还原质量和样品筛选记录前置",
+          "text": "Methods 还列出 15、20、23、25、27、30 h 各批次进过高压输运，每次加载前做 Raman。若根据还原时间分组的论文图只挑最好的一片，不能推出最佳温程的整炉成功率。复验可预先设定样品登记和纳入标准，按实际电压噪声给零阻上限，过渡起点用固定斜率或固定温区外推，与简单 90% 正常电阻判据平行记录。先用 SEM 共定位裂纹、EDS 多点离散和拉曼线宽作为放行前原始数据，再按每炉母晶、每片位置、每次加载温压路径保留批次标签。若显著缩小压梯度后高温和低温电阻异常仍各自独立，进一步考虑双相或同相的不同连通阈值。若两段合并，再用同片成相与磁测评估压力历史的贡献。"
+        },
+        {
+          "title": "配位与模型下一步",
+          "text": "T′、T* 的判别看的是同一个层状框架中外侧 Ni 周围顶位氧的迁移与 La–O 隔层重组，不可只用 I4/mmm 标签归类。理论比较可先用同一压力的实验晶胞，固定成分，分别按两个结构位置计算可比的带形和磁序，然后允许顶位氧与预设 δ 的局部弛豫。实验优先追能区分两个候选的少数非等价反射和峰肩随压的滞后。若模型式能够解释室温粉末但不能解释低温同片的主要单晶强度关系，降低结构结论强度，并说明哪里尚需更直接的晶氧证据。"
+        },
+        {
+          "title": "证据优先级与下一炉",
+          "text": "先对照图 1c、2e–g 和扩展图 3，识别氧配位与微裂纹可能造成的差异，再沿图 3b,c 的起始、零阻、磁场抑制三套判据看图 4，最后才读图 5 相边界和理论背景。最高起始不是样品全体屏蔽温度，论文正文未报告 116 K 附近的高压体磁化率或热容异常。两步宽转变也可以由压力分布、成分不均匀或少量导电相跨接造成；零电阻证明有贯通路径，屏蔽体积分数仍不清楚。下一炉用同一前驱体批次切片配对 15/25/30 h，将切片的单晶反射宽度、SEM 裂纹和实际氧含量并列。氦环境中同时做低温三轴场下的 I–V、两种独立触点几何和原位多点压力校准。优先在同一载荷、同一片上增加微区衍射与交流互感，画出高温起始、零阻和屏蔽三条温线。若重复样仍只出高温起始且屏蔽未随之出现，应保留贯通路径或局域超导的解释。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "优先核样品、质量与直接物性",
+        "first": "正文、Methods、图 1–5、Extended Data 1–5。独立补件与可下载原始数据未核",
+        "focus": "#6 的高温电阻下降起始 116.5 K，零阻端约 3.1 K。室温衍射在约 21.6 GPa 出现结构转换线索，不能单凭它为高温电阻起始指定唯一微观机制。",
+        "next": "若重复样仍只出高温起始且屏蔽未随之出现，应保留贯通路径或局域超导的解释。"
+      },
+      "selectionStatus": "fallback"
+    },
+    {
+      "id": "2612.34695",
+      "title": "Robust production of cubic boron arsenide (c-BAs)",
+      "titleZh": "立方砷化硼（c-BAs）的可靠制备",
+      "arxivId": "2612.34695",
+      "material": "c-BAs",
+      "category": "晶体生长和物性调控",
+      "institutions": "中国科学技术大学生物医学工程学院、苏州高等研究院、物理学院",
+      "authors": "Zhexue Chen; Hongwei Ni; Nansen Chen; Bin Gui; Dongxue Chen",
+      "journal": "arXiv",
+      "date": "2026-12-22 新投公告",
+      "published": "2026-12-23",
+      "doi": "https://arxiv.org/abs/2612.34695v1",
+      "fullText": "https://arxiv.org/pdf/2612.34695v1",
+      "access": "全文精读 · 正文制备和表征各节，图 1–5 与表 1、2。独立补件未核",
+      "readingStatus": "full",
+      "method": "三温区化学气相输运；比较 As 比例、生长区温度和持续时间，并用 XRD、HRTEM、Raman、PL 和 XPS 核相。",
+      "conclusion": "900/825/800 °C 条件下，报告的 2–5 周产率由 2.1% 增至 15.4%。五周复验六管均获得毫米级样品。",
+      "rating": "A",
+      "versionNote": "arXiv:2612.34695v1，首次提交 2026-12-21。12 月 22 日官方新投，12 月 23 日回溯补读。",
+      "tags": [
+        "arXiv",
+        "回溯补读",
+        "c-BAs"
+      ],
+      "sections": [
+        {
+          "title": "问题和对照",
+          "text": "潜在实验瓶颈是毫米级 c-BAs 样块难以稳定获得，热导、载流子输运和缺陷信号很难在多片之间统计。该稿直接改变 B/As 初始比例、三温区控制和持续时间，报告晶体尺寸、产量与重复性，以减少偶得好样块的选择偏差。引言中的极高室温热导率和双极迁移率来自其他论文。本批实验的性能实测没有覆盖这两项，先把工艺复现与器件目标分开记录。"
+        },
+        {
+          "title": "样品制备和工艺窗口",
+          "text": "图 1 与方法文字列原料纯度 B 99.9999%、As 99.99999%、NH₄I 99.999%。示范管写 B 18.8 mg、As 0.3 g 和 NH₄I 0.1508 g。三者与名义 B:As=1:2.3 同时给出，按两种元素摩尔质量回算约为 1:2.30。石英管约 13 cm，内外径分别 8、10 mm。作者记录清洗、烘干和低水氧手套箱操作，H₂O/O₂ 低于 0.01 ppm，充料后抽空至低于 10⁻⁵ mbar 并封管。管内实际化学势、输运络合物和冷端压力未测。升温约 0.5 °C/min。文中给出设备设置 900/800/800 °C，也用测温区分保温时的 900/825/800 °C，应按具体装管位置校温。不要把设定值直接写成样品位置温度。"
+        },
+        {
+          "title": "组成和区温证据",
+          "text": "原料 B:As 分别用 1:1.0、1:1.5、1:2.0、1:2.3 做了比较，报告按相应原料可得量折算的 c-BAs 产率从 1.0% 到 3.4%。更富砷条件出现破管，作者没有将其计入成功工艺，也无连续增砷外推依据。固定 1:2.3 后的降温实验里，出现 3.4%、4.2%、5.0% 这一序列。该序列支持区温对量产敏感；温带划分、气相传质和成核密度同时变化，作者对输运的解释仍由结果反推。正文未报告逐管气相分析、蒸气分压、全部冷端沉积组成或已经控制的随机化装炉顺序。复验优先记录轴向沉积位置，并给出生长区实际温度的不确定度。"
+        },
+        {
+          "title": "相和晶体质量",
+          "text": "图 2a 的室温 XRD 中，2θ 约 32.3°、37.5°、54.1°、64.5°、67.8°、80.2°、89.2° 的主峰对应闪锌矿 (111)、(200)、(220)、(311)、(222)、(400)、(331)，作者给晶格常数 4.78 Å；(111) 的 2θ 峰宽约 0.12°。此值包含仪器分辨，不可当作外延摇摆曲线或位错密度。HRTEM 的选区清晰条纹支持局域结晶。室温 532 nm Raman 中约 700、720 cm⁻¹ 两峰的归属分别联系 ¹¹B 振动及 ¹⁰B 声子态密度，约 1401 cm⁻¹ 弱宽峰归为二阶散射。PL 主特征 1.728 eV，经与已有间接带边信息比较作归属；不直接给出绝对带隙或缺陷浓度。XPS 可见 B、As 与少量 O/C，拟合给 B–As 主峰与弱 As–O 分量。表面化学态证据不能替代体相 B/As、I 或 O 的痕量分析。单晶空间群独立精修、Laue 取向、各炉 WDS/ICP、B 同位素实测占比正文未报告。"
+        },
+        {
+          "title": "定量产量与可外推范围",
+          "text": "在文中 900/825/800 °C 系列，按 2、3、4、5 周排列，报道产率为 2.1%、5.0%、9.7%、15.4%，代表尺寸约 0.1、0.5、0.8、1 mm。较长时间同时允许更多传质或粗化，四点不足以从拟合斜率推定单一步长机制。五周条件的六次复验全部形成约 1.0–1.1 mm 晶体，产物质量 23.1–30.1 mg，作者报产率均超过 15%。这些结果区分有产物的反应管占比与原料折算的质量产率。各档的对等重复、尺寸分布、称量误差、全晶片取向分布和盲法统计未报告。最强结果是同一五周窗口六管均有毫米级样块。最薄弱环节是多炉物性和缺陷仍无和产量同等的统计。"
+        },
+        {
+          "title": "空间成核、形貌与相纯度",
+          "text": "图 1c 的代表晶块达到毫米尺度，图 1d EDS 能看到 B、As 分布在所测视野内较均匀。轻元素 B 的 EDS 定量和空间分辨有限，不能判断 B 空位。图 1e,f 的选区衍射可索引到闪锌矿 <110> 区轴，反射规则排列与局域有序支持同相鉴定。局域选区和粉末 XRD 验证的是不同尺度，在表面有弱 As 氧化且内部有利于高热导的情况下，两者可以并存。成炉质量验证仍需逐管抽样，必要时同时采样中部和较冷端的非目标沉积。单晶摇摆曲线和解理面到 Laue 取向的关系应随样块登记，避免用单个最清晰的选区结果替代整管晶体。"
+        },
+        {
+          "title": "输运反应是模型，不是量产检测",
+          "text": "方法段把 BI₃、As₄ 等作为温差输运的候选物种，从反应式解释输运剂的作用。该推理没有同步气相谱定量或时间轨迹。论文估算管内碘蒸气密度约 20 mg/cm³，实际高温总压及游离碘浓度未测，因此不应把估算值当作已测分压。不宜把长保温的非线性增长直接指定为某一反应的活化过程，还应考虑壁面沉积和初期过饱和。当目标是验证五周的质量增量，应把未形成毫米块的管和破裂管单独记录，并明确产出计量按哪部分质量计算。结晶次数、平均尺寸和体相杂质可各设置不同统计目标。"
+        },
+        {
+          "title": "扩展到物性前的最小比较",
+          "text": "固定原料批次和晶向，统计多个样片的厚度、同一区域成分与 Raman 线宽。先把五周样与同设备三周对照做相同表面积与温扫区间的热扩散对比，再把表面氧化与体输运拆开。可优先用劈开的内表面和外表面检查 XPS 分量，再安排同一晶块的不同位置热导，检验是在更大体积中保持同一性能，还是只给了大但缺陷更多的样品。若尺寸与功率循环后质量变化关联更强，需分别验证取向、表面接触和制样应变。无法得到同厚度和探测窗口的样片，暂不从两炉数据拟合体热导随保温时间的趋势。"
+        },
+        {
+          "title": "阅读顺序与复验",
+          "text": "先看图 1 的三段温区和装管坐标，核对恒温段与实测区温。再把图 2 的相和表面着色与后部时间、复验产量对照。可略读引言的器件应用清单。下一轮在合规砷材料设施中，保持同批原料、封管容积和负载一致，以同一设备重复配对 3 和 5 周组。提前规定每管最大晶体、总质量与不合格样的计数原则。对冷端不同位置晶片先做 Laue 与不同位置 rocking curve，再分享同片作热输运和缺陷测量。若五周只增加总沉积量，却没有改善同取向样块的缺陷或热响应，应把产量和物性列为两个优化指标。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "优先核样品、质量与直接物性",
+        "first": "正文制备和表征各节，图 1–5 与表 1、2。独立补件未核",
+        "focus": "900/825/800 °C 条件下，报告的 2–5 周产率由 2.1% 增至 15.4%。五周复验六管均获得毫米级样品。",
+        "next": "若五周只增加总沉积量，却没有改善同取向样块的缺陷或热响应，应把产量和物性列为两个优化指标。"
+      },
+      "selectionStatus": "fallback"
+    },
+    {
+      "id": "2612.33721",
+      "title": "Superconductivity above 90 K in pressurized infinite-layer LaNiO2 single crystals",
+      "titleZh": "加压无限层 LaNiO₂ 单晶中 90 K 以上的超导",
+      "arxivId": "2612.33721",
+      "material": "LaNiO₂",
+      "category": "高温与非常规超导",
+      "institutions": "山东大学、吉林大学、浙江大学、青岛科技大学",
+      "authors": "Yunong Wang; Lingfeng Xiao; Lingzhen Wang; Jiyong Liu; Feiyu Li; Botong Sun; Bowen Yang; Xutang Tao; Guangtao Liu; Junjie Zhang",
+      "journal": "arXiv",
+      "date": "2026-12-22 新投公告",
+      "published": "2026-12-23",
+      "doi": "https://arxiv.org/abs/2612.33721v1",
+      "fullText": "https://arxiv.org/pdf/2612.33721v1",
+      "access": "全文精读 · 正文、Methods、图 1–4 与内嵌 Extended Data，Data Availability 已读",
+      "readingStatus": "full",
+      "method": "氧化物助熔生长、LiAlH₄ 还原、Raman/单晶衍射与高压四探针。",
+      "conclusion": "56.9 GPa 电阻起始约 96 K、零阻约 28 K。分畴和强载流量响应是建立重复性的关键变量。",
+      "rating": "A",
+      "versionNote": "arXiv:2612.33721v1，首次提交 2026-12-20。12 月 22 日官方新投，12 月 23 日回溯补读。",
+      "tags": [
+        "arXiv",
+        "回溯补读",
+        "LaNiO₂"
+      ],
+      "sections": [
+        {
+          "title": "问题、样品和还原",
+          "text": "早期无限层超导主要在薄膜、界面或掺杂体系，块体是否可在高压下得连续超导路径是本文对象。原料按 La:Ni=1:1 描述，Methods 的熔剂质量比例基准又出现 La₄Ni₃O₁₀，应查实际称量。LaNiO₃₋δ 助熔生长写 980 °C 24 h 到 910 °C 7 d。取约 0.1 g 前驱体，与约 0.25 g 97% LiAlH₄ 物理隔离，约 10⁻⁵ Pa、310 °C 72 h、1.6 °C/min。正文给出裂纹与多畴的现实问题。各畴端元局域氧含量、转化质量产率和体内氢含量待核。"
+        },
+        {
+          "title": "零阻前先核结构",
+          "text": "早期章节给 P4/mmm 无限层平均相，单晶衍射反射分组显示三个取向关系，故不把表面洁净或一组择优反射当作单畴证据。Raman 和衍射观察用于区分前驱体与还原后状态。还原、氧空位、残留钙钛矿和裂纹可能同时影响正常态电阻与压下贯通路径。建议用同一母片的分畴 X 射线图对照接点之间实际输运方向，并和晶体之间的复制曲线一起看。"
+        },
+        {
+          "title": "压力、场和电流",
+          "text": "图 3 和扩展图 3 的起始下降从 20.8 GPa 可辨，39.4 GPa 起出现零阻。56.9 GPa 的起始和零阻分别约为 96 与 28 K。斜率约 2 K/GPa 属于作者对研究段的描述，尚无高压上限以后信息。图 3c 场扫与图 3d 的氦介质轨迹涉及不同晶片、压力和激励电流。图注 #5、56.7 GPa 为 0.9 mA，另有 0.05 mA。电流总值不能替代单畴电流密度。做好低温压强漂移与压梯度之后再比较临界场或过渡宽度。"
+        },
+        {
+          "title": "阅读和复验建议",
+          "text": "先看图 2 的畴索引、图 3 各插图和图 4 的判据，再读作者与薄膜和多层镍酸盐的比较。电阻降、外场抑制和零阻组成最强证据。高温起始附近的高压磁屏蔽、空间均匀性及残留相映射是最弱链节。下一轮配对同一炉的低裂纹不同取向晶片，氦介质、相同明确电流密度、交替触点并保留原始电压噪声分布，同压做互感和衍射。若仅某种接触或高压加载路径给零阻，需进一步区分贯通网络和母相均一体超导。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "优先核样品、质量与直接物性",
+        "first": "正文、Methods、图 1–4 与内嵌 Extended Data，Data Availability 已读",
+        "focus": "56.9 GPa 电阻起始约 96 K、零阻约 28 K。分畴和强载流量响应是建立重复性的关键变量。",
+        "next": "若仅某种接触或高压加载路径给零阻，需进一步区分贯通网络和母相均一体超导。"
+      },
+      "selectionStatus": "fallback"
+    },
+    {
+      "id": "2612.33566",
+      "title": "Observation of a Canted Antiferromagnetic Modulation in Cr5Te8 and its Role in Magnetoresistance",
+      "titleZh": "Cr₅Te₈ 中倾斜反铁磁调制的观测及其在磁阻中的作用",
+      "arxivId": "2612.33566",
+      "material": "Cr₅Te₈",
+      "category": "磁性、拓扑与自旋",
+      "institutions": "密苏里大学、橡树岭国家实验室、南京大学、南方科技大学、洛斯阿拉莫斯国家实验室等",
+      "authors": "M. Vaninger; S. P. Kelley; F. Ye; X. Zhang; T. W. Heitmann; Z. Morgan; A. R. Mazza; Yew San Hor; Ali Sarikhani; C. Conner; G. Bian; P. F. Miceli",
+      "journal": "arXiv",
+      "date": "2026-12-22 新投公告",
+      "published": "2026-12-23",
+      "doi": "https://arxiv.org/abs/2612.33566v1",
+      "fullText": "https://arxiv.org/pdf/2612.33566v1",
+      "access": "全文精读 · 正文 Results、图 1–4 与 PDF 内嵌 Supplementary Information，含 S2、S9",
+      "readingStatus": "full",
+      "method": "X 射线与中子结构、衍射倒易图、磁场和温度扫描。",
+      "conclusion": "170 K 的卫星峰支持倾斜反铁磁调制。其场依赖与既有负磁阻轨迹吻合，连续因果链需同片输运和衍射。",
+      "rating": "A",
+      "versionNote": "arXiv:2612.33566v1，首次提交 2026-12-20。12 月 22 日官方新投，12 月 23 日回溯补读。",
+      "tags": [
+        "arXiv",
+        "回溯补读",
+        "Cr₅Te₈"
+      ],
+      "sections": [
+        {
+          "title": "由占位切入",
+          "text": "样品为 C2/m 单斜 Cr₅Te₈，由 CrTe₂ 层和部分占据的 Cr 插层构成。拟三方坐标的 c 轴垂直层。图 1 与补件的拟合显式考虑伪整面孪晶，Cr4 近满、两处 Cr7 近空。因三方多型和 Cr 成分浮动，普通 00l 反射很难单独鉴别相；用孪晶解析的非共线反射组合与 WDS 配对。"
+        },
+        {
+          "title": "卫星、模型和磁阻",
+          "text": "图 1c 在 80 K 的 (200) 邻域以主峰和孪晶反射为主，170 K 出现 (2 0 ±1/3) 卫星。补图 S2/S9 的倒易空间图及第二块晶体补足温度对照。卫星强度与旋量倾角、畴分数和结构因子有关，作者由联合拟合给倾斜调制模型。撤去倾斜分量后模型趋向共线铁磁。主图磁阻插图取自文献 [10]，所以本文中子扫描与该轨迹吻合可支持关联，界面散射、畴演化和电阻热史仍是替代因素。"
+        },
+        {
+          "title": "复验设计",
+          "text": "先读图 1c、随场卫星峰与引用的磁阻轨迹，再读补件中的孪晶比、截面坐标和误差。分辨率与几何必须保持一致，至少记录升降温、场扫方向、晶面和载流方向。优先同炉取定向晶片，于同一温场历史做四探针和中子，比单一室温相指纹更能理解负磁阻窗口。本文正文不提供完整可复用的装炉批次良率和样品逐片输运几何。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "优先核样品、质量与直接物性",
+        "first": "正文 Results、图 1–4 与 PDF 内嵌 Supplementary Information，含 S2、S9",
+        "focus": "170 K 的卫星峰支持倾斜反铁磁调制。其场依赖与既有负磁阻轨迹吻合，连续因果链需同片输运和衍射。",
+        "next": "本文正文不提供完整可复用的装炉批次良率和样品逐片输运几何。"
+      },
+      "selectionStatus": "fallback"
+    },
+    {
+      "id": "2612.31993",
+      "title": "Emergent correlated vortex states from intrinsic structural modulation in BSCCO single crystals",
+      "titleZh": "BSCCO 单晶中由内禀结构调制涌现的关联涡旋态",
+      "arxivId": "2612.31993",
+      "material": "Bi-2223/Bi-2212",
+      "category": "高温与非常规超导",
+      "institutions": "印度理工学院坎普尔分校、印度科学教育与研究学院博帕尔分校",
+      "authors": "Sourav M. Karan; Tamoghna Chattoraj; Debanjan Bhattacharyya; Shashank Srivastava; Roshan K. Kushwaha; R. P. Singh; S. S. Banerjee",
+      "journal": "arXiv",
+      "date": "2026-12-22 新投公告",
+      "published": "2026-12-23",
+      "doi": "https://arxiv.org/abs/2612.31993v1",
+      "fullText": "https://arxiv.org/pdf/2612.31993v1",
+      "access": "全文精读 · 正文样品段、图 1–4、内嵌 SI-1、SI-2 及匹配比分析",
+      "readingStatus": "full",
+      "method": "光学浮区生长、连续正氧压退火、XRD/HRTEM/SAED/XPS、磁化和临界电流。",
+      "conclusion": "X 中的可重复匹配异常和临界电流峰支持相关钉扎，但 Y 的相比例也变化，退火比较无法单独归因于结构调制减弱。",
+      "rating": "B",
+      "versionNote": "arXiv:2612.31993v1，首次提交 2026-12-19。12 月 22 日官方新投，12 月 23 日回溯补读。",
+      "tags": [
+        "arXiv",
+        "回溯补读",
+        "Bi-2223/Bi-2212"
+      ],
+      "sections": [
+        {
+          "title": "样品和独立制备变量",
+          "text": "X 为光学浮区法生长样，Y 用连续正压 O₂ 在 800 °C 退火 22 天。主文及 SI-2 写 X 为 Bi-2223/Bi-2212 共生，Y 主要变成 Bi-2212。两组不能假定都是相纯 Bi-2223。大面积相比例、实际氧计量、各片批次和压力绝对值正文未完整报告。图 1 的 HRTEM/SAED 显示 X 有约 28.8±1.9 Å 的相关调制，Y 的空间相干性降低。XPS 光电子探测深度、衍射峰重叠和局域 TEM 视窗是三种不同采样尺度。"
+        },
+        {
+          "title": "匹配证据与复验",
+          "text": "图 2、3 的可复现磁化异常与临界电流特征提供相互验证。分数序列来自将磁场归一到匹配尺度的模型，图 4 的模拟说明一种与钉扎景观相容的解释。真实涡旋位置尚待成像。先读 SI 的相比例与图 2 的背景扣除，再比较图 3 的多个温度和循环，不用从图 4 的匹配整数倒推出唯一结构。下一炉做短时和长时氧退火系列，对同片先后微区分相、测初始调制和磁滞，再在相比例匹配时作涡旋显微成像。若异常只随 Bi-2223 比例改变，需考虑相界钉扎或不同层数的贡献。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "沿图表核对证据",
+        "first": "正文样品段、图 1–4、内嵌 SI-1、SI-2 及匹配比分析",
+        "focus": "X 中的可重复匹配异常和临界电流峰支持相关钉扎，但 Y 的相比例也变化，退火比较无法单独归因于结构调制减弱。",
+        "next": "若异常只随 Bi-2223 比例改变，需考虑相界钉扎或不同层数的贡献。"
+      },
+      "selectionStatus": "fallback"
+    },
+    {
+      "id": "2612.32500",
+      "title": "Competition between superconductivity and ferromagnetism in two-dimensional electron gases at (111) KTaO3/LaTiO3 interfaces",
+      "titleZh": "(111) KTaO₃/LaTiO₃ 界面二维电子气中超导与铁磁性的竞争",
+      "arxivId": "2612.32500",
+      "material": "(111) KTaO₃/LaTiO₃",
+      "category": "二维材料与量子器件",
+      "institutions": "马克斯·普朗克微结构物理研究所、开罗首都大学、哈雷-维滕贝格大学、印度理工学院古瓦哈提分校、林茨大学等",
+      "authors": "Mostafa I. S. Marzouk; Anupam K. Singh; Igor Maznichenko; Malleswararao Tangi; Sergey Ostanin; Ilya Kostanovski; Pierre- Jean Zermatten; Arthur Ernst; Samir Lounis; Banabir Pal; Stuart S. P. Parkin",
+      "journal": "arXiv",
+      "date": "2026-12-22 新投公告",
+      "published": "2026-12-23",
+      "doi": "https://arxiv.org/abs/2612.32500v1",
+      "fullText": "https://arxiv.org/pdf/2612.32500v1",
+      "access": "全文精读 · 正文厚度与场图、Methods、图 1–5、PDF 后附表征图",
+      "readingStatus": "full",
+      "method": "氧化物 MBE、RHEED、RBS/XPS、AFM、HR-XRD/XRR、低温霍尔和磁测。",
+      "conclusion": "反常霍尔与软磁回线具有相近矫顽场。生长和厚度控制支持界面关联，同片同电子群共存仍需空间证据。",
+      "rating": "B",
+      "versionNote": "arXiv:2612.32500v1，首次提交 2026-12-19。12 月 22 日官方新投，12 月 23 日回溯补读。",
+      "tags": [
+        "arXiv",
+        "回溯补读",
+        "(111) KTaO₃/LaTiO₃"
+      ],
+      "sections": [
+        {
+          "title": "方法与外延质量",
+          "text": "Methods 给基片 5×5 mm²、(111)，氧化物 MBE 中臭氧下 820 °C 10 min 预处理，800 °C、约 8×10⁻⁸ Torr 臭氧生长。La 和 Ti 的 Knudsen 源分别约 1305 和 1260 °C。QCM 估计 0.2 nm/min，以 XPS 辅核名义 La:Ti，臭氧环境冷至 700 °C 后真空降温。RHEED 和 AFM 追踪表面，XRR 核厚度，四圆 XRD/RBS 核结构与组成。界面逐深度的氧空位、局部 Ti 价态和压力或热漂移未独立标定。"
+        },
+        {
+          "title": "可能的竞争与验证",
+          "text": "低温软磁回线矫顽场约 0.02 T，与反常霍尔量级相近。图 2 的部分磁测和输运示例对应不同 LaTiO₃ 厚度样品，Hall 背景须扣除高场普通霍尔，也可能受多带或氧空位影响。进一步沿图中厚度、门控与面内场扫记录超导临界转变展宽，理论结果用于解释交换与轨道效应。下一组对同片微桥和旁边成像窗口同步测 Hall、交流磁化与电阻，比较 KTaO₃ 无覆盖、等热史和氧条件，还应逐片校准载流子密度及实际膜厚。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "沿图表核对证据",
+        "first": "正文厚度与场图、Methods、图 1–5、PDF 后附表征图",
+        "focus": "反常霍尔与软磁回线具有相近矫顽场。生长和厚度控制支持界面关联，同片同电子群共存仍需空间证据。",
+        "next": "下一组对同片微桥和旁边成像窗口同步测 Hall、交流磁化与电阻，比较 KTaO₃ 无覆盖、等热史和氧条件，还应逐片校准载流子密度及实际膜厚。"
+      },
+      "selectionStatus": "fallback"
+    },
+    {
+      "id": "2612.34902",
+      "title": "Electronic evidence for intrinsic topological pairing in spin-triplet superconductor K2Cr3As3",
+      "titleZh": "自旋三重态超导体 K₂Cr₃As₃ 中本征拓扑配对的电子学证据",
+      "arxivId": "2612.34902",
+      "material": "K₂Cr₃As₃",
+      "category": "高温与非常规超导",
+      "institutions": "南方科技大学、浙江大学、香港科技大学、大湾区大学、保罗谢勒研究所等",
+      "authors": "Chao Yan; Xiao-Yu Yan; Jing Li; Zhongyi Zhang; Wen Huang; Hanbin Deng; Shams Sohel Islam; Xingzhe Wang; Nan Xu; Hong Ding; Ming Shi; Francesco Petocchi; Philipp Werner; Mu-Wei Gao; Wei Song; Guowei Liu; Hailang Qin; Rui Zhou; Changming Yue; Shuoying Yang; Yue Zhao; Desheng Wu; Jia Yu; Toni Shiroka; Zurab Guguchia; Xianxin Wu; Guanghan Cao; Qi-Kun Xue; Jia-Xin Yin",
+      "journal": "arXiv",
+      "date": "2026-12-22 新投公告",
+      "published": "2026-12-23",
+      "doi": "https://arxiv.org/abs/2612.34902v1",
+      "fullText": "https://arxiv.org/pdf/2612.34902v1",
+      "access": "全文精读 · 正文、Methods、图 1–4，独立 SI 未逐项核",
+      "readingStatus": "full",
+      "method": "准一维单晶低温解理、扫描隧道谱、场依赖涡旋成像、对照和模型。",
+      "conclusion": "零能涡旋束缚态、能级半整数位移与自旋选择性共同提供作者所称拓扑配对的证据。能谱现象仍需独立相位探针。",
+      "rating": "B",
+      "versionNote": "arXiv:2612.34902v1，首次提交 2026-12-21。12 月 22 日官方新投，12 月 23 日回溯补读。",
+      "tags": [
+        "arXiv",
+        "回溯补读",
+        "K₂Cr₃As₃"
+      ],
+      "sections": [
+        {
+          "title": "样品到涡旋量化",
+          "text": "图 1–2 用表面原子像和隧道谱配对，涡旋空间形貌反映准一维体系的各向异性。磁场改变时涡旋数密度近线性，斜率与 h/2e 通量符合。先对照远离核心的超导相干峰，再看 1 T 图中的核心与位置依赖谱。正文的隧道空间分辨率并不提供体相相分数，多个晶面、终止层及制备批次应分开报告。"
+        },
+        {
+          "title": "能级与替代解释",
+          "text": "图 3 显示零偏压峰在两个高对称方向上未出现可分辨劈裂，并有其余束缚态的半整数位移。作者用 ±1 T 同区自旋敏感映射和 NbSe₂ 对照排查部分平庸峰解释。能级拟合和自旋谱非对称仍需逐场核探针极化和相邻涡旋距离，界面终止、谱展宽和核心重排是替代因素。优先取同一参考面量测整组场反转和锁相调制电压，再独立比较晶向有选择性的 Josephson 或相位干涉。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "沿图表核对证据",
+        "first": "正文、Methods、图 1–4，独立 SI 未逐项核",
+        "focus": "零能涡旋束缚态、能级半整数位移与自旋选择性共同提供作者所称拓扑配对的证据。能谱现象仍需独立相位探针。",
+        "next": "优先取同一参考面量测整组场反转和锁相调制电压，再独立比较晶向有选择性的 Josephson 或相位干涉。"
+      },
+      "selectionStatus": "fallback"
+    },
+    {
+      "id": "2612.33576",
+      "title": "The first precursor shapes the buried interfaces in ultrathin hafnium zirconate",
+      "titleZh": "首个前驱体决定超薄铪锆氧化物埋藏界面的形成",
+      "arxivId": "2612.33576",
+      "material": "Hf–Zr–O/TiN",
+      "category": "晶体生长和物性调控",
+      "institutions": "隆德大学、MAX IV 实验室、NanoLund、LINXS 等",
+      "authors": "Erik Wikare; Judith Knabe; Rosemary Jones; André Andersen; Alexander Klyushin; Nishant Patel; Hariprasad Parayil Kalappurackal; Robin Athle; Joachim Schnadt; Rainer Timm; Mattias Borg",
+      "journal": "arXiv",
+      "date": "2026-12-22 新投公告",
+      "published": "2026-12-23",
+      "doi": "https://arxiv.org/abs/2612.33576v1",
+      "fullText": "https://arxiv.org/pdf/2612.33576v1",
+      "access": "全文精读 · 正文、初始半循环光电子图、电学图及 PDF 内嵌 Supplementary Information",
+      "readingStatus": "full",
+      "method": "对比 Hf 或 Zr 的有机金属前驱体先到达 TiN 后的半循环、界面光电子谱和电学。",
+      "conclusion": "先 Zr 样品显示不同的界面化学态和更大的高场漏电，电学差异应与已匹配的厚度和埋层电压关联。",
+      "rating": "B",
+      "versionNote": "arXiv:2612.33576v1，首次提交 2026-12-20。12 月 22 日官方新投，12 月 23 日回溯补读。",
+      "tags": [
+        "arXiv",
+        "回溯补读",
+        "Hf–Zr–O/TiN"
+      ],
+      "sections": [
+        {
+          "title": "从第一层做对照",
+          "text": "用 TDMAHf 与 TDMAZr 两种首脉冲顺序形成对照，初始 TiN 氧化程度和表面残基会左右反应。不同光子能量和水脉冲后 O 1s、N 1s、Zr 3d/Hf 化学态提供深度和阶段信息，内嵌补件按处理步进给谱。谱峰强度和分峰建立了界面反应证据，来自气相水或原有界面氧的贡献仍缺同位素区分。不能由单一循环外推真实器件各层缺陷密度。"
+        },
+        {
+          "title": "电学读法和后续",
+          "text": "先读首半循环的元素轨迹，再看 Supplementary 的 sample TZ 与对照 P–E、漏电差异。滞回中漏电、俘获和极化电流需用不同脉冲延时与面积归一拆开。下一组在同块预氧化 TiN 等分母片上反转首脉冲，匹配总厚度、Hf:Zr、后退火和电极，入口用水氧同位素实验区分氧源，之后用深度剖面与同条件脉冲极化验证。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "沿图表核对证据",
+        "first": "正文、初始半循环光电子图、电学图及 PDF 内嵌 Supplementary Information",
+        "focus": "先 Zr 样品显示不同的界面化学态和更大的高场漏电，电学差异应与已匹配的厚度和埋层电压关联。",
+        "next": "下一组在同块预氧化 TiN 等分母片上反转首脉冲，匹配总厚度、Hf:Zr、后退火和电极，入口用水氧同位素实验区分氧源，之后用深度剖面与同条件脉冲极化验证。"
+      },
+      "selectionStatus": "fallback"
+    },
+    {
+      "id": "2612.35323",
+      "title": "Orbital hybridization, electron--phonon coupling and magnetic excitations in trilayer nickelates",
+      "titleZh": "三层镍酸盐中的轨道杂化、电子–声子耦合与磁激发",
+      "arxivId": "2612.35323",
+      "material": "Pr₄Ni₃O₁₀ / La₄Ni₃O₁₀",
+      "category": "高温与非常规超导",
+      "institutions": "香港中文大学、复旦大学、台湾同步辐射研究中心、量子信息技术与材料全国重点实验室",
+      "authors": "Ying Chan; Yuehong Li; Sze Tung Li; Yujie Yan; Tianren Wang; Yuetong Wu; Enkang Zhang; Lixing Chen; Jun Okamoto; Hsiao-Yu Huang; Di-Jing Huang; Jun Zhao; Qisi Wang",
+      "journal": "arXiv",
+      "date": "2026-12-22 新投公告",
+      "published": "2026-12-23",
+      "doi": "https://arxiv.org/abs/2612.35323v1",
+      "fullText": "https://arxiv.org/pdf/2612.35323v1",
+      "access": "全文精读 · 正文、实验几何与分辨率段、图 1–4；正文末并行工作的引文明示",
+      "readingStatus": "full",
+      "method": "单晶 XAS 与 Ni L₃/O K 边高分辨 RIXS，结合谱形拟合与参照数据。",
+      "conclusion": "Pr 三层样的磁激发表观带宽约 60 meV；O 边低能激发和强度差异被用来讨论声子耦合与轨道成分。",
+      "rating": "B",
+      "versionNote": "arXiv:2612.35323v1，首次提交 2026-12-21。12 月 22 日官方新投，12 月 23 日回溯补读。",
+      "tags": [
+        "arXiv",
+        "回溯补读",
+        "Pr₄Ni₃O₁₀ / La₄Ni₃O₁₀"
+      ],
+      "sections": [
+        {
+          "title": "读图时分开能量和归属",
+          "text": "图 1 核偏振、实验几何和入射能；图 2 看 Ni 位的轨道激发群；图 3–4 对照氧边的低能峰和 Ni L₃ 的动量色散。近 60 meV 的带宽是经能量损失谱与拟合给出的量级。约 40 meV 一带激发的键弯曲声子名目及耦合矩阵元来自谱线归属，必须检查峰分离、离共振和归一化。常压谱不提供压力相中的相同耦合值。"
+        },
+        {
+          "title": "实验增量",
+          "text": "对同源氧化态样品比较 Pr/La 时应记录晶向、实际 Pr/La/Ni 比、氧含量、温度和偏振。沿两条正交高对称线在同一光束线复测，并用独立 Raman 或非弹性中子核低能声子；若只有吸收共振强度变化而能量和校准后的拖尾一致，优先考虑共振矩阵元。晶体生长完整温程、逐晶片氧计量和制备产率正文未展开。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "沿图表核对证据",
+        "first": "正文、实验几何与分辨率段、图 1–4；正文末并行工作的引文明示",
+        "focus": "Pr 三层样的磁激发表观带宽约 60 meV；O 边低能激发和强度差异被用来讨论声子耦合与轨道成分。",
+        "next": "晶体生长完整温程、逐晶片氧计量和制备产率正文未展开。"
+      },
+      "selectionStatus": "fallback"
+    },
+    {
+      "id": "2612.32669",
+      "title": "Pressure dependence of electronic inhomogeneity and spin correlations in the organic superconductor β-(BEDT-TTF)₂I₃ probed by ¹³C NMR",
+      "titleZh": "用 ¹³C NMR 探测有机超导体 β-(BEDT-TTF)₂I₃ 中电子不均匀性和自旋关联的压力依赖",
+      "arxivId": "2612.32669",
+      "material": "β-(BEDT-TTF)₂I₃",
+      "category": "高温与非常规超导",
+      "institutions": "北海道大学、埼玉大学",
+      "authors": "Hiroya Kumagai; Atsushi Kawamoto; Yohei Saito",
+      "journal": "arXiv",
+      "date": "2026-12-22 新投公告",
+      "published": "2026-12-23",
+      "doi": "https://arxiv.org/abs/2612.32669v1",
+      "fullText": "https://arxiv.org/pdf/2612.32669v1",
+      "access": "全文精读 · 正文 Experimental、温度与压力依赖 NMR 图、附后 Korringa 分析",
+      "readingStatus": "full",
+      "method": "对定向和标记晶体施加静水压力，追踪 ^13C 线型、位移、横向与纵向弛豫。",
+      "conclusion": "常压近 175 K 非公度超结构形成后展宽，近 150 K 横向弛豫率有取向依赖峰，压力下明显减弱。",
+      "rating": "B",
+      "versionNote": "arXiv:2612.32669v1，首次提交 2026-12-19。12 月 22 日官方新投，12 月 23 日回溯补读。",
+      "tags": [
+        "arXiv",
+        "回溯补读",
+        "β-(BEDT-TTF)₂I₃"
+      ],
+      "sections": [
+        {
+          "title": "区分谱宽与超结构",
+          "text": "本文常压和静水压力至 1.2 GPa 的 NMR 对照使用中心位点相关的 ^13C 信号。谱展宽是空间分布的直接证据，借助既有衍射及横弛豫各向异性联系非公度结构和电子不均匀。正文报告 0.25、0.45、1.2 GPa 的宽度收窄与低温 Korringa 比变化。Korringa 比接近 1 代表其分析口径下均匀金属参考的接近程度，不直接判定配对对称性。"
+        },
+        {
+          "title": "先做历史与背景校验",
+          "text": "优先读 Experimental 的压力与位移参照、再读同温区不同场向的 T₂ 图以及热史说明。导电盐对经历的压力温度路径敏感，应记录升降压顺序与是否在室温加载。用同晶片带压 XRD 和等压力阻值确定压力诱导的是超结构压制、取向线宽重叠还是相比例改变。若位移窄化而衍射卫星仍强，需另查动态平均。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "沿图表核对证据",
+        "first": "正文 Experimental、温度与压力依赖 NMR 图、附后 Korringa 分析",
+        "focus": "常压近 175 K 非公度超结构形成后展宽，近 150 K 横向弛豫率有取向依赖峰，压力下明显减弱。",
+        "next": "若位移窄化而衍射卫星仍强，需另查动态平均。"
+      },
+      "selectionStatus": "fallback"
+    },
+    {
+      "id": "2612.33304",
+      "title": "Enhanced Magnetoelastic Response in the Canted Magnetic State of the Itinerant Magnet Cr₂.₇₆Te₄",
+      "titleZh": "巡游磁体 Cr₂.₇₆Te₄ 倾斜磁态中增强的磁弹响应",
+      "arxivId": "2612.33304",
+      "material": "Cr₂.₇₆Te₄",
+      "category": "磁性、拓扑与自旋",
+      "institutions": "印度科学教育与研究学院加尔各答分校、S. N. Bose 国家基础科学中心",
+      "authors": "Sidhanta Sahu; Anupama Chauhan; Shubham Purwar; Setti Thirupathaiah; Siddhartha Lal; N. Kamaraju",
+      "journal": "arXiv",
+      "date": "2026-12-22 新投公告",
+      "published": "2026-12-23",
+      "doi": "https://arxiv.org/abs/2612.33304v1",
+      "fullText": "https://arxiv.org/pdf/2612.33304v1",
+      "access": "全文精读 · 正文 Experiments、图 1–5 及 PDF 内附分析",
+      "readingStatus": "full",
+      "method": "化学气相输运单晶，非简并飞秒泵浦–探测反射率和相干声学应变。",
+      "conclusion": "7 K 的相干声学频率随激发通量显著软化，约 294 K 的参考随通量变化很弱。磁弹解释需独立热和弹性对照。",
+      "rating": "B",
+      "versionNote": "arXiv:2612.33304v1，首次提交 2026-12-20。12 月 22 日官方新投，12 月 23 日回溯补读。",
+      "tags": [
+        "arXiv",
+        "回溯补读",
+        "Cr₂.₇₆Te₄"
+      ],
+      "sections": [
+        {
+          "title": "生长与温度轴",
+          "text": "Methods 确认化学气相输运样品，瞬态反射用 395 nm 泵浦、790 nm 探测，温区 7–350 K。作者以约 310 K 铁磁转变、约 50 K 额外反铁磁样分量为温区背景。低温和室温同类通量扫描，可先测出振荡频率差异再谈其机制。每块实际 Cr 占位、压力偏差及相纯度批次分布正文未完整报告。"
+        },
+        {
+          "title": "拟合和复验",
+          "text": "多时间常数及阻尼振荡拟合的电子和晶格归属需检查相关性和残差；光热、穿透深度、弹性张量和表面加热也会改变声学读出。先读图 1 泵探几何与不同通量的相干峰，再看温区转折，最后读相互作用模型。下一步沿相同晶轴做声速或压电频域参考，在匹配峰值升温的条件下旋转磁场或抑制倾斜分量，核频率改变量能否随磁态改变。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "沿图表核对证据",
+        "first": "正文 Experiments、图 1–5 及 PDF 内附分析",
+        "focus": "7 K 的相干声学频率随激发通量显著软化，约 294 K 的参考随通量变化很弱。磁弹解释需独立热和弹性对照。",
+        "next": "下一步沿相同晶轴做声速或压电频域参考，在匹配峰值升温的条件下旋转磁场或抑制倾斜分量，核频率改变量能否随磁态改变。"
+      },
+      "selectionStatus": "fallback"
+    },
+    {
+      "id": "2612.33320",
+      "title": "Distinct Superconducting Transitions up to 272 K in Coexisting La-Sc-H Phases",
+      "titleZh": "共存 La–Sc–H 相中最高达 272 K 的不同超导转变",
+      "arxivId": "2612.33320",
+      "material": "La–Sc–H",
+      "category": "高温与非常规超导",
+      "institutions": "汉阳大学、吉林大学、芝加哥大学、燕山大学、马克斯·普朗克化学研究所",
+      "authors": "Minsu Choi; Chuangheng Ma; Soomin Park; Yinggang Song; Zefang Wang; Tianyu Wu; Sun Lei; Young Jay Ryu; Dongzhou Zhang; Vitali Prankapenka; Lin Wang; Hanyu Liu; Guangtao Liu; Vasily Minkov; Jaeyong Kim",
+      "journal": "arXiv",
+      "date": "2026-12-22 新投公告",
+      "published": "2026-12-23",
+      "doi": "https://arxiv.org/abs/2612.33320v1",
+      "fullText": "https://arxiv.org/pdf/2612.33320v1",
+      "access": "全文精读 · 正文、实验段、压力衍射与输运图、PDF 后附数据；独立补件未核",
+      "readingStatus": "full",
+      "method": "LaSc₂ 前驱体高压氢化，衍射识别共存相，四探针分辨两段电阻下降。",
+      "conclusion": "约 267 GPa 样品有约 272 K、264 K 两段电阻特征。衍射支持多相，整体电阻不足以唯一为每一段定相。",
+      "rating": "B",
+      "versionNote": "arXiv:2612.33320v1，首次提交 2026-12-14。12 月 22 日官方新投，12 月 23 日回溯补读。",
+      "tags": [
+        "arXiv",
+        "回溯补读",
+        "La–Sc–H"
+      ],
+      "sections": [
+        {
+          "title": "相和输运配准",
+          "text": "作者以急冷的电弧熔炼 LaSc₂ 合金为前驱体，在约 267 GPa 氢化。衍射峰与模型配合支持 P6/mmm–LaSc₂H₂₄ 及 Fm3̅m–La₁₋ₓScₓH₁₀₋₁₂。氢实际占位和计量含有模型假设。两段电阻变化先按测量对象写成共存样品的总响应，不能由衍射相分率直接推出独立相的转变温度。八个月复测时低温异常的变化把热史与相分率重新引入讨论。"
+        },
+        {
+          "title": "先核再复测",
+          "text": "先看合金前驱体及加氢后衍射的峰唯一性，然后对照原始 R–T 两段起始、施场以及时效。最强链节是同一加载路径下多相和双异常同时出现，较弱链节是从整体输运为各相配对。可在专业高压条件下为不同空间区域做微束衍射和多引线电阻分布，对照不同加压史的空白和端区。没有相分离配对之前保留渗流和相转化解释。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "沿图表核对证据",
+        "first": "正文、实验段、压力衍射与输运图、PDF 后附数据；独立补件未核",
+        "focus": "约 267 GPa 样品有约 272 K、264 K 两段电阻特征。衍射支持多相，整体电阻不足以唯一为每一段定相。",
+        "next": "没有相分离配对之前保留渗流和相转化解释。"
+      },
+      "selectionStatus": "fallback"
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-23/c-bas-yield-vs-hold.svg",
+      "title": "c-BAs 的保温时间与产率",
+      "source": "https://arxiv.org/abs/2612.34695v1",
+      "caption": "依据 Chen 等公开 arXiv v1 生长时间段与产率统计重绘。横向为报告产率，分组为 900/825/800 °C 保温周数。四点未给逐档误差，不能外推更长工期。根据论文信息重绘，并非论文原图。"
+    }
+  ],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 14,
+    "selectedAccessibleFullTexts": 12,
+    "fullReads": 12,
+    "publisherFullReads": 0,
+    "earlyManuscriptReads": 0,
+    "siOnly": 0,
+    "abstractOnly": 0,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "Signatures of superconductivity above 116 K in a pyramid nickelate under high pressure",
+        "reason": "独立 SI 或原始数据待核。正文和内嵌补件实读范围见逐篇。"
+      },
+      {
+        "title": "Robust production of cubic boron arsenide (c-BAs)",
+        "reason": "独立 SI 或原始数据待核。正文和内嵌补件实读范围见逐篇。"
+      },
+      {
+        "title": "Electronic evidence for intrinsic topological pairing in spin-triplet superconductor K2Cr3As3",
+        "reason": "独立 SI 或原始数据待核。正文和内嵌补件实读范围见逐篇。"
+      },
+      {
+        "title": "Distinct Superconducting Transitions up to 272 K in Coexisting La-Sc-H Phases",
+        "reason": "独立 SI 或原始数据待核。正文和内嵌补件实读范围见逐篇。"
+      }
+    ]
+  },
+  "sourceAudit": [],
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-23",
+    "scope": "核母体 Cr₅Te₈、硒取代系列、单斜多型、倾斜调制与磁阻。区分已制备的硒碲合金和本期提出的同片、同占位检验。",
+    "limitations": [
+      "已核先前合金和结构。没有完成组合物专利权项、学位论文完整参考链与全部数据库检索。新颖性、低浓度单斜稳定性和可合成性均待核。"
+    ],
+    "ideas": [
+      {
+        "id": "cr5te8-se-site-locked-mr",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 4,
+        "title": "在单斜 Cr₅(Te₁₋ₓSeₓ)₈ 中固定插层 Cr 占位，检验倾斜调制与磁阻是否同步",
+        "material": "名义 Cr₅(Te₁₋ₓSeₓ)₈，设置 x=0、0.01、0.03 的初始筛选点。以衍射核保留 C2/m 和匹配的 Cr4/Cr7 占位。假定 Se²⁻ 替代 Te²⁻，不同 Te 位点的占比未知。",
+        "evidenceLevel": "Vaninger 等 arXiv:2612.33566v1 已读正文图 1–4 及内嵌 SI。170 K 的磁性卫星峰、80 K 基线和拟三方索引来自中子实测，Cr4/Cr7 占位来自考虑孪晶的精修，比较用的磁阻轨迹来自已发表前文。",
+        "question": "在 Cr 占位、厚度和同一载流方向匹配后，Se 微量取代能否系统改变消除倾斜卫星所需磁场，并使负磁阻随之移动？",
+        "prediction": "若缩短部分间层键程有利于共线交换，扣除背景的 (2 0 ±1/3) 卫星峰应随实际 x 更早被场抑制，同片负磁阻峰值场随之降低。若 SOC、键角或杂质散射主导，趋势可反向或磁阻与卫星解耦。",
+        "basis": "Te 与 Se 同族，在匹配配位、名义二价阴离子的比较下 Se 的尺度更小、4p 更局域且 SOC 一般弱于 Te 5p，局域 Cr–X 键、键角及层距因而可变。选 Se 以保留 Cr 3d 磁性网络和名义电子计数。S 的配位跨度和失配更强，Cr 位掺杂则会直接稀释或改变 3d/4d/5d 磁交换。Cr–Cr 直接交换、Cr–X–Cr 路径、位点优先、Cr 迁移、化学无序、磁矩变化和实际电荷转移均需独立测量。竞争相包括三方 Cr₅Te₈、Cr–Se 相及层间混相。",
+        "difference": "已知 Cr₅Te₈₋ₓSeₓ 制备及多型演化从候选原创内容中排除。拟检验的是在单斜相并固定插层占位和近似载流条件时，倾斜峰与磁阻是否在同一样品、同一场历史下共同漂移。",
+        "plan": [
+          "用同一原料批次制备母体和两个低 Se 名义浓度。预先筛选同相切片。定量实际 Se、Te、Cr 和成分分布，用孪晶解析单晶 XRD 与 WDS 联合排查相分离和不同 Cr 占位。",
+          "先做常规磁化、同几何四探针和热史配对，再在有足够体积的样品上申请同载荷中子衍射。记录卫星峰积分强度与主峰归一，比较上下扫和多温度。压力或位错导致的键长变化用不掺杂温和弹性应变对照。"
+        ],
+        "controls": [
+          "母相 x=0 的不同批、低 Se 两点、零掺杂同热史和同厚度；用已知三方多型及硒富相衍射图谱作为相鉴别参考，不预设高硒端元同构。"
+        ],
+        "falsifiers": [
+          "若在统计误差外只有磁阻改变而卫星场响应不动，交换调制同步假说不成立。",
+          "若卫星变化完全随 Cr7 补占或三方比例变动，应停止把它归因于 Se 的局域配位。"
+        ],
+        "feasibility": "已有单晶衍射、WDS 和低温磁输运可做第一轮。只有在母体及低 Se 相的晶量、Cr 占位和磁阻均通过匹配后进入中子机时。",
+        "risks": "该组成可能在相关温程下只形成三方多型或分相，实际位点和占比可受热史支配。两轮未能获得可配对的单斜相，暂停进行机制归因。",
+        "nextStep": "先复测母体同片磁阻窗口和低场回线，再筛查实际 Se 水平与 C2/m 占位，决定是否需要高分辨中子。",
+        "queries": [
+          "2026-12-23｜Cr5Te8 Cr5Te8-xSex solid solution monoclinic neutron canting magnetoresistance Bensch Part II",
+          "2026-12-23｜Cr5Te8 selenium magnetoresistance patent thesis chromium telluride",
+          "2026-12-23｜Cr(Te,Se) layered chromium vacancy anisotropy magnetoresistance arxiv"
+        ],
+        "remainingChecks": [
+          "补硒含量与磁性全组成图、相应专利数据库同义命名和权项，以及是否已有在同片同步记录卫星和电输运的工作。"
+        ],
+        "priorArt": [
+          {
+            "title": "Substitution of selenium into chromium telluride series, part I",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022459604002762",
+            "overlap": "考察硒碲富集与三方竞争相，需查全组成及实验报告。",
+            "access": "出版社题录和摘要"
+          },
+          {
+            "title": "Magnetic properties and low temperature X-ray studies of the weak ferromagnetic monoclinic and trigonal chromium tellurides Cr5Te8",
+            "url": "https://doi.org/10.1016/j.jssc.2003.09.041",
+            "overlap": "母体单斜/三方和 Cr 成分敏感性已有磁性与衍射实验。",
+            "access": "出版社正文片段及摘要"
+          },
+          {
+            "title": "Diana Benea 学位论文",
+            "url": "https://edoc.ub.uni-muenchen.de/4453/1/Benea_Diana.pdf",
+            "overlap": "公开第 134、139 页线索确认硒合金路线与占位、多型风险。",
+            "access": "机构公开学位论文"
+          },
+          {
+            "title": "Peculiar magnetic and magneto-transport properties in a non-centrosymmetric self-intercalated van der Waals ferromagnet Cr5Te8",
+            "url": "https://arxiv.org/abs/2404.03391",
+            "overlap": "是三方分支的磁输运比较，可用于筛除结构混淆。",
+            "access": "arXiv 摘要"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把硒取代 Cr₅Te₈ 或存在 Cr–Te–Se 合金作为原创候选",
+        "url": "https://edoc.ub.uni-muenchen.de/4453/1/Benea_Diana.pdf",
+        "reason": "文献已经直接披露硒取代系列制备，改为在占位约束下检验耦合关系。"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-23/audit.json",
+  "searchTerms": [
+    "本期先查 12 月 23 日在线发表与录用轨。已见 Nature Communications 一篇氟化物公开先发稿，以理论为主，逐轨排除。期刊访问与日期登记的不完整项列于审计。",
+    "官方 cond-mat/new 五个直达结果均显示 12 月 22 日，共 220 条新投、70 条交叉、131 条替换。逐题逐摘要筛完 421 条，明细见审计。recent 全表对应 290 条新投与交叉。RSS 为 Tue, 22 Dec 2026 00:00:00 -0500，export 镜像仍见 21 日。23 日当日公告待核，采用前一日已核批次回溯。",
+    "所收稿的 12 个 arXiv ID 均由 Atom 复核题名和版本。Crossref 逐题交叉查询有 429，日志保留实际结果和缺口。预印本站均未列关联期刊 DOI。与历史检索的 ID、DOI、规范化题名比较后录入。",
+    "APS recent/accepted 全系列直达可见 35 条去重记录。Nature Portfolio、AAAS、Wiley、ACS、Elsevier 等其他轨的入口、命中及 403、429、空回包和滞后记录详见审计。页面不完整的命中数不据此记零。",
+    "全文精读均基于合法公开的 arXiv v1。未使用浙大机构登录。独立补件缺项见每篇阅读范围，精读数量不含排除稿和研究设想。"
+  ],
+  "arxivDailyConfirmed": false
+}
