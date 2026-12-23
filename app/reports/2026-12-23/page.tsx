@@ -5,7 +5,7 @@ import {renderIssueMilestone} from '../../../lib/issue-milestone.mjs';
 import report from '../../../content/reports/2026-12-23.json';
 
 export const metadata:Metadata={title:'2026-12-23 简报｜每日文献简报',description:report.headline};
-const figures:Record<string,{src:string;title:string;caption:string;source?:string}>={"Robust production of cubic boron arsenide (c-BAs)": {"src": "/reports/2026-12-23/c-bas-yield-vs-hold.svg", "title": "c-BAs 的保温时间与产率", "source": "https://arxiv.org/abs/2612.34695v1", "caption": "依据 Chen 等公开 arXiv v1 生长时间段与产率统计重绘。横向为报告产率，分组为 900/825/800 °C 保温周数。四点未给逐档误差，不能外推更长工期。根据论文信息重绘，并非论文原图。"}};export default function Report(){
+const figures:Record<string,{src:string;title:string;caption:string;source?:string}>={"Robust production of cubic boron arsenide (c-BAs)": {"src": "/reports/2026-12-23/c-bas-yield-vs-hold.svg", "title": "c-BAs 的保温时间与产率", "source": "https://arxiv.org/abs/2612.34695v1", "caption": "依据 Chen 等公开 arXiv:2612.34695v1 表 2 重绘。横向为报告产率，分组为 900/825/800 °C 保温周数。四点未给逐档误差，不能外推更长工期。根据论文信息重绘，并非论文原图。"}};export default function Report(){
  const full=report.papers.filter(p=>(p.access.includes('全文精读')||p.access.startsWith('早期公开稿'))).length;
  const formal=report.papers.filter(p=>p.tags.includes('正式期刊')).length;
  const counts=report.papers.reduce<Record<string,number>>((m,p)=>(m[p.category]=(m[p.category]||0)+1,m),{});
