@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-24",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-24",
+  "scope": "查 SrRuO₃/SrTiO₃、SrTi₁₋ₓZrₓO₃、SrZrO₃ 界面，比较八面体连通、Ru 偏心、极性剖面和铁磁性，覆盖论文、预印本、专利和学位论文。",
+  "limitations": [
+    "已见母体界面倾转控制及钙钛矿氧配位先例。尚未完备检索含局部 Zr 的外延固溶层和专利权项。候选的可合成性、稳定性与新颖性待进一步查新。"
+  ],
+  "ideas": [
+    {
+      "id": "ru-polar-displacement-zr-interface",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 2,
+      "title": "在 SrRuO₃/SrTiO₃ 的绝缘侧首层用少量 Zr 改变 Ru 偏心剖面",
+      "material": "[(SrRuO₃)₁₂/(SrTiO₃)₁₃] 超晶格中，在绝缘侧两个界面各一个 B 位层作 Sr(Ti₁₋ₓZrₓ)O₃，x=0、0.05、0.10 为筛选靶值。假定六配位 Zr⁴⁺ 取代 Ti⁴⁺，Ru 侧占位和混层待测。",
+      "evidenceLevel": "Haria 与 Conroy arXiv:2612.39161v1 图 1–4，正文方法和多片区位置拟合。母体实测 Ru 向内位移在第二层约 0.66 pm，首五层平均 0.41±0.05 pm；其幅值随厚度可变，倾转贡献来自结构拟合与 DFT。",
+      "question": "固定基底、厚度、终止和总 Zr 时，将 Zr 放在绝缘侧首层能否改变 Ru 向内位移的剖面，同时保持金属层低温铁磁？",
+      "prediction": "若少量 Zr 让邻近绝缘八面体更能承接 RuO₆ 倾转，则界面倾角平方梯度减弱，沿深度积分的向内 Ru 位移比同量 Zr 放在绝缘层中部更小。若局部键长失配产生相反梯度，位移可能不变或增加，需联合氧柱和应变剖面判断。",
+      "basis": "同族 Ti⁴⁺/Zr⁴⁺ 都为 d⁰，选择 Zr 而非异价离子，可尽量保留名义电荷和 Ru 4d 磁性网络。六配位 Zr⁴⁺ 的离子尺度较大、4d 轨道通常更扩展，可改 Zr–O 键、八面体转角、层间耦合及 Ru–O–Ru 交换，位移方向由真实结构决定。Ru 4d 的 SOC 和磁矩可能间接受晶场影响，Zr 无预设磁稀释。同步核 Ru/Ti/Zr 电负性差异带来的成键和电荷转移、氧空位补偿、Zr 位点偏好、不同局域倾转对称性，以及 SrZrO₃ 富集和氧化物竞争相。",
+      "difference": "既有 SrRuO₃/SrTiO₃ 已用厚度、终止或晶格失配改倾转，铪锆端元也各有工作。本次只提出在同总 Zr 与同层厚下，对比界面第一绝缘层与绝缘层中间的 Zr 放置位置，并测 Ru 位移积分和磁态。",
+      "plan": [
+        "用数字 PLD 或氧化物 MBE 做无 Zr、界面 Zr 和等量中心 Zr 三组，同基底、同周期、同终止。先做母体的两片复现，用 XRR、RHEED、倒空间图及 STEM-EDS/EELS 决定能否维持相干并核成分定位。",
+        "用两个投影的登记 HAADF 测 Ru 偏心，再用 ABF 或 iDPC 测氧柱与面外应变。记录多片区的同口径置信区间，与电阻温变、SQUID 及互扩散图逐片对应。"
+      ],
+      "controls": [
+        "母体、等总量中心 Zr、两档低掺杂，SrTiO₃ 和 SrZrO₃ 端元仅作结构/成分校准。保留同样热史和同等埋层厚度的空白。"
+      ],
+      "falsifiers": [
+        "相干且实际 Zr 分布达标后，两种放置位置的 Ru 剖面相同于统计误差内，则位置敏感预测不成立。",
+        "如果偏心差异只跟随 Ru 缺失、氧缺陷或不可比较的应变松弛，不能归因于倾转连通。"
+      ],
+      "feasibility": "外延生长、倒空间图与 SQUID 可做第一轮，亚皮米统计和氧柱成像需要共享高稳定 STEM 与重复薄片。优先测不需精确亚皮米的界面成分和相干性。",
+      "risks": "低浓度 Zr 可能在一步热预算下扩散或富集，形成独立 SrZrO₃ 或粗化界面。两轮仍不能区分两种实际分布，或磁性相消失，暂停解释相应机制。",
+      "nextStep": "先用同基底做两片无 Zr 母体，建立位置误差、层间错混和磁化的重复基线，再进入界面与中心 Zr 对照。",
+      "queries": [
+        "2026-12-24｜SrRuO3 SrTiO3 SrZrO3 superlattice polar Ru displacement isovalent Zr interface STEM",
+        "2026-12-24｜SrRuO3 SrTi1-xZrxO3 superlattice Ru off-centering octahedral interface thesis patent",
+        "2026-12-24｜SrRuO3 SrTiO3 SrZrO3 interface tilt structural control arXiv"
+      ],
+      "remainingChecks": [
+        "查 Google Patents、Espacenet 的同义配方与相关专利家族，补 Sr(Ti,Zr)O₃ 稀固溶界面全文、学位论文配方和引文链。"
+      ],
+      "priorArt": [
+        {
+          "title": "Propagation Control of Octahedral Tilt in SrRuO3 via Artificial Heterostructuring",
+          "url": "https://doi.org/10.1002/advs.202001643",
+          "overlap": "母相超晶格用氧八面体连接调节磁响应的直接先例。",
+          "access": "Wiley 摘要及公开文本段"
+        },
+        {
+          "title": "Tuning magnetic anisotropy by interfacially engineering the oxygen coordination environment in a transition metal oxide",
+          "url": "https://www.nature.com/articles/nmat4580",
+          "overlap": "用相邻钙钛矿改 Ru–O–Ti 键角和磁各向异性，与本候选几何动机重合。",
+          "access": "出版社摘要、图序"
+        },
+        {
+          "title": "Noncentrosymmetric metal electrodes for ferroic devices",
+          "url": "https://patents.justia.com/patent/20180040711",
+          "overlap": "已覆盖极性金属电极场景和 SrRuO₃ 例，界面 Zr 组成相关权项尚待核。",
+          "access": "公开专利说明书局部"
+        },
+        {
+          "title": "Simon Divilov 学位论文",
+          "url": "https://www.stonybrook.edu/commcms/grad-physics-astronomy/_theses/divilov-simon-august-2018.pdf#page=119",
+          "overlap": "SrRuO₃ 铁电界面偶极及层厚、界面计量是需考虑的竞争解释。",
+          "access": "机构公开学位论文第 119 页附近"
+        },
+        {
+          "title": "Large band offset as driving force of 2-dimensional electron confinement: the case of SrTiO3/SrZrO3 interface",
+          "url": "https://arxiv.org/abs/1309.4965",
+          "overlap": "Ti/Zr 界面本身可改变能带对齐的计算先例。",
+          "access": "arXiv 摘要"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "泛称用异质叠层控制 SrRuO₃ 的极性或氧八面体倾角",
+      "url": "https://doi.org/10.1002/advs.202001643",
+      "reason": "母体界面倾转工程已实现；转为等总 Zr、不同位点布置的可证伪比较。"
+    }
+  ]
+}
