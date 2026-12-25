@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-25",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-25",
+  "scope": "以 Ni 取代 CeCoIn₅ 的红外、芯能级、ARPES 和电阻为母体，查固定 Ni 的低 Rh 联合取代、纯 Rh 固溶、Ce-115 端元、杂化及相关学位论文和专利。",
+  "limitations": [
+    "单独 Ni 或 Rh 取代已有工作。直接双取代、实际互溶与低温谱学仍待核。专利同义化合物和数据库覆盖未穷尽。"
+  ],
+  "ideas": [
+    {
+      "id": "fixed-ni-dilute-rh-cecoin5",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 2,
+      "title": "固定 Ni 含量，以低 Rh 取代检验 CeCoIn₅ 的杂化与散射能否分开调控",
+      "material": "Ce(Co₁₋ₓ₋ᵧNiₓRhᵧ)In₅。固定实测 Ni 接近 x=0.125；名义 Rh 的 y=0、0.02、0.05 作为筛选点。Ni/Rh 是否都占 Co 位、均匀固溶和实际 Ce 价态待核。",
+      "evidenceLevel": "Miyagawa 等 arXiv:2612.40748v1 图 1–4 和附录 A–E 实读。母体 Ni 系列的芯谱 f⁰ 权重随 x 增大，同时 ARPES α 带下移。光谱没有天然正交的第二个组成变量。",
+      "question": "保留相同实测 Ni、经精修确认的同一母体结构类型及相纯度时，少量 Rh 能否改变杂化指标而基本保持 Ni 引起的面内 α 带移？",
+      "prediction": "若低 Rh 延续 CeRhIn₅ 一侧更局域的物理类比，固定 Ni 后，归一化 f⁰ 拟合谱重或低能杂化谱重随实测 Rh 降低，而 α 带的总体平移明显弱于只改 Ni 的序列。若其随 Rh 同向增强，或费米面先显著变化，应改用 4d 成键与能带填充的解释。",
+      "basis": "Co 与 Rh 同族，先假设名义价电子计数近似而非直接做电荷补偿。Rh 4d 更扩展且 SOC 不同，位点尺度和电负性差异可改面内 M–In 键、层间 Ce–In 杂化路径和 CEF。金属间化合物不套离子半径。Rh 不直接稀释 Ce 磁矩，但会改变 RKKY、Kondo 屏蔽和转移金属上的有效局域态。低浓度是否同构、价态、位点偏好、CeIn₃ 或 Rh–In 析出和 Ni 偏析都需核实。",
+      "difference": "母体及 Rh 单独取代、端元光谱已有报道。本次比较的是等实测 Ni、不同低 Rh 下光学与 Ce-3d 拟合同 ARPES/霍尔、低温电阻能否解耦。",
+      "plan": [
+        "先将母体、只有 Ni、只有 Rh 与双取代分炉作 In 自助熔剂筛选。每炉均取多晶片，对各片 WDS/EPMA 取面内分布、单晶 XRD 和粉末余料核相，留心 In 通量残留、低 Rh 实际摄入及相分离。",
+        "室温结构合格后，先对同片比热、磁化和低温电输运测 RRR、T 线性窗口和压力可行性，再选 x 匹配者核红外、HAXPES 与 ARPES。以 CeCoIn₅、已知 CeRhIn₅ 作端元物性校验。"
+      ],
+      "controls": [
+        "纯 CeCoIn₅、实测 x 匹配的无 Rh、Rh 单独低掺杂和既有 CeRhIn₅ 参考。各晶片方向、抛光、暴露时间和温度一致。"
+      ],
+      "falsifiers": [
+        "若 f⁰ 谱重和杂化谱在误差内未变而只见残余阻升高，假设没有得到支持。",
+        "若两炉仍不能在相同实测 Ni 下形成均匀 Rh 系，暂停解释。若 α 带跟随明显平移的同时 f⁰ 也变，不能按固定填充解释。"
+      ],
+      "feasibility": "助熔剂、单晶 XRD、WDS、PPMS 可做第一轮。HAXPES/ARPES 只在成分相纯度和输运对照通过后启用。",
+      "risks": "Ni 与 Rh 分配系数可能相互作用，造成批内偏析。可逆结构响应和 Rh 引起的无序可能都改变谱重，需要独立反演。",
+      "nextStep": "先做 x 匹配的有/无低 Rh 两组并建立 WDS 质量基线，样品合格后配对低温反射和电阻。",
+      "queries": [
+        "2026-12-25｜CeCoIn5 Ni Rh co-doping Ce(Co Ni Rh)In5 hybridization optical conductivity Planckian",
+        "2026-12-25｜CeCoIn5 Ni Rh fixed Ni thesis heavy fermion solid solution",
+        "2026-12-25｜CeCoIn5 Ni Rh heavy fermion site:patents.google.com"
+      ],
+      "remainingChecks": [
+        "检索 Co/Rh 与 Ni 同时取代的化学式异写及学位/专利数据库；核最新版会议资料和稀 Rh 对近表面电子填充的实验。"
+      ],
+      "priorArt": [
+        {
+          "title": "Correlation between ground state and orbital anisotropy in heavy fermion materials",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345558/",
+          "overlap": "CeCoIn₅、CeRhIn₅、CeIrIn₅ 和单轴取代的电子态先例。",
+          "access": "公开正文片段"
+        },
+        {
+          "title": "Optical spectroscopy of heavy-fermion CeMIn5",
+          "url": "https://doi.org/10.1103/PhysRevB.75.054523",
+          "overlap": "Co、Rh、Ir 端元的光学杂化比较。",
+          "access": "作者公开 PDF 片段"
+        },
+        {
+          "title": "Daniel Mazzone 学位论文",
+          "url": "https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/242634/3/DanielMazzone_29012018_final.pdf#page=59",
+          "overlap": "CeCoIn₅ 的 Rh 单取代和低温相图。",
+          "access": "机构公开学位论文"
+        },
+        {
+          "title": "Effect of Cd- and Sn-doping in CeCoIn5 on the hybridization gap and f-electron amplitude studied with infrared spectroscopy",
+          "url": "https://doi.org/10.1103/PhysRevB.109.125147",
+          "overlap": "异价 In 位取代与光谱杂化的已有比较，可作方法控制。",
+          "access": "公开摘要"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "用单独 Rh 取代 CeCoIn₅ 调临界或比较 Ce-115 端元",
+      "url": "https://doi.org/10.1103/PhysRevB.75.054523",
+      "reason": "端元杂化已有光谱，纯 Rh/Co 固溶与相图也已被研究。"
+    }
+  ]
+}

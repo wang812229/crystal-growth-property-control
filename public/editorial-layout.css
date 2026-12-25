@@ -73,3 +73,102 @@
  .site-header nav[aria-label="主导航"],body>header nav[aria-label="主导航"]{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));position:static!important;min-width:0;width:100%;padding:3px!important;gap:2px!important;box-shadow:none;overflow:visible}
  .site-header nav[aria-label="主导航"] a,body>header nav[aria-label="主导航"] a{margin:0;min-width:0;padding:6px 2px!important;text-align:center;font-size:clamp(11px,2.8vw,13px);line-height:1.35;white-space:nowrap}
 }
+.christmas-issue {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(200px, .5fr);
+  align-items: center;
+  gap: 24px;
+  min-height: 264px;
+  padding: 32px clamp(24px, 7vw, 100px);
+  background: #102f2a;
+  color: #fff5e0;
+  border-block-end: 4px solid #a13945;
+  overflow: hidden;
+}
+
+.christmas-copy h2 {
+  margin: 8px 0 14px;
+  color: inherit;
+  font: 600 clamp(42px, 7vw, 76px)/1.08 "Songti SC", "Noto Serif SC", serif;
+}
+
+.christmas-copy p {
+  margin: 0 0 10px;
+  color: #f0e1c7;
+  line-height: 1.6;
+}
+
+.christmas-copy a {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 16px;
+  border: 1px solid #ead0a4;
+  border-radius: 4px;
+  color: #fff5e0;
+  font-weight: 700;
+}
+
+.christmas-copy a:hover,
+.christmas-copy a:focus-visible {
+  background: #fff5e0;
+  color: #102f2a;
+}
+
+.christmas-crystals {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: end;
+  justify-items: center;
+  width: min(100%, 310px);
+  margin-inline: auto;
+  padding: 16px 28px 20px;
+  border-bottom: 1px solid #dabf8c;
+  background: radial-gradient(ellipse at bottom, #636a3b90, transparent 70%);
+}
+
+.christmas-crystal {
+  display: block;
+  width: 68px;
+  height: 120px;
+  clip-path: polygon(50% 0, 100% 36%, 82% 100%, 18% 100%, 0 36%);
+  background: linear-gradient(128deg, #fff4d1 0 29%, #bc9b61 30% 52%, #72594b 53%);
+}
+
+.christmas-crystal-left {
+  height: 96px;
+  transform: rotate(-14deg);
+  background: linear-gradient(135deg, #ed9a9c 0 34%, #b84755 35% 60%, #763245 61%);
+}
+
+.christmas-crystal-center {
+  height: 150px;
+}
+
+.christmas-crystal-right {
+  height: 103px;
+  transform: rotate(14deg);
+  background: linear-gradient(126deg, #ccedc6 0 25%, #79b596 26% 56%, #33766f 57%);
+}
+
+@media (max-width: 640px) {
+  .christmas-issue {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .christmas-crystals {
+    width: 210px;
+    margin-inline: 0;
+    padding: 6px 20px;
+    transform-origin: left bottom;
+  }
+
+  .christmas-crystal {
+    width: 46px;
+    height: 64px;
+  }
+
+  .christmas-crystal-center {
+    height: 87px;
+  }
+}
