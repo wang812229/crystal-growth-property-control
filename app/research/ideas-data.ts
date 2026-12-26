@@ -1,6 +1,79 @@
 // 从已审阅报告生成，研究设想不计入论文目录。
 export default [
   {
+    "date": "2026-12-26",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-26",
+    "scope": "以本期补读的六方 Mn₃₋ₓGa 磁弹性数据为母体，核查 Mn–Ga–Al 化学式异写、D0₁₉/D0₂₂ 竞争相、快淬合金、异常 Hall、变温衍射、可公开检索的预印本、学位和专利线索。",
+    "limitations": [
+      "Mn–Ga–Al 快淬合金已有工作，本期只提出固定实测 Mn 并控制热历史下的低 Al 占位实验。相稳定性、占位、互溶和新颖性仍待核查。"
+    ],
+    "ideas": [
+      {
+        "id": "fixed-mn-dilute-al-hex-mn-ga",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "在等实测 Mn 的六方 Mn–Ga 带材中，用低 Al 取代检验磁异常的临界体积",
+        "material": "目标配方 Mn₂.₈(Ga₁₋ᵧAlᵧ)，初筛 y=0、0.02、0.05。目标保持实测 Mn/(Ga+Al) 和退火热历史一致。Al 预计优先进入类 Ga 位，是否与 Ga 同时补占 Mn 位未知。",
+        "evidenceLevel": "Song 等 PRB DOI 10.1103/wzlq-x16q，公开作者稿 arXiv:2604.00482v2 Methods、图 1–5 实读。磁异常 T_d 附近体积近似重合，Mn₂.₈Ga 在独立低温区出现峰劈裂。",
+        "question": "在同一六方室温相和相近实测 Mn 含量下，是否可通过低 Al 优先改变母相的体积与局域键角，使 T_d 改变，同时保留相近的磁异常起始体积？",
+        "prediction": "若共同临界体积是主要控制量，实际固溶 Al 的样品中 T_d 随 V(T) 到达母体临界体积的温度而协同平移。若 Al 导致初始晶胞收缩且降温过程其它斜率相近，预计较早到达该体积。若磁异常先于体积达到阈值或等体积下显著漂移，化学键、无序或占位变化应纳入解释。单斜峰的起点须单独跟踪。",
+        "basis": "Ga 与 Al 同族，名义价电子数相同。金属间化合物以晶胞、键长和化学环境检验尺度变化，不套离子半径或整数价态。Al 较轻且 3p 成键与 Ga 4p 不同，可改 Mn–配体的 p–d 杂化、面内交换与对称允许的层间耦合，也可能改 SOC 权重和 Hall 背景。Al 若只进 Ga 位不会直接稀释 Mn 3d 磁矩，若抢占磁子晶格则需测磁稀释。In 同族但尺寸和重元素效应更难与应变分开，过渡金属替换 Mn 则直接改变磁矩与 d 电子计数。既有 Mn–Ga–Al 带材的多相结果提示 MnAl 和四方相竞争，有效互溶与抗位都须核。",
+        "difference": "已有快淬 Mn–Ga–Al 带材研究关注多相硬磁性。这里在相同实测 Mn、室温六方主体、匹配工艺下，追踪 V(T_d)、T_d、低温劈裂与 Hall 张量。",
+        "plan": [
+          "每个名义点至少两炉，使用与母体匹配的电弧熔炼和甩带/退火制度作为起点。记熔炼损失，按 WDS/EPMA 实测筛选匹配的 Mn 比与 Al；粉末和带材 XRD 同时辨别 D0₁₉、D0₂₂、MnAl，核两面及截面梯度。必要时做微区 STEM-EDS 或联合中子/XRD，加强占位约束。",
+          "变温 XRD 建立 V(T) 与峰劈裂，MPMS 同温区测 T_d，PPMS 正反场测对称/反对称横纵信号。母体外加小静水压力可做独立体积方向控制，先测实际压缩率再比较。"
+        ],
+        "controls": [
+          "纯 Mn₂.₈Ga、多相筛选用富 Al 参比、母体不同退火、母体小压力和同一组成独立拟合。固定取向、样品几何、热循环历史。Al 端元可用 Mn–Al 相资料识别竞争相，不假定与母相同构。"
+        ],
+        "falsifiers": [
+          "结构合格样出现可重复的等体积 T_d 偏离，或压力与同方向晶胞变化的 Al 样反向响应，则压缩阈值解释不足。",
+          "若两批均出现 D0₂₂/MnAl、Al 偏析、Al 和 Mn 比相关到无法区分，或不能确定一致的六方相，停止解读 Hall 或磁信号。"
+        ],
+        "feasibility": "甩带、箱炉、温变 XRD、WDS 与 MPMS 可完成首轮。压力原位衍射或占位实验留给通过相纯度和成分门槛的样品。",
+        "risks": "实际 Al 易与 Mn/Ga 分配变化耦合。氧化、短程有序、应力和织构也可使峰位或磁滞漂移。每一项数据保留样品和测量历史。",
+        "nextStep": "先复现 y=0 的 V(T) 和 T_d，再做一个低 Al 点，优先看成分图、室温相与两次独立温扫是否一致。",
+        "queries": [
+          "2026-12-26｜Mn3Ga Al substitution hexagonal kagome Mn3(Ga,Al) magnetoelastic Hall thesis patent",
+          "2026-12-26｜Mn3Ga1-xAlx OR Mn3(Ga,Al) OR Mn3GaAl hexagonal kagome",
+          "2026-12-26｜Mn-Ga-Al hexagonal D019 Hall Ga aluminium patent thesis Mn3Ga"
+        ],
+        "remainingChecks": [
+          "开放搜索只覆盖可检索期刊、预印本及专利/学位索引线索。待补相图数据库、按作者追踪快淬合金文献引证、中文学位论文及 WIPO/CNIPA 专利检索，并复查等 Mn 含量低 Al 条件的原位变温结构。"
+        ],
+        "priorArt": [
+          {
+            "title": "Hard magnetic property of Mn-Ga-Al melt-spun ribbons",
+            "url": "https://vjs.ac.vn/jst/article/view/16330",
+            "overlap": "名义 Mn₆₅Ga₂₅₋ₓAl₁₀₊ₓ 快淬带同时可见 MnAl、六方和四方 Mn₃Ga。属竞争相邻近证据。",
+            "access": "出版社摘要"
+          },
+          {
+            "title": "Composition-controlled magnetoelastic instability and transport evolution in kagome antiferromagnet Mn₃₋ₓGa",
+            "url": "https://arxiv.org/abs/2604.00482v2",
+            "overlap": "固定无 Al，以改变 Mn/Ga 比研究晶格与输运。",
+            "access": "作者稿 Methods 及图 1–5"
+          },
+          {
+            "title": "Magnetic properties of Mn3(Ga, Al)C under high magnetic field and high pressure",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304885397009207",
+            "overlap": "含 C 的反钙钛矿中已做低 Al 与压力对比，晶格与本候选不同。",
+            "access": "出版社摘要"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把 Mn–Ga–Al 快淬带及其硬磁性当作新方向",
+        "url": "https://vjs.ac.vn/jst/article/view/16330",
+        "reason": "已有多个组分和退火条件的相与磁性数据。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "schemaVersion": 1,
     "reviewedAt": "2026-12-25",
