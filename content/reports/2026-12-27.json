@@ -1,0 +1,532 @@
+{
+  "date": "2026-12-27",
+  "issue": "121",
+  "headline": "从 Ba₃RE(BO₃)₃ 的低温磁熵、MgMn₆Sn₆ 的角度磁阻，到 Cr₂Te₃ 纳米线与层状硫族化物的生长条件。",
+  "hotspot": "从 Ba₃RE(BO₃)₃ 的低温磁熵、MgMn₆Sn₆ 的角度磁阻，到 Cr₂Te₃ 纳米线与层状硫族化物的生长条件。",
+  "searchWindow": "北京时间 2026-12-27 00:00–13:22。截至核查时未检出可确认的当天高相关论文，回溯 12 月 24–26 日。期刊按已核在线/录用日期，arXiv 按官网公告日。",
+  "accessSummary": "回溯纳入 8 篇，覆盖 4 个板块。正式期刊 7 篇，录用稿 1 篇，独立 arXiv 0 篇。候选可访问全文 3 篇，实际精读 3 篇，仅核摘要 5 篇。未使用机构订阅。",
+  "papers": [
+    {
+      "id": "10.1021/jacs.6c23892",
+      "title": "Crystal-Field-Dependent Magnetocaloric Effects in Triangular-Lattice Rare-Earth Borates: Insights into Sub-Kelvin Adiabatic Demagnetization Refrigeration",
+      "titleZh": "三角晶格稀土硼酸盐中依赖晶体场的磁热效应及其对亚开尔文绝热退磁制冷的启示",
+      "material": "Ba₃RE(BO₃)₃（RE = Dy、Ho、Er、Tm、Yb）",
+      "category": "磁性、拓扑与自旋",
+      "journal": "Journal of the American Chemical Society",
+      "institutions": "Beihang University；Institute of Physics, Chinese Academy of Sciences；The High School Affiliated to Beijing Normal University；Spallation Neutron Source Science Center；Institute of High Energy Physics, Chinese Academy of Sciences；ISIS Neutron and Muon Source, Science and Technology Facilities Council；Institute of Theoretical Physics, Chinese Academy of Sciences",
+      "authors": "Cheng Su; Xinyang Liu; Tengfei Peng; Zihang Gao; Mingkai Gao; Yonglin Wang; Zhixing Hu; Zhentao Huang; Manh Duc Le; Juping Xu; Wen Yin; Wei Luo; Xin Tong; Wei Li; Gang Su; Junsen Xiang; Peijie Sun; Wentao Jin",
+      "date": "2026-12-24 在线发表 · 回溯",
+      "published": "2026-12-24",
+      "doi": "https://doi.org/10.1021/jacs.6c23892",
+      "fullText": "https://arxiv.org/abs/2612.03539v1",
+      "officialPage": "https://doi.org/10.1021/jacs.6c23892",
+      "access": "全文精读 · JACS 出版日期与公开作者稿核对，实读 §2、§3.1–3.4、图 1–6、表 1–3；依文中引用的独立 SI 待补。",
+      "method": "固相反应、XRD/NPD、非弹性中子、热容及准绝热退磁",
+      "versionNote": "2026-12-24 期刊在线发表，按 Crossref 的在线日期。与 arXiv:2612.03539v1 对照，同一研究计一次。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "conclusion": "相同初始 6 T、2 K 下，Yb、Dy、Er、Ho 成员最低温依次约 25.6、73.0、103.0、217.2 mK。比较低温可用磁熵与不同初场、初温下的退磁曲线，比按单一最低温选材料更能约束晶体场机制。",
+      "rating": "A",
+      "tags": [
+        "正式期刊",
+        "Ba₃RE(BO₃)₃（RE = Dy、Ho、Er、Tm、Yb）"
+      ],
+      "sections": [
+        {
+          "title": "问题和对照",
+          "text": "稀土自由离子的磁熵、晶体中的低能双重态、与实际退磁装置的达到温度相互关联。作者在相同结构族里比较三种 Kramers 离子 Dy³⁺、Er³⁺、Yb³⁺ 和两种非 Kramers 离子 Ho³⁺、Tm³⁺。先以晶格和低能磁谱限定晶体场，再用量热和准绝热退磁比较储熵与场梯度。不同稀土半径、g 张量、交换和偶极能标也一同变化，因此 Kramers 分类提供机制线索，不能从跨组成相关性得到一个普适最低温。"
+        },
+        {
+          "title": "样品与制备",
+          "text": "常规固相反应制备五种多晶。H₃BO₃、BaCO₃ 与 RE₂O₃ 按计量混合，前两种各额外补 5–6% 以抵消热处理中的损失，压制入氧化铝坩埚，在 900–1000 °C 烧结并反复研磨压片再烧结。正文未列出所有成员各次保温、升降速、炉内气氛、精确压片尺寸、批次数和成品率，也未给逐批 ICP 的实际 RE/B 比。中子样用富 ¹¹B 原料降低吸收。不能把富 ¹¹B 样品和热容块先验视为均匀度、颗粒尺寸和压实密度一致。"
+        },
+        {
+          "title": "相与样品证据",
+          "text": "图 1 区分 R3̄ 三方和 P6₃cm 六方候选，所研究五个样品报告为六方。用 Cu Kα 粉末 XRD，Yb、Er 样室温 TOF 中子衍射约 1.5 g，比较 2θ=156°、132°与 62°的三探测器组。检查 Rietveld 的杂相、占位与热参数共变，特别是烧结中 B 损失和少量三方多型。后者比例可能在衍射检出限以下却改变稀土局域环境。晶系匹配不能证明每只热容样的绝对成分，后续应对同一批块材的边沿、中心分样，保留粉末 XRD、质量变化和显微化学记录。"
+        },
+        {
+          "title": "测量边界",
+          "text": "磁化用 MPMS 加 ³He 插入件，0.1 T 测 0.4–300 K，部分样测 0.4 或 1 K 下至 7 T。热容用稀释制冷插入件，0.1–30 K、选定场至 9 T。退磁样为 3 g 多晶粉加等质量 Ag，压片后贴预先磁场校正的 RuO₂ 温度计，退磁速率 50 Oe/s，零场留 1 h 平衡。约 20 g GGG 冷护层经支架热隔离。富 ¹¹B 的 Yb 和 Tm 粉分别以 MARI 与 CSNS HD 做 5 K、200 K 的多入射能非弹射谱。不同谱仪的分辨和背景策略需分别核对，不能把 0.1 K 以上热容量测的积分当作直接读到 25.6 mK 的平衡熵。"
+        },
+        {
+          "title": "观测与模型",
+          "text": "表 2 及图 5(b) 从 6 T、2 K 退磁时给 Yb 25.6 mK、Dy 73.0 mK、Er 103.0 mK、Ho 217.2 mK，Tm 在该装置未检到可分辨的效应。若以 2 T、6 K 起始，Yb 387.8 mK 而 Dy 为 301.0 mK，说明排序依初始工况改变。表 2 对部分起始 2 K 曲线给最低点附近读数标准差低于 0.04 mK，它表征局部读数波动，不能取代温标系统误差、不同批次散布与寄生热负荷。根据中子跃迁、磁热与点电荷计算支持 Yb 低能 Kramers 双重态和 Tm 单态图景。交互作用可抬高有序温标，零场低温热负荷也可截断理论等熵轨迹。"
+        },
+        {
+          "title": "复现与实验排序",
+          "text": "先核 Fig. 1 的两种多型和同一系列精修，再读 Fig. 3–4 的磁熵、热容和能级，最后用 Fig. 5 与表 2 找匹配初场、初温的数据。低温复做优先固定 Ag 比例、样品质量和表面粘接，验证热化时间常数。在两档扫场速率和重复起点下保存全段 T(t)、H(t)、守护级温度和空白热漏控制。可用独立校准温度计验证最低点及其回升段。相同场温下比较最低温、保持时间和装置热负荷；温度只短时下降且与热锚状态强相关时，先调查热解耦。若需扩展配方，优先复现 Yb 与 Dy 的排序翻转，再用热容积分和无磁 Lu 背景判断磁熵与晶格比热的分配。"
+        },
+        {
+          "title": "热容和场诱导异常如何核对",
+          "text": "图 4(a) 的 Yb 磁热容是在扣除晶格等背景后用于积分的量，低温积分下限、参考样体积及摩尔质量换算须一并保留。Tm 的总热容与无磁 Ba₃Lu(BO₃)₃ 比较约束了可见磁性贡献；把两者的曲线差当成单独低能磁激发前，还需检查多型比例、声子谱和样品热化条件。图 2 的 Er 退磁曲线约 3 T 有异常，作者用既有约 0.8 与 1.9 meV 的低能双态提出场致能级交叉。这个解释可用同一区域的磁场依赖热容、场上扫和下扫复现性检查，正文该温变曲线本身没有逐场逐温直接解析双态。Dy 在约 140 mT 有低场异常，加入不同扫场方向和扫速的对照可检查是否伴随迟滞。面向制冷器应用时，将局部热平衡、材料磁熵和装置热漏分别量化。低场制冷效率与高初场最低温是不同指标。尤其要保持样品实际使用的磁性物质量、热容积分的归一和回温时间可比，再评价不同稀土的单位体积可用磁熵。"
+        },
+        {
+          "title": "样品复核的停止条件",
+          "text": "同构推广前，先核对低温热容的晶格参比与每一批的六方相精修残差。如果二次衍射峰、烧结前后净损失和 Curie 常数共同漂移，优先查 Ba/B 损失与烧结几何。制冷池必须同步记录温度计校准表和冷护层背景。缺少这些表，最低点的有效数字应随可证实的温标误差收敛。"
+        },
+        {
+          "title": "跨平台对照",
+          "text": "正文分别给 4 T、4 K 条件下的最低温比较，以及 6 T、2 K 与 2 T、6 K 的完整时间曲线。这几组不能混成一条成分趋势。建立样品记录时应把每次的温度和场准备点写进文件名或元数据，若更换样品底座，另跑纯 Ag 片或非磁参比测背景。只在绝热接近程度、初始条件和低温温标可比时比较不同组的制冷效果。对于 Tm 的无可辨信号需要保留实验分辨与上限，不能把未分辨当作材料磁热响应严格为零。适合后续移植至低温测量平台时，同时比较重复启动成本、温度稳定窗口和磁体剩磁，而后决定是否需要更大的样品和中子表征。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "优先核对样品和证据",
+        "first": "JACS 出版日期与公开作者稿核对，实读 §2、§3.1–3.4、图 1–6、表 1–3；依文中引用的独立 SI 待补。",
+        "focus": "相同初始 6 T、2 K 下，Yb、Dy、Er、Ho 成员最低温依次约 25.6、73.0、103.0、217.2 mK。比较低温可用磁熵与不同初场、初温下的退磁曲线，比按单一最低温选材料更能约束晶体场机制。",
+        "next": "正文分别给 4 T、4 K 条件下的最低温比较，以及 6 T、2 K 与 2 T、6 K 的完整时间曲线。这几组不能混成一条成分趋势。建立样品记录时应把每次的温度和场准备点写进文件名或元数据，若更换样品底座，另跑纯 Ag 片或非磁参比测背景。只在绝热接近程度、初始条件和低温温标可比时比较不同组的制冷效果。对于 Tm 的无可辨信号需要保留实验分辨与上限，不能把未分辨当作材料磁热响应严格为零。适合后续移植至低温测量平台时，同时比较重复启动成本、温度稳定窗口和磁体剩磁，而后决定是否需要更大的样品和中子表征。"
+      },
+      "arxivId": "2612.03539v1"
+    },
+    {
+      "id": "10.1103/h3jq-t1pz",
+      "title": "Electronic structure and anisotropic magnetotransport in the topological kagome ferromagnet MgMn₆Sn₆",
+      "titleZh": "拓扑 kagome 强磁体 MgMn₆Sn₆ 的电子结构与各向异性磁输运",
+      "material": "MgMn₆Sn₆",
+      "category": "磁性、拓扑与自旋",
+      "journal": "Physical Review Research",
+      "institutions": "National Institute of Science Education and Research；Homi Bhabha National Institute；Indian Institute of Technology Roorkee；Hiroshima University",
+      "authors": "Debasmita Swain; Mohit Mudgal; Suman Nandi; Aradhana Kumari; Yogendra Kumar; Vivek Kumar Malik; Anup Pradhan Sakhya; Masahiro Sawada; Shin-ichiro Ideta; Kenya Shimada; Jayita Nayak",
+      "date": "2026-12-24 录用 · 回溯",
+      "published": "2026-12-24",
+      "doi": "https://doi.org/10.1103/h3jq-t1pz",
+      "fullText": "https://arxiv.org/abs/2609.23699v1",
+      "officialPage": "https://journals.aps.org/prresearch/accepted/10.1103/h3jq-t1pz",
+      "access": "全文精读 · APS 12 月 24 日录用。公开 arXiv v1 Methods、主文图 1–6，附加独立 SI 待核。",
+      "method": "自助熔剂单晶、SC-XRD、角度磁阻、Mn XMCD、ARPES 与 DFT",
+      "versionNote": "APS 12 月 24 日录用，可访问录用页，正式版入口 404。Crossref 的 online 同日字段与录用页一致，采用刊方明确录用状态。与 arXiv:2609.23699v1 对照，同一研究计一次。 录用页和作者稿兼核，正式论文仍待出版。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "conclusion": "同一材料在低温角扫呈强二重磁阻，而 ARPES 的费米面显示六重形貌。两者分别约束输运几何和电子结构，需用受控结晶取向、磁矩方向和散射对照连起来。",
+      "rating": "A",
+      "tags": [
+        "期刊已接受",
+        "MgMn₆Sn₆"
+      ],
+      "sections": [
+        {
+          "title": "问题与证据链",
+          "text": "在 kagome 金属里，低温磁阻受普通轨道运动、磁畴和自旋相关散射影响。电子谱中看到近六重周期，也不能因此预期角度磁阻只有六重成分。作者在 MgMn₆Sn₆ 晶体上并行测晶格、磁化、磁输运、元素选择的二色性和 ARPES，目的是建立可供对照的各向异性。图 1 的结构和电阻基线用于确认样品；图 2 约束容易磁化的方向和 Mn 轨道矩；图 3–4 显示场和电流几何对磁阻的影响；图 5–6 提供动量分辨电子谱与模型比较。它们约束不同物理量，不能相互替代。"
+        },
+        {
+          "title": "制备和成分",
+          "text": "作者稿 Methods 指明自助熔剂单晶，引用先前工作提供路线。原料纯度、具体过量熔剂比、真空或保护气、完整加热/降温时间表、离心温度、产率与跨批成分方差在该段未报告，不能直接把引用工艺视为本批实际炉程。样品为平坦片状，单晶 Mo Kα 衍射在室温采集，Jana 用 F² 精修，(hk0) 层衍射呈六重。FE-SEM 配 EDS 支持目标成分。结构按六方 P6/mmm，Mn kagome 层在 c 向由 Mg/Sn 间隔。仅凭平均 EDS 难以分离 Mg 缺失、Sn 通量夹杂和微小反位，亦不能据平整外观给横向尺寸或缺陷上限。用于各仪器的碎片是否来自同一母晶需核实验记录。"
+        },
+        {
+          "title": "测量细节",
+          "text": "磁化用 6 T MPMS，电输运用 12 T PPMS，以银浆固定铂导线的四端法。作者在固定 12 T 全角旋转获取角度磁阻，按电流与场取向区分扫描平面。Mn 边 XMCD 在 HiSOR BL-14 用 TEY，光和场沿 c 轴，253 K 与 300 K 两点对照，0.3 和 1.1 T，圆偏振度约 0.7。能带谱在 BL-1，真空原位解理，15 K、120–150 eV 的 p 偏振光。方法段给约 20 meV 能量和 0.1°角分辨。1.1 T 的软 X 射线磁场能力和单一几何限制了用 XMCD 比较不同磁轴的绝对轨道矩。电流幅度、接点尺度、逐次角零点误差未在已读 Methods 给足。"
+        },
+        {
+          "title": "直接观察与拟合",
+          "text": "图 2 的 0.01 T ZFC 磁化与温度导数给约 295 K 磁转变，在面内和沿 c 的 M(H) 差异说明易面。图 3 的低温场扫在面内和面外几何的符号与曲率不同，图 4 的 12 T 角扫可用二、四和六次余弦项表述，50 K 有约 90°相位旋转。傅里叶系数受选定旋转平面、接触误差和场角嵌入影响，二重项强并非热力学上自发破坏六重晶格的独立证据。Mn 边之和规则由谱重积分、背景、偏振和磁化投影约束，有限轨道贡献支持考虑 SOC，不能只用一组场向的积分排除各向异性的其他因素。应复核高温背景与 Mn L₂/L₃ 能区交叠对比值的敏感性。"
+        },
+        {
+          "title": "电子谱与替代解释",
+          "text": "图 5 在 15 K、150 eV 给从费米面到 −0.4 eV 的等能图，图 6 切过 Γ–K 与 Γ–M 方向。六重形貌和随能量演化是直接谱学结果。K 点 Dirac 型交叉、M 点鞍点与计算的对应依赖 DFT、解析切线、矩阵元和表面/体态权重。计算在 GGA-PBE 内设定 Mn 铁磁矩沿 y 并含 SOC，Wannier 插值用于和 ARPES 对照。较好的单晶质量削弱宏观混相解释，但高场线性 MR 仍可能含各向异性迁移率、接触混入和几何电流重新分布。谱中可能有近线性色散，不能仅凭相似能带和线性 MR 指定唯一的 Berry 曲率或 Weyl 载流子机制。"
+        },
+        {
+          "title": "复现实验",
+          "text": "先核 Fig. 1 单晶衍射和样品电阻，再对照 Fig. 2 的 M(H) 与 Fig. 3–4 的场角。复现实验可在同一母晶切两个电流方向，正反场角扫和正反转台，做电流反转、等温稳定及磁滞训练。用 Laue 定方位，同片取多个 EDS/WDS 区和衍射峰宽。比较 2 K 与中温时的角系数和相位时保存电阻绝对值、零场基线和拟合协方差。对温度引起的相位变化优先以磁化校正实际磁矩方向，逐项排除正交接点导出的横向混合。若跨晶体的角系数随残余电阻或接点形状比随晶轴更显著，就暂缓把系数等同于内禀各向异性。"
+        },
+        {
+          "title": "定量判别的两个基准",
+          "text": "图 2(b) 面内 2–10 K 很快接近约 2.2 μB/Mn，沿 c 的相近场仍未到同一饱和。若用两方向某个固定场的磁化差量化各向异性，要报告该场是否足以让面内/外单畴饱和，以及长宽厚引起的退磁因子。图 4(b) 在 2 K 对照 0°、30°、45°、60°、75°、90°的场曲线，图 4(c) 才是在 2、5、9、50 K 的 12 T 角扫描。两类图分别检验场依赖和高场方位，不应用 12 T 的谐波系数直接描述低场。磁矩可能未跟随外场的角度，场致不同磁畴比例的变化也能改变角曲线。复验建议在同晶体加一组扫描平面并测同时磁化，对两种电流方向拟合同一组偶次角谐波，再检查反转偏置。若增加六次谐波只改善局部极值，且多次角扫间系数符号不稳，则只据较稳定的二重成分讨论。输运和 ARPES 在各自散射与投影条件下比较，磁性方向的证据由独立磁化和光谱共同提供。"
+        },
+        {
+          "title": "下一阶段的判定",
+          "text": "电子谱优先复查 Fig. 5 的同光子能量切图和 Fig. 6 的高对称切割。再换若干光子能量和偏振，确认 K、M 附近峰位是否遵从预期的面内周期及层间色散，比较同一解理瞬间和暴露时长下的重复性。若仅强度变化而峰位稳定，先考虑矩阵元。若 K/M 候选结构只在一次解理出现，则优先检查不同终止层。可略读一般拓扑应用背景，优先保存原始谱、能量标定与磁输运同时记录的场向。这组对照能为比较 Mg 位替换样品提供基线，也能把结构层间变化、谱分辨和磁阻散射分开检验。"
+        },
+        {
+          "title": "关联阅读",
+          "text": "先沿晶轴理解测量，再比较宽场段，最后追溯原料与位点。图中带边在有限能量分辨下应记录峰位误差，无明确色散交叉时可给表观间隔上限。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "优先核对样品和证据",
+        "first": "APS 12 月 24 日录用。公开 arXiv v1 Methods、主文图 1–6，附加独立 SI 待核。",
+        "focus": "同一材料在低温角扫呈强二重磁阻，而 ARPES 的费米面显示六重形貌。两者分别约束输运几何和电子结构，需用受控结晶取向、磁矩方向和散射对照连起来。",
+        "next": "先沿晶轴理解测量，再比较宽场段，最后追溯原料与位点。图中带边在有限能量分辨下应记录峰位误差，无明确色散交叉时可给表观间隔上限。"
+      },
+      "arxivId": "2609.23699v1"
+    },
+    {
+      "id": "10.1021/acsnano.6c15677",
+      "title": "Interpretable Bayesian Workflow for Accelerated Chemical Vapor Deposition Growth of Ferromagnetic CrTe Nanowires",
+      "titleZh": "用于加速铁磁 CrTe 纳米线化学气相沉积生长的可解释贝叶斯流程",
+      "material": "Cr–Te / Cr₂Te₃ 纳米线",
+      "category": "晶体生长和物性调控",
+      "journal": "ACS Nano",
+      "institutions": "Nanyang Technological University；CINTRA CNRS/NTU/THALES, UMI 3288；National University of Singapore；Shanghai Mataria Technology Co., Ltd.",
+      "authors": "Jun Wen Ng; Jiefu Yang; Yuhao Lu; Chao Zhu; Yao Wu; Bijun Tang; Zheng Liu",
+      "date": "2026-12-24 在线发表 · 回溯",
+      "published": "2026-12-24",
+      "doi": "https://doi.org/10.1021/acsnano.6c15677",
+      "fullText": "https://doi.org/10.1021/acsnano.6c15677",
+      "officialPage": "https://doi.org/10.1021/acsnano.6c15677",
+      "access": "仅摘要 · 仅 Crossref 收录的出版社摘要。ACS 正文、PDF、SI 和 Figshare 查询返回 403，公开作者稿待核。",
+      "method": "化学气相沉积、闭环贝叶斯采样和分段动力学拟合",
+      "versionNote": "2026-12-24 期刊在线发表，按 Crossref 的在线日期。摘要所及边界之外的制备、误差和测量条件待核。",
+      "readingStatus": "abstract",
+      "selectionStatus": "three-day-fallback",
+      "conclusion": "适应性筛选在 14 轮、29 次实验中使纳米线长度约翻倍，并报告直接 CVD 得到铁磁 Cr₂Te₃ 纳米线。统计分区提出动力学交叉假说。",
+      "rating": "A",
+      "tags": [
+        "正式期刊",
+        "Cr–Te / Cr₂Te₃ 纳米线"
+      ],
+      "sections": [
+        {
+          "title": "纳入依据与参数边界",
+          "text": "纳入依据是湿实验产物和可比较的生长结果。题名里的 CrTe 对应 Cr–Te 研究体系，摘要把结果中的纳米线写为 Cr₂Te₃，需从全文核含量、晶体结构、形貌统计和铁磁性判据。长度翻倍是相对于文内基准，基准长度、样品宽高与误差、温区、前驱体、通量、载气、衬底和产率仅看摘要无从确认。SISSO、分段拟合和聚类提供相关性，作者将从温度关联转向输运关联作为机理线索。"
+        },
+        {
+          "title": "下一炉",
+          "text": "先补工艺数据表、线长/线密度定义、EDX 与衍射定位、同一样品磁性测量。随后固定前驱体和衬底，在文内建议分界附近做少量正交的温度与流量实验，同时记录沉积速率、纳米线成核密度和磁性。若线长变化主要来自数量与长度的取样偏差，或所谓长线属于另一 Cr–Te 相，暂停动力学归因。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "补读正文后再转入实验",
+        "first": "仅 Crossref 收录的出版社摘要。ACS 正文、PDF、SI 和 Figshare 查询返回 403，公开作者稿待核。",
+        "focus": "适应性筛选在 14 轮、29 次实验中使纳米线长度约翻倍，并报告直接 CVD 得到铁磁 Cr₂Te₃ 纳米线。统计分区提出动力学交叉假说。",
+        "next": "先补工艺数据表、线长/线密度定义、EDX 与衍射定位、同一样品磁性测量。随后固定前驱体和衬底，在文内建议分界附近做少量正交的温度与流量实验，同时记录沉积速率、纳米线成核密度和磁性。若线长变化主要来自数量与长度的取样偏差，或所谓长线属于另一 Cr–Te 相，暂停动力学归因。"
+      }
+    },
+    {
+      "id": "10.1021/acsami.6c21357",
+      "title": "Universal Salt-Assisted Chemical Vapor Deposition of Transition Metal Dichalcogenides and Their Residue-Free van der Waals Heterostructure via a Two-Step Wet Transfer",
+      "titleZh": "过渡金属二硫族化合物的通用盐辅助化学气相沉积与两步湿法转移制备无残留范德华异质结构",
+      "material": "MoSe₂、WSe₂、MoS₂、WS₂",
+      "category": "晶体生长和物性调控",
+      "journal": "ACS Applied Materials & Interfaces",
+      "institutions": "Ji Hua Laboratory；Northeastern University；Aerospace Information Technology University",
+      "authors": "Bing Liu; Zhenyu Liu; Zhenyu Yang; Jueyu Liang; Jing Ma; Siguang Ma",
+      "date": "2026-12-24 在线发表 · 回溯",
+      "published": "2026-12-24",
+      "doi": "https://doi.org/10.1021/acsami.6c21357",
+      "fullText": "https://doi.org/10.1021/acsami.6c21357",
+      "officialPage": "https://doi.org/10.1021/acsami.6c21357",
+      "access": "仅摘要 · 仅出版社摘要。ACS PDF、SI、Figshare 访问受限，作者稿待核。",
+      "method": "单温区盐辅助 CVD、两步湿法转移、Raman/PL/KPFM 与 FET",
+      "versionNote": "2026-12-24 期刊在线发表，按 Crossref 的在线日期。摘要所及边界之外的制备、误差和测量条件待核。",
+      "readingStatus": "abstract",
+      "selectionStatus": "three-day-fallback",
+      "conclusion": "改变衬底布置影响成核与覆盖。先水洗去可溶盐，再用异丙醇环境垂直堆叠，得到以 1L-MoS₂/2L-MoSe₂ 为例的层间异质结构。",
+      "rating": "A",
+      "tags": [
+        "正式期刊",
+        "MoSe₂、WSe₂、MoS₂、WS₂"
+      ],
+      "sections": [
+        {
+          "title": "路线与观察",
+          "text": "摘要写明 Na₂MoO₄ 或 Na₂WO₄ 与 ZnS 或 ZnSe 配对，衬底由竖直放置改为水平后覆盖更均匀，作者把这一变化联系到局域硫/硒供给。未处理残留与器件开关比约 5.1×10⁷ 到 2.9×10⁵、迁移率约 6.0 到 3.2 cm²/V·s 的对照有关。器件对应何种材料、样本数、厚度与测量几何、统计方差、接触金属、准确温区和成分实测仍需查 Method 与 SI。"
+        },
+        {
+          "title": "复验",
+          "text": "先查工艺图的衬底到源距离和升温时序、残盐的化学检出限。以同一批薄片取有残盐、水洗与转移堆叠的配对样，比较膜覆盖、核密度、XPS/显微成分、接触电阻和迁移率。Raman、PL 和表面电势支持形成层间界面，界面清洁需要正交成分或显微证据。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "补读正文后再转入实验",
+        "first": "仅出版社摘要。ACS PDF、SI、Figshare 访问受限，作者稿待核。",
+        "focus": "改变衬底布置影响成核与覆盖。先水洗去可溶盐，再用异丙醇环境垂直堆叠，得到以 1L-MoS₂/2L-MoSe₂ 为例的层间异质结构。",
+        "next": "先查工艺图的衬底到源距离和升温时序、残盐的化学检出限。以同一批薄片取有残盐、水洗与转移堆叠的配对样，比较膜覆盖、核密度、XPS/显微成分、接触电阻和迁移率。Raman、PL 和表面电势支持形成层间界面，界面清洁需要正交成分或显微证据。"
+      }
+    },
+    {
+      "id": "10.1088/2053-1583/aece17",
+      "title": "Spin- and angle-resolved photoelectron spectroscopy study of bismuthene and its precursor phase",
+      "titleZh": "铋烯及其前驱相的自旋与角分辨光电子能谱研究",
+      "material": "石墨烯覆盖的 Bi/SiC(0001)",
+      "category": "二维材料与量子器件",
+      "journal": "2D Materials",
+      "institutions": "Chemnitz University of Technology；Architectures and Integration of Nanomembranes (MAIN)；Istituto Italiano di Tecnologia；Lund University",
+      "authors": "Niclas Tilgner; Andres David Peña Unigarro; Susanne Wolff; Mats Leandersson; Craig Polley; Fabian Göhler; Sibylle Gemming; Thomas Seyller; Philip Schädlich",
+      "date": "2026-12-24 在线发表 · 回溯",
+      "published": "2026-12-24",
+      "doi": "https://doi.org/10.1088/2053-1583/aece17",
+      "fullText": "https://iopscience.iop.org/article/10.1088/2053-1583/aece17/pdf",
+      "officialPage": "https://doi.org/10.1088/2053-1583/aece17",
+      "access": "全文精读 · IOP CC BY 4.0 正式 PDF，正文结构比较、Figs. 1–4、Methods；独立 SI 待核。",
+      "method": "Bi 插层与氢化、结构和自旋分辨 ARPES、DFT",
+      "versionNote": "正式在线发表 12 月 24 日，IOP 正式 PDF 明列日期和 CC BY 4.0；网页旧版缓存显示 12 月 14 日录用稿在线，与正式 PDF 记录对应不同版本。与 arXiv:2608.00526 对照，同一研究计一次。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "conclusion": "正式版显示两相均有 Rashba 型自旋分裂与自旋–动量锁定。前驱相的 Bi 覆盖度约为铋烯的一半，转相涉及横向 Bi 重新分布。铋烯出射电子的面外极化尚需分辨初态和光电子发射效应。",
+      "rating": "A",
+      "tags": [
+        "正式期刊",
+        "石墨烯覆盖的 Bi/SiC(0001)"
+      ],
+      "sections": [
+        {
+          "title": "样品与制备",
+          "text": "SiC(0001) 上的外延石墨烯/界面 Bi，经原位沉积和真空退火诱导插层，再改变界面氢化条件。正式版 Methods 给分析腔真空约 2×10⁻¹⁰ mbar，Bi 插层退火 450 °C、30 min。对照同一 SiC(0001) 界面两种相，铋烯侧为蜂窝层，前驱相以不同的原子位与覆盖量表征。逐批面积、Bi 源完整质量证书和工艺良率在已读范围未核到。"
+        },
+        {
+          "title": "质量和能谱",
+          "text": "先用界面结构和等能图分辨两相，之后在预期分裂明显的动量取自旋分辨 EDC，比较面内、面外极化。研究用前驱相覆盖度低于铋烯的事实支持横向原子重排，不能从均匀简化模型保证转化区域连续。观察到出射光电子极化的面外分量；作者讨论初态计算与光电矩阵元的差异。已批量获得的 Rashba 型分裂是两相共同特征，拓扑归属还需要体带隙、边界谱或拓扑指标的独立支持。"
+        },
+        {
+          "title": "复现实验",
+          "text": "先看正式版 Fig. 1 的两相结构和 Fig. 2–3 的取谱位置，必要时用 Figs. 3–4 验证极化符号和窗口。复做可将插层前后及氢化后分段封存，使用同一标定的 Bi 核能级强度、LEED/STM 面覆盖和光电子谱。跨光子能量与偏振重复对比面外分量，保存一次完整的探测器翻转标定，若极化随偏振改变而 band peak 能量不变，先按发射矩阵元解释。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "优先核对样品和证据",
+        "first": "IOP CC BY 4.0 正式 PDF，正文结构比较、Figs. 1–4、Methods；独立 SI 待核。",
+        "focus": "正式版显示两相均有 Rashba 型自旋分裂与自旋–动量锁定。前驱相的 Bi 覆盖度约为铋烯的一半，转相涉及横向 Bi 重新分布。铋烯出射电子的面外极化尚需分辨初态和光电子发射效应。",
+        "next": "先看正式版 Fig. 1 的两相结构和 Fig. 2–3 的取谱位置，必要时用 Figs. 3–4 验证极化符号和窗口。复做可将插层前后及氢化后分段封存，使用同一标定的 Bi 核能级强度、LEED/STM 面覆盖和光电子谱。跨光子能量与偏振重复对比面外分量，保存一次完整的探测器翻转标定，若极化随偏振改变而 band peak 能量不变，先按发射矩阵元解释。"
+      },
+      "arxivId": "2608.00526"
+    },
+    {
+      "id": "10.1021/jacs.6c21133",
+      "title": "Chiral Organic Semiconductor Single Crystals as a Platform for Chirality-Induced Spin Selectivity Studies",
+      "titleZh": "作为手性诱导自旋选择性研究平台的手性有机半导体单晶",
+      "material": "含 BN 双螺烯的有机半导体单晶",
+      "category": "晶体生长和物性调控",
+      "journal": "Journal of the American Chemical Society",
+      "institutions": "Nankai University；Tianjin University；National Institute for Advanced Materials, Nankai University",
+      "authors": "Wanhui Li; Shaolin Du; Shiyue Sun; Ji-Kun Li; Hao-Han Lv; Guankui Long; Shuaishuai Ding; Xiao-Ye Wang",
+      "date": "2026-12-26 在线发表 · 回溯",
+      "published": "2026-12-26",
+      "doi": "https://doi.org/10.1021/jacs.6c21133",
+      "fullText": "https://doi.org/10.1021/jacs.6c21133",
+      "officialPage": "https://doi.org/10.1021/jacs.6c21133",
+      "access": "仅摘要 · 仅出版社摘要。ACS 正文及补件 403。",
+      "method": "有序分子单晶、厚度梯度、磁性导电原子力显微镜",
+      "versionNote": "2026-12-26 期刊在线发表，按 Crossref 的在线日期。摘要所及边界之外的制备、误差和测量条件待核。",
+      "readingStatus": "abstract",
+      "selectionStatus": "three-day-fallback",
+      "conclusion": "18–330 nm 晶体系列的自旋选择信号随厚度先增加、形成宽峰并在较厚样品仍可辨。作者用单晶减小旋涂膜中的测量波动。",
+      "rating": "B",
+      "tags": [
+        "正式期刊",
+        "含 BN 双螺烯的有机半导体单晶"
+      ],
+      "sections": [
+        {
+          "title": "样品与对照",
+          "text": "报告 BN 嵌入型双螺烯骨架及有序堆积，以旋涂膜作比较。磁性导电 AFM 得到电流图与取向依赖信号，晶体提高均匀性和重复性是摘要结果。完整分子名、空间群、各晶面结构、绝对自旋极化的提取、接触力、尖端磁性、电压、温度和重复次数待核。厚度趋势使只归因于单一界面变得较难，但仍需同时控制接触面积、串联电阻与匹配晶向。"
+        },
+        {
+          "title": "复验",
+          "text": "补读对映体、非磁尖端与零净磁矩参比，确认同厚度是否可比。用同一晶面楔形厚度系列、两种对映体、反向磁化和盲测尖端，检查效应符号是否按手性反转。若曲线随接触压力改变而不随对映体翻转，优先核接触伪影。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "补读正文后再转入实验",
+        "first": "仅出版社摘要。ACS 正文及补件 403。",
+        "focus": "18–330 nm 晶体系列的自旋选择信号随厚度先增加、形成宽峰并在较厚样品仍可辨。作者用单晶减小旋涂膜中的测量波动。",
+        "next": "补读对映体、非磁尖端与零净磁矩参比，确认同厚度是否可比。用同一晶面楔形厚度系列、两种对映体、反向磁化和盲测尖端，检查效应符号是否按手性反转。若曲线随接触压力改变而不随对映体翻转，优先核接触伪影。"
+      }
+    },
+    {
+      "id": "10.1021/acsnano.6c16426",
+      "title": "Coupling Superconducting Vortex Dynamics to Molecular Spin States in a Hybrid Quantum Material",
+      "titleZh": "杂化量子材料中超导涡旋动力学与分子自旋态的耦合",
+      "material": "Fe₄ 单分子磁体 / II 型超导体",
+      "category": "高温与非常规超导",
+      "journal": "ACS Nano",
+      "institutions": "University of Florence & INSTM RU of Florence；Synchrotron SOLEIL, L’Orme des Merisiers；University of Modena and Reggio Emilia & INSTM RU of Modena；ETH Zürich；Lucerne University of Applied Sciences and Arts；Institut de minéralogie, de physique des matériaux et de cosmochimie (IMPMC), UMR 7590, CNRS, Sorbonne Université, MNHN；Consiglio Nazionale delle Ricerche (CNR-SPIN)；University of Genoa；Institute of Chemistry of Organometallic Compounds (ICCOM-CNR)",
+      "authors": "Marta Albanesi; Niccolò Giaconi; Brunetto Cortigiani; Andrea Cornia; Andrea Caneschi; Mauro Perfetti; Alessandro Vindigni; Philippe Sainctavit; Philippe Ohresser; Edwige Otero; Ilaria Pallecchi; Gianrico Lamura; Marina Putti; Lorenzo Poggini; Giulia Serrano; Matteo Mannini; Roberta Sessoli",
+      "date": "2026-12-24 在线发表 · 回溯",
+      "published": "2026-12-24",
+      "doi": "https://doi.org/10.1021/acsnano.6c16426",
+      "fullText": "https://doi.org/10.1021/acsnano.6c16426",
+      "officialPage": "https://doi.org/10.1021/acsnano.6c16426",
+      "access": "仅摘要 · 仅出版社摘要。正文、PDF、SI 访问受限。",
+      "method": "分子磁体–超导界面、磁场历史和磁化弛豫",
+      "versionNote": "2026-12-24 期刊在线发表，按 Crossref 的在线日期。摘要所及边界之外的制备、误差和测量条件待核。",
+      "readingStatus": "abstract",
+      "selectionStatus": "three-day-fallback",
+      "conclusion": "分子磁体的弛豫随超导涡旋配置变化。作者将涡旋间低场区的响应归因于磁化量子隧穿，并以涡旋–反涡旋湮灭释放能量作为一种翻转解释。",
+      "rating": "B",
+      "tags": [
+        "正式期刊",
+        "Fe₄ 单分子磁体 / II 型超导体"
+      ],
+      "sections": [
+        {
+          "title": "证据边界",
+          "text": "摘要比较混合态和带俘获涡旋的 Meissner 状态。磁化信号可用于推断局域场分布，但摘要未确认逐涡旋成像的手段或空间对应分辨率。涡旋核心仍阻塞与低场区域高弛豫是作者的空间解释。超导底材、晶向、分子覆盖量和制备流程、场步与扫速、温度误差需对照全文。"
+        },
+        {
+          "title": "下一次测量",
+          "text": "补齐磁化–时间数据、上扫和回扫的温漂、样品几何和场历史。把裸底材、同分子铺在非超导对照、相同样品跨超导转变三组一同跑，用独立场图或通量记录验证俘获涡旋。若翻转与热脉冲随等效磁场扫描同步变化，定量分离加热和量子隧穿的贡献。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "补读正文后再转入实验",
+        "first": "仅出版社摘要。正文、PDF、SI 访问受限。",
+        "focus": "分子磁体的弛豫随超导涡旋配置变化。作者将涡旋间低场区的响应归因于磁化量子隧穿，并以涡旋–反涡旋湮灭释放能量作为一种翻转解释。",
+        "next": "补齐磁化–时间数据、上扫和回扫的温漂、样品几何和场历史。把裸底材、同分子铺在非超导对照、相同样品跨超导转变三组一同跑，用独立场图或通量记录验证俘获涡旋。若翻转与热脉冲随等效磁场扫描同步变化，定量分离加热和量子隧穿的贡献。"
+      }
+    },
+    {
+      "id": "10.1021/acsnano.6c17320",
+      "title": "Spatially Resolved Spin Excitation of an Adsorbed Spin Crossover Complex",
+      "titleZh": "吸附型自旋交叉配合物的空间分辨自旋激发",
+      "material": "Fe(II) 三(3-甲基吡唑基)硼酸根配合物/Ag(111)、Cu(111)",
+      "category": "磁性、拓扑与自旋",
+      "journal": "ACS Nano",
+      "institutions": "Christian-Albrechts-Universität zu Kiel；Christian-Albrechts-Universität；Johannes-Gutenberg-Universität Mainz；Université Paris-Saclay, CEA, CNRS, SPEC",
+      "authors": "Behzad Mortezapour; Lydia Adam; Eike Frederik Kuhlemann; Alexander Weismann; Luca M. Carrella; Cyrille Barreteau; Felix Tuczek; Richard Berndt",
+      "date": "2026-12-26 在线发表 · 回溯",
+      "published": "2026-12-26",
+      "doi": "https://doi.org/10.1021/acsnano.6c17320",
+      "fullText": "https://doi.org/10.1021/acsnano.6c17320",
+      "officialPage": "https://doi.org/10.1021/acsnano.6c17320",
+      "access": "仅摘要 · 仅出版社摘要。正文/SI 及 Figshare 入口 403。",
+      "method": "低温 STM/STS、分子阵列和 DFT",
+      "versionNote": "2026-12-26 期刊在线发表，按 Crossref 的在线日期。摘要所及边界之外的制备、误差和测量条件待核。",
+      "readingStatus": "abstract",
+      "selectionStatus": "three-day-fallback",
+      "conclusion": "高自旋阵列可见约 1.5 meV 自旋翻转激发。激发最强的配体位置与弹性隧穿电流最强位置不同，提示读写通道可由配体空间选择。",
+      "rating": "B",
+      "tags": [
+        "正式期刊",
+        "Fe(II) 三(3-甲基吡唑基)硼酸根配合物/Ag(111)、Cu(111)"
+      ],
+      "sections": [
+        {
+          "title": "观察和归因",
+          "text": "Ag(111) 和 Cu(111) 两种衬底上的阵列呈高自旋，隧穿电流可逆切换至低自旋态。作者将面内配体处非弹性强度联系到 Fe d 占据及配体杂化。摘要未确认衬底间信号的定量差异、沉积温度、覆盖密度、磁场、调制幅度和阈值分布。单次强度图难独立确定弹性与非弹性通道自旋性质。"
+        },
+        {
+          "title": "复验",
+          "text": "先补主文的脉冲条件、空间分辨谱和重复切换统计。测同一分子不同位置，记录多针尖、不同设定电流和调制幅度的归一化 d²I/dV²，以及同一针尖下两种衬底的对照。检查温度、磁场与分子取向变化是否移动 1.5 meV 阈值，排除非磁振动峰重叠。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "补读正文后再转入实验",
+        "first": "仅出版社摘要。正文/SI 及 Figshare 入口 403。",
+        "focus": "高自旋阵列可见约 1.5 meV 自旋翻转激发。激发最强的配体位置与弹性隧穿电流最强位置不同，提示读写通道可由配体空间选择。",
+        "next": "先补主文的脉冲条件、空间分辨谱和重复切换统计。测同一分子不同位置，记录多针尖、不同设定电流和调制幅度的归一化 d²I/dV²，以及同一针尖下两种衬底的对照。检查温度、磁场与分子取向变化是否移动 1.5 meV 阈值，排除非磁振动峰重叠。"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-27/borate-demag-tmin.svg",
+      "title": "四种 Ba₃RE(BO₃)₃ 的准绝热退磁最低温",
+      "source": "https://arxiv.org/abs/2612.03539v1",
+      "caption": "以 Su 等公开作者稿 arXiv:2612.03539v1 图 5b 和表 2 的数值重绘。初始 6 T、2 K，扫场 50 Oe/s，样品和 Ag 粉质量比 1:1。Tm 未检出可辨响应，因此不画零柱。数据支持同起点的装置内比较，不是材料本征冷却极限。根据论文信息重绘，并非论文原图。"
+    }
+  ],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 3,
+    "selectedAccessibleFullTexts": 3,
+    "fullReads": 3,
+    "publisherFullReads": 1,
+    "earlyManuscriptReads": 1,
+    "siOnly": 0,
+    "abstractOnly": 5,
+    "institutionalSuccess": false,
+    "pending": [
+      {
+        "title": "Interpretable Bayesian Workflow for Accelerated Chemical Vapor Deposition Growth of Ferromagnetic CrTe Nanowires",
+        "reason": "仅摘要 · 仅 Crossref 收录的出版社摘要。ACS 正文、PDF、SI 和 Figshare 查询返回 403，公开作者稿待核。"
+      },
+      {
+        "title": "Universal Salt-Assisted Chemical Vapor Deposition of Transition Metal Dichalcogenides and Their Residue-Free van der Waals Heterostructure via a Two-Step Wet Transfer",
+        "reason": "仅摘要 · 仅出版社摘要。ACS PDF、SI、Figshare 访问受限，作者稿待核。"
+      },
+      {
+        "title": "Chiral Organic Semiconductor Single Crystals as a Platform for Chirality-Induced Spin Selectivity Studies",
+        "reason": "仅摘要 · 仅出版社摘要。ACS 正文及补件 403。"
+      },
+      {
+        "title": "Coupling Superconducting Vortex Dynamics to Molecular Spin States in a Hybrid Quantum Material",
+        "reason": "仅摘要 · 仅出版社摘要。正文、PDF、SI 访问受限。"
+      },
+      {
+        "title": "Spatially Resolved Spin Excitation of an Adsorbed Spin Crossover Complex",
+        "reason": "仅摘要 · 仅出版社摘要。正文/SI 及 Figshare 入口 403。"
+      }
+    ]
+  },
+  "sourceAudit": [],
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-27",
+    "scope": "围绕录用稿 MgMn₆Sn₆ 的单晶结构、磁各向异性和角度磁阻，检索 Mg 位 Zn 低取代、Zn 端元、已知 Mg/Ca 固溶、磁性及 166 相专利和学位线索。",
+    "limitations": [
+      "可公开检索的资料足以识别已知 Mg/Ca 固溶与母体单晶专利。Zn 的互溶、真实占位、配方稳定性和创新性仍待核实。"
+    ],
+    "ideas": [
+      {
+        "id": "dilute-zn-mg-site-mgmn6sn6",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 2,
+        "title": "在 MgMn₆Sn₆ 的间隔层尝试低 Zn 取代，检验层间结构变化如何影响磁各向异性",
+        "material": "目标配方 (Mg₁₋ₓZnₓ)Mn₆Sn₆，x=0、0.02、0.05 为名义筛选点。设计为 Mg 间隔层位低量 Zn 取代，实际位点、摄入、价态与母相保持均未知。",
+        "evidenceLevel": "Swain 等 12 月 24 日 PR Research 录用，10.1103/h3jq-t1pz。公开作者稿 2609.23699v1 Methods、图 1–6 实读。易面磁化、12 T 强二重角度磁阻和六重等能图分别来自磁化、输运和 ARPES。",
+        "question": "若 Zn 实际优先进入 Mg 位并保住 P6/mmm 结构，能否改变间隔层与邻接 kagome 层的键几何，同时在 Mn 含量和体饱和矩接近时改变硬轴磁化场与角度磁阻？",
+        "prediction": "若间隔层重排是主要因素，硬轴磁化场的变化应在相纯低 Zn 系中随实测层距或 Mn–配体距离重现，且不只追随残余电阻变化。若随 x 只见残余电阻增大而硬轴磁化未系统变化，优先按散射解释。若饱和磁矩下降而 Zn 落到 Mn 位，改为评估化学磁稀释。",
+        "basis": "Mg 与 Zn 可作名义二价、s 价电子数近似的比较，金属间相不直接指定整数氧化态或套用同配位氧化物离子半径。Zn 的满 3d 与电负性、金属配位尺度和 Mg 有别，可调相邻 Sn 环境和 Mn–Sn 间接交换。区别于直接用 Fe、Co 改 Mn 的 d 计数与磁矩，优先选闭壳层的间隔位候选。Ca 系已有实验，可作已知等价替换与结构比较。标签不预设化学压力正负，SOC 变化不能由原子序数直接判断。",
+        "difference": "既有 Mg/Ca 系列建立了部分同构范围、磁性和竞争结构。此处拟检验 Mg/Zn 低取代与占位、层间结构和硬轴磁各向异性之间的关系。",
+        "plan": [
+          "先复现母体自助熔剂，低 Zn 试炉与母体一起建立物质损失和相图边界。每炉多片做 WDS/EPMA，比较 Mg、Zn、Mn、Sn 的实际比例与截面分布。粉末与单晶 XRD 分别核杂相、晶格、Sn 占位和堆垛，必要时采用异常散射或微区谱判占位。",
+          "在成分均匀且相结构一致的组中，用同几何 MPMS 做 H∥ab、H∥c，再以匹配残余电阻的 PPMS 四端件做等温角扫。先报告残余阻、饱和磁化、硬轴所需场与二、四、六次系数随实测组分的变化。"
+        ],
+        "controls": [
+          "母体重复炉、来源已核的低 Ca 样、Zn/Sn 富残料作竞争相识别、与候选残余电阻接近的母体重复试片。ZnMn₆Sn₆ 端元只作相筛候选。"
+        ],
+        "falsifiers": [
+          "两批均无可检的 Zn 摄入，或出现 Sn 通量夹杂、Zn 富析出、Mn₃Sn₂ 或互生且无法分离时暂停输运解释。",
+          "若占位确认在 Mg 位且层距有变化，但磁化各向异性在独立批误差内无变化，否定该可测量区间的层间控制假设。若只变磁阻但不变磁响应，先查无序和几何。"
+        ],
+        "feasibility": "自助熔剂、单晶衍射、WDS/EPMA、MPMS 和角度 PPMS 可完成首轮。正式占位证据不足时，再评估同步辐射反常散射。",
+        "risks": "Zn 和 Mg 的熔料损失与 Sn 富二次相可能改变实际 Mn:Sn 比。局域反位、偏析和不同堆垛均可重排磁响应。",
+        "nextStep": "先制备母体与一个低 Zn 名义点，盲测多片成分、Powder XRD 与磁化。确定 Zn 摄入和相纯后再排完整梯度与角扫。",
+        "queries": [
+          "2026-12-27｜ZnMn6Sn6 OR Mg1-xZnxMn6Sn6 kagome magnet single crystal patent thesis",
+          "2026-12-27｜MgMn6Sn6 Zn substitution manganese stannides magnetoresistance",
+          "2026-12-27｜Mg1-xCaxMn6Sn6 solid solution magnetic anisotropy patent thesis",
+          "2026-12-27｜Zn RMn6Sn6 kagome Mn Sn phase"
+        ],
+        "remainingChecks": [
+          "待完善 Zn–Mn–Sn 与 Mg–Zn–Mn–Sn 相图、中文学位库和专利权利要求族表，尝试按百分数、反位和间隔层异写核早期数据。当前属待查新假设。"
+        ],
+        "priorArt": [
+          {
+            "title": "A magnetic study of Mg1−xCaxMn6Sn6 compounds (0.0≤x≤0.7)",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S092583889700265X",
+            "overlap": "已制备 Mg/Ca 固溶并测磁性，提到失去碱土金属时的 Mn₃Sn₂ 杂相。",
+            "access": "出版社摘要、结构与磁性片段"
+          },
+          {
+            "title": "Mazet 学位论文，Mg/Ca–Mn–Sn 固溶与竞争结构",
+            "url": "https://docnum.univ-lorraine.fr/public/SCD_T_2000_0131_MAZET.pdf#page=31",
+            "overlap": "列 Mg/Ca 不同成分的结构和磁性，给出可能的堆垛转变约束。",
+            "access": "机构学位 PDF 检索页"
+          },
+          {
+            "title": "New intermetallic compounds, their use and a process for preparing the same",
+            "url": "https://data.epo.org/publication-server/rest/v1.2/publication-dates/20110713/patents/EP2107575NWB1/document.pdf#page=15",
+            "overlap": "明确列出 MgMn₆Sn₆ 磁热基元。Zn 列在另一结构的取代列表，仍需按专利同族扩核。",
+            "access": "欧洲专利 PDF 公开权利要求片段"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把 Mg/Ca 宽成分固溶的磁性作为新候选",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S092583889700265X",
+        "reason": "同一固溶系列及其磁性已有论文与学位研究，应作为已知结构对照。"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-27/audit.json",
+  "searchTerms": [
+    "先查 12 月 27 日，再按在线/录用事件回溯 12 月 24–26 日并去重。26 日 APS 两条录用项分别为极化激元时间晶体和量子门理论，无实验材料证据。MgMn₆Sn₆ 已核 24 日 APS 录用页，正式页 404，独立计录用稿。",
+    "arXiv cond-mat/new 三个官方入口仍是 12 月 25 日，96 条新投、31 条交叉、59 条替换。官方 recent 显示该日 127 条新投与交叉；12 月 27 日为周日，对照官网公告日历无独立公告。",
+    "对仍显示的 186 条逐条核题名、摘要和既有筛选理由，同 25 日公告批次以及本站历史 DOI、arXiv ID、题名去重。Atom API 的 26/27 UTC 初投结果为空，和公告日口径不同。三篇正文候选另以 arXiv Atom 按 ID 和 Crossref DOI 交叉核对。",
+    "Nature 系列直达 503，Science/AAAS、ACS、Wiley、Elsevier 部分列表 403，Crossref 部分查询 429，逐轨记录重复请求和可见命中。回溯的 IOP 正式 PDF 与 Crossref 确认 24 日出版，旧缓存曾显示 14 日的录用稿日期。",
+    "ACS 正文、PDF、SI 及 Figshare 查询受限。全文实读来自 IOP 公开正式版和两份公开作者稿。余项仅据出版商提供的摘要，不补写具体工艺、数值误差和未经验证的物性。"
+  ],
+  "arxivDailyConfirmed": true
+}

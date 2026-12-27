@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-27",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-27",
+  "scope": "围绕录用稿 MgMn₆Sn₆ 的单晶结构、磁各向异性和角度磁阻，检索 Mg 位 Zn 低取代、Zn 端元、已知 Mg/Ca 固溶、磁性及 166 相专利和学位线索。",
+  "limitations": [
+    "可公开检索的资料足以识别已知 Mg/Ca 固溶与母体单晶专利。Zn 的互溶、真实占位、配方稳定性和创新性仍待核实。"
+  ],
+  "ideas": [
+    {
+      "id": "dilute-zn-mg-site-mgmn6sn6",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 2,
+      "title": "在 MgMn₆Sn₆ 的间隔层尝试低 Zn 取代，检验层间结构变化如何影响磁各向异性",
+      "material": "目标配方 (Mg₁₋ₓZnₓ)Mn₆Sn₆，x=0、0.02、0.05 为名义筛选点。设计为 Mg 间隔层位低量 Zn 取代，实际位点、摄入、价态与母相保持均未知。",
+      "evidenceLevel": "Swain 等 12 月 24 日 PR Research 录用，10.1103/h3jq-t1pz。公开作者稿 2609.23699v1 Methods、图 1–6 实读。易面磁化、12 T 强二重角度磁阻和六重等能图分别来自磁化、输运和 ARPES。",
+      "question": "若 Zn 实际优先进入 Mg 位并保住 P6/mmm 结构，能否改变间隔层与邻接 kagome 层的键几何，同时在 Mn 含量和体饱和矩接近时改变硬轴磁化场与角度磁阻？",
+      "prediction": "若间隔层重排是主要因素，硬轴磁化场的变化应在相纯低 Zn 系中随实测层距或 Mn–配体距离重现，且不只追随残余电阻变化。若随 x 只见残余电阻增大而硬轴磁化未系统变化，优先按散射解释。若饱和磁矩下降而 Zn 落到 Mn 位，改为评估化学磁稀释。",
+      "basis": "Mg 与 Zn 可作名义二价、s 价电子数近似的比较，金属间相不直接指定整数氧化态或套用同配位氧化物离子半径。Zn 的满 3d 与电负性、金属配位尺度和 Mg 有别，可调相邻 Sn 环境和 Mn–Sn 间接交换。区别于直接用 Fe、Co 改 Mn 的 d 计数与磁矩，优先选闭壳层的间隔位候选。Ca 系已有实验，可作已知等价替换与结构比较。标签不预设化学压力正负，SOC 变化不能由原子序数直接判断。",
+      "difference": "既有 Mg/Ca 系列建立了部分同构范围、磁性和竞争结构。此处拟检验 Mg/Zn 低取代与占位、层间结构和硬轴磁各向异性之间的关系。",
+      "plan": [
+        "先复现母体自助熔剂，低 Zn 试炉与母体一起建立物质损失和相图边界。每炉多片做 WDS/EPMA，比较 Mg、Zn、Mn、Sn 的实际比例与截面分布。粉末与单晶 XRD 分别核杂相、晶格、Sn 占位和堆垛，必要时采用异常散射或微区谱判占位。",
+        "在成分均匀且相结构一致的组中，用同几何 MPMS 做 H∥ab、H∥c，再以匹配残余电阻的 PPMS 四端件做等温角扫。先报告残余阻、饱和磁化、硬轴所需场与二、四、六次系数随实测组分的变化。"
+      ],
+      "controls": [
+        "母体重复炉、来源已核的低 Ca 样、Zn/Sn 富残料作竞争相识别、与候选残余电阻接近的母体重复试片。ZnMn₆Sn₆ 端元只作相筛候选。"
+      ],
+      "falsifiers": [
+        "两批均无可检的 Zn 摄入，或出现 Sn 通量夹杂、Zn 富析出、Mn₃Sn₂ 或互生且无法分离时暂停输运解释。",
+        "若占位确认在 Mg 位且层距有变化，但磁化各向异性在独立批误差内无变化，否定该可测量区间的层间控制假设。若只变磁阻但不变磁响应，先查无序和几何。"
+      ],
+      "feasibility": "自助熔剂、单晶衍射、WDS/EPMA、MPMS 和角度 PPMS 可完成首轮。正式占位证据不足时，再评估同步辐射反常散射。",
+      "risks": "Zn 和 Mg 的熔料损失与 Sn 富二次相可能改变实际 Mn:Sn 比。局域反位、偏析和不同堆垛均可重排磁响应。",
+      "nextStep": "先制备母体与一个低 Zn 名义点，盲测多片成分、Powder XRD 与磁化。确定 Zn 摄入和相纯后再排完整梯度与角扫。",
+      "queries": [
+        "2026-12-27｜ZnMn6Sn6 OR Mg1-xZnxMn6Sn6 kagome magnet single crystal patent thesis",
+        "2026-12-27｜MgMn6Sn6 Zn substitution manganese stannides magnetoresistance",
+        "2026-12-27｜Mg1-xCaxMn6Sn6 solid solution magnetic anisotropy patent thesis",
+        "2026-12-27｜Zn RMn6Sn6 kagome Mn Sn phase"
+      ],
+      "remainingChecks": [
+        "待完善 Zn–Mn–Sn 与 Mg–Zn–Mn–Sn 相图、中文学位库和专利权利要求族表，尝试按百分数、反位和间隔层异写核早期数据。当前属待查新假设。"
+      ],
+      "priorArt": [
+        {
+          "title": "A magnetic study of Mg1−xCaxMn6Sn6 compounds (0.0≤x≤0.7)",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S092583889700265X",
+          "overlap": "已制备 Mg/Ca 固溶并测磁性，提到失去碱土金属时的 Mn₃Sn₂ 杂相。",
+          "access": "出版社摘要、结构与磁性片段"
+        },
+        {
+          "title": "Mazet 学位论文，Mg/Ca–Mn–Sn 固溶与竞争结构",
+          "url": "https://docnum.univ-lorraine.fr/public/SCD_T_2000_0131_MAZET.pdf#page=31",
+          "overlap": "列 Mg/Ca 不同成分的结构和磁性，给出可能的堆垛转变约束。",
+          "access": "机构学位 PDF 检索页"
+        },
+        {
+          "title": "New intermetallic compounds, their use and a process for preparing the same",
+          "url": "https://data.epo.org/publication-server/rest/v1.2/publication-dates/20110713/patents/EP2107575NWB1/document.pdf#page=15",
+          "overlap": "明确列出 MgMn₆Sn₆ 磁热基元。Zn 列在另一结构的取代列表，仍需按专利同族扩核。",
+          "access": "欧洲专利 PDF 公开权利要求片段"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "把 Mg/Ca 宽成分固溶的磁性作为新候选",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S092583889700265X",
+      "reason": "同一固溶系列及其磁性已有论文与学位研究，应作为已知结构对照。"
+    }
+  ]
+}
