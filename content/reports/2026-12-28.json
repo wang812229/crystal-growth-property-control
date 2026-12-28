@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-28",
+  "issue": "122",
+  "headline": "九层菱方石墨烯的非互易电阻约达 23%，新月形费米面仍需独立动量或畴证据。",
+  "hotspot": "九层菱方石墨烯的非互易电阻约达 23%，新月形费米面仍需独立动量或畴证据。",
+  "searchWindow": "北京时间 2026-12-28 00:00–13:25，按刊方在线日期与 arXiv 公告日核对。当天找到高相关录用稿在线，未采用三日回溯。",
+  "accessSummary": "纳入 1 篇，覆盖二维材料与量子器件 1 个板块。正式版 0 篇，期刊录用稿在线 1 篇，独立 arXiv 0 篇。候选全文可访问 1 篇，实读 1 篇，仅摘要 0 篇。未使用机构订阅。",
+  "papers": [
+    {
+      "id": "10.1088/0256-307x/44/2/020720",
+      "title": "Fermi lune and non-reciprocal transport in rhombohedral multilayer graphene",
+      "titleZh": "菱方堆垛多层石墨烯中的新月形费米面与非互易输运",
+      "material": "双栅九层 ABC 堆垛石墨烯",
+      "category": "二维材料与量子器件",
+      "journal": "Chinese Physics Letters",
+      "institutions": "上海科技大学；南京大学；南方科技大学；日本物质材料研究机构（NIMS）；复旦大学；北京大学；辽宁材料实验室",
+      "authors": "Min Li; Qingxin Li; Xin Lu; Hua Fan; Kenji Watanabe; Takashi Taniguchi; Yue Zhao; Xin-Cheng Xie; Lei Wang; Jianpeng Liu",
+      "date": "2026-12-28 录用稿在线（12 月 23 日录用）",
+      "published": "2026-12-28",
+      "doi": "https://doi.org/10.1088/0256-307x/44/2/020720",
+      "fullText": "https://iopscience.iop.org/article/10.1088/0256-307X/44/2/020720/pdf",
+      "supplement": "https://arxiv.org/html/2505.05414v2",
+      "access": "全文精读 · IOP 公开 Accepted Manuscript §§I–III、图 1–5、表 1，以及 arXiv v2 补件 I–II、图 S1 和 S5–S7。",
+      "method": "机械剥离与干法叠层、双栅低温四端输运、连续模型与非限制 Hartree–Fock",
+      "versionNote": "IOP 官网记载 12 月 23 日录用、12 月 28 日 Accepted Manuscript 在线。Crossref 在线日期一致，正式版待核。旧预印本 arXiv:2505.05414v2 合并为同一研究。补件读自 https://arxiv.org/html/2505.05414v2。",
+      "readingStatus": "full",
+      "selectionStatus": "today-accepted",
+      "conclusion": "九层双栅器件在特定密度和位移场下的纵向电阻随电流方向变化，报告最大相对差异约 23%。非限制 Hartree–Fock 给出新月形费米面和两类轨道磁态，输运资料为间接检验。",
+      "rating": "A",
+      "tags": [
+        "期刊已接受",
+        "双栅九层 ABC 堆垛石墨烯"
+      ],
+      "sections": [
+        {
+          "title": "问题与比较对象",
+          "text": "多层 ABC 堆垛石墨烯在弱电子掺杂时的表面态与层间相干输运耦合。伴随研究已经测到面内和面外场都可改变横向 Hall 磁滞，本稿进一步问纵向输运能否看到电流反向时的不同响应，以及哪些低对称费米面与之相容。正文把两个问题分开检验。第一是利用实验画出固定 D 时的 I 和 n 响应，第二是用连续模型与相互作用构建能带。Ni、磁性元素或外加磁性层不参与这个设计，磁性候选来自碳 π 电子的轨道环流。"
+        },
+        {
+          "title": "样品与制备链",
+          "text": "目标是机械剥离得到的九层 ABC 碳片与 hBN。补件 I 先用光学显微镜和 AFM 确定厚度和外观，在室温用 532 nm 共焦 Raman 寻找 ABC 畴，再以 AFM 阳极氧化辅助切割分离所选区域。按石墨栅/hBN/九层石墨烯/hBN/石墨栅堆叠，用 PPC/PDMS 干法拾取。电子束光刻定义 Hall bar 与电极，CHF₃/O₂ 刻蚀，再蒸发 1/15/100 nm 的 Cr/Pd/Au 作边缘接触。主要对照是同一器件改变 n、D 和电流方向。正文和补件已读处未报告源晶纯度和生长炉程、角分辨电子衍射、两层 hBN 的逐片厚度、扭角及全批器件产率，因此不可将该单器件的幅值当成制程分布。"
+        },
+        {
+          "title": "结构与质量",
+          "text": "图 S1 用堆叠示意与光学图片交代栅和引线，Raman 和 AFM 定位厚度和堆垛畴。对剥离器件，有意义的质量检查还包括沟道全长的堆垛连通性、接点电阻、气泡、两应变轴和加工后的 Raman 复查。ABC 多畴及少量 Bernal 夹层都可能改变有效栅响应及电流路径。原文可见方法未给出逐引线接触电阻、逐区应变或厚度统计。复做时应在线路定义前保存 Raman 堆垛图和 AFM 高度、在叠层与热循环后记录同一标记位置。把高场 Hall 与低偏压输运分开做密度标定，并比较相对两边的电压探针对有效长宽的敏感性。"
+        },
+        {
+          "title": "测量条件",
+          "text": "补件 I 记录稀释制冷机基温约 15 mK，另一套 VTI 约 1.5 K，四端锁相激励 2–10 nA、17.777 Hz。图 4a 给相图测量温度 14 mK，不能把基温和高偏置下电子温度混为同一数据。双石墨栅通过各自电容的和差组合控制面密度 n 及位移场 D。图 4b–d 扫描的有符号电流 I 与锁相激励应分别记录。用端子换接、反扫偏压和改变锁相激励幅值检查有限励磁引起的非线性平均。不同温度和栅点的判据应独立指定，避免每个栅点事后选择最大响应来画阈值。"
+        },
+        {
+          "title": "直接输运证据",
+          "text": "录用稿图 4 描述 D 约 0.75–0.95 V/nm 与 n 约 0.9–1.5×10¹² cm⁻² 区域有伴随研究所示的异常 Hall 边界。图 4b–d 在 D=0.9 V/nm 比较正反 I，在 n=1.5×10¹² cm⁻²、I=±17 nA 条件报告 |Rxx(+I)−Rxx(−I)|/Rxx 可达约 23%。在取样的 n=1.01–1.5×10¹² cm⁻² 仍有反向差异，0.85 与 0.89 两个低密度点响应减弱。直接证据是纵向电阻相对电流方向改变，图 4 的相邻密度对照最值得先读。文中未为该幅值逐点给出跨器件置信区间，未在相应图给直接动量成像或单畴比例。"
+        },
+        {
+          "title": "理论证据和替代",
+          "text": "图 2 的连续模型给圆形至环形费米面的 Lifshitz 变化。图 3、表 1 和图 5 的非限制 Hartree–Fock 比较不同层数、门控与密度，结合重整化引入远端带的影响，并给出两类按镜面对称性区分的轨道磁候选。作者指出其中一个候选允许非互易纵阻但镜面对称性禁止自发 Hall，故 Rxx 的奇电流分量单独不足以指认唯一态。新月形是动量分布预测。较弱环节是把单器件输运唯一归因于某个畴与动量纹理。不同磁畴的信号可能抵消，接触整流、Hall 混入、温升和栅压串扰也会随方向和密度改变。文中从体材料导电比估计约 nm 量级的垂直相干输运长度是参数估计，器件本身的 c 向平均自由程仍待直接约束。"
+        },
+        {
+          "title": "读图顺序与下一次实验",
+          "text": "推荐先读图 4(a–d)、补图 S1 与 Methods，再读表 1 和图 3(f) 的六畴关系。重点复算 23% 的基准 Rxx 定义与归一化，保留有符号的 Rodd=[Rxx(+I)−Rxx(−I)]/2 及偶分量，结合两边纵压和横压。可以后读推广到其它层状体的讨论。最小复验是在同栅点以对称正负偏置和低幅 AC 扫描，交换源漏与电压臂，同时测试反向小面内训练场并回到零场，再核倾角和残留面外磁通。若 Rodd 在相图内随训练方向翻转、异常区外同时消失、并跨多个电压臂重现，轨道畴解释更有力。若其只跟某一电极或耗散功率走，优先检查界面和热梯度。"
+        },
+        {
+          "title": "判定相图和跨层相干的边界",
+          "text": "图 3 的 7 层计算示例在层间势差约 58.6 meV、电子密度约 8×10¹¹ cm⁻²，展示 K/K′ 的动量占据和六种畴，图 4 的实测来自 9 层、D=0.9 V/nm。比较时要用门电容和屏蔽计算将外部位移场换算为内部势差，不能把两个横轴直接重叠。为检查层厚方向的机制，可先保持栅电介质和加工流程相同，在 7 层与 9 层各复做一片，逐片确认 ABC 连通、横向尺寸与邻近栅电容。相图边缘处把正反偏置下实际 n、D 及耗散记录在同一表，防止栅漏或接点发热错记为相界移动。若确需确认层间相干，建议以独立磁角测量对比在面内磁场旋转和少量 B⊥ 下的响应，区分轨道领域与面外磁通。文章用体石墨导电率各向异性估算面外长度，推算依赖有效质量、跃迁和散射，不能给当前具体器件的精确误差。"
+        },
+        {
+          "title": "定量读图",
+          "text": "报告 23% 时保存原始 Rxx(+I)、Rxx(−I) 及采用的参考电阻。跨样品比较先统一参考定义，再比较不确定度和相图内外的信号。"
+        },
+        {
+          "title": "版本判断",
+          "text": "原始 arXiv 首投为 2025 年 5 月，v2 在 2026 年 10 月修订。12 月 28 日的事件是出版社公开上线录用稿，图 4 的非互易实测在 v2 已存在。简报据在线日期计一次，旧预印本用作补件与版本核对。"
+        }
+      ],
+      "readingGuide": {
+        "priority": "优先核样品、栅参数与对照",
+        "first": "IOP 公开 Accepted Manuscript §§I–III、图 1–5、表 1，以及 arXiv v2 补件 I–II、图 S1 和 S5–S7。",
+        "focus": "九层双栅器件在特定密度和位移场下的纵向电阻随电流方向变化，报告最大相对差异约 23%。非限制 Hartree–Fock 给出新月形费米面和两类轨道磁态，输运资料为间接检验。",
+        "next": "先在图 4 的相邻密度对照里核对正反电流，再做换接、极性与训练场实验。"
+      },
+      "arxivId": "2505.05414v2"
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-28/rmg-density-window.svg",
+      "title": "九层 ABC 石墨烯的非互易纵阻取样窗口",
+      "source": "https://arxiv.org/html/2505.05414v2#S2.F4",
+      "caption": "依据 Li 等公开作者稿 v2 图 4(c–d) 与相邻正文重绘。在 D=0.9 V/nm 下，文中报告从 n=1.01 到 1.5×10¹² cm⁻² 的所测点仍有非互易响应，两枚空心点标示减弱的低密度对照。只有右侧实心点标注报告值约 23%（I=±17 nA）。横条表示报道的所测区间，不对点间或 Rxx 幅值插值。根据论文信息重绘，并非论文原图。"
+    }
+  ],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 1,
+    "selectedAccessibleFullTexts": 1,
+    "fullReads": 1,
+    "publisherFullReads": 1,
+    "earlyManuscriptReads": 1,
+    "siOnly": 0,
+    "abstractOnly": 0,
+    "institutionalSuccess": false,
+    "pending": []
+  },
+  "sourceAudit": [],
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-28",
+    "scope": "围绕九层 ABC 双栅器件的非互易输运和理论轨道畴，核查可逆单轴应变、面内磁场训练、近邻 ABC 石墨实验、专利与学位文献。",
+    "limitations": [
+      "开放来源核到了菱方石墨烯磁态、石墨烯应变器件与相关理论。两种取向的可逆应变联合磁训练仍待扩大查新，器件可靠性与跨样品复现待验证。"
+    ],
+    "ideas": [
+      {
+        "id": "abc9-tunable-uniaxial-strain-domain-training",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "双栅九层 ABC 石墨烯中用可逆单轴应变分辨轨道畴取向",
+        "material": "石墨/hBN/九层 ABC 堆垛 C/hBN/石墨，封装层跨接带面内单轴位移的绝缘夹具。优先同一器件可逆卸载，并制作近似相差 60° 的晶向夹持对照。",
+        "evidenceLevel": "本期 10.1088/0256-307X/44/2/020720 录用稿图 3(f)、表 1 与图 4，公开作者稿补图 S1。证据为双栅非互易纵阻，六畴是模型。",
+        "question": "在同样 n、D 及低耗散下，单轴应变能否改变三个等价面内方位的响应权重，同时让正反面内训练场区别时间反演伙伴的 Rodd 符号？",
+        "prediction": "若非互易响应由取向畴主导，固定栅点时，转动应变轴应改变多个纵向臂中奇电流分量的方位分布，反转小训练场有机会翻转剩磁分量。零应变重回初始权重。单轴机械扰动本身为时间反演偶，单靠它预计无法确定时间反演伙伴符号。若应变只改变零偏阻和偶分量，或奇成分不随训练而只随触点交换移动，优先解释为弹性散射、接触或热梯度。",
+        "basis": "保留 C 的 p_z 导电骨架及 ABC 层间次序，通过可控面内键长和键角改变三重旋转对称及各方向跃迁。等价取代、价电子数补偿和磁性稀释在此设计不适用，避免把 3d/4d/5d 杂质、SOC 或异价无序引入。hBN 和石墨栅的厚度、扭角和层间滑移可能影响位移场或形成额外莫尔势。应变耦合系数、有效相干和域壁钉扎均未知。",
+        "difference": "相关实验已有器件磁滞，理论已有菱方堆垛应变磁性。候选组合是固定九层、同片可逆应变与对称轴轮换，在相同双栅点用反向磁训练及多个纵压臂判别奇电流通道。",
+        "plan": [
+          "先做一片同结构、可卸载夹持器件和同层数固定片。AFM、Raman 复核层数和 ABC 畴，标定夹具传给封装片的应变，测试栅漏和回滞。",
+          "选图 4 的共存区域和外侧对照，在零场回扫观察卸载、正反应变与正反面内训练。保留 I 反转、换电压臂、低幅激励、近零 B⊥ 和电子温度标定。用最少两个独立样品验证相同对称趋势。"
+        ],
+        "controls": [
+          "零应变、两种取向、两个极化训练方向、偏离相图的栅点、同片反向测量与无应变热循环。若可行，另加 AB 堆垛或不同层数对照。"
+        ],
+        "falsifiers": [
+          "若 Raman 及低偏压数据出现不可逆层滑、接触漂移、显著栅漏或应变传递不足，停止作畴归因。",
+          "若 Rodd 不随可逆应变取向及训练历史重现，或仅和接点几何、热耗散关联，则该方位畴控制假设不足以解释信号。"
+        ],
+        "feasibility": "需干法叠层、电子束加工、稀释制冷、矢量磁场和可标定的低温绝缘应变夹具。可先用室温 Raman 与低温低偏压校准夹具。",
+        "risks": "可用九层 ABC 片有限，夹持应变不均与热膨胀失配可能造成回滞。面内训练的微小倾角可能引出横向串扰。",
+        "nextStep": "先复现母体固定栅点的 Rodd，再在一个安全可逆的应变档下测同一对电压臂，确认幅值和台阶稳定后增加方位。",
+        "queries": [
+          "2026-12-28｜Fermi lune rhombohedral graphene uniaxial strain domain nonreciprocal 9 layers",
+          "2026-12-28｜rhombohedral nine-layer graphene strain nematic orbital magnetism patent thesis",
+          "2026-12-28｜rhombohedral multilayer graphene piezo strain actuator graphene nematic",
+          "2026-12-28｜site:patents.google.com graphene piezoelectric uniaxial strain multilayer gate"
+        ],
+        "remainingChecks": [
+          "扩大到 CNIPA、WIPO 与中文学位库，按 transdimensional orbital magnetism、应变轴训练和 9L ABC 的异写继续检索。待确认相邻领域未公开的实验与夹持可靠性。"
+        ],
+        "priorArt": [
+          {
+            "title": "Transdimensional anomalous Hall effect in rhombohedral thin graphite",
+            "url": "https://www.nature.com/articles/s41586-026-10471-1",
+            "overlap": "多层厚度和双方向磁滞实验，可用作母体场训练的近邻验证。",
+            "access": "出版社摘要和图目录"
+          },
+          {
+            "title": "Electronic transport in suspended rhombohedral few-layer graphene and 1T-TaS2",
+            "url": "https://edoc.ub.uni-muenchen.de/31500/",
+            "overlap": "已有悬空 ABC 双栅、毫开尔文和面内/外磁场实验流程。",
+            "access": "机构学位摘要与公开 PDF 片段"
+          },
+          {
+            "title": "MEMS, US20150090043A1",
+            "url": "https://patents.google.com/patent/US20150090043A1/en",
+            "overlap": "悬空单层石墨烯的单轴应变与压阻用途，先例需纳入工艺差别。",
+            "access": "公开专利摘要和应变条文"
+          },
+          {
+            "title": "Magnetic gap opening in rhombohedral-stacked multilayer graphene from first principles",
+            "url": "https://www.researchgate.net/publication/309008910_Magnetic_gap_opening_in_rhombohedral-stacked_multilayer_graphene_from_first_principles",
+            "overlap": "轴向机械畸变对 ABC 磁性的理论线索。",
+            "access": "公开摘要与检索片段"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "直接沿用母文的周期超晶格方案",
+        "url": "https://arxiv.org/abs/2505.05414v1",
+        "reason": "作者 v1 已讨论以超晶格势关联 Chern 能带，故不列为本站候选。"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-28/audit.json",
+  "searchTerms": [
+    "Chinese Physics Letters 出版社 HTML、公开 Accepted Manuscript PDF 与 Crossref DOI 核定 12 月 28 日在线，12 月 23 日为录用决定日期。九层器件的直接输运结果达到纳入标准。正式版尚未核到，作者稿 arXiv v2 不独立计数。",
+    "arXiv cond-mat/new 三个官方入口都显示 12 月 25 日批次，96 条新投、31 条交叉和 59 条替换。逐题逐摘要对照前期筛选理由与历史索引，共 186 条。按官网公告日程，下一常规时点为美东周一 20:00，对应北京时间 12 月 29 日 09:00，实际批次仍以列表更新为准。",
+    "Atom API 按 UTC 初投日期复试后遇 429 与超时，空结果不作零初投解释。入选论文的旧稿另以 arXiv Atom 按 ID 和期刊 DOI 交叉核验，旧稿并入本期一次。",
+    "APS recent 与 accepted 分轨核对，近邻时间晶体和移动自旋量子门为理论。Nature 系列直达多次 503，AAAS、ACS、Wiley 和 Elsevier 部分列表 403，Crossref 部分 429。分轨已知命中、排除、失败和重试均保留；受限轨仍可能漏检。",
+    "当天已核 1 篇高相关文献，往日候选记录在审计表中。12 月 25 日的单手性碳纳米管论文不移入本期，保留其实际在线日期。"
+  ],
+  "arxivDailyConfirmed": true
+}

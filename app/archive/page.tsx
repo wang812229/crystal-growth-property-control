@@ -2,6 +2,7 @@
 import type { Metadata } from 'next';
 export const metadata:Metadata={title:'往期归档｜每日文献简报',description:'按日期浏览每日文献简报。'};
 const issues=[
+["2026-12-28", "2026.12.28", "第 122 期 · 当日录用稿 · 1 篇", "九层菱方石墨烯的非互易电阻约达 23%，新月形费米面仍需独立动量或畴证据。", "九层菱方石墨烯"],
 ["2026-12-27", "2026.12.27", "第 121 期 · 三日回溯 · 8 篇", "从 Ba₃RE(BO₃)₃ 的低温磁熵、MgMn₆Sn₆ 的角度磁阻，到 Cr₂Te₃ 纳米线与层状硫族化物的生长条件。", "Ba₃RE(BO₃)₃ / MgMn₆Sn₆ / Cr₂Te₃"],
 ["2026-12-26", "2026.12.26", "第 120 期 · 三日回溯 · 13 篇", "从 β-Ga₂O₃ 外延窗口、Mn₃₋ₓGa 的磁弹性分叉，到 CeSiI 晶体场与层间交换。本期为三日回溯。", "Mn₃₋ₓGa / β-Ga₂O₃ / CeSiI"],
 ["2026-12-25", "2026.12.25", "第 119 期 · 圣诞特刊 · 13 篇", "同一 SrCuO₂ 靶，用光斑几何把羽辉、计量和输运串起来。Ni 取代的 CeCoIn₅ 则用三种谱学拆解杂化与填充。", "SrCuO₂ / CeCoIn₅ / VO₂"],
@@ -125,7 +126,7 @@ const issues=[
  ['2026-08-29','2026.08.29','第 004 期 · 3 篇 · 全部全文','缺陷、光生相变与器件可靠性','KTN 晶体 · NiPS₃ · Si/SiGe'],
  ['2026-08-28','2026.08.28','第 003 期 · 4 篇','以 CrSb 和 g 因子为线索','CVT · Flux · 反铁磁 · 超导 · 半导体']];
 const months=[...new Set(issues.map(issue=>issue[0].slice(0,7)))].sort().reverse();
-export default function Archive(){return <main className="archive-page"><header className="site-header"><a className="brand" href="/"><span className="brand-mark">文</span><span>每日文献简报</span></a><nav aria-label="主导航"><a href="/reports/2026-12-27">今日简报</a><a href="/materials">材料时间线</a><a href="/search">智能检索</a><a href="/weekly">本周趋势</a><a href="/ideas">研究设想</a><a href="/workspace">我的研究</a><a className="active" href="/archive">归档</a></nav><div className="live-chip"><span/> 核验后更新</div></header><div className="archive-editions">
+export default function Archive(){return <main className="archive-page"><header className="site-header"><a className="brand" href="/"><span className="brand-mark">文</span><span>每日文献简报</span></a><nav aria-label="主导航"><a href="/reports/2026-12-28">今日简报</a><a href="/materials">材料时间线</a><a href="/search">智能检索</a><a href="/weekly">本周趋势</a><a href="/ideas">研究设想</a><a href="/workspace">我的研究</a><a className="active" href="/archive">归档</a></nav><div className="live-chip"><span/> 核验后更新</div></header><div className="archive-editions">
    <section className="edition-intro"><h1>简报归档</h1><p>按日期查阅各期的论文、物性证据和实验建议。</p>
     <nav className="archive-month-nav" aria-label="按月份跳转">{months.map(month=><a href={'#month-'+month} key={month}>{month}</a>)}</nav>
    </section>

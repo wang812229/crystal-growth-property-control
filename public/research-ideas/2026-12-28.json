@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-28",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-28",
+  "scope": "围绕九层 ABC 双栅器件的非互易输运和理论轨道畴，核查可逆单轴应变、面内磁场训练、近邻 ABC 石墨实验、专利与学位文献。",
+  "limitations": [
+    "开放来源核到了菱方石墨烯磁态、石墨烯应变器件与相关理论。两种取向的可逆应变联合磁训练仍待扩大查新，器件可靠性与跨样品复现待验证。"
+  ],
+  "ideas": [
+    {
+      "id": "abc9-tunable-uniaxial-strain-domain-training",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "title": "双栅九层 ABC 石墨烯中用可逆单轴应变分辨轨道畴取向",
+      "material": "石墨/hBN/九层 ABC 堆垛 C/hBN/石墨，封装层跨接带面内单轴位移的绝缘夹具。优先同一器件可逆卸载，并制作近似相差 60° 的晶向夹持对照。",
+      "evidenceLevel": "本期 10.1088/0256-307X/44/2/020720 录用稿图 3(f)、表 1 与图 4，公开作者稿补图 S1。证据为双栅非互易纵阻，六畴是模型。",
+      "question": "在同样 n、D 及低耗散下，单轴应变能否改变三个等价面内方位的响应权重，同时让正反面内训练场区别时间反演伙伴的 Rodd 符号？",
+      "prediction": "若非互易响应由取向畴主导，固定栅点时，转动应变轴应改变多个纵向臂中奇电流分量的方位分布，反转小训练场有机会翻转剩磁分量。零应变重回初始权重。单轴机械扰动本身为时间反演偶，单靠它预计无法确定时间反演伙伴符号。若应变只改变零偏阻和偶分量，或奇成分不随训练而只随触点交换移动，优先解释为弹性散射、接触或热梯度。",
+      "basis": "保留 C 的 p_z 导电骨架及 ABC 层间次序，通过可控面内键长和键角改变三重旋转对称及各方向跃迁。等价取代、价电子数补偿和磁性稀释在此设计不适用，避免把 3d/4d/5d 杂质、SOC 或异价无序引入。hBN 和石墨栅的厚度、扭角和层间滑移可能影响位移场或形成额外莫尔势。应变耦合系数、有效相干和域壁钉扎均未知。",
+      "difference": "相关实验已有器件磁滞，理论已有菱方堆垛应变磁性。候选组合是固定九层、同片可逆应变与对称轴轮换，在相同双栅点用反向磁训练及多个纵压臂判别奇电流通道。",
+      "plan": [
+        "先做一片同结构、可卸载夹持器件和同层数固定片。AFM、Raman 复核层数和 ABC 畴，标定夹具传给封装片的应变，测试栅漏和回滞。",
+        "选图 4 的共存区域和外侧对照，在零场回扫观察卸载、正反应变与正反面内训练。保留 I 反转、换电压臂、低幅激励、近零 B⊥ 和电子温度标定。用最少两个独立样品验证相同对称趋势。"
+      ],
+      "controls": [
+        "零应变、两种取向、两个极化训练方向、偏离相图的栅点、同片反向测量与无应变热循环。若可行，另加 AB 堆垛或不同层数对照。"
+      ],
+      "falsifiers": [
+        "若 Raman 及低偏压数据出现不可逆层滑、接触漂移、显著栅漏或应变传递不足，停止作畴归因。",
+        "若 Rodd 不随可逆应变取向及训练历史重现，或仅和接点几何、热耗散关联，则该方位畴控制假设不足以解释信号。"
+      ],
+      "feasibility": "需干法叠层、电子束加工、稀释制冷、矢量磁场和可标定的低温绝缘应变夹具。可先用室温 Raman 与低温低偏压校准夹具。",
+      "risks": "可用九层 ABC 片有限，夹持应变不均与热膨胀失配可能造成回滞。面内训练的微小倾角可能引出横向串扰。",
+      "nextStep": "先复现母体固定栅点的 Rodd，再在一个安全可逆的应变档下测同一对电压臂，确认幅值和台阶稳定后增加方位。",
+      "queries": [
+        "2026-12-28｜Fermi lune rhombohedral graphene uniaxial strain domain nonreciprocal 9 layers",
+        "2026-12-28｜rhombohedral nine-layer graphene strain nematic orbital magnetism patent thesis",
+        "2026-12-28｜rhombohedral multilayer graphene piezo strain actuator graphene nematic",
+        "2026-12-28｜site:patents.google.com graphene piezoelectric uniaxial strain multilayer gate"
+      ],
+      "remainingChecks": [
+        "扩大到 CNIPA、WIPO 与中文学位库，按 transdimensional orbital magnetism、应变轴训练和 9L ABC 的异写继续检索。待确认相邻领域未公开的实验与夹持可靠性。"
+      ],
+      "priorArt": [
+        {
+          "title": "Transdimensional anomalous Hall effect in rhombohedral thin graphite",
+          "url": "https://www.nature.com/articles/s41586-026-10471-1",
+          "overlap": "多层厚度和双方向磁滞实验，可用作母体场训练的近邻验证。",
+          "access": "出版社摘要和图目录"
+        },
+        {
+          "title": "Electronic transport in suspended rhombohedral few-layer graphene and 1T-TaS2",
+          "url": "https://edoc.ub.uni-muenchen.de/31500/",
+          "overlap": "已有悬空 ABC 双栅、毫开尔文和面内/外磁场实验流程。",
+          "access": "机构学位摘要与公开 PDF 片段"
+        },
+        {
+          "title": "MEMS, US20150090043A1",
+          "url": "https://patents.google.com/patent/US20150090043A1/en",
+          "overlap": "悬空单层石墨烯的单轴应变与压阻用途，先例需纳入工艺差别。",
+          "access": "公开专利摘要和应变条文"
+        },
+        {
+          "title": "Magnetic gap opening in rhombohedral-stacked multilayer graphene from first principles",
+          "url": "https://www.researchgate.net/publication/309008910_Magnetic_gap_opening_in_rhombohedral-stacked_multilayer_graphene_from_first_principles",
+          "overlap": "轴向机械畸变对 ABC 磁性的理论线索。",
+          "access": "公开摘要与检索片段"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "直接沿用母文的周期超晶格方案",
+      "url": "https://arxiv.org/abs/2505.05414v1",
+      "reason": "作者 v1 已讨论以超晶格势关联 Chern 能带，故不列为本站候选。"
+    }
+  ]
+}
