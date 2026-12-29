@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-29",
+  "issue": "123",
+  "headline": "轻 Co 取代区的高场螺旋磁序、氧化物外延间隔层与高压氢化，展示如何沿材料变量区分直接测量和模型解释。",
+  "hotspot": "轻 Co 取代区的高场螺旋磁序、氧化物外延间隔层与高压氢化，展示如何沿材料变量区分直接测量和模型解释。",
+  "searchWindow": "北京时间 2026-12-29 00:00–15:11。当天已访问来源未核到可纳入的高相关新稿，回溯 12 月 26–28 日，入选论文均为 28 日正式在线。覆盖和 29 日 arXiv 批次仍待补核。",
+  "accessSummary": "回溯纳入 8 篇正式论文，4 个板块。候选全文可访问 8 篇，实际精读 8 篇，仅摘要 0 篇，核读公开可访问补件 5 份。未使用机构订阅。29 日 arXiv 批次待核，当前刊载稿件全部来自已核实的期刊轨。",
+  "papers": [
+    {
+      "id": "10.1103/gyqw-5yvm",
+      "title": "Incommensurate helimagnetism and field-induced spin-plane reorientation in lightly doped Ni₂₋ₓCoₓScSbO₆",
+      "journal": "Physical Review Materials",
+      "institutions": "Centre for Science at Extreme Conditions and School of Chemistry, University of Edinburgh, United Kingdom；Institute for Chemical Research, Kyoto University, Uji, Kyoto 611-0011, Japan；Departamento de Química Inorgánica, Universidad Complutense de Madrid, Avenida Complutense s/n, 28040 Madrid, Spain；Université Lille, CNRS, Centrale Lille, ENSCL, Université Artois, UMR 8181–UCCS–Unité de Catalyse et Chimie du Solide, F-59000 Lille, France；ISIS, Rutherford Appleton Laboratory, Harwell Oxford, Didcot OX11 0QX, United Kingdom",
+      "authors": "Kunlang Ji; Elena Solana-Madruga; Á. M. Arévalo-López; Pascal Manuel; Y. Shimakawa; J. Paul Attfield",
+      "date": "2026-12-28 在线发表 · 三日回溯",
+      "published": "2026-12-28",
+      "doi": "https://doi.org/10.1103/gyqw-5yvm",
+      "officialPage": "https://journals.aps.org/prmaterials/abstract/10.1103/gyqw-5yvm",
+      "fullText": "https://journals.aps.org/prmaterials/pdf/10.1103/gyqw-5yvm",
+      "access": "全文精读 · 正式正文 §II–IV、图 1、4–8、10–12、表 I–II。补件制样与中子测量、图 S1–S4。",
+      "versionNote": "APS 正式在线日期与 Crossref published-online 均为 12 月 28 日，按三日回溯纳入。 正式版 CC BY 4.0。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "tags": [
+        "正式期刊",
+        "Ni₂₋ₓCoₓScSbO₆"
+      ],
+      "titleZh": "轻度 Co 掺杂 Ni₂₋ₓCoₓScSbO₆ 中的非公度螺旋磁序与磁场诱导的自旋转动平面重取向",
+      "material": "Ni₂₋ₓCoₓScSbO₆",
+      "category": "磁性、拓扑与自旋",
+      "method": "氧化物固相反应、XRD 与变温变场中子粉末衍射",
+      "conclusion": "低浓度 Co 替换对初始零场长周期调制影响有限，却使高场出现母体模型中无需加入的额外磁散射分量。重做粉末衍射时，场历史和磁卫星的完整线形都要保留。",
+      "readingGuide": {
+        "priority": "优先核对原图及制备对照",
+        "first": "先看图 6 两种传播矢量的同谱拟合，再看表 II 和图 11 的场循环。",
+        "focus": "比较同一个 x 的初始零场和回扫零场，检查在相同背景与峰形条件下弱卫星和核峰强度有无系统变化。",
+        "next": "同炉母体、低 Co 和低 Zn 平行制样。把实测组成、升降场历史和相分数纳入拟合比较。"
+      },
+      "sections": [
+        {
+          "title": "问题与比较对象",
+          "text": "这项工作追问极性钛铁矿衍生结构中，既有的一分量螺旋波矢能否同时解释高分辨率粉末峰的两侧形状，以及轻微改变 Ni 位以后，外场会先改写波矢、旋转自旋面还是诱生均匀成分。三个名义配方 x=0、0.025、0.05 提供低浓度对照。磁场循环提供第二个独立对照，可以把初始零场图谱、8 T 图谱和回到零场的图谱对齐。既有较高 Co 含量的锁定相和亚铁磁结果提供背景，但对应的成分区间和传播矢量都应与本篇区分。"
+        },
+        {
+          "title": "样品、生长与质量",
+          "text": "样品是多晶粉体，空间群按极性 R3 模型精修。SI 报告将化学计量的 NiO、CoO、Sc₂O₃、Sb₂O₅ 在丙酮中混匀，干燥后约 5 吨载荷单轴压片。在空气中 1373 K 煅烧 12 h，重磨压片后 1473 K 退火 24 h，再经多轮重磨和退火以压低副相。额外轮次的确数、起始粉末纯度、产率、炉次重复数及独立 WDS/ICP 成分正文和已读补件未报告。高分辨中子所用压片约 1.5 g，直径约 5 mm、高约 10 mm，装钒罐，属粉末平均几何。母体与两个取代粉末的室温 Cu Kα XRD 显示 R3 主相超过 90%，含少量 (Ni,Co)O 和 Sc₅.₅Sb₁.₅O₁₂。对摩尔分数很低的 Co，基于配料的 x、整体实测组成和占据的具体八面体位应分别记录。粉末 Rietveld 对主相结构的支持不能单独提供微量取代的元素定量，也无法替代颗粒间均匀性测绘。"
+        },
+        {
+          "title": "测量几何与直接证据",
+          "text": "MPMS/PPMS 比较 2–300 K 的 ZFC/FC，母体在 1 T 测磁化率，低掺杂另有 0.01 与 0.1 T。各样品在约 65 K 有磁化率特征，低 Co 样品的 ZFC/FC 分离和展宽增大。中子衍射在 ISIS WISH 飞行时间仪上用 GEM 磁体测到 8 T，关键比较在 1.5 K，另取有限几个升温条件以及 100 K 顺磁核结构参照。图 5 的温度扫描把 (101) 附近宽肩与磁有序的出现联系起来。图 6 用相同基础数据对照两组波矢模型，最有诊断力的是主核峰两侧的连续线形和多个卫星的对应位置，不宜从孤立残峰推断磁波矢。"
+        },
+        {
+          "title": "模型、误差与作者推断",
+          "text": "母体 1.5 K、初始零场精修给 kₓ=0.0076(7)、kᵧ=0.0305(6)，调制磁矩约 2.07(3) μB。8 T 的对应参数为 kₓ=0.00782(11)、kᵧ=0.0292(15)、2.02(4) μB，基面投影的转动角 Rφ 为 45.4(14.6)°。零场角度固定为 0°，圆螺旋精修的傅里叶分量等幅，得到的是模型约束下的粉末平均解。两个轻掺杂样在 8 T 引入 k=0 后，沿 a 轴约束的附加分量分别为 0.71(5) 和 0.74(5) μB，非公度分量约 1.52(6) 和 1.37(8) μB。表 II 明确粉末数据不能唯一决定二者是同一相的微观叠加或不同体积分量。回扫零场的峰形与初始零场不同是直接观测。回零拟合角有较大误差，而且实际晶粒取向和多畴组态会影响解释。细小 kₓ 的优势应通过多反射同步拟合验证。"
+        },
+        {
+          "title": "判别传播方向与转动平面的实用办法",
+          "text": "图 7 中，模型对两种不等价磁位约束了等幅，沿 b 的长周期以螺旋分量为主，而弱的 a 分量引入摆线性质。图 8(a) 升场时近 (101) 的宽肩转成不对称峰形，同时近 (003) 一带增重。零场回扫后一个峰形保留，说明样品记得升场过程。把肩峰消失直接统计为螺旋消失会漏掉另一处磁强度转移。正文 §IV 对 8 T 另用固定平面模型重拟，补图 S12 给出 Rmag=25.5%，作者因而采用平面自由度，补图 S13–S15 展示不同场点的完整对照。这个检验比单列一个拟合角有价值，平面转动与畴重分布仍可能在粉末平均下部分等价。复测时按相同 d 区间同步记录几条最灵敏峰，保留同一背景归一后求差谱，并对不同 k 初值做拟合重复。空间群允许某些反对称交换通道，却不能仅凭允许性给出其系数和相对强度。文章讨论交换、各向异性与 DM 作用的竞争，尚缺直接测到的交换矩阵。\n\n组会读图可以先略过引言里宽泛的多铁材料举例，把有限时间放在图 6 的模型残差、表 II 的括号误差、图 11 的初始与回零峰形上。8 T 没有在母体中验证均匀分量，不能外推到更强磁场。先复做 1.5 K 的磁历史，再考虑 30 K 母体和 50 K 低 Co 的温度对照，避免把三个成分测到的不同温度拼成一张同条件相图。"
+        },
+        {
+          "title": "复现与判停",
+          "text": "第一步把核峰分辨率、背景、装样纹理和杂相贡献用 100 K 数据固定，再让零场两种波矢模型使用同样的峰形约束。在回扫阶段重复相同温度和计数，记录等待时间并复做无场热循环，将真实回滞同磁体残场、仪器几何与取向效应分开。Co 取代优先用独立元素定量复核多个颗粒。若新增 k=0 项只改善一条强核峰而其他反射没有稳定增益，把磁相结构定为待检。单晶或定向试样成熟后再做矢量场中子和极化分析。复现合成先记录前驱物批号、额外退火轮数和物料损失。主相不够、杂相随 x 同步增长时，暂停把磁化异常归因于点替换。"
+        }
+      ],
+      "rating": "A",
+      "supplement": "https://journals.aps.org/prmaterials/supplemental/10.1103/gyqw-5yvm/ESI_Ni2ScSbO6.pdf"
+    },
+    {
+      "id": "10.1103/v42h-thfw",
+      "title": "Berry curvature driven large topological Hall effect and quantum oscillations in all-oxide heterostructures",
+      "journal": "Physical Review B",
+      "institutions": "Materials Research Centre, Indian Institute of Science, Bangalore, Karnataka 560012, India；Department of Physics, Indian Institute of Science Education and Research Mohali, Punjab 140306, India；Deutsches Elektronen-Synchrotron DESY, Notkestrasse 85, 22607 Hamburg, Germany；Attocube systems GmbH, 85540 Haar, Germany；Quantum Materials and Devices Unit, Institute of Nano Science and Technology, Mohali, Punjab 140306, India；ALBA Synchrotron Light Source, Cerdanyola del Vallès, E-08290 Barcelona, Spain；UGC-DAE Consortium for Scientific Research, University Campus, Khandwa Road, Indore 452001, India",
+      "authors": "Sadanand Powar; Mona Garg; Subhendu Mishra; Sourav Chowdhury; Ankit Kumar Sharma; Koushik Jagadish; Bibek Ranjan Satapathy; Dipak Prajapat; Pampi Saha; Arka Bikash Dey; Daniel Pérez Salinas; Aryan Keshri; Jayjit Kumar Dey; Mortiz Hoesch; Suvankar Chakraverty; Ram Janay Choudhary; N. Ravishankar; Abhishek K. Singh; Goutam Sheet; Sujit Das",
+      "date": "2026-12-28 在线发表 · 三日回溯",
+      "published": "2026-12-28",
+      "doi": "https://doi.org/10.1103/v42h-thfw",
+      "officialPage": "https://journals.aps.org/prb/abstract/10.1103/v42h-thfw",
+      "fullText": "https://journals.aps.org/prb/pdf/10.1103/v42h-thfw",
+      "access": "全文精读 · 正式正文 §II A–E、图 1–5。SI Methods、图 S1–S5、Notes 1–3 与图 S9–S15。",
+      "versionNote": "APS 正式在线日期与 Crossref published-online 均为 12 月 28 日，按三日回溯纳入。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "tags": [
+        "正式期刊",
+        "SrRuO₃/SrTiO₃/SrRuO₃"
+      ],
+      "titleZh": "全氧化物异质结构中由贝里曲率驱动的大拓扑霍尔效应和量子振荡",
+      "material": "SrRuO₃/SrTiO₃/SrRuO₃",
+      "category": "晶体生长和物性调控",
+      "method": "RHEED 监控脉冲激光沉积、STEM–EDS、XMCD 与低温磁输运",
+      "conclusion": "改变 SrTiO₃ 间隔层厚度，可以在同一外延样品系列中比较界面磁性、霍尔剩余项和高场量子振荡。最适合作为复现起点的是有原始纵阻、同时测磁化并报告厚度对照的样品。",
+      "readingGuide": {
+        "priority": "优先核对原图及制备对照",
+        "first": "图 1(a) 看界面和组成，图 3 看背景相减，图 5 核对 FFT 和背景窗口。",
+        "focus": "分别核对 0.82 μΩ cm 对应的残余特征和 50 mK SdH 的样品与测量窗口。",
+        "next": "同批制备单层、7 和 15 晶胞夹层并测正负场。用备选背景和两通道 AHE 拟合盲分，不把霍尔尖峰直接等同于手性纹理。"
+      },
+      "sections": [
+        {
+          "title": "问题与样品对照",
+          "text": "SrRuO₃ 是可外延制备的铁磁金属，SrTiO₃ 间隔层同时控制两侧磁层相互作用和界面电子结构。作者以两侧各 13 个晶胞的 SrRuO₃ 为设计主系列，在 TiO₂ 终止的 (001) SrTiO₃ 单晶上改变间隔层 t=1、4、7、11、15 个晶胞。需要明确分辨单位晶胞厚度系列、用于 XMCD 的 30 nm SrRuO₃ 参考和用于 RHEED 工艺示意的 12/2/12 示例。SI 图 S1 采用后者，因此示意曲线不是主系列 13/t/13 各样品的逐片生长记录。对本实验室而言，三层材料可否在同一衬底与氧化历史上得到可重现的剩余霍尔与量子振荡是关键问题。"
+        },
+        {
+          "title": "工艺与结构证据",
+          "text": "SI 的 Methods 给出 KrF 脉冲激光沉积，670 °C、氧分压 100 mTorr，SrTiO₃ 用 0.6 J/cm²、2 Hz，SrRuO₃ 用 1 J/cm²、10 Hz。沉积后以大气压氧环境退火 10 min 并在同样条件下降至室温。退火温度的独立设定、靶材纯度、每片横向有效面积、独立重复批数和成品率在已读部分未报告。正文报告 00ℓ 反射、绕衬底 (103) 的倒易空间图与约 300 pm 面粗糙度。厚度变化引起面外参数缩减，面内参数与衬底锁定。截面 HAADF–STEM 与 EDS 显示成分边界清楚，这是局部结构证据，同时要保留取样点与整片电输运之间的空间尺度差异。优先补厚度台阶、终止面复现和 Ru 缺位监测，粗糙度低并不足以消除氧空位或并联导电。"
+        },
+        {
+          "title": "磁性测量及几何",
+          "text": "图 1(b–d) 对比磁化、两步翻转和磁力显微图。厚度系列的铁磁转变约 150 K，约 60 K 附近磁化有下弯，50 K 的磁畴对比较强。图 2 在 20 K、3 T 做 TEY 模式的 XAS/XMCD，并比较 Ru M₂,₃/Ti L₂,₃ 能区及 O K 边。不同入射角为磁矩方向提供约束，Ru/Ti 吸收边重叠与 TEY 深度选择则限制层分辨。可直接说域对比和角度相关谱权变化，与界面磁性变化相容。将信号进一步解释成确定的 Ru–Ti 反平行微观自旋构型依赖模型与背景，需层或元素分辨手段进一步约束。"
+        },
+        {
+          "title": "霍尔与 SdH 的证据等级",
+          "text": "图 3 用六端传输几何，按高场斜率去普通霍尔项，再用同步磁化以及 ρxxM、ρxx²M 的线性组合拟合异常霍尔。约 0.82 μΩ cm 是这一相减分解后的量级。手性纹理、多个异常霍尔通道、分层开关或背景误差的解释需要比较。在 7 和 15 晶胞间隔样品的低温纵向数据中，正文 50 mK、面外磁场下约 2 T 以上观察到 SdH，磁场上限 14 T。图 5 用三阶多项式去背景，拍频和多个 FFT 峰提示多个轨道或场依赖频率。Landau 扇形斜率随场窗有变化，有助于检验多带输运解释，但领域中同样需要检验 Zeeman 分裂、磁击穿和有限窗口等替代机制。它没有单凭相位拟合就确定 Weyl 节点以及载流子与产生霍尔剩余项的区域一一重合。"
+        },
+        {
+          "title": "温区和输运通道如何对齐",
+          "text": "图 3(f) 的剩余霍尔峰约 0.82 μΩ cm，温度约 60 K，MFM 磁畴对比变化则是在若干离散温度采样并以约 50 K 的图最强。图 5(a–b) 的 SdH 例图采用 7 晶胞间隔，50 mK。两组证据的温区和磁场窗口应各自标注。所测量子振荡意味着高迁移率通道在相同材料架构里存活，但单凭两组曲线无法把它定位到造成 60 K 剩余峰的那一界面，或者断言两信号在同一个磁相工作点同时出现。SI 的超低温 Methods 给出 10 μA、221.7 Hz 和 300 ms 时间常数，接线在顶层 SrRuO₃。16 T 为磁体规格，14 T 为文摘报告的观测磁场窗口。热化、顶层电极和旁路通流需要分别检查。记录 ρxy 换线和双层磁化时还可以制作没有底层与没有间隔层的参照。\n\n图 4 的计算曲率与图 3 的实测剩余项是两种描述。计算采用弛豫的有限层模型绘制动量空间贝里曲率和本征霍尔电导，而作者把剩余霍尔项关联到实空间纹理，两个层面的相符只能做机制检验。读图先核对模拟超胞与测量厚度的差别，把异常霍尔常规背景、独立磁畴信号、平滑后剩余和 FFT 残差保存为四条可复查记录。可略读不同材料中峰值孰高的排行榜，峰值取法、温区与候选磁通纹理可比性更重要。"
+        },
+        {
+          "title": "复现建议与停止条件",
+          "text": "把三种名义厚度的层数、RHEED 周期、同一衬底批次、氧分压校准和冷却记录一并归档。用 ρxx、ρxy 的正负场对称分量检查接点和电流换向，下一次先以单层和对称三层作为相同 Hall 条件下的背景基线。并行拟合同步磁化标度与两 AHE 通道，并用不同高场窗做盲相减。对 SdH 先重复不同样片和不同电流，绘出未经去背景的曲线，改变多项式阶数和窗口长度后再比频率。若剩余霍尔只依赖某个拟合窗口或 FFT 频率只有一块样品在一个背景下出现，停止拓扑归因，优先追踪厚度均匀性和并联导电。"
+        }
+      ],
+      "rating": "A",
+      "supplement": "https://journals.aps.org/prb/supplemental/10.1103/v42h-thfw/THE_QS_SRO-STO-SRO_Supporting_Information_PS.pdf"
+    },
+    {
+      "id": "10.1103/hsf5-sld3",
+      "title": "Symplectic Connection Third-Order Hall Effect in a Room-Temperature van der Waals Ferromagnet",
+      "journal": "Physical Review Letters",
+      "institutions": "State Key Laboratory of Micro-nano Engineering Science, Tsung-Dao Lee Institute and School of Physics and Astronomy, Key Laboratory of Artificial Structures and Quantum Control (Ministry of Education), Shanghai Jiao Tong University, Shanghai 200240, China；Hefei National Laboratory, Hefei 230088, China；Interdisciplinary Center for Theoretical Physics and Information Sciences (ICTPIS), Fudan University, Shanghai 200433, China；School of Physics, Beihang University, Beijing 100191, China；Shanghai Research Center for Quantum Sciences, 99 Xiupu Road, Shanghai 201315, China；Shanghai Engineering Research Center of Energy Efficient and Custom AI IC, School of Information Science and Technology, ShanghaiTech University, Shanghai 201210, China；Shanghai Key Laboratory of Special Artificial Microstructure Materials and Technology and School of Physics Science and Engineering, Tongji University, Shanghai 200092, China；Quantum Science Center of Guangdong-Hong Kong-Macao Greater Bay Area (Guangdong), Shenzhen 518045, China；Department of Physics, Southern University of Science and Technology, Shenzhen 518055, China；Research Laboratory for Quantum Materials, Department of Physics and Materials, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China",
+      "authors": "Yu Cao; Xukun Feng; Yiming Guo; Yudi Dai; Huiying Liu; Qia Shen; Hongliang Chen; Wanxi Gong; Yu Yang; Dandan Guan; Yaoyi Li; Shiyong Wang; Hao Zheng; Canhua Liu; Xiaoxue Liu; Yumeng Yang; Xuepeng Qiu; Ruidan Zhong; Jinfeng Jia; Anyuan Gao; Shengyuan A. Yang; Cong Xiao; Liang Liu",
+      "date": "2026-12-28 在线发表 · 三日回溯",
+      "published": "2026-12-28",
+      "doi": "https://doi.org/10.1103/hsf5-sld3",
+      "officialPage": "https://journals.aps.org/prl/abstract/10.1103/hsf5-sld3",
+      "fullText": "https://journals.aps.org/prl/pdf/10.1103/hsf5-sld3",
+      "access": "全文精读 · 正式正文图 1–4 和定标段，SI Notes 1、5–9、11–15、17 及对应补图，公开作者稿 Methods 和版本摘要。",
+      "versionNote": "APS 正式在线日期与 Crossref published-online 均为 12 月 28 日，按三日回溯纳入。 arXiv:2604.20356v1 为旧作者稿，合并一次。正式版补充接近 310 K 的衰减判读与系统控制。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "tags": [
+        "正式期刊",
+        "Fe₃GaTe₂"
+      ],
+      "titleZh": "室温范德华铁磁体中的辛联络三阶霍尔效应",
+      "material": "Fe₃GaTe₂",
+      "category": "磁性、拓扑与自旋",
+      "method": "单晶剥离圆盘、角分辨谐波输运、STEM 与 DFT",
+      "conclusion": "77 nm 厚 Fe₃GaTe₂ 圆盘在接近室温的剩磁状态出现磁化反转时变号的横向三次谐波。角向与温度控制约束散射和热伪影解释，辛联络归因由对称性、标度与计算联合支持。",
+      "readingGuide": {
+        "priority": "优先核对原图及制备对照",
+        "first": "先对图 1(d–f) 与补图 S8、S10 核对接线和磁化奇偶，再看图 2 全角度与图 3(d) 回归。",
+        "focus": "保留 150 K 的 M±、1.8 mA、面外场曲线和零场数据，核对 310 K 附近正式版修订及拟合窗。",
+        "next": "同批制作至少两种厚度和同尺寸对称接线圆盘，盲交换电极并测温标与相位，复验零外场三次谐波。"
+      },
+      "sections": [
+        {
+          "title": "提出的问题",
+          "text": "线性霍尔能研究贝里曲率，非线性响应可对能带几何提供更多约束。这里的量是纵向交流驱动时横向电压的三次谐波。作者目标是利用时间反演奇对称分量寻找二阶贝里联络极化率对应的辛联络输运特征。前提之一是 Fe₃GaTe₂ 同时保持空间反演和面外铁磁序，实验须分别约束第三阶电信号的奇偶、几何及温区。将驱动方向在同一个器件内转动有助于避免不同切片几何之间的交叉系统误差。三次谐波可表现出三次幂并随磁化反转，热混频、非线性接点或散射项有可能模仿部分条件，所以台阶和幂律应与控制实验一起读。"
+        },
+        {
+          "title": "样品与工艺",
+          "text": "作者由体单晶机械剥离，经 PDMS 转移到 SiO₂/Si。文中核心圆盘来自 77 nm 厚片，激光直写与 Ar 离子刻蚀得到约 50 μm 直径，Ti/Au 为 10/80 nm。选取 12 电极结构构造多个面内驱动角。正文给出铁磁态磁空间群 P6₃/mm′c′，保持反演与旋转对称约束。截面 FIB 制样后的 HAADF–STEM 在 300 kV 下验证层状堆叠，补图 S1 给出真实截面。母块生长所用炉型、前驱纯度与比例、高温和退火程序、产率、各批实际 Fe 位占据或 WDS/ICP 在正式正文及所读 SI 的样品制备部分未报告。对照样厚度要逐个记录，不能把圆盘几何对照当成宏观成分和原子位点的独立检验。"
+        },
+        {
+          "title": "测量几何与主证据",
+          "text": "用 PPMS、317.3 Hz 交流及锁相读出多个阶次，初始用 c 轴方向磁场给出 ±M 训练后比较。图 1(d–f) 的 150 K 数据用三次分量随纵向电压立方的关系表征非线性，面外扫场时固定 Iac=1.8 mA，三次响应与线性异常霍尔共用磁化翻转。图 2(d) 从 0° 到 330° 比较归一量，图 2(b) 的面内纵阻也近似各向同性，说明对准与样片均匀性未引入明显角向偏置。400 K 对照中所有方向的三次分量不可分辨。图 3(c) 与补图 S18 的温扫显示接近 310 K 连续衰减至零。早期作者稿曾用近似突然变化描述该段，正式版改变了温度证据的表述。正式版多两位署名，补件也加入更细的伪影检查。这里采用正式版的图号和温度说明，预印本并入一篇。"
+        },
+        {
+          "title": "标度、误差与机制",
+          "text": "图 3(d) 在 110–300 K 用 σ 的四次项与非零常数项表征归一第三阶电导。在小霍尔角近似下用 1/ρ∥ 估计 σ。四次项与散射相关，截距提供对内禀项的估计。图 4 的第一性原理结果把与数据相容的内禀项归到二阶贝里联络极化率和辛联络。散射模型的项选择、温度改变的磁化与载流子参数、有效几何电场校正均会影响截距，所以不能只读截距数值。SI 把与外场相关的偏移和随磁化翻转的分量分开，还对比接线、焦耳热和不同谐波。最强证据是显式翻转控制、幂律和角度测量出现在同一器件。剩余最弱环节是跨批与厚度的普适性以及散射截距的模型依赖，进一步检验需要跨样电阻和热校准。"
+        },
+        {
+          "title": "零场室温指标与热背景",
+          "text": "正式版表 I 的 Fe₃GaTe₂ 数据在 300 K、B=0 T，E⊥³ω/E∥³ 为 8×10⁻¹² m² V⁻²，对应归一传输系数约 4.1×10⁻⁶ Ω⁻¹ V⁻² m。B=0 是测量阶段，读取这组值时应查磁化训练如何让样片保有面外剩磁。SI 的换线和单独阶次检查说明频率、磁滞和温区都能用来鉴别伪影。样品下的热梯度会随接触材质、热锚和封装改变，既可能通过异常能斯特项形成偶次背景，也可能经温变的线性霍尔电阻与交流电流混频形成奇次分量。作者依对照评估这些项。实验室自建环形器件时应保留二次响应和第三次相位相对于一倍频基准的完整记录，降低出现三次幂拟合而遗漏温差通道的可能。\n\n论文将赝张量的分量关系化简为理想对称时的角向独立。实测圆盘中不同电极对存在接触尺寸和引线引入的不等效，环状几何有助于比较角向响应。若希望比较原始横电压的绝对大小，应先做接触间距和局部电流的几何校正。林林总总的候选器件可略读，核心是第三阶系数的单位、零场剩磁准备和 150 K 时 1ω 至 5ω 的响应对照。若做第二种独立物理手段，低功率交流下的磁成像或同时读取 Kerr 可约束接近室温的畴平均。"
+        },
+        {
+          "title": "下一轮样品和测量",
+          "text": "工艺重点是保持相同电极电阻、通流半径、刻蚀剂量与薄片包封条件，保留未刻蚀母片的 STEM 或成分参照。在同一次磁场训练后记录 1ω、2ω、3ω 和高次相位，同时交换电流与电压臂、反接引线，并在同一电流密度下比较高低频。先把 150 K 结果稳定复测，再逐点追踪 290–330 K 的剩磁和三次电压，另有超过矫顽场的饱和数据。若横向三次项随接点反转移动或与以热路改变的温升强相关，暂缓量子几何归因。对不同薄片复用合适的 σ 温区，在发表前报告斜率与截距对回归窗的敏感性。"
+        }
+      ],
+      "rating": "A",
+      "arxivId": "2604.20356",
+      "supplement": "https://journals.aps.org/prl/supplemental/10.1103/hsf5-sld3/Supplemental_Material_after_proof.pdf"
+    },
+    {
+      "id": "10.1103/trh9-rzrc",
+      "title": "Strain-Engineering Giant Pseudoelectric Fields in Multilayer Graphene",
+      "journal": "Physical Review X",
+      "institutions": "Department of Condensed Matter Physics, Weizmann Institute of Science, Rehovot 7610001, Israel；IMDEA Nanoscience, C/ Faraday 9, 28049 Madrid, Spain；Department of Physics, University of California Santa Barbara, Santa Barbara, California 93106, USA；Research Center for Electronic and Optical Materials, National Institute for Materials Science, Tsukuba, Japan；Research Center for Materials Nanoarchitectonics, National Institute for Materials Science, Tsukuba, Japan；Donostia International Physics Center, Paseo Manuel de Lardizábal 4, 20018 San Sebastián, Spain",
+      "authors": "Yiwen Liu; Ambikesh Gupta; Adrián Ceferino; Youngjoon Choi; Pierre A. Pantaleón; Zhen Zhan; Suman Sanki; Hari Stoyanov; Takashi Taniguchi; Kenji Watanabe; Francisco Guinea; Andrea Young; Haim Beidenkopf; Nurit Avraham",
+      "date": "2026-12-28 在线发表 · 三日回溯",
+      "published": "2026-12-28",
+      "doi": "https://doi.org/10.1103/trh9-rzrc",
+      "officialPage": "https://journals.aps.org/prx/abstract/10.1103/trh9-rzrc",
+      "fullText": "https://journals.aps.org/prx/pdf/10.1103/trh9-rzrc",
+      "access": "全文精读 · 正式正文 §II–VI 和图 1–4。SI 第 1 节器件方法、2.1 的针尖门控/宽度/QPI/应变和第 4 节。核对作者稿题名与版本。",
+      "versionNote": "APS 正式在线日期与 Crossref published-online 均为 12 月 28 日，按三日回溯纳入。 arXiv:2611.20323v1 为同一研究，按正式英文原题和正式版页码，只计一次。 正式版 CC BY 4.0。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "tags": [
+        "正式期刊",
+        "微扭转三层石墨烯 ABA/ABC 畴"
+      ],
+      "titleZh": "用应变在多层石墨烯中构筑巨大的赝电场",
+      "material": "微扭转三层石墨烯 ABA/ABC 畴",
+      "category": "二维材料与量子器件",
+      "method": "干法组装微扭转三层、导电 AFM、原子分辨 STM/STS 与模型",
+      "conclusion": "同一微扭转三层中，二维 ABC 三角畴和狭窄 ABC 通道的 STS 有系统差异。形貌、局域谱与宽度对照构成主证据，层分辨赝势和拓扑标记来自模型。",
+      "readingGuide": {
+        "priority": "优先核对原图及制备对照",
+        "first": "先看图 1(d–k) 两类畴壁，再看图 2(c–e)、补图 S8，最后读图 4 的 LDOS 横切。",
+        "focus": "把零背栅时 1D 和 2D 的峰间距、温度和 STM 设定一起抄录。",
+        "next": "同片选择两类畴壁、多个通道宽度与独立针尖重复，记录局域应变和谱，而后决定是否上双栅。"
+      },
+      "sections": [
+        {
+          "title": "样品及制备",
+          "text": "把机械剥离得到的单层贴到 Bernal 双层上，预设扭角 0.05°。SI 指定 SiO₂/Si 的氧化层为 285 nm，石墨背栅与 hBN 用 PC/PDMS 在 120 °C 拾取，最后旋转后的单层在 40 °C 拾取，采用镀金 PDMS 翻转和金转印接触已预制电极。用于局域谱的 hBN 厚约 75 nm，石墨栅电容的载流子密度等效系数约 2.58×10¹¹ cm⁻² V⁻¹。同片导电 AFM 找到 ABA/ABC 三角畴和条带，部分 ABC 通道约 2 μm 长，主文用于宽度对照的范围约 7–15 nm。纯度、产率与完整的跨批片统计在已核正文和相应 SI 没有统一列出，器件样品不能按大块单晶工艺描述。"
+        },
+        {
+          "title": "直接结构观测",
+          "text": "导电 AFM 提供大尺度畴图，STM 给出畴壁原子分辨图和位移方向。图 1 将三角形 ABC 畴边的近扶手椅方向剪切壁，与条带周围近锯齿方向的拉伸成分占优的畴壁对照。原子像的相位和局域莫尔傅里叶分析对畴壁几何给出直接约束。相同的傅里叶调制也可能叠加了各层位移，作者以弹性模型和局域对称性构造每一层的应变，不能从一个莫尔尺度唯一反演每层张量。这里的二维和准一维是对 ABC 区域的几何描述，同一整片仍含 ABA 域和其他边界。下一次测量需要标出金接触、天然皱褶与拼接边界，防止把加工几何或针尖变化混进同样比较。"
+        },
+        {
+          "title": "谱学、误差与对照",
+          "text": "SI 报告 UNISOKU USM-1300、约 10⁻¹¹ torr、Pt/Ir 针尖及 793 Hz 锁相，锁相调制和时间常数按分辨率调整。正文图 2(a) 的二维数据为 2 K、设点 −200 mV/100 pA，图 2(b) 的一维数据为 4 K、120 mV/800 pA。应比较峰位置和同一几何的门扫趋势，而避免直接比较未经归一的谱高。图 2(d) 的约 35 meV 与零背栅二维畴约 12 meV，定义为两个 van Hove 峰间距，是局域谱代理量。约 5–10 meV 峰宽与指数约 −1/4 来自谱形及拟合。约 7–15 nm 的条带对照未显示简单双曲宽度缩放所需的系统趋势，削弱以抛物线边缘的 W⁻² 限域单独解释间距的模型。单背栅同时改变 n 与 D，局域接触电势以及针尖门控的对照仍有效。"
+        },
+        {
+          "title": "机制与证据边界",
+          "text": "厚度方向上，各层体积应变所导致的标量变形势可能不等，等效为层间位移场。紧束缚重现谱的主要趋势，正文用 QPI 与近似的 35 meV 峰间隔估计层差能量约 20 meV，属于模型参数。谱峰增强和局域条纹来自 STS 空间映射。作者讨论增强的相关性及某些状态的自发失稳，门控下条纹仍需区分畴壁散射、电子序和针尖引起的伴生图样。图 4 在畴壁附近看到偏压选择性的 LDOS 增强，剪切界面需要不同门控条件才出现相应特征。将边界谱峰指认为谷拓扑相关态还依赖两侧有隙的局部模型与计算的贝里曲率。测到沿边亮线可以约束其位置与能区，单凭 STS 亮线不能判定传输保护性或量子化。"
+        },
+        {
+          "title": "通道作为内部对照的边界",
+          "text": "补图 S8 以同一对并行条带中 7–15 nm 附近的多个位置比对。左通道在误差内略向上，右通道未见系统性变化，可用来对付简单硬壁限域的符号预测。宽度由局域结构或谱链映射定义，复测应给出轮廓和误差，尤其在有狭窄 ABA 夹层的并排条带，两个通道可能响应不同的边界势。图 2 的谱为局域隧穿微分电导，尖锐峰可能受到基态密度和表层隧穿矩阵元两者影响。层极化会把谱权移到难以被顶面针尖测到的一层，分辨峰消失和峰能量偏移应采用不同判据。比较 QPI 的强弱时同步记录针尖和设点，不能把不同测次的绝对峰高直接当态密度标尺。\n\n图 4(a) 先沿偏压选择比较宽带和边界，−10 mV 一带出现局域增强。图 4(f–h) 另外给出剪切畴壁在约 −9.5 V 背栅时的例子。两组畴壁的取向和门控不同，可以先比较其各自两侧的局部有隙窗口，再比较边界谱，而不是把一条亮线和另一条亮线直接比较。模型只显示单谷或重叠谷时，需检查边界方向对谷混合的影响。可略读一般性的拓扑应用展望，先把零门控对应的密度和位移场偏置、针尖电势以及温度逐项写在同一图例里。待能复现这些局域条件后，再选择沿壁多端测量或对照不含相变边界的长直条带。"
+        },
+        {
+          "title": "最小复现实验",
+          "text": "在相同针尖和相同 STM 设定下取跨剪切与拉伸壁的线扫。每个位置同时留一张原子像和一致窗宽的谱，记录同一器件上几个不同的通道宽度。优先检查图 2 的峰间距随背栅变化和图 S8 的宽度对照，随后核对 QPI 与偏压翻转。若条带谱的差异在改变针尖高度即改变而局域位移不变，应先处理针尖门控。要分开局域应变、n 和 D，下一代器件考虑独立背栅和不遮挡 STM 的局部控制。同一组测量保留长通道中段与端部的差别，避免把端部散射拿来论证一维体态。"
+        }
+      ],
+      "rating": "A",
+      "arxivId": "2611.20323",
+      "supplement": "https://journals.aps.org/prx/supplemental/10.1103/trh9-rzrc/Supplementary_materials_only.pdf"
+    },
+    {
+      "id": "10.1103/72z3-fyfb",
+      "title": "Emergence of novel ferromagnetic coupling in RE₂Fe₁₇ (RE=Gd, Dy, and Ho) induced by dense hydrogenation under high pressures",
+      "journal": "Physical Review Materials",
+      "institutions": "Graduate School of Advanced Science and Engineering, Hiroshima University, 1-3-1 Kagamiyama, Higashihiroshima 739-8526, Japan；Geodynamics Research Center, PIAS, Ehime University, 2-5 Bunkyo, Matsuyama 790-8577, Japan；National Institute of Advanced Industrial Science and Technology (AIST), Tsukuba West, 16-1 Onogawa, Tsukuba 305-8569, Japan；Japan Synchrotron Radiation Research Institute (JASRI), SPring-8 1-1-1 Kouto, Sayo 679-5198, Japan；Office of Institutional Advancement and Communications, Kyoto University, 1-1-1 Kouto, Sayo 679-5198, Japan；National Institute for Materials Science (NIMS), 1-1 Namiki, Tsukuba 305-0044, Japan",
+      "authors": "Yoshimasa Date; Naoki Ishimatsu; Kouji Sakaki; Yumiko Nakamura; Naomi Kawamura; Hirokazu Kadobayashi; Saori Kawaguchi; Satoshi Nakano; Sayako Inoué; Nobuo Nakajima",
+      "date": "2026-12-28 在线发表 · 三日回溯",
+      "published": "2026-12-28",
+      "doi": "https://doi.org/10.1103/72z3-fyfb",
+      "officialPage": "https://journals.aps.org/prmaterials/abstract/10.1103/72z3-fyfb",
+      "fullText": "https://journals.aps.org/prmaterials/pdf/10.1103/72z3-fyfb",
+      "access": "全文精读 · 正式正文 §II–IV，图 1、3–8，SI 图 S1–S2（XRD、SEM–EDS）。",
+      "versionNote": "APS 正式在线日期与 Crossref published-online 均为 12 月 28 日，按三日回溯纳入。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "tags": [
+        "正式期刊",
+        "Gd₂Fe₁₇、Dy₂Fe₁₇、Ho₂Fe₁₇"
+      ],
+      "titleZh": "高压致密氢化诱导 RE₂Fe₁₇（RE = Gd、Dy 和 Ho）出现新的铁磁耦合",
+      "material": "Gd₂Fe₁₇、Dy₂Fe₁₇、Ho₂Fe₁₇",
+      "category": "晶体生长和物性调控",
+      "method": "氩气电弧熔炼和长时退火、高压氢化 XRD、元素选择性 XMCD",
+      "conclusion": "高压氢气介质中，稀土吸收边 XMCD 在三个端元由弱化到复现反号，Fe 边方向保持。结论落在外场下的子晶格耦合与化学环境变化，精确氢占位需独立约束。",
+      "readingGuide": {
+        "priority": "按目标物性选读",
+        "first": "先看图 3–5 的三个吸收边，再对照图 7–8 的压力与体积。",
+        "focus": "分开看首次致密吸氢与稀土 XMCD 反号的压力，检查温度和压力介质是否相同。",
+        "next": "先复核常压样相和实际稀土比，协同有高压氢实验条件的同步辐射平台做同路径介质对照。"
+      },
+      "sections": [
+        {
+          "title": "问题与样品",
+          "text": "三种富铁金属间化合物在未充氢时稀土 4f 子晶格与 Fe 3d 子晶格反向。论文以三组端元检验高浓度晶格间隙氢是否伴随稀土和 Fe 相对取向改变。Gd₂Fe₁₇ 为 Th₂Zn₁₇ 型 R−3m，Dy、Ho 为 Th₂Ni₁₇ 型 P6₃/mmc，两类由哑铃状 Fe 对堆垛方式区别。样品为电弧熔炼锭加工粉末或压片，在 Ar 保护下以纯元素原料熔炼，1050 °C 退火一周。具体元素标称纯度、每锭熔炼翻面次数、炉次统计、产率与精确试样质量正文和已读 SI 未报告。"
+        },
+        {
+          "title": "相纯度与压力控制",
+          "text": "室温 XRD/Rietveld 给出主相。补图 S1 未标引的弱峰强度不超过最强峰的 3%，这是相对峰高，不能换算成相质量百分数。S2 的 SEM–EDS 对观察区给出 Gd₂.₀₉Fe₁₇、Dy₁.₉₈Fe₁₇、Ho₁.₉₃Fe₁₇ 的平均比，个别暗点含氧。文中提出氧化副相的解释，同时提到择优取向和堆垛无序可能造成衍射强度差。没有 Laue、单晶尺寸、氢占位的元素敏感定量或炉次间偏差可核。DAC 中 H₂ 同时提供氢源和传压介质。XMCD 在 SPring-8 BL39XU，外场 0.6 T 沿入射束，约 12–300 K，冷却会移动压力点，逐温用红宝石荧光跟踪。BL10XU 的 XRD 在室温记录，波长 0.41310(7) Å。"
+        },
+        {
+          "title": "观测、估计与机制",
+          "text": "稀土 L₂,₃ 边在特定高压点重新出现符号相反的 XMCD，Fe K 边对照仍与 Fe 顺场方向一致。文中举例 Gd 约 19.9 GPa、Dy 约 19.0 GPa、Ho 约 24.1 GPa 可见同向耦合特征。这里是对应实验路径中的观测压力，不能移作连续平衡相界。XRD 体积在较低压力已出现氢化相关变化，反号出现在更高压力。作者估计出现同向耦合时 H/金属原子超过 2，并提出 Fe 3d 与稀土 5d 杂化变化影响 4f 对齐。X 射线测得晶胞参数并不直接定位氢。不同吸收边的 XMCD 也有跃迁矩阵元和杂化权重，符号证据最好结合 XAS、磁饱和条件及同压力参照。"
+        },
+        {
+          "title": "下一次测量",
+          "text": "把常压 EDS、相分数和退火批次先锁定，优先测 Gd 端元的同压力同温度可比较吸收谱。以惰性压力介质做机械压缩对照，分离体积变化和化学氢化。主相重构时同步跟踪衍射相比例再讨论峰反号。若多相共存随加载历史变化，应报告可能的相间混合。具备条件时再用独立氢敏感结构或成分手段约束占位，不用体积估值替代实测 H/金属比。"
+        }
+      ],
+      "rating": "B",
+      "supplement": "https://journals.aps.org/prmaterials/supplemental/10.1103/72z3-fyfb/RTMHx_paper_supp_261210.pdf"
+    },
+    {
+      "id": "10.1103/fj5j-qlym",
+      "title": "Microscopic origin of compensation-driven negative magnetization and magnetotransport in TbFe₅Al₇",
+      "journal": "Physical Review Materials",
+      "institutions": "Solid State Physics Division, Bhabha Atomic Research Centre, Mumbai 400085, India；Homi Bhabha National Institute, Anushaktinagar, Mumbai 400094, India；UGC-DAE Consortium for Scientific Research, Mumbai Centre, BARC Campus, Mumbai 400085, India；UM-DAE Centre for Excellence in Basic Sciences, Vidyanagari, University of Mumbai, Mumbai 400098, India",
+      "authors": "Amit Kumar; Deepak Garg; Rohan Kamble; S. M. Yusuf",
+      "date": "2026-12-28 在线发表 · 三日回溯",
+      "published": "2026-12-28",
+      "doi": "https://doi.org/10.1103/fj5j-qlym",
+      "officialPage": "https://journals.aps.org/prmaterials/abstract/10.1103/fj5j-qlym",
+      "fullText": "https://journals.aps.org/prmaterials/pdf/10.1103/fj5j-qlym",
+      "access": "全文精读 · 正式正文 §II–IV、图 1–7 与表 I。出版页未列独立补件。",
+      "versionNote": "APS 正式在线日期与 Crossref published-online 均为 12 月 28 日，按三日回溯纳入。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "tags": [
+        "正式期刊",
+        "TbFe₅Al₇"
+      ],
+      "titleZh": "TbFe₅Al₇ 中由磁补偿驱动的负磁化与磁输运的微观起源",
+      "material": "TbFe₅Al₇",
+      "category": "磁性、拓扑与自旋",
+      "method": "电弧熔炼、XRD/中子衍射、中子退极化和直流/交流磁性",
+      "conclusion": "约 90 K 的净磁矩补偿在体磁化、反平行子晶格精修和中子退极化中相互印证，交换偏置变号及正磁阻的微观来源仍有可做的对照。",
+      "readingGuide": {
+        "priority": "按目标物性选读",
+        "first": "图 5 检查 Tb/Fe 反平行模型，再看图 3 近补偿点的束偏振和图 6 的回线。",
+        "focus": "比较不同观测尺度下的补偿点与样品中的 FeAl 杂相，确认 FC 磁场、最大扫场及零点校准。",
+        "next": "同炉切片分别做粉末、中子退极化和电阻，跨零点测换向对照并复验不同最大扫场。"
+      },
+      "sections": [
+        {
+          "title": "制样与结构",
+          "text": "Tb、Fe、Al 名义纯度分别 99.9%、99.99%、99.99%，按化学计量在 Ar 下电弧熔炼，多次翻锭重熔。包 Ta 箔并在约 10⁻⁵ mbar 的石英管内封装，800 °C 退火一周后随炉冷却。正文描述失重可忽略，未报数值失重、每锭尺寸、产率或独立 ICP/WDS 成分统计。XRD 与中子精修为 ThMn₁₂ 型四方 I4/mmm，Tb 占 2a，Fe 占 8f，8j 为 Fe/Al 共占。中子图 1(b) 还能辨认少量 CsCl 型 FeAl，常规 XRD 不明显。粉末和输运圆片的晶向、颗粒尺寸及单晶 Laue 未报。"
+        },
+        {
+          "title": "观察和测量",
+          "text": "3–300 K 测磁化与 987 Hz 交流磁化率，3–300 K 变温中子测量用 1.094 Å 波长。四探针在 5–300 K 对比零场与 10 kOe。场冷回线在 10 kOe 冷却后扫至 ±90 kOe，每次重置到 300 K。磁化约 250 K 出现长程有序特征，场冷低场数据在约 90 K 补偿后出现负值。中子精修报告 Tb 与 Fe 基面内磁矩反平行，降温时两者演化不同。图 3 的透射中子偏振在补偿附近几乎恢复，为介观尺度净磁感应衰减提供独立证据，偏振还会受畴尺寸影响。"
+        },
+        {
+          "title": "解释和复现",
+          "text": "把补偿的存在和交换偏置机制分别打分。磁衍射、退极化和体磁化共同约束前者。图 6 的回线偏移和图 7 的磁阻关联提示后者与散射在补偿附近变化。若用单次场冷回线推导偏置，次回线、磁体残场和不对称翻转均是替代解释。先做正负场冷、不同最大扫场、相同温度停留时间和跨样复测，匹配低场磁矩标定与电阻欧姆性。FeAl 量应从中子拟合与实际成分两侧给出处，防止微量二相影响磁输运解释。"
+        }
+      ],
+      "rating": "B"
+    },
+    {
+      "id": "10.1103/c34d-fwb8",
+      "title": "Magnetic flux entry, exit, and trapping in superconducting films with holes",
+      "journal": "Physical Review B",
+      "institutions": "Department of Physics & Astronomy, University of Notre Dame, Notre Dame, Indiana 46556, USA；Department of Physics, Northern Illinois University, DeKalb, Illinois 60115, USA；Department of Physics, University of Antwerpen, Belgium；Materials Science Division, Argonne National Laboratory, Argonne, Illinois 60439, USA；Center for Nanoscale Materials, Argonne National Laboratory, Argonne, Illinois 60439, USA；Department of Chemistry & Biochemistry, University of Notre Dame, Notre Dame, Indiana 46556, USA",
+      "authors": "T. Ren; S. Pate; L. Cadorim; M. V. Milošević; V. Novosad; R. Divan; B. Jankó; V. K. Vlasko-Vlasov",
+      "date": "2026-12-28 在线发表 · 三日回溯",
+      "published": "2026-12-28",
+      "doi": "https://doi.org/10.1103/c34d-fwb8",
+      "officialPage": "https://journals.aps.org/prb/abstract/10.1103/c34d-fwb8",
+      "fullText": "https://journals.aps.org/prb/pdf/10.1103/c34d-fwb8",
+      "access": "全文精读 · 正式正文 §II–III，图 1–7、15、26–29。图中多个孔位和正负扫场比较。",
+      "versionNote": "APS 正式在线日期与 Crossref published-online 均为 12 月 28 日，按三日回溯纳入。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "tags": [
+        "正式期刊",
+        "磁控溅射 Nb 图案薄膜"
+      ],
+      "titleZh": "带孔超导薄膜中的磁通进入、逸出和俘获",
+      "material": "磁控溅射 Nb 图案薄膜",
+      "category": "超导与低温材料",
+      "method": "200 nm Nb 溅射、光刻和反应离子刻蚀、磁光成像",
+      "conclusion": "孔内局部磁感应可先出现异号区域，净磁通随后才在外缘涡旋前沿接近孔时明显增加。正扫和回扫的磁通阈值随孔位和几何改变。",
+      "readingGuide": {
+        "priority": "按目标物性选读",
+        "first": "中心孔图 1–4，侧孔图 5–7，最后读图 28–29 的场与电流模拟。",
+        "focus": "保留相同 Hz、孔距和磁光标定，比较局域颜色、孔内平均 B 和回扫剩余状态。",
+        "next": "同一 Nb 片上加工中心孔、侧孔和无孔区，保持成像片高度和温度固定。"
+      },
+      "sections": [
+        {
+          "title": "工艺、质量与构型",
+          "text": "在自然氧化 Si 上磁控溅射 200 nm Nb，激光及电子束光刻后反应离子刻蚀。2×2 mm 薄膜方片中，形状包括圆、方、矩形孔，中心方孔的例子为 200 μm。正文给出 Tc=9.2 K、转变宽 0.02 K，并由输运及 Hc₂ 附近斜率估计 ξ(0)≈11 nm，λ(0)≈54 nm。膜显示竖直生长、面内取向分散的约 10×45 nm 晶粒。靶材纯度、基片温度、基压、具体溅射气压与功率、退火、各批成品率正文未报告。实际转变宽度为复现质量标准之一。"
+        },
+        {
+          "title": "测量、直接观察与限制",
+          "text": "铁磁石榴石指示片覆盖样品，在光学低温台上随垂直场 Hz 扫描，将偏振显微强度标定为 Bz(r)。大多数测量在约 Tc/2 以上以规避热磁雪崩，典型孔位对比在 5.3 K。孔内异号局域 Bz 的积分可近零，说明局域有磁感应不能直接推出已俘获同号净磁通。前沿靠近孔边时出现较陡的进磁段，高场孔内平均 B 随外场近线性，回扫呈位置相关剩余分布。电流图来自临界态构型和非线性 Maxwell 模拟，需要明确与实测磁光图的区别。孔比 λ 大很多，转用更小孔或不同膜厚要重新测量。"
+        },
+        {
+          "title": "复现顺序",
+          "text": "先用无孔或远离孔边区标定磁光响应和薄膜临界电流相对尺度，再在同片比较中心孔和侧孔。固定扫速、停留时间、起始零场条件和指示片距离，做升降场闭环。若孔中平均磁通阈值随指示片更换显著变化，复核厚度、温漂与背景，不直接归因孔位。"
+        }
+      ],
+      "rating": "B"
+    },
+    {
+      "id": "10.1103/79nv-86r1",
+      "title": "Role of Gd 5d–Au 5d hybridization for the magnetic properties of Au-Al-Gd quasicrystal approximants",
+      "journal": "Physical Review Materials",
+      "institutions": "Division of Materials Physics, Graduate School of Engineering Science, The University of Osaka, Toyonaka, Osaka 560-8531, Japan；RIKEN SPring-8 Center, Sayo, Hyogo 679-5148, Japan；Spintronics Research Network Division, Institute for Open and Transdisciplinary Research Initiatives, The University of Osaka, Suita, Osaka 565-0871, Japan；Japan Synchrotron Radiation Research Institute, Sayo, Hyogo 679-5198, Japan；Department of Physics and Electronics, Graduate School of Engineering, Osaka Metropolitan University, Sakai, Osaka 599-8531, Japan；Graduate School of Advanced Science and Engineering, Hiroshima University, Higashi-Hiroshima, Hiroshima 739-8530, Japan；Research Institute for Science and Technology, Tokyo University of Science, Tokyo 125-8585, Japan；Department of Materials Science and Technology, Tokyo University of Science, Tokyo 125-8585, Japan",
+      "authors": "Goro Nozue; Hidenori Fujiwara; Satoru Hamamoto; Yuto Torii; Mai Sakaguchi; Sho Nakajima; Takuya D. Nakamura; Nonoka U. Sakamoto; Takayuki Kiss; Masaki Oura; Akira Yasui; Kotaro Higashi; Naomi Kawamura; Kojiro Mimura; Arata Tanaka; Asuka Ishikawa; Farid Labib; Shintaro Suzuki; Takafumi D. Yamamoto; Ryuji Tamura; Akira Sekiyama",
+      "date": "2026-12-28 在线发表 · 三日回溯",
+      "published": "2026-12-28",
+      "doi": "https://doi.org/10.1103/79nv-86r1",
+      "officialPage": "https://journals.aps.org/prmaterials/abstract/10.1103/79nv-86r1",
+      "fullText": "https://journals.aps.org/prmaterials/pdf/10.1103/79nv-86r1",
+      "access": "全文精读 · 正式正文 §II–IV、图 1–8、表 I。",
+      "versionNote": "APS 正式在线日期与 Crossref published-online 均为 12 月 28 日，按三日回溯纳入。",
+      "readingStatus": "full",
+      "selectionStatus": "three-day-fallback",
+      "tags": [
+        "正式期刊",
+        "Au₇₃Al₁₃Gd₁₄、Au₆₅Al₂₁Gd₁₄、Au₅₀Al₃₆Gd₁₄"
+      ],
+      "titleZh": "Gd 5d–Au 5d 杂化对 Au–Al–Gd 准晶近似相磁性的作用",
+      "material": "Au₇₃Al₁₃Gd₁₄、Au₆₅Al₂₁Gd₁₄、Au₅₀Al₃₆Gd₁₄",
+      "category": "磁性、拓扑与自旋",
+      "method": "电弧熔炼、退火、共振光电子谱与硬 X 射线谱",
+      "conclusion": "三种磁基态不同的近似相在顺磁态均表现出局域 Gd 4f 和近费米面的 5d 杂化信号。光谱支持交换通道的材料依赖性，尚需低温磁结构和位点分辨检验因果。",
+      "readingGuide": {
+        "priority": "按目标物性选读",
+        "first": "图 3–5 看共振、非共振匹配，再用图 6–8 核对探针元素和终态。",
+        "focus": "把顺磁 40 K 谱和 9.4/26.7/2.7 K 的不同转变分开。",
+        "next": "优先制备同批的三成分多晶并以显微成分做相分区，保留断面重复和 Au 参考。"
+      },
+      "sections": [
+        {
+          "title": "样品与实测",
+          "text": "三种多晶按高纯 Au、Al、Gd 电弧熔炼，Ar 气氛下 1073 K 退火 50 h。分别为反铁磁 Au₇₃Al₁₃Gd₁₄、铁磁 Au₆₅Al₂₁Gd₁₄ 和自旋玻璃 Au₅₀Al₃₆Gd₁₄，文中 e/a 为 1.54、1.70、2.00。磁化率分别给出约 9.4 K、26.7 K、2.7 K 的转变或冻结特征。已读实验段未逐炉列元素标称纯度、XRD 衍射相比例、晶粒取向尺寸、产率以及 ICP/EDS 实际实测组成，需结合制样文献和下一批独立样品复核。"
+        },
+        {
+          "title": "谱学和推断",
+          "text": "SPring-8 硬 X 射线光电子谱用 7.2 keV、约 150 meV 能量分辨率，Gd M 边共振价带谱约 200 meV，软硬光电子用原位断面，40 K 均处于顺磁区。元素选择共振比较了 Gd M₅ 边约 1184.8 eV 与失谐能量，近费米面与深束缚 Gd 态的响应不同，配合 Gd/Au L₃ 边高能量分辨探测和 Au 对照，作者将近费米面信号联系到 Gd 5d–Au 5d 杂化。Gd 4f 仍局域。不同结构成分、散射截面和断面状况也会改谱重，因此光谱关联提示间接交换路径，不能直接给出交换符号和大小。"
+        },
+        {
+          "title": "对照优先级",
+          "text": "先保存同一机时的 Au 参考、能量零点与多断面对比。若打算用 e/a 当连续旋钮，应加中间组成并保留晶相、位点有序和低温基态的对照，避免三端点中 Au/Al 键环境与 e/a 的协变被误当作单变量。"
+        }
+      ],
+      "rating": "B"
+    }
+  ],
+  "figures": [
+    {
+      "src": "/reports/2026-12-29/ni-spiral-field.svg",
+      "title": "低 Co 样品在 8 T 拟合出的均匀磁分量",
+      "source": "https://doi.org/10.1103/gyqw-5yvm",
+      "caption": "据 Ji 等正式版表 II 重绘，原文 CC BY 4.0。1.5 K、8 T，名义 x=0.025 和 0.05 时沿 a 轴的 k=0 精修分量分别为 0.71(5) 和 0.74(5) μB。母体的 8 T 模型未设此项。粉末数据不足以区分微观叠加与磁相共存。根据论文信息重绘，并非论文原图。"
+    }
+  ],
+  "readingAudit": {
+    "candidateAccessibleFullTexts": 8,
+    "selectedAccessibleFullTexts": 8,
+    "fullReads": 8,
+    "publisherFullReads": 8,
+    "earlyManuscriptReads": 0,
+    "siOnly": 0,
+    "abstractOnly": 0,
+    "institutionalSuccess": false,
+    "pending": []
+  },
+  "sourceAudit": [],
+  "researchIdeas": {
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-29",
+    "scope": "从 Ni₂₋ₓCoₓScSbO₆ 正式论文和 SI 出发，核对 Ni₂ScSbO₆、Zn/Mg 稀释与高场中子联合关键词、同族既有成分相图及可访问的学位材料。新颖性、相稳定性和可制备性仍待核。",
+    "limitations": [
+      "网页检索只覆盖公开可见索引、论文页和部分学位材料。以 Google Patents 限域的查询未找到相关命中，尚未逐条查 CNIPA、Espacenet、WIPO、中文学位库及结构数据库。未建立任何新固溶体的实证。"
+    ],
+    "ideas": [
+      {
+        "id": "ni-scsbo6-zn-dilution-spiral",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 1,
+        "title": "用等价 Zn 稀释拆分 Ni₂ScSbO₆ 的高场自旋转向与额外均匀磁分量",
+        "material": "Ni₂₋ₓZnₓScSbO₆，优先平行筛选名义 x=0、0.025、0.05。假设 Zn²⁺ 替代八面体 Ni²⁺，两种磁性 Ni 位中的偏好未知。加入同含量 Co 参照，有条件增做 Mg 稀释对照。Zn₂ScSbO₆ 仅是名义端元，端元能否保持母相未知。",
+        "evidenceLevel": "母文 10.1103/gyqw-5yvm 正式正文图 4–8、11–12、表 II，补件 Sample synthesis 和图 S1–S4。实测区分低 Co 和母体的高场峰形，均匀磁矩大小及取向来自粉末约束精修。",
+        "question": "同样的微量等价替换，如果以闭壳层离子稀释交换而移去 Co 的局域磁各向异性，能否保留母体磁场诱导的平面转向，却抑制低 Co 系列在 8 T 的额外 k=0 精修分量？",
+        "prediction": "若 Co 局域磁各向异性与其高场响应更直接相关，实际 Zn 含量可匹配且 R3 主相不变时，初始零场的非公度主卫星应仍可辨，母体式的峰形转向可能保留。Zn 的高场额外 k=0 强度应较同实测含量 Co 更弱，非公度磁矩与峰宽则可能因稀释而变。若 Zn 或 Mg 都重复出现可辨的 k=0 分量，应优先检验交换通路稀释、局域应变、磁相共存或占位偏好，无需单独诉诸 Co 磁矩。因局域杂相造成变化时，该实验不判别假设。",
+        "basis": "同电荷和六配位下 Shannon 有效离子半径 Ni²⁺ 约 0.69 Å，Zn²⁺ 约 0.74 Å，Mg²⁺ 约 0.72 Å。Zn²⁺ 的 3d¹⁰ 对应无本征未配对自旋，删去 Ni²⁺ 的 3d⁸ 磁位，仍允许小幅改变邻近 M–O 键长、M–O–M 键角和两条竞争交换路径。Mg²⁺ 同样属无局域 d 磁矩的等价对照，化学键离子性和占位偏好可不同。Co²⁺ 的 3d 壳层和各向异性提供有磁对照。此次不引入 4d/5d 重原子，考虑自旋轨道效应主要来自已有过渡金属局域配位和 Co 参照。等价替换按电荷计数无需补偿，实际氧缺位和 Ni 混价仍要检查。三维极性刚玉网络的交换经不同氧桥与晶格方向，不能用层间距类比。Zn 可能进入其他占位或形成 ZnO、锌锑氧化物等竞争相，且半径与配位只作化学类比。",
+        "difference": "此处比较在同一实测低掺杂区间，以三组等热历史样品分离无磁稀释与磁性 Co 替换，并以同一磁场路径检查 k=0 散射是否出现。已确认的 Co 组成相图与更高 x 的磁螺旋阶梯作为对照，不列为材料候选。",
+        "feasibility": "有氧化物固相条件、粉末 XRD、WDS 或 ICP、PPMS 可先筛相及磁化。确证弱卫星和 k=0 需要有低温 8 T 的高分辨中子粉末仪与克级样品。至少重复一批后才申请机时。",
+        "risks": "Zn 可能偏好其他配位或形成副相，极低浓度下本征和杂相贡献可能同量级。精修占位和峰形有协方差，粉末衍射不能唯一分开微观共存与宏观相分离。端元和固溶度均未知。",
+        "nextStep": "先做母体和最低两个名义 Zn 含量的小批粉，通过 XRD 与 WDS/ICP 确立相分数和实际 x，再用同一个热史测 2 K 磁化回线。",
+        "plan": [
+          "按母文固相制备窗口，从单独小批筛选 ZnO 部分替换 NiO 的起始配比并保留同炉空白与低 Co 样。用粉末精修查看 R3 主相、NiO、ZnO 和可能锌锑相，WDS 做颗粒分布，ICP 检查整体 Zn 和 Sb 比。必要时用 Zn K 边吸收谱验证配位，避免将衍射占据的共线参数解释为唯一位点。",
+          "对通过组成筛查的各批做 2–100 K 的 ZFC/FC 和 2 K 升降场磁化，按相同预处理从零场到 8 T 并回零。若有中子时段，测 100 K 核基准和 1.5 K 的完整路径，目标为初始磁卫星、场中 k=0 与回扫残留。用同一背景和磁峰形评估是否支持非公度与 k=0 双分量。"
+        ],
+        "controls": [
+          "同炉 Ni₂ScSbO₆、同实测浓度 Co 系列、候选 Zn 梯度、技术许可时同量 Mg 或无加场重置。独立检查 Zn 富集和名义端元的相组成，端元一旦变相只作相稳定性对照。"
+        ],
+        "falsifiers": [
+          "若可复现的 R3 样品在 8 T 具有和 Co 对照同等的 k=0 分量，且扣除副相仍存在，削弱 Co 各向异性主导的假设。",
+          "若未有足量 Zn 进入母相、出现强副相或不同批次的相分数和磁化变化主导信号，停止磁结构推断并缩小成分窗口。"
+        ],
+        "queries": [
+          "2026-12-29｜Ni2-xZnxScSbO6 OR Ni2−xZnxScSbO6 OR Ni2-xMgxScSbO6",
+          "2026-12-29｜Ni2ScSbO6 (Zn OR Mg) substitution magnetic neutron",
+          "2026-12-29｜Ni2ScSbO6 zinc substitution site:patents.google.com",
+          "2026-12-29｜Ni2ScSbO6 Zn Mg magnetic doping corundum thesis patents nonmagnetic Ni3TeO6"
+        ],
+        "remainingChecks": [
+          "用精确化学式、Ni3TeO6-type、Zn-diluted 和刚玉衍生胚料异写扩展学位、专利和固溶相记录。补查 CNIPA、Espacenet、WIPO、中文学位和晶体结构数据库。"
+        ],
+        "priorArt": [
+          {
+            "title": "Lock-in spin structures and ferrimagnetism in polar Ni₂₋ₓCoₓScSbO₆ oxides",
+            "url": "https://doi.org/10.1039/C8CC07556E",
+            "overlap": "同母体、Co 等价取代和长周期锁定相，提供有磁取代参照。",
+            "access": "机构仓储及正式期刊摘要"
+          },
+          {
+            "title": "Devil’s staircase magnetic spirals in Ni₂₋ₓCoₓScSbO₆",
+            "url": "https://doi.org/10.1103/dlvy-9bd9",
+            "overlap": "较高 Co 浓度的变场螺旋及共存磁态。",
+            "access": "刊方摘要和作者数据仓储说明"
+          },
+          {
+            "title": "Synthesis, structural and magnetic properties of some transition metal oxides",
+            "url": "https://era.ed.ac.uk/items/4b827875-b636-44e5-8476-dbb36855051c/full",
+            "overlap": "学位论文已覆盖 Co 系列、结构与磁相图。",
+            "access": "机构学位库页面和摘要"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把提高 Co 浓度并寻找螺旋锁定相列成新候选",
+        "url": "https://doi.org/10.1103/dlvy-9bd9",
+        "reason": "已有更高浓度 Co 梯度、中子变场及磁相图，采用为对照。"
+      }
+    ]
+  },
+  "auditUrl": "/reports/2026-12-29/audit.json",
+  "searchTerms": [
+    "期刊轨将 APS 各刊的 recent 与 accepted 分开。正式入选者以刊方 citation_date、正文页和 Crossref DOI 在线字段交叉核定。排除记录详见审计文件。",
+    "官方 arXiv cond-mat/new 多次访问、recent、两个分区和网页检索核验时仍见 25 日。旧批次有 96 条新投、31 条交叉和 59 条替换。逐条核对旧批次题名、摘要及历史排除记录，保留逐条决定。29 日新投、交叉及替换数量目前均未核实。",
+    "arXiv Atom 日期查询超时、空响应或 HTTP 429，ID 查询也遇 429。对旧批次沿用已核查的逐条 Atom/Crossref 记录。25 日条目的预印本 DOI 在 Crossref 复查返回 404，另外两个入选旧预印本与官方编号和正式版题名匹配。未以任何空响应推断 29 日零新增。",
+    "Nature 系列部分网页超时，AAAS、ACS 与 Wiley 返回 403，Elsevier 的 Journal of Crystal Growth 直达超时。Crossref 编组重试有部分返回 200、其他组 429 或超时，未核轨道及已知命中数列在审计。正文与补件通过可访问的期刊及公开作者入口阅读，未用浙大机构会话。",
+    "本期两份预印本与各自期刊版合并，按已核实的 12 月 28 日正式期刊日期计入回溯。材料设想单独计数。"
+  ],
+  "arxivDailyConfirmed": false
+}

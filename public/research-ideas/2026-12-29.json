@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-29",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-29",
+  "scope": "从 Ni₂₋ₓCoₓScSbO₆ 正式论文和 SI 出发，核对 Ni₂ScSbO₆、Zn/Mg 稀释与高场中子联合关键词、同族既有成分相图及可访问的学位材料。新颖性、相稳定性和可制备性仍待核。",
+  "limitations": [
+    "网页检索只覆盖公开可见索引、论文页和部分学位材料。以 Google Patents 限域的查询未找到相关命中，尚未逐条查 CNIPA、Espacenet、WIPO、中文学位库及结构数据库。未建立任何新固溶体的实证。"
+  ],
+  "ideas": [
+    {
+      "id": "ni-scsbo6-zn-dilution-spiral",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "title": "用等价 Zn 稀释拆分 Ni₂ScSbO₆ 的高场自旋转向与额外均匀磁分量",
+      "material": "Ni₂₋ₓZnₓScSbO₆，优先平行筛选名义 x=0、0.025、0.05。假设 Zn²⁺ 替代八面体 Ni²⁺，两种磁性 Ni 位中的偏好未知。加入同含量 Co 参照，有条件增做 Mg 稀释对照。Zn₂ScSbO₆ 仅是名义端元，端元能否保持母相未知。",
+      "evidenceLevel": "母文 10.1103/gyqw-5yvm 正式正文图 4–8、11–12、表 II，补件 Sample synthesis 和图 S1–S4。实测区分低 Co 和母体的高场峰形，均匀磁矩大小及取向来自粉末约束精修。",
+      "question": "同样的微量等价替换，如果以闭壳层离子稀释交换而移去 Co 的局域磁各向异性，能否保留母体磁场诱导的平面转向，却抑制低 Co 系列在 8 T 的额外 k=0 精修分量？",
+      "prediction": "若 Co 局域磁各向异性与其高场响应更直接相关，实际 Zn 含量可匹配且 R3 主相不变时，初始零场的非公度主卫星应仍可辨，母体式的峰形转向可能保留。Zn 的高场额外 k=0 强度应较同实测含量 Co 更弱，非公度磁矩与峰宽则可能因稀释而变。若 Zn 或 Mg 都重复出现可辨的 k=0 分量，应优先检验交换通路稀释、局域应变、磁相共存或占位偏好，无需单独诉诸 Co 磁矩。因局域杂相造成变化时，该实验不判别假设。",
+      "basis": "同电荷和六配位下 Shannon 有效离子半径 Ni²⁺ 约 0.69 Å，Zn²⁺ 约 0.74 Å，Mg²⁺ 约 0.72 Å。Zn²⁺ 的 3d¹⁰ 对应无本征未配对自旋，删去 Ni²⁺ 的 3d⁸ 磁位，仍允许小幅改变邻近 M–O 键长、M–O–M 键角和两条竞争交换路径。Mg²⁺ 同样属无局域 d 磁矩的等价对照，化学键离子性和占位偏好可不同。Co²⁺ 的 3d 壳层和各向异性提供有磁对照。此次不引入 4d/5d 重原子，考虑自旋轨道效应主要来自已有过渡金属局域配位和 Co 参照。等价替换按电荷计数无需补偿，实际氧缺位和 Ni 混价仍要检查。三维极性刚玉网络的交换经不同氧桥与晶格方向，不能用层间距类比。Zn 可能进入其他占位或形成 ZnO、锌锑氧化物等竞争相，且半径与配位只作化学类比。",
+      "difference": "此处比较在同一实测低掺杂区间，以三组等热历史样品分离无磁稀释与磁性 Co 替换，并以同一磁场路径检查 k=0 散射是否出现。已确认的 Co 组成相图与更高 x 的磁螺旋阶梯作为对照，不列为材料候选。",
+      "feasibility": "有氧化物固相条件、粉末 XRD、WDS 或 ICP、PPMS 可先筛相及磁化。确证弱卫星和 k=0 需要有低温 8 T 的高分辨中子粉末仪与克级样品。至少重复一批后才申请机时。",
+      "risks": "Zn 可能偏好其他配位或形成副相，极低浓度下本征和杂相贡献可能同量级。精修占位和峰形有协方差，粉末衍射不能唯一分开微观共存与宏观相分离。端元和固溶度均未知。",
+      "nextStep": "先做母体和最低两个名义 Zn 含量的小批粉，通过 XRD 与 WDS/ICP 确立相分数和实际 x，再用同一个热史测 2 K 磁化回线。",
+      "plan": [
+        "按母文固相制备窗口，从单独小批筛选 ZnO 部分替换 NiO 的起始配比并保留同炉空白与低 Co 样。用粉末精修查看 R3 主相、NiO、ZnO 和可能锌锑相，WDS 做颗粒分布，ICP 检查整体 Zn 和 Sb 比。必要时用 Zn K 边吸收谱验证配位，避免将衍射占据的共线参数解释为唯一位点。",
+        "对通过组成筛查的各批做 2–100 K 的 ZFC/FC 和 2 K 升降场磁化，按相同预处理从零场到 8 T 并回零。若有中子时段，测 100 K 核基准和 1.5 K 的完整路径，目标为初始磁卫星、场中 k=0 与回扫残留。用同一背景和磁峰形评估是否支持非公度与 k=0 双分量。"
+      ],
+      "controls": [
+        "同炉 Ni₂ScSbO₆、同实测浓度 Co 系列、候选 Zn 梯度、技术许可时同量 Mg 或无加场重置。独立检查 Zn 富集和名义端元的相组成，端元一旦变相只作相稳定性对照。"
+      ],
+      "falsifiers": [
+        "若可复现的 R3 样品在 8 T 具有和 Co 对照同等的 k=0 分量，且扣除副相仍存在，削弱 Co 各向异性主导的假设。",
+        "若未有足量 Zn 进入母相、出现强副相或不同批次的相分数和磁化变化主导信号，停止磁结构推断并缩小成分窗口。"
+      ],
+      "queries": [
+        "2026-12-29｜Ni2-xZnxScSbO6 OR Ni2−xZnxScSbO6 OR Ni2-xMgxScSbO6",
+        "2026-12-29｜Ni2ScSbO6 (Zn OR Mg) substitution magnetic neutron",
+        "2026-12-29｜Ni2ScSbO6 zinc substitution site:patents.google.com",
+        "2026-12-29｜Ni2ScSbO6 Zn Mg magnetic doping corundum thesis patents nonmagnetic Ni3TeO6"
+      ],
+      "remainingChecks": [
+        "用精确化学式、Ni3TeO6-type、Zn-diluted 和刚玉衍生胚料异写扩展学位、专利和固溶相记录。补查 CNIPA、Espacenet、WIPO、中文学位和晶体结构数据库。"
+      ],
+      "priorArt": [
+        {
+          "title": "Lock-in spin structures and ferrimagnetism in polar Ni₂₋ₓCoₓScSbO₆ oxides",
+          "url": "https://doi.org/10.1039/C8CC07556E",
+          "overlap": "同母体、Co 等价取代和长周期锁定相，提供有磁取代参照。",
+          "access": "机构仓储及正式期刊摘要"
+        },
+        {
+          "title": "Devil’s staircase magnetic spirals in Ni₂₋ₓCoₓScSbO₆",
+          "url": "https://doi.org/10.1103/dlvy-9bd9",
+          "overlap": "较高 Co 浓度的变场螺旋及共存磁态。",
+          "access": "刊方摘要和作者数据仓储说明"
+        },
+        {
+          "title": "Synthesis, structural and magnetic properties of some transition metal oxides",
+          "url": "https://era.ed.ac.uk/items/4b827875-b636-44e5-8476-dbb36855051c/full",
+          "overlap": "学位论文已覆盖 Co 系列、结构与磁相图。",
+          "access": "机构学位库页面和摘要"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "把提高 Co 浓度并寻找螺旋锁定相列成新候选",
+      "url": "https://doi.org/10.1103/dlvy-9bd9",
+      "reason": "已有更高浓度 Co 梯度、中子变场及磁相图，采用为对照。"
+    }
+  ]
+}
