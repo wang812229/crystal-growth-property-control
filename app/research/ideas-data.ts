@@ -1,6 +1,74 @@
 // 从已审阅报告生成，研究设想不计入论文目录。
 export default [
   {
+    "date": "2026-12-31",
+    "schemaVersion": 1,
+    "reviewedAt": "2026-12-31",
+    "scope": "由掺 Er 钨酸钙异质外延出发，比较相同实测残余应变下 A 位稀量 Sr 替换的电信跃迁。相稳定性、可合成性及新颖性均待确认。",
+    "limitations": [
+      "已查公开期刊和预印本、网络专利与学位关键词结果。公开学位库、WIPO/Espacenet/CNIPA、未索引同族专利与补充材料尚待逐项核查。"
+    ],
+    "ideas": [
+      {
+        "id": "cawo4-er-sr-epitaxy-matched-strain",
+        "kind": "material",
+        "status": "needs-review",
+        "paperIndex": 2,
+        "title": "用同残余应变的低 Sr 掺铒钨酸钙外延膜对比局域取代和晶格应变",
+        "material": "(Ca₁₋ₓSrₓ)WO₄:Er，先筛低 x。假定 Sr²⁺ 等价进入八配位 Ca²⁺ 位，Er 目标浓度与母文一致约 30 ppm，真实配位、聚集和补偿位未知。样品衬底为 YSZ/SOI(001) 与体 YSZ(001)。",
+        "evidenceLevel": "母文 arXiv:2612.47413v1 的方法、图 2–7 和表 I 实际已读。衍射/截面显微与不同衬底的 Er Y₁–Z₁ 光谱是观察。应变贡献、界面缺陷与谱孔变化机制有待进一步量化。",
+        "question": "校准两个衬底的无 Sr 基线后，残余应变匹配的膜中，还能观测到随实测 Sr 含量的 Y₁–Z₁ 峰位余量吗？",
+        "prediction": "若实际 Sr 取代局域地改变 Er–O 配位或电荷补偿环境，两个基底上将有可重复的 Sr 相关峰位余量，或随局域无序增长的非均匀展宽。若两组数据落在同一个以实测应变解释的峰位关系上，且残差小于批间波动，当前分辨率下不支持独立局域调节。谱孔宽度另检，峰位偏移和相干改善没有预设同向关系。",
+        "basis": "Ca/Sr 同族且通常为 +2；按相同八配位参考，Sr²⁺ 大于 Ca²⁺，有机会改变 A–O 平均距离、键角与有效化学压力。两者无局域 3d/4d/5d 磁矩，保留 W⁶⁺ 5d⁰ 的 WO₄ 骨架设计，通过 Er³⁺ 4f 的晶场读出局域结构。Sr/Ca 电负性也不同，但不能由此推断载流子数、SOC 或谱移方向。Sr 替换按形式价无需额外补偿，Er³⁺ 替换 Ca²⁺ 仍有电荷补偿问题，A 位空位、杂质或其他缺陷组合的实际贡献未知。化学与机械应变作用不同，价态相同也可能改写位点偏好、界面耦合和膜内偏聚。",
+        "difference": "已有 Ca/Sr 白钨矿固溶粉末和 Sr 改性的 CaWO₄:Er/Yb 粉末温敏发光。这里限定为纯 Er 稀掺、外延两基底应变匹配对照、针对 1.5 µm Y₁–Z₁ 并单独记录谱孔宽。先前粉末结果只作相与配位类比。",
+        "feasibility": "沿母文 CaWO₄:Er MBE 线路，先验证新增 Sr 源稳定性、现有光谱低温平台及成分检测限。使用能分辨低 Sr 的定量方法和独立厚度标定。Er 处于 ppm 量级时使用校准后的 SIMS 或等效高灵敏方法。",
+        "risks": "可能出现 A 位分离、Sr 富集或与基底反应，缓冲层厚度和退火也能引入额外缺陷。面内平均应变相同仍可能有厚度方向应变梯度。跨基底比较需校准各自无 Sr 的零点，避免将界面差解释成局域配位。",
+        "nextStep": "以母体和两档低 Sr 名义投料、每种基底至少两个可比试样独立制膜。先验 XRD/RSM 和成分，再以相同测量协议核对峰位、线宽与谱孔。",
+        "plan": [
+          "先在体 YSZ 建立低 Sr 生长序列，记录通量与相，安排相同膜厚及退火热程。以高分辨非对称倒易图核验轴向应变和主相，SIMS 深度剖析、校准 XRF 或其他适当定量表征核对 Sr 分布及 Er 供应是否可比。",
+          "将能重复的固溶条件移植到 15 nm 缓冲 SOI，在两基底均做 x=0 和低 x 同热史，重复低功率 PLE、谱孔以及温依。用 x=0 测基底截距，再选残余应变交叠样品，而不是从名义成分拟合应变。"
+        ],
+        "controls": [
+          "CaWO₄:Er x=0、两个实测低 Sr 含量、匹配薄膜厚度和退火。独立的 SrWO₄ 仅作结构与相峰参照，先核是否适合作同基底外延端元。"
+        ],
+        "falsifiers": [
+          "若测不到可复现 Sr 掺入，或出现晶相分离、明显深度偏聚，使得不存在应变交叠的单相样本，停止把光学变化解释为均匀取代。",
+          "若应变匹配后带 Sr 组无可辨额外峰移或展宽，局域独立效应未获支持。若只出现谱孔变化，优先检验界面与电荷噪声。"
+        ],
+        "queries": [
+          "2026-12-31｜CaWO4 SrWO4 Er erbium solid solution thin film strain silicon",
+          "2026-12-31｜Ca1-xSrxWO4 Er thin film YSZ 1.5 micron patent thesis",
+          "2026-12-31｜CaWO4 Sr Er Ca-site substitution buffered silicon YSZ telecom site:patents.google.com OR site:arxiv.org",
+          "2026-12-31｜CaSrWO4 Er3+ strain YSZ optical film patents thesis"
+        ],
+        "remainingChecks": [
+          "待查学位全文、国际专利同族和显微结构数据库，补核含 Er 薄膜专利中未出现在题名的 Sr 共掺实施例。"
+        ],
+        "priorArt": [
+          {
+            "title": "Room-temperature co-precipitation synthesis of (Ca,Sr,Ba)WO₄ solid solutions: Structural refinement, morphology and band gap tuning",
+            "url": "https://doi.org/10.1016/j.ceramint.2020.06.144",
+            "overlap": "粉体 Ca/Sr 固溶及晶胞随组分变化已报道。",
+            "access": "公开摘要和作者展示的结构段"
+          },
+          {
+            "title": "Sr/Mg modification of Er³⁺/Yb³⁺-codoped CaWO₄ upconversion phosphors",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5327477/",
+            "overlap": "Sr 对稀土掺杂钙钨酸盐粉体发光的影响有直接先例。",
+            "access": "PMC 公开正文"
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "title": "把 Ca/Sr 固溶或其 Er/Yb 共掺粉末发光本身作为新路线",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5327477/",
+        "reason": "已有直接的组分和光学先例，保留为差异对照。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "schemaVersion": 1,
     "reviewedAt": "2026-12-30",
