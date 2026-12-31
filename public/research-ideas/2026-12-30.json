@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-30",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-30",
+  "scope": "围绕 Cr₂Si₂Te₆ 的 Te 缺位与退火响应，查 Cr₂Si₂Te₆₋ᵧSeᵧ 固溶式、同义式、硒端元和 Te 化学势。相稳定性、可制备性与新颖性仍待核。",
+  "limitations": [
+    "已检公开论文、预印本、专利索引与公开学位摘要。WIPO、Espacenet、CNIPA、晶体结构数据库和全文学位库待扩查。尚未测得 Se 固溶度或实际占位。"
+  ],
+  "ideas": [
+    {
+      "id": "cst-dilute-se-te-activity-controls",
+      "kind": "material",
+      "status": "needs-review",
+      "paperIndex": 1,
+      "title": "在等价少量 Se 替换的 Cr₂Si₂Te₆ 中分离配位几何与 Te 缺位的退火效应",
+      "material": "Cr₂Si₂Te₆₋ᵧSeᵧ 的稀释取代系列。假设 Se²⁻ 进入 Te²⁻ 位，实际占位和空位补偿未知。每个实际 Se 含量配两种 Te 活度的同热史对照。",
+      "evidenceLevel": "母文 arXiv:2612.46576v1 的图 1–7、表 I–II 和实验 §IV。磁输运与 STM 是实测，Te 缺位和 Cr 跨位归属部分依赖模型。",
+      "question": "在实际缺陷密度可匹配的样品中，少量 Se 替换是否仍会改变低温面外磁各向异性或同类跳跃输运？",
+      "prediction": "若几何和配体轨道共同影响各向异性，在主相与表面缺陷密度匹配时，Se 组应出现可重复的晶胞或局域配位变化，并相应改变两种磁场几何的磁化差。若同一 Te 空位密度下各向异性与低温输运都重合，优先保留缺陷主导解释。若电阻只与体副相比例相关，本试验不支持局域机制。",
+      "basis": "Se/Te 同族且按形式价等价，未假定载流子数必然恒定。按相同配位参照 Se²⁻ 较小，可能改变 Cr–Q 键长、键角、层间接触和 Cr 3d–配体 p 杂化。Se 4p 和 Te 5p 的电负性、极化性与自旋轨道耦合不同，可能改变交换和各向异性。此设计保留 Cr 磁位，与直接磁稀释不同。键角改变、实际缺位、Cr 反位与相分离都可能使效应竞争，无法从离子半径给出确定符号。Se 的热力学活度和挥发路径也需独立控制。",
+      "difference": "学位论文已计算全 Se 端元的磁光性质，已有薄膜和退火文献。此处只测试小比例等价 Se 与两档 Te 活度的交叉设计，并用同密度视野、体成分和同热程限定磁性/输运响应。",
+      "feasibility": "先做可控硫属元素化学势的少量试样，在满足实验室封管与气氛操作规范的条件下使用既有自助熔剂设备。XRD、WDS/EDS、低温磁输运用于筛查，定量 STM 只对通过成分和相纯度筛查的晶体进行。",
+      "risks": "Se 掺入率未明，硒化物/富 Te 相可能析出，局域配位易与表面解理历史混淆。全 Se 端元的同构性与可制备性未知。",
+      "nextStep": "同炉制备母体和两档低名义 Se，逐晶做 WDS 与单晶衍射；只有出现可复现固溶才开展同热史 Te 活度对照。",
+      "plan": [
+        "母相及低 Se 小规模梯度按实际化学式复核。保留未退火切片及同温、同时间的 Te 活度对照，避免把体系化学组成和温程同时改掉。",
+        "用相纯度检查、WDS 映射、多个微区 STM 偏压与占位敏感表征约束成分；以正负温扫和两个磁场几何测磁性，固定接触与电流做电阻。"
+      ],
+      "controls": [
+        "同炉母体、实测低 Se 组成、未退火样和等热历史控制。全 Se 端元只作相组成参照，优先核实结构与是否可得。"
+      ],
+      "falsifiers": [
+        "若实际 Se 浓度不随名义投料改变、出现多相或同批变化超过浓度趋势，停止往物性方向扩样。",
+        "若跨批的各向异性只随空位计数变化，且 Se 组成没有可辨的剩余效应，则不支持独立配体调节假设。"
+      ],
+      "queries": [
+        "2026-12-30｜Cr2Si2Te6-xSex OR Cr2Si2(Te1-xSex)6 OR Cr2Si2Te6−xSex selenium",
+        "2026-12-30｜Cr2Si2Te6 Cr2Si2Se6 Se isovalent solid solution annealing thesis patent",
+        "2026-12-30｜Cr2Si2Te6 Te vapor annealing vacancies STM growth Te-rich",
+        "2026-12-30｜Cr2Si2Te6 Se substitution site:arxiv.org OR site:patents.google.com"
+      ],
+      "remainingChecks": [
+        "补查 Cr–Si–Se–Te 相平衡、中文学位全文与结构数据库；以相同主题词复查各国专利同族和中文检索式。"
+      ],
+      "priorArt": [
+        {
+          "title": "Synthesis and crystal structure of a new layered phase: The chromium hexatellurosilicate Cr₂Si₂Te₆",
+          "url": "https://doi.org/10.1016/0022-4596(88)90049-7",
+          "overlap": "母相合成与衍射结构基线。",
+          "access": "出版页摘要"
+        },
+        {
+          "title": "以第一原理計算研究碳族硫族酸鉻化合物的電子結構及磁光效應",
+          "url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22109NTU05198064%22.&searchmode=basic",
+          "overlap": "理论对比含 Cr₂Si₂Se₆ 的硒端元，相关端元预测已经存在。",
+          "access": "学位库公开摘要"
+        },
+        {
+          "title": "Electrical Transport Interplay with Charge Density Waves, Magnetization, and Disorder Tuned by 2D van der Waals Interface Modification",
+          "url": "https://www.mdpi.com/2079-4991/15/10/737",
+          "overlap": "既有层状材料的缺陷和改性综述。提到 Se 替换的其他体系，也讨论 Cr₂Si₂Te₆。",
+          "access": "公开全文相关章节"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "单独把 Cr₂Si₂Se₆ 端元的理论磁性包装成新方向",
+      "url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22109NTU05198064%22.&searchmode=basic",
+      "reason": "既有学位论文覆盖该硒端元的第一性原理物性。作为查新对照。"
+    }
+  ]
+}
